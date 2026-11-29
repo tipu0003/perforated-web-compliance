@@ -1,0 +1,12 @@
+/BATCH
+/NOPR
+/COM,CASE_START_train_000_coarse
+/INPUT,train_000_coarse,inc
+/COM,CASE_END_train_000_coarse
+/COM,CASE_START_train_001_fine
+/INPUT,train_001_fine,inc
+/COM,CASE_END_train_001_fine
+/COM,CASE_START_train_002_extra
+/INPUT,train_002_extra,inc
+/COM,CASE_END_train_002_extra
+/EXIT,NOSAVE

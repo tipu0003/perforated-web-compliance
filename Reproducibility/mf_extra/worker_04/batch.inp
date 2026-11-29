@@ -1,0 +1,15 @@
+/BATCH
+/NOPR
+/COM,CASE_START_confirm_ID_020_extra
+/INPUT,confirm_ID_020_extra,inc
+/COM,CASE_END_confirm_ID_020_extra
+/COM,CASE_START_confirm_ID_050_extra
+/INPUT,confirm_ID_050_extra,inc
+/COM,CASE_END_confirm_ID_050_extra
+/COM,CASE_START_confirm_OOD_015_extra
+/INPUT,confirm_OOD_015_extra,inc
+/COM,CASE_END_confirm_OOD_015_extra
+/COM,CASE_START_confirm_OOD_045_extra
+/INPUT,confirm_OOD_045_extra,inc
+/COM,CASE_END_confirm_OOD_045_extra
+/EXIT,NOSAVE

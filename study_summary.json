@@ -1,0 +1,41 @@
+{
+  "geometries": 424,
+  "geometry_mesh_records": 1746,
+  "basis_load_cases": 5238,
+  "fine_models": 424,
+  "extra_fine_models": 50,
+  "max_reciprocity": 6.213308116681474e-15,
+  "min_eigen": 0.9538931440410083,
+  "minimum_gauss_jacobian": 2.8648324878949275e-05,
+  "max_independent_superposition_error": 1.5903907686108353e-11,
+  "max_independent_equilibrium_error": 4.26498445449397e-12,
+  "mixed_ml_median_error": 0.000338346110990371,
+  "mixed_ml_max_error": 0.0026715115854535907,
+  "native_count": 72,
+  "scientific_count": 23,
+  "inference_s_per_geometry": 2.0061328143583523e-05,
+  "gate": {
+    "pair": "C_M",
+    "method": "normalized_residual",
+    "anchor": "mid_FEM",
+    "gates": {
+      "confirm_ID": {
+        "median": 0.0009260774118043617,
+        "p90": 0.0026247406561721665,
+        "anchor_median": 0.009941061669592691,
+        "anchor_p90": 0.016587800035877936,
+        "relative_reduction": 0.906843208242334,
+        "passed": true
+      },
+      "confirm_OOD": {
+        "median": 0.0019915305921943917,
+        "p90": 0.0071745090145655084,
+        "anchor_median": 0.02400995307907755,
+        "anchor_p90": 0.03614594443540552,
+        "relative_reduction": 0.917053957346971,
+        "passed": true
+      }
+    },
+    "passed": true
+  }
+}

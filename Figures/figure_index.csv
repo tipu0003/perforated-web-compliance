@@ -1,0 +1,24 @@
+number,filename,caption
+1,01_methodology,"Workflow of the two-grid, discrepancy-normalized log-space correction."
+2,02_load_port_definition,"Conceptual plane-stress web strip and three work-conjugate distributed load ports; schematic, not an ANSYS contour."
+3,03_dataset_coverage,Geometry-grouped development and independent confirmation design coverage.
+4,04_mesh_resolution_statistics,Element-count distribution for all five independently generated mesh levels.
+5,05_mesh_convergence,Mesh refinement evaluated against 26 independent extra-fine confirmation references.
+6,06_paired_error_reduction,Paired energy-error comparison on the 128 independent confirmation geometries.
+7,07_error_cdf,Energy-error empirical cumulative distributions; fresh geometries only.
+8,08_error_vs_opening_radius,Geometry-dependent error and transfer beyond the fitting radius interval.
+9,09_baseline_comparison,Median and 90th-percentile energy errors for conventional and learned methods.
+10,10_bootstrap_intervals,Geometry-resampled 95% bootstrap confidence intervals for median energy errors.
+11,11_paired_bootstrap,Paired improvement intervals; intervals crossing zero do not establish superiority.
+12,12_ablation,"Ablation against global scaling, one-grid ML, and additive two-grid ML."
+13,13_positive_energy,Minimum eigenvalue of each predicted compliance operator.
+14,14_energy_bound,Worst-case operator error bounds the sampled energy errors for signed load vectors.
+15,15_mixed_load_parity,Prediction versus direct ANSYS solution for independent mixed-load cases.
+16,16_independent_fem_verification,Numerical equilibrium and superposition checks for 24 independent ANSYS runs.
+17,17_operator_matrix_example,Fine and learned compliance operator for fixed confirmation geometry OOD_000.
+18,18_signed_load_displacement,Per-geometry median displacement errors across 256 normalized signed load vectors.
+19,19_extra_fine_reference_accuracy,Comparison to extra-fine meshes; quantifies the remaining discretization error.
+20,20_measured_computational_cost,"End-to-end batch timing with the same eight two-thread workers, plus measured inference."
+21,21_cost_accuracy_tradeoff,Measured computational cost and large-opening error relative to fine FE.
+22,22_candidate1_screening,Transparent screening outcome for the rejected geometry-only research candidate.
+23,23_fem_physical_consistency,Raw finite-element reciprocity residuals and minimum compliance eigenvalues across all retained meshes.

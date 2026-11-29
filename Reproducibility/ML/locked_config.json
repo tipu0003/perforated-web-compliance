@@ -1,0 +1,32 @@
+{
+  "direct_raw": [
+    "physics",
+    "KRR",
+    1e-05,
+    0.01
+  ],
+  "direct_SPD": [
+    "physics",
+    "PolyRidge",
+    0.1,
+    2
+  ],
+  "additive_analytical": [
+    "physics",
+    "KRR",
+    1e-05,
+    0.01
+  ],
+  "proposed_log_SPD": [
+    "physics",
+    "KRR",
+    1e-05,
+    0.01
+  ],
+  "coarse_log_SPD": [
+    "physics",
+    "KRR",
+    0.001,
+    0.01
+  ]
+}

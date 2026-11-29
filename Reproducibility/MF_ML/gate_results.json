@@ -1,0 +1,24 @@
+{
+  "pair": "C_M",
+  "method": "normalized_residual",
+  "anchor": "mid_FEM",
+  "gates": {
+    "confirm_ID": {
+      "median": 0.0009260774118043617,
+      "p90": 0.0026247406561721665,
+      "anchor_median": 0.009941061669592691,
+      "anchor_p90": 0.016587800035877936,
+      "relative_reduction": 0.906843208242334,
+      "passed": true
+    },
+    "confirm_OOD": {
+      "median": 0.0019915305921943917,
+      "p90": 0.0071745090145655084,
+      "anchor_median": 0.02400995307907755,
+      "anchor_p90": 0.03614594443540552,
+      "relative_reduction": 0.917053957346971,
+      "passed": true
+    }
+  },
+  "passed": true
+}

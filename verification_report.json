@@ -1,0 +1,63 @@
+{
+  "counts": {
+    "unique_geometries": 424,
+    "operators": 1746,
+    "basis_response_rows": 5238,
+    "extra_fine_operators": 50,
+    "fit": 248,
+    "selection": 95,
+    "confirmation": 128,
+    "fit_selection_overlap": 48,
+    "confirmation_fit_overlap": 0,
+    "confirmation_selection_overlap": 0
+  },
+  "positive_definiteness": {
+    "minimum_database_eigenvalue_nm_per_N": 0.9538931440410083,
+    "minimum_predicted_eigenvalue_nm_per_N": 1.1294941071505649,
+    "predicted_finite": true,
+    "all_128_improve_over_mid_FE": true
+  },
+  "fine_reference": {
+    "confirm_ID": {
+      "n": 64,
+      "median_energy_error_percent": 0.09260774118043617,
+      "p90_energy_error_percent": 0.26247406561721665,
+      "maximum_energy_error_percent": 0.46043601978463056,
+      "mid_median_energy_error_percent": 0.9941061669592688
+    },
+    "confirm_OOD": {
+      "n": 64,
+      "median_energy_error_percent": 0.19915305921943915,
+      "p90_energy_error_percent": 0.7174509014565509,
+      "maximum_energy_error_percent": 1.4450340403035067,
+      "mid_median_energy_error_percent": 2.4009953079077553
+    }
+  },
+  "mixed_loads": {
+    "n": 24,
+    "geometries": 8,
+    "median_port_vector_error_percent": 0.03383461109903827,
+    "maximum_port_vector_error_percent": 0.2671511585453559,
+    "maximum_superposition_error": 1.5903907686108353e-11,
+    "maximum_equilibrium_error": 4.26498445449397e-12
+  },
+  "extra_fine_reference": {
+    "confirm_ID": {
+      "n": 13,
+      "median_energy_error_percent": 0.6702845635171986,
+      "maximum_energy_error_percent": 1.08701624144205
+    },
+    "confirm_OOD": {
+      "n": 13,
+      "median_energy_error_percent": 1.7277581513048832,
+      "maximum_energy_error_percent": 2.690808642724226
+    }
+  },
+  "source_integrity": {
+    "files_verified": 4471,
+    "algorithm": "SHA-256",
+    "all_match": true
+  },
+  "status": "PASS",
+  "scope": "Independent recomputation from archived matrices and displacement records; no new ANSYS solves, training or bootstrap reruns."
+}

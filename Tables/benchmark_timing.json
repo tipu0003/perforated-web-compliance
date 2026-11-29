@@ -1,0 +1,29 @@
+[
+  {
+    "workflow": "fine_only",
+    "geometries": 64,
+    "models": 64,
+    "elapsed_s": 11.151855000003707,
+    "wall_s_per_geometry": 0.17424773437505792,
+    "workers": 8,
+    "solver_threads": 2
+  },
+  {
+    "workflow": "coarse_plus_mid",
+    "geometries": 64,
+    "models": 128,
+    "elapsed_s": 15.053656599993701,
+    "wall_s_per_geometry": 0.23521338437490158,
+    "workers": 8,
+    "solver_threads": 2
+  },
+  {
+    "workflow": "vcoarse_plus_coarse",
+    "geometries": 64,
+    "models": 128,
+    "elapsed_s": 21.081959799994365,
+    "wall_s_per_geometry": 0.32940562187491196,
+    "workers": 8,
+    "solver_threads": 2
+  }
+]
