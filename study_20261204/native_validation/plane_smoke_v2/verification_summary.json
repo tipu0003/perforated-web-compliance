@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "geometry_count": 1,
+  "independent_mixed_solves": 3,
+  "max_superposition_relative_error": 1.505215565846534e-11,
+  "max_force_equilibrium_relative_error": 7.756713664930924e-13,
+  "max_moment_equilibrium_relative_error": 2.0269660467700638e-13,
+  "max_energy_work_relative_error": 1.8860505442791733e-09,
+  "field_origin": "independently solved PLANE182 fields; learned predictions concern port quantities only"
+}

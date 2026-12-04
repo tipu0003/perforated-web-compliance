@@ -1,0 +1,13 @@
+{
+  "gate_id": "plane_reference_audit",
+  "status": "passed",
+  "completed": true,
+  "geometries": 24,
+  "positive_mapping": true,
+  "bound_violations": 0,
+  "evidence_sha256": {
+    "continuum2d/reference_audit/records.json": "2847b6b30da84ce48d4ecebf7a07c5e91f1b6ac8230f808d624306026ba00b3b",
+    "verification/plane_reference_geometry_review_v1.json": "d78037befd7250ad3b835d466cf807d2617efd46772e4eddd3fbce1a66672d67",
+    "verification/saved_statistics_review_v1.json": "4f0a02e3736a8253164ec9f6e9b67415c4780c011c20e3d42079f2a254a3d928"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "acquisition": {
+    "actual_rhs_per_geometry": 3,
+    "formulation": "q8",
+    "levels": [
+      "coarse"
+    ],
+    "nominal_corner_h_m": 0.22,
+    "purpose": "fixed_PLANE183_classical_comparator",
+    "rhs": "basis"
+  },
+  "actual_rhs_requested": 48,
+  "amortized_wall_seconds_per_geometry": 0.34254376875105663,
+  "directory": "020_batch_r3_q8_coarseonly",
+  "failures": [],
+  "fem_workflow_wall_seconds": 5.480700300016906,
+  "geometry_ids": [
+    "dec04_selection_001",
+    "dec04_selection_013",
+    "dec04_selection_017",
+    "dec04_selection_020",
+    "dec04_selection_025",
+    "dec04_selection_026",
+    "dec04_selection_028",
+    "dec04_selection_039",
+    "dec04_selection_040",
+    "dec04_selection_048",
+    "dec04_selection_049",
+    "dec04_selection_053",
+    "dec04_selection_054",
+    "dec04_selection_057",
+    "dec04_selection_058",
+    "dec04_selection_059"
+  ],
+  "index": 20,
+  "inference": {},
+  "levels": [
+    "coarse"
+  ],
+  "mode": "batch",
+  "repetition": 3,
+  "requested_records": 16,
+  "status": "complete",
+  "successful_records": 16,
+  "workers": 4,
+  "workflow": "q8_coarseonly"
+}

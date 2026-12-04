@@ -1,0 +1,146 @@
+{
+  "threshold_pct": 0.025,
+  "max_fine_to_extra_energy_pct": 0.005639486822310243,
+  "passed": true,
+  "rows": [
+    {
+      "id": "pilot_000",
+      "fine_to_extra": {
+        "frobenius_pct": 0.0018512105420984309,
+        "worst_energy_pct": 0.0037719797022486164,
+        "energy_min_pct": -0.00207103722709389,
+        "energy_max_pct": 0.0037719797022486164
+      },
+      "mid_to_fine": {
+        "frobenius_pct": 0.006571975063819239,
+        "worst_energy_pct": 0.013222222138862583,
+        "energy_min_pct": -0.013222222138862583,
+        "energy_max_pct": -0.006424761534789663
+      },
+      "mid_to_extra": {
+        "frobenius_pct": 0.008400659684711716,
+        "worst_energy_pct": 0.01139565625158382,
+        "energy_min_pct": -0.01139565625158382,
+        "energy_max_pct": -0.005059929810990852
+      },
+      "fine_nodes": 32798,
+      "extra_nodes": 129408
+    },
+    {
+      "id": "pilot_003",
+      "fine_to_extra": {
+        "frobenius_pct": 0.0017328638711798065,
+        "worst_energy_pct": 0.001835749497408862,
+        "energy_min_pct": -0.001835749497408862,
+        "energy_max_pct": 0.0017119814618259323
+      },
+      "mid_to_fine": {
+        "frobenius_pct": 0.005099180609886951,
+        "worst_energy_pct": 0.007008454585890945,
+        "energy_min_pct": -0.007008454585890945,
+        "energy_max_pct": -0.003233508212171477
+      },
+      "mid_to_extra": {
+        "frobenius_pct": 0.006826874632512747,
+        "worst_energy_pct": 0.007369778997754881,
+        "energy_min_pct": -0.007369778997754881,
+        "energy_max_pct": -0.002733951207518349
+      },
+      "fine_nodes": 45773,
+      "extra_nodes": 181352
+    },
+    {
+      "id": "shell_selection_0044",
+      "fine_to_extra": {
+        "frobenius_pct": 0.0009349480908981223,
+        "worst_energy_pct": 0.002176298332664957,
+        "energy_min_pct": -0.0010519217483762925,
+        "energy_max_pct": 0.002176298332664957
+      },
+      "mid_to_fine": {
+        "frobenius_pct": 0.0045849857252360515,
+        "worst_energy_pct": 0.01477635547111432,
+        "energy_min_pct": -0.01477635547111432,
+        "energy_max_pct": -0.0027091151786200027
+      },
+      "mid_to_extra": {
+        "frobenius_pct": 0.004859710286504229,
+        "worst_energy_pct": 0.013284272362767167,
+        "energy_min_pct": -0.013284272362767167,
+        "energy_max_pct": -0.003616036312577462
+      },
+      "fine_nodes": 35566,
+      "extra_nodes": 140416
+    },
+    {
+      "id": "shell_selection_0060",
+      "fine_to_extra": {
+        "frobenius_pct": 0.0008863775071092073,
+        "worst_energy_pct": 0.005639486822310243,
+        "energy_min_pct": -0.0014015212652169515,
+        "energy_max_pct": 0.005639486822310243
+      },
+      "mid_to_fine": {
+        "frobenius_pct": 0.005108048500200355,
+        "worst_energy_pct": 0.006314884259797342,
+        "energy_min_pct": -0.006314884259797342,
+        "energy_max_pct": -0.002439068049263675
+      },
+      "mid_to_extra": {
+        "frobenius_pct": 0.005978705786578248,
+        "worst_energy_pct": 0.007471894747941594,
+        "energy_min_pct": -0.007471894747941594,
+        "energy_max_pct": 0.0004420203328647677
+      },
+      "fine_nodes": 44216,
+      "extra_nodes": 175504
+    },
+    {
+      "id": "shell_selection_0018",
+      "fine_to_extra": {
+        "frobenius_pct": 0.0010471846617261225,
+        "worst_energy_pct": 0.0014664424812736508,
+        "energy_min_pct": -0.0011130459464468335,
+        "energy_max_pct": 0.0014664424812736508
+      },
+      "mid_to_fine": {
+        "frobenius_pct": 0.0038727578225411343,
+        "worst_energy_pct": 0.012139095056650877,
+        "energy_min_pct": -0.012139095056650877,
+        "energy_max_pct": -0.0029599301633134205
+      },
+      "mid_to_extra": {
+        "frobenius_pct": 0.0045995074419547385,
+        "worst_energy_pct": 0.011084851732651165,
+        "energy_min_pct": -0.011084851732651165,
+        "energy_max_pct": -0.00402783638681083
+      },
+      "fine_nodes": 37296,
+      "extra_nodes": 147296
+    },
+    {
+      "id": "shell_selection_0048",
+      "fine_to_extra": {
+        "frobenius_pct": 0.0012955258162299528,
+        "worst_energy_pct": 0.002322874838452712,
+        "energy_min_pct": -0.0013691930597114566,
+        "energy_max_pct": 0.002322874838452712
+      },
+      "mid_to_fine": {
+        "frobenius_pct": 0.004622356440990381,
+        "worst_energy_pct": 0.00549357721397712,
+        "energy_min_pct": -0.00549357721397712,
+        "energy_max_pct": -0.0023057728412098325
+      },
+      "mid_to_extra": {
+        "frobenius_pct": 0.005905585225315854,
+        "worst_energy_pct": 0.006583871055109922,
+        "energy_min_pct": -0.006583871055109922,
+        "energy_max_pct": -0.0018475744976718608
+      },
+      "fine_nodes": 44043,
+      "extra_nodes": 174128
+    }
+  ],
+  "interpretation": "Six prespecified mesh audits, not a population-wide or exact-solution guarantee."
+}

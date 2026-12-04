@@ -1,0 +1,144 @@
+{
+  "files": [
+    {
+      "path": "DEPLOYMENT.md",
+      "sha256": "bf390f90db61f37f9f921f20af812ae39c263969e3a3cbc3c26334d1cfd57bf9",
+      "bytes": 8974
+    },
+    {
+      "path": "audit_complete_timing_evidence.py",
+      "sha256": "4740193e30d600881da6cfb6b06a254bde3e80d416e697909ed4faf27e728821",
+      "bytes": 6289
+    },
+    {
+      "path": "benchmark_complete_workflows.py",
+      "sha256": "30b127a55f4af1dbcfed304de473805d01ee0da608bf0aedf4efe7c5a474334a",
+      "bytes": 23289
+    },
+    {
+      "path": "benchmark_complete_workflows_v2.py",
+      "sha256": "cab63cb6141bf99f4ea014a5780dca78f295196f56e366438361fc67257ee77e",
+      "bytes": 40449
+    },
+    {
+      "path": "benchmark_complete_workflows_v3.py",
+      "sha256": "c7ec5cc3ee1f1a4c5e578c82aa45e30080c47417d4e9371ffd02f9c25edebfef",
+      "bytes": 12084
+    },
+    {
+      "path": "benchmark_plane_q8_checks.json",
+      "sha256": "9ad7d4b91b14195b52c77c9d84bd94c64de75357e2a556aec5e578194a9e5af3",
+      "bytes": 3070
+    },
+    {
+      "path": "benchmark_plane_q8_workflows.py",
+      "sha256": "c18ad7dedc4ee2e5b0eaa852dd5254d4b4475e6c6f3a97d9063ef5bb757c787d",
+      "bytes": 6064
+    },
+    {
+      "path": "benchmark_policy_fallbacks_v3.py",
+      "sha256": "01e111d919b4dcfbbca056802e579b268725b513b332a6fe87e6029ccf99a169",
+      "bytes": 15458
+    },
+    {
+      "path": "benchmark_workflow_v3_checks.json",
+      "sha256": "47d9081e2f7b713a35f29c608403cd3909141298e597edb11ee8103608ff548e",
+      "bytes": 1985
+    },
+    {
+      "path": "current_windows_dependency_receipt.json",
+      "sha256": "3cf2864e36cd261dc1c61ee291542f6e585e256d6397778533218e023a4c798a",
+      "bytes": 7179
+    },
+    {
+      "path": "deployment_review.json",
+      "sha256": "b1bc105316b6c69262f08ae476dfacaed6c9a7ae337539db9dc6e03c4c326d35",
+      "bytes": 726
+    },
+    {
+      "path": "partial_response_experiment.py",
+      "sha256": "f699c8f30e56392d3cb97b539a1c485af4d116f06d3eaa674bd73b04eca869f7",
+      "bytes": 9723
+    },
+    {
+      "path": "port_transfer_experiment.py",
+      "sha256": "3f4e7e7dacd17e3e0e92aa84a75a3db2a5b5ab33776488df51279fac1f3f5eeb",
+      "bytes": 12421
+    },
+    {
+      "path": "prepare_plane_timing_manifest.py",
+      "sha256": "4141eb18c7b1db276e824fc7362fcc7b0e7f24754516e243be82eaa86ae05cd0",
+      "bytes": 3244
+    },
+    {
+      "path": "prepare_shell_timing_manifest.py",
+      "sha256": "1260fb5542dfdcfe091ddad0900a477b388e09e595c752f0ca591a9ac968d359",
+      "bytes": 5710
+    },
+    {
+      "path": "quadratic_plane_timing_adapter.py",
+      "sha256": "b95cebc4dc0b1184bbc6ec4aac817a800f165640523ec076a74475202df8e81a",
+      "bytes": 1392
+    },
+    {
+      "path": "quadratic_shell_native_adapter.py",
+      "sha256": "ad3140ce1ec6f41a219839cdf2567d48d88c1bab337c6021fd4c24c43e997adc",
+      "bytes": 4247
+    },
+    {
+      "path": "run_apip_shutdown_smoke.py",
+      "sha256": "7e0728fc1c5bc086a5b527cbf966141e3942dcf49b7f3d370b8e89d73ef4683a",
+      "bytes": 1319
+    },
+    {
+      "path": "test_idle_guard_race.py",
+      "sha256": "37720230c5981803bd7963c3a9402936788c687b15f8eaa498956712759f1569",
+      "bytes": 2484
+    },
+    {
+      "path": "test_solver_launch_options.py",
+      "sha256": "63242641f8af16655b3b9e04e88e70ce633ad1b0d162e07ea7dd0b36f6f28ba9",
+      "bytes": 932
+    },
+    {
+      "path": "test_timing_deployment_bundle.py",
+      "sha256": "9afeddcf65e1f6d97a71271a4ae7dfb50abb9285175b60cb159505e714930339",
+      "bytes": 3835
+    },
+    {
+      "path": "timing_commands.ps1",
+      "sha256": "298d91d919062b6eda3deb41a0e972278921da7e0bc6359504256c224cced4e4",
+      "bytes": 4793
+    },
+    {
+      "path": "timing_frozen_policy_adapter_v3.py",
+      "sha256": "16b1ccdba1a2f53c279d33a2afcd1c530b4a6cc71d8e212c0ca2c607c6abdf5f",
+      "bytes": 16850
+    },
+    {
+      "path": "timing_guard_amendment_v5.json",
+      "sha256": "ecb9ade1fca2b545141204f6ac67eecb8072dd730014da7a4d494fda0ae20490",
+      "bytes": 751
+    },
+    {
+      "path": "timing_locked_model_adapter.py",
+      "sha256": "c7f801fde711b3322a97b99ca2442e634998c79333eae13a6a681a31a9aac7b8",
+      "bytes": 3250
+    },
+    {
+      "path": "timing_locked_model_adapter_v3.py",
+      "sha256": "1cd464b79815406a1d2f544e0f34125dc8d0f907b7cadcf8f36ee1d08fecea51",
+      "bytes": 12269
+    },
+    {
+      "path": "timing_locked_plane_model_adapter.py",
+      "sha256": "b70dec2dd14f351b30c309f2c70a9ef7f50161ce98ac6501cc22c2da040dd348",
+      "bytes": 4567
+    },
+    {
+      "path": "timing_shutdown_amendment_v6.json",
+      "sha256": "2ef29deb1ba928fa44d64bea8895223c91cf286c2aaad86189e08b2f5d68d2df",
+      "bytes": 1120
+    }
+  ]
+}

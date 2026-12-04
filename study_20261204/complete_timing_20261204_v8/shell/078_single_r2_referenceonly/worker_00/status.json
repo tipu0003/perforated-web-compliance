@@ -1,0 +1,30 @@
+{
+  "completion_marker": true,
+  "error_counts": [
+    0
+  ],
+  "fatal_marker": false,
+  "generation_and_input_write_seconds": 0.4509583000035491,
+  "literal_error_markers": 0,
+  "parse_and_validation_seconds": 0.0003664000250864774,
+  "passed": true,
+  "python_worker_cpu_seconds": 1.40625,
+  "solver_command_options": [
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-apip",
+    "off"
+  ],
+  "solver_invocation_wall_seconds": 11.46014379998087,
+  "solver_tree_observed_processes": 3,
+  "solver_tree_peak_sampled_rss_bytes": 1302003712,
+  "solver_tree_sampled_cpu_seconds": 10.28125,
+  "success": true,
+  "warning_counts": [
+    0
+  ],
+  "worker": 0,
+  "worker_wall_seconds": 12.01786429999629
+}

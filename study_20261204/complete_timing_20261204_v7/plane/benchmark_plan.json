@@ -1,0 +1,3669 @@
+{
+  "allowed_idle_processes": [],
+  "batch_processes": 4,
+  "benchmark_script_sha256": "c18ad7dedc4ee2e5b0eaa852dd5254d4b4475e6c6f3a97d9063ef5bb757c787d",
+  "design_ledger_filename": "campaign_designs_v2.json",
+  "design_ledger_sha256": "459c299d9ffb3f820daff7cbee3d9f052b6795e179ec02bdb613d2ab29f20b85",
+  "executor_schema": "complete-fem-workflow-timing-v2",
+  "extension_claim": "Original cases, repetitions, source files and frozen models remain unchanged. All eight workflows are jointly ordered before timing; prior measurements are not spliced into this comparison.",
+  "family": "2d",
+  "generator_filename": "continuum_fem.py",
+  "generator_sha256": "58c00dddae14a006c6790ac9d43adccf01fb774c4552ce2b90aa49ebeed05343",
+  "inference_scope": "Each declared model receives its own fresh single-thread Python process. Wall time includes pool startup, imports, artifact/record I/O, feature construction, prediction, reconstruction, validation and output writes. Measured separately and added to matched FEM acquisition.",
+  "jobs": [
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 0,
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "batch",
+      "repetition": 1,
+      "workers": 4,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 1,
+      "levels": [
+        "fine"
+      ],
+      "mode": "batch",
+      "repetition": 1,
+      "workers": 4,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 2,
+      "levels": [
+        "extra"
+      ],
+      "mode": "batch",
+      "repetition": 1,
+      "workers": 4,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 3,
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "batch",
+      "repetition": 1,
+      "workers": 4,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 4,
+      "levels": [
+        "coarse"
+      ],
+      "mode": "batch",
+      "repetition": 1,
+      "workers": 4,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 5,
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "batch",
+      "repetition": 1,
+      "workers": 4,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 6,
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "batch",
+      "repetition": 1,
+      "workers": 4,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 7,
+      "levels": [
+        "mid"
+      ],
+      "mode": "batch",
+      "repetition": 1,
+      "workers": 4,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 8,
+      "levels": [
+        "fine"
+      ],
+      "mode": "batch",
+      "repetition": 2,
+      "workers": 4,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 9,
+      "levels": [
+        "mid"
+      ],
+      "mode": "batch",
+      "repetition": 2,
+      "workers": 4,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 10,
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "batch",
+      "repetition": 2,
+      "workers": 4,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 11,
+      "levels": [
+        "coarse"
+      ],
+      "mode": "batch",
+      "repetition": 2,
+      "workers": 4,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 12,
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "batch",
+      "repetition": 2,
+      "workers": 4,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 13,
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "batch",
+      "repetition": 2,
+      "workers": 4,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 14,
+      "levels": [
+        "extra"
+      ],
+      "mode": "batch",
+      "repetition": 2,
+      "workers": 4,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 15,
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "batch",
+      "repetition": 2,
+      "workers": 4,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 16,
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "batch",
+      "repetition": 3,
+      "workers": 4,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 17,
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "batch",
+      "repetition": 3,
+      "workers": 4,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 18,
+      "levels": [
+        "mid"
+      ],
+      "mode": "batch",
+      "repetition": 3,
+      "workers": 4,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 19,
+      "levels": [
+        "extra"
+      ],
+      "mode": "batch",
+      "repetition": 3,
+      "workers": 4,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 20,
+      "levels": [
+        "coarse"
+      ],
+      "mode": "batch",
+      "repetition": 3,
+      "workers": 4,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 21,
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "batch",
+      "repetition": 3,
+      "workers": 4,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 22,
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "batch",
+      "repetition": 3,
+      "workers": 4,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 23,
+      "levels": [
+        "fine"
+      ],
+      "mode": "batch",
+      "repetition": 3,
+      "workers": 4,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 24,
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 25,
+      "levels": [
+        "extra"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 26,
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 27,
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 28,
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 29,
+      "levels": [
+        "extra"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 30,
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 31,
+      "levels": [
+        "extra"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 32,
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 33,
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 34,
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 35,
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 36,
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 37,
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 38,
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 39,
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 40,
+      "levels": [
+        "extra"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 41,
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 42,
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 43,
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 44,
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 45,
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 46,
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 47,
+      "levels": [
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 48,
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 49,
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 50,
+      "levels": [
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 51,
+      "levels": [
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 52,
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 53,
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 54,
+      "levels": [
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 55,
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 56,
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 57,
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 58,
+      "levels": [
+        "extra"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 59,
+      "levels": [
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 60,
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 61,
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 62,
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 63,
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 64,
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 65,
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 66,
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 67,
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 68,
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 69,
+      "levels": [
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 70,
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 71,
+      "levels": [
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 72,
+      "levels": [
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 73,
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 74,
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 75,
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 76,
+      "levels": [
+        "extra"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 77,
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 78,
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 79,
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 80,
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 81,
+      "levels": [
+        "extra"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 82,
+      "levels": [
+        "extra"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 83,
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 84,
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 85,
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 86,
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 87,
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 88,
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 89,
+      "levels": [
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 90,
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 91,
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 92,
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 93,
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 94,
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 95,
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 96,
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 97,
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 98,
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 99,
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 100,
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 101,
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 102,
+      "levels": [
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 103,
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 104,
+      "levels": [
+        "extra"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 105,
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 106,
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 107,
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 108,
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 109,
+      "levels": [
+        "extra"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 110,
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 111,
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 112,
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 113,
+      "levels": [
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 114,
+      "levels": [
+        "extra"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 115,
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 116,
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 117,
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 118,
+      "levels": [
+        "extra"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 119,
+      "levels": [
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "workers": 1,
+      "workflow": "fineonly"
+    }
+  ],
+  "joint_workflow_order_seed": 2026120807,
+  "legacy_benchmark_script_sha256": "30b127a55f4af1dbcfed304de473805d01ee0da608bf0aedf4efe7c5a474334a",
+  "mode": "both",
+  "model_inference_measured_separately": true,
+  "models": [
+    {
+      "actual_input_rhs_per_geometry": 6,
+      "adapter": "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_plane_model_adapter.py",
+      "adapter_sha256": "b70dec2dd14f351b30c309f2c70a9ef7f50161ce98ac6501cc22c2da040dd348",
+      "config": {
+        "api": "full_two_mesh",
+        "explicit_gram": true,
+        "family": "2d",
+        "model_key": "mid_fine__gram_equivariant",
+        "model_lock": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json",
+        "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "pair": "mid_fine"
+      },
+      "model_file": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_models.joblib",
+      "model_file_sha256": "e63b622130c150b67bb51ab0517fc42b12404ebdaff54355d7e99d12f0609db5",
+      "name": "gram",
+      "offline_costs": {},
+      "offline_evidence": {},
+      "offline_total_seconds": null,
+      "required_FE_levels": [
+        "mid",
+        "fine"
+      ],
+      "source_hashes": {
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\beam_anchor_baseline.py": "05d07f8fdac3dc826f3a7bc71821fb8fa355d310358876b86e24db6d4f92869c",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\equivariant_models.py": "f01f8082ee24d062c99c61b2cfb30fd1414ad1d4665abe02e36cd3628d1654ae",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\freeze_and_evaluate.py": "b3d89542758af17fce14b5a8f2b458a952b3f70f078bb575e0fca86a7907b0f0",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\gram_equivariant.py": "248ca30b1eea778455705fa4a542b2a1e561f2c81b6e15cb6f9a5a498dccb382",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\graph_multifidelity.py": "62cc26dc2d1057b80f42d862fca63ff7cce8f92630bdd9414e93fad6f7e0f473",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.sha256": "a04d1adb388b42b4849c05154e4e2cde557719674e902c8a73f1154c14395792",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\richardson_baselines.py": "a09f5a91013b63f788d937c25e7ba5b5c9b47c07305b2547ea1e633090045e81",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\select_2d_models.py": "bd54ee916ef3fab3db2f834515d01309bd6bf290a275b255ff807e84fb94d6c9",
+        "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_model_adapter.py": "c7f801fde711b3322a97b99ca2442e634998c79333eae13a6a681a31a9aac7b8"
+      },
+      "workflow": "mid_fine"
+    },
+    {
+      "actual_input_rhs_per_geometry": 6,
+      "adapter": "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_plane_model_adapter.py",
+      "adapter_sha256": "b70dec2dd14f351b30c309f2c70a9ef7f50161ce98ac6501cc22c2da040dd348",
+      "config": {
+        "api": "full_two_mesh",
+        "explicit_gram": false,
+        "family": "2d",
+        "model_key": "mid_fine__packed_full_log_krr",
+        "model_lock": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json",
+        "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "pair": "mid_fine"
+      },
+      "model_file": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_models.joblib",
+      "model_file_sha256": "e63b622130c150b67bb51ab0517fc42b12404ebdaff54355d7e99d12f0609db5",
+      "name": "full_packed",
+      "offline_costs": {},
+      "offline_evidence": {},
+      "offline_total_seconds": null,
+      "required_FE_levels": [
+        "mid",
+        "fine"
+      ],
+      "source_hashes": {
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\beam_anchor_baseline.py": "05d07f8fdac3dc826f3a7bc71821fb8fa355d310358876b86e24db6d4f92869c",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\equivariant_models.py": "f01f8082ee24d062c99c61b2cfb30fd1414ad1d4665abe02e36cd3628d1654ae",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\freeze_and_evaluate.py": "b3d89542758af17fce14b5a8f2b458a952b3f70f078bb575e0fca86a7907b0f0",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\gram_equivariant.py": "248ca30b1eea778455705fa4a542b2a1e561f2c81b6e15cb6f9a5a498dccb382",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\graph_multifidelity.py": "62cc26dc2d1057b80f42d862fca63ff7cce8f92630bdd9414e93fad6f7e0f473",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.sha256": "a04d1adb388b42b4849c05154e4e2cde557719674e902c8a73f1154c14395792",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\richardson_baselines.py": "a09f5a91013b63f788d937c25e7ba5b5c9b47c07305b2547ea1e633090045e81",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\select_2d_models.py": "bd54ee916ef3fab3db2f834515d01309bd6bf290a275b255ff807e84fb94d6c9",
+        "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_model_adapter.py": "c7f801fde711b3322a97b99ca2442e634998c79333eae13a6a681a31a9aac7b8"
+      },
+      "workflow": "mid_fine"
+    },
+    {
+      "actual_input_rhs_per_geometry": 6,
+      "adapter": "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_plane_model_adapter.py",
+      "adapter_sha256": "b70dec2dd14f351b30c309f2c70a9ef7f50161ce98ac6501cc22c2da040dd348",
+      "config": {
+        "api": "full_two_mesh",
+        "explicit_gram": false,
+        "family": "2d",
+        "model_key": "mid_fine__global_scalar",
+        "model_lock": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json",
+        "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "pair": "mid_fine"
+      },
+      "model_file": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_models.joblib",
+      "model_file_sha256": "e63b622130c150b67bb51ab0517fc42b12404ebdaff54355d7e99d12f0609db5",
+      "name": "global_scalar",
+      "offline_costs": {},
+      "offline_evidence": {},
+      "offline_total_seconds": null,
+      "required_FE_levels": [
+        "mid",
+        "fine"
+      ],
+      "source_hashes": {
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\beam_anchor_baseline.py": "05d07f8fdac3dc826f3a7bc71821fb8fa355d310358876b86e24db6d4f92869c",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\equivariant_models.py": "f01f8082ee24d062c99c61b2cfb30fd1414ad1d4665abe02e36cd3628d1654ae",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\freeze_and_evaluate.py": "b3d89542758af17fce14b5a8f2b458a952b3f70f078bb575e0fca86a7907b0f0",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\gram_equivariant.py": "248ca30b1eea778455705fa4a542b2a1e561f2c81b6e15cb6f9a5a498dccb382",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\graph_multifidelity.py": "62cc26dc2d1057b80f42d862fca63ff7cce8f92630bdd9414e93fad6f7e0f473",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.sha256": "a04d1adb388b42b4849c05154e4e2cde557719674e902c8a73f1154c14395792",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\richardson_baselines.py": "a09f5a91013b63f788d937c25e7ba5b5c9b47c07305b2547ea1e633090045e81",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\select_2d_models.py": "bd54ee916ef3fab3db2f834515d01309bd6bf290a275b255ff807e84fb94d6c9",
+        "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_model_adapter.py": "c7f801fde711b3322a97b99ca2442e634998c79333eae13a6a681a31a9aac7b8"
+      },
+      "workflow": "mid_fine"
+    },
+    {
+      "actual_input_rhs_per_geometry": 9,
+      "adapter": "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_plane_model_adapter.py",
+      "adapter_sha256": "b70dec2dd14f351b30c309f2c70a9ef7f50161ce98ac6501cc22c2da040dd348",
+      "config": {
+        "api": "full_three_mesh",
+        "explicit_gram": false,
+        "family": "2d",
+        "model_key": "three_mesh__three_mesh_equivariant",
+        "model_lock": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json",
+        "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "pair": "three_mesh"
+      },
+      "model_file": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_models.joblib",
+      "model_file_sha256": "e63b622130c150b67bb51ab0517fc42b12404ebdaff54355d7e99d12f0609db5",
+      "name": "three_mesh",
+      "offline_costs": {},
+      "offline_evidence": {},
+      "offline_total_seconds": null,
+      "required_FE_levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "source_hashes": {
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\beam_anchor_baseline.py": "05d07f8fdac3dc826f3a7bc71821fb8fa355d310358876b86e24db6d4f92869c",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\equivariant_models.py": "f01f8082ee24d062c99c61b2cfb30fd1414ad1d4665abe02e36cd3628d1654ae",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\freeze_and_evaluate.py": "b3d89542758af17fce14b5a8f2b458a952b3f70f078bb575e0fca86a7907b0f0",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\gram_equivariant.py": "248ca30b1eea778455705fa4a542b2a1e561f2c81b6e15cb6f9a5a498dccb382",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\graph_multifidelity.py": "62cc26dc2d1057b80f42d862fca63ff7cce8f92630bdd9414e93fad6f7e0f473",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.sha256": "a04d1adb388b42b4849c05154e4e2cde557719674e902c8a73f1154c14395792",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\richardson_baselines.py": "a09f5a91013b63f788d937c25e7ba5b5c9b47c07305b2547ea1e633090045e81",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\select_2d_models.py": "bd54ee916ef3fab3db2f834515d01309bd6bf290a275b255ff807e84fb94d6c9",
+        "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_model_adapter.py": "c7f801fde711b3322a97b99ca2442e634998c79333eae13a6a681a31a9aac7b8"
+      },
+      "workflow": "three_mesh"
+    },
+    {
+      "actual_input_rhs_per_geometry": 6,
+      "adapter": "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_plane_model_adapter.py",
+      "adapter_sha256": "b70dec2dd14f351b30c309f2c70a9ef7f50161ce98ac6501cc22c2da040dd348",
+      "config": {
+        "api": "full_two_mesh",
+        "explicit_gram": false,
+        "family": "2d",
+        "model_key": "mid_fine__additive_full_krr",
+        "model_lock": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json",
+        "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "pair": "mid_fine"
+      },
+      "model_file": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_models.joblib",
+      "model_file_sha256": "e63b622130c150b67bb51ab0517fc42b12404ebdaff54355d7e99d12f0609db5",
+      "name": "full_additive",
+      "offline_costs": {},
+      "offline_evidence": {},
+      "offline_total_seconds": null,
+      "required_FE_levels": [
+        "mid",
+        "fine"
+      ],
+      "source_hashes": {
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\beam_anchor_baseline.py": "05d07f8fdac3dc826f3a7bc71821fb8fa355d310358876b86e24db6d4f92869c",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\equivariant_models.py": "f01f8082ee24d062c99c61b2cfb30fd1414ad1d4665abe02e36cd3628d1654ae",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\freeze_and_evaluate.py": "b3d89542758af17fce14b5a8f2b458a952b3f70f078bb575e0fca86a7907b0f0",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\gram_equivariant.py": "248ca30b1eea778455705fa4a542b2a1e561f2c81b6e15cb6f9a5a498dccb382",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\graph_multifidelity.py": "62cc26dc2d1057b80f42d862fca63ff7cce8f92630bdd9414e93fad6f7e0f473",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.sha256": "a04d1adb388b42b4849c05154e4e2cde557719674e902c8a73f1154c14395792",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\richardson_baselines.py": "a09f5a91013b63f788d937c25e7ba5b5c9b47c07305b2547ea1e633090045e81",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\select_2d_models.py": "bd54ee916ef3fab3db2f834515d01309bd6bf290a275b255ff807e84fb94d6c9",
+        "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_model_adapter.py": "c7f801fde711b3322a97b99ca2442e634998c79333eae13a6a681a31a9aac7b8"
+      },
+      "workflow": "mid_fine"
+    }
+  ],
+  "no_accuracy_claim": "Timing alone cannot establish accuracy-matched superiority. Partial reference observations Y=C P are not a full six-port operator.",
+  "offline_scope": "Complete measured data-generation and training/selection wall times require immutable evidence. Costs are charged in full to each standalone method; no inferred half-cost for three RHS. Missing evidence gives null amortization.",
+  "prediction_inference_included": false,
+  "projection": null,
+  "protocol": {
+    "batch_assignment": "Fixed round-robin assignment of the same 16 geometry IDs to four workers in every workflow and repetition.",
+    "cold_start": "Fresh Python pool and fresh ANSYS process for every workflow worker; operating-system file cache is not flushed.",
+    "idle_workstation": "Reject other Python and supported solver processes, including new script names; allow only owned workers/control helpers and sealed control-service exceptions.",
+    "inference": "FEM wall time excludes inference. Declared frozen models receive separately measured complete cold inference; method totals add the two measured stages.",
+    "measurement": "perf_counter wall time is primary; sampled cumulative process CPU time is supporting metadata and may miss very short child lifetimes.",
+    "no_adaptation": "No timing-based changes of geometry, workflow, repetitions or failed-run exclusion. Failed execution stays preserved; a new run requires a new output directory.",
+    "paired_levels": "All levels for a geometry share a worker and one ANSYS invocation; a separate invocation is not charged for each mesh.",
+    "physical_cores": "Require at least eight physical cores for the fixed four-process/two-core batch protocol.",
+    "single_query": "Four selection IDs fixed before timing, each workflow with one cold worker, three randomized repetitions.",
+    "timing_scope": "FEM acquisition including Python worker startup/import, mesh and APDL generation, I/O, ANSYS startup, solves, parsing, validation and records writes.",
+    "warnings": "Any solver warning, error count, literal error or fatal marker fails the timing job and preserves evidence."
+  },
+  "q8_scope": "PLANE183 coarse and middle classical controls, each with three actual basis-load solves; no new plane learned model or target.",
+  "reference_alias": "PLANE182 refined_reference h=0.02625 m; unchanged frozen plane target",
+  "repetitions": 3,
+  "schema": "complete-plane-q8-workflow-timing-v1",
+  "seed": 2026120407,
+  "selection_geometries": [
+    {
+      "L": 7.365518990034182,
+      "cx": 4.002655046346262,
+      "cy": -0.029824112062014706,
+      "id": "dec04_selection_001",
+      "rx": 0.1686854069325188,
+      "ry": 0.14578231586528223,
+      "split": "selection"
+    },
+    {
+      "L": 7.514508891181799,
+      "cx": 3.9121868899684658,
+      "cy": 0.015545231507977129,
+      "id": "dec04_selection_013",
+      "rx": 0.3831596578850941,
+      "ry": 0.3123869337616757,
+      "split": "selection"
+    },
+    {
+      "L": 6.251608695712991,
+      "cx": 2.093213248284812,
+      "cy": -0.08335103338194774,
+      "id": "dec04_selection_017",
+      "rx": 0.3990308097842465,
+      "ry": 0.31815435276714266,
+      "split": "selection"
+    },
+    {
+      "L": 7.226699831866403,
+      "cx": 3.6897118440610632,
+      "cy": -0.06937112170316945,
+      "id": "dec04_selection_020",
+      "rx": 0.14681187147761904,
+      "ry": 0.178355928850116,
+      "split": "selection"
+    },
+    {
+      "L": 9.330131748496722,
+      "cx": 6.986973222291206,
+      "cy": 0.037186696041088395,
+      "id": "dec04_selection_025",
+      "rx": 0.32230884444185703,
+      "ry": 0.25263822345179265,
+      "split": "selection"
+    },
+    {
+      "L": 9.701609113558401,
+      "cx": 5.990793206122793,
+      "cy": -0.06390183173815588,
+      "id": "dec04_selection_026",
+      "rx": 0.3175541242781121,
+      "ry": 0.23149842449536578,
+      "split": "selection"
+    },
+    {
+      "L": 6.529413754455097,
+      "cx": 3.7133298496436424,
+      "cy": 0.06933875064986293,
+      "id": "dec04_selection_028",
+      "rx": 0.12966526095715203,
+      "ry": 0.1323854831639504,
+      "split": "selection"
+    },
+    {
+      "L": 9.571446173395053,
+      "cx": 7.001672076484881,
+      "cy": -0.089891589676608,
+      "id": "dec04_selection_039",
+      "rx": 0.1779969163682681,
+      "ry": 0.14934717580255572,
+      "split": "selection"
+    },
+    {
+      "L": 6.616535539914205,
+      "cx": 2.2801362017571756,
+      "cy": -0.04785572628315999,
+      "id": "dec04_selection_040",
+      "rx": 0.18973115279990693,
+      "ry": 0.19174206749594097,
+      "split": "selection"
+    },
+    {
+      "L": 5.660225297306763,
+      "cx": 3.970120998509332,
+      "cy": -0.031583467368224184,
+      "id": "dec04_selection_048",
+      "rx": 0.145524802935758,
+      "ry": 0.1816455288549876,
+      "split": "selection"
+    },
+    {
+      "L": 6.357553490922636,
+      "cx": 4.718921931697611,
+      "cy": 0.0717284606497767,
+      "id": "dec04_selection_049",
+      "rx": 0.3541900089172375,
+      "ry": 0.26892795580949064,
+      "split": "selection"
+    },
+    {
+      "L": 5.13017247648478,
+      "cx": 2.1158475383303728,
+      "cy": -0.025005049874105987,
+      "id": "dec04_selection_053",
+      "rx": 0.28799356387306957,
+      "ry": 0.20752882107085302,
+      "split": "selection"
+    },
+    {
+      "L": 6.215837537106296,
+      "cx": 2.699610307266431,
+      "cy": 0.0503406854837166,
+      "id": "dec04_selection_054",
+      "rx": 0.34189082425275896,
+      "ry": 0.289446362547952,
+      "split": "selection"
+    },
+    {
+      "L": 9.879661307739584,
+      "cx": 5.898083439986338,
+      "cy": 0.03154386340195458,
+      "id": "dec04_selection_057",
+      "rx": 0.39045159375358396,
+      "ry": 0.3043166485113268,
+      "split": "selection"
+    },
+    {
+      "L": 5.994197038349119,
+      "cx": 2.8554904918987205,
+      "cy": 0.06530507099388963,
+      "id": "dec04_selection_058",
+      "rx": 0.3622751249415196,
+      "ry": 0.26469056205461616,
+      "split": "selection"
+    },
+    {
+      "L": 9.45886506956887,
+      "cx": 7.185255330618378,
+      "cy": -0.0798133055933273,
+      "id": "dec04_selection_059",
+      "rx": 0.30294304876029143,
+      "ry": 0.27859475176216125,
+      "split": "selection"
+    }
+  ],
+  "sign_convention": "PLANE183 positive FY/positive observation and PLANE182 negative FY/negative observation produce the same compliance coordinates. No physical field-sign comparison is made.",
+  "single_query_ids": [
+    "dec04_selection_001",
+    "dec04_selection_026",
+    "dec04_selection_049",
+    "dec04_selection_059"
+  ],
+  "solver_command_options": [
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-apip",
+    "off"
+  ],
+  "solver_cores_per_process": 2,
+  "source_files": {
+    "adapter": {
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\quadratic_plane_timing_adapter.py",
+      "sha256": "b95cebc4dc0b1184bbc6ec4aac817a800f165640523ec076a74475202df8e81a"
+    },
+    "anchor_timing_plan": {
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\complete_timing_20261204_v7\\plane_anchor\\benchmark_plan.json",
+      "sha256": "38314361015dad44060b5aa72403cfb16f7a66f52f390ba000aea35c654c4832"
+    },
+    "benchmark_v1": {
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\benchmark_complete_workflows.py",
+      "sha256": "30b127a55f4af1dbcfed304de473805d01ee0da608bf0aedf4efe7c5a474334a"
+    },
+    "benchmark_v2": {
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\benchmark_complete_workflows_v2.py",
+      "sha256": "cab63cb6141bf99f4ea014a5780dca78f295196f56e366438361fc67257ee77e"
+    },
+    "generator": {
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\continuum_fem.py",
+      "sha256": "58c00dddae14a006c6790ac9d43adccf01fb774c4552ce2b90aa49ebeed05343"
+    },
+    "geometry_ledger": {
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\campaign_designs_v2.json",
+      "sha256": "459c299d9ffb3f820daff7cbee3d9f052b6795e179ec02bdb613d2ab29f20b85"
+    },
+    "inference_manifest": {
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\complete_timing_20261204_v7\\plane_inference_manifest.json",
+      "sha256": "cf93a135db91c8db25040edae6737cc719e81c95e7ca88b6453033174dd80e56"
+    },
+    "model_adapter_base": {
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_model_adapter.py",
+      "sha256": "c7f801fde711b3322a97b99ca2442e634998c79333eae13a6a681a31a9aac7b8"
+    },
+    "model_adapter_plane": {
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_plane_model_adapter.py",
+      "sha256": "b70dec2dd14f351b30c309f2c70a9ef7f50161ce98ac6501cc22c2da040dd348"
+    },
+    "plane_extension": {
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\benchmark_plane_q8_workflows.py",
+      "sha256": "c18ad7dedc4ee2e5b0eaa852dd5254d4b4475e6c6f3a97d9063ef5bb757c787d"
+    },
+    "quadratic": {
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\quadratic_baseline.py",
+      "sha256": "3697b6dfa03e5ff29c01e00487caa50c8f3e2d7addd9d6bff3cfb5ddde05df17"
+    }
+  },
+  "target_adoption": null,
+  "workflow_aliases": {},
+  "workflows": {
+    "coarse_mid": {
+      "actual_rhs_per_geometry": 6,
+      "formulation": "p1",
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "purpose": "online_operator_acquisition",
+      "rhs": "basis"
+    },
+    "extraonly": {
+      "actual_rhs_per_geometry": 3,
+      "formulation": "p1",
+      "levels": [
+        "extra"
+      ],
+      "purpose": "online_operator_acquisition",
+      "rhs": "basis"
+    },
+    "fineonly": {
+      "actual_rhs_per_geometry": 3,
+      "formulation": "p1",
+      "levels": [
+        "fine"
+      ],
+      "purpose": "online_operator_acquisition",
+      "rhs": "basis"
+    },
+    "mid_fine": {
+      "actual_rhs_per_geometry": 6,
+      "formulation": "p1",
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "purpose": "online_operator_acquisition",
+      "rhs": "basis"
+    },
+    "q8_coarseonly": {
+      "actual_rhs_per_geometry": 3,
+      "formulation": "q8",
+      "levels": [
+        "coarse"
+      ],
+      "nominal_corner_h_m": 0.22,
+      "purpose": "fixed_PLANE183_classical_comparator",
+      "rhs": "basis"
+    },
+    "q8_midonly": {
+      "actual_rhs_per_geometry": 3,
+      "formulation": "q8",
+      "levels": [
+        "mid"
+      ],
+      "nominal_corner_h_m": 0.15,
+      "purpose": "fixed_PLANE183_classical_comparator",
+      "rhs": "basis"
+    },
+    "referenceonly": {
+      "actual_rhs_per_geometry": 3,
+      "formulation": "p1",
+      "levels": [
+        "refined_reference"
+      ],
+      "purpose": "online_operator_acquisition",
+      "rhs": "basis"
+    },
+    "three_mesh": {
+      "actual_rhs_per_geometry": 9,
+      "formulation": "p1",
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "purpose": "online_operator_acquisition",
+      "rhs": "basis"
+    }
+  }
+}

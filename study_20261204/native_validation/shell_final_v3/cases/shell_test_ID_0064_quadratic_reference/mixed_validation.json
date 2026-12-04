@@ -1,0 +1,212 @@
+[
+  {
+    "id": "shell_test_ID_0064",
+    "level": "quadratic_reference",
+    "load": 1,
+    "coefficients": [
+      0.604122093330177,
+      -0.36247325599810615,
+      0.4832976746641416,
+      0.2416488373320708,
+      -0.4228854653311238,
+      0.18123662799905307
+    ],
+    "element_type": "SHELL281",
+    "port_displacement_m": [
+      0.000264071555675612,
+      2.94862899832374e-05,
+      0.000224221993946307,
+      -0.000297081484866564,
+      -0.0004925715480366711,
+      -0.00031678349869911304
+    ],
+    "basis_displacement_m": [
+      0.0002640715556756081,
+      2.9486289983198114e-05,
+      0.00022422199394637443,
+      -0.00029708148486692936,
+      -0.0004925715480365568,
+      -0.00031678349869864944
+    ],
+    "superposition_relative_error": 8.159507312448731e-13,
+    "applied_force_N": [
+      0.0,
+      7249.465119962122,
+      -7.675290958353287e-12
+    ],
+    "reaction_force_N": [
+      -0.000107387722835028,
+      -7249.46504466955,
+      4.43841706252446e-05
+    ],
+    "applied_moment_Nm": [
+      -734.0467120607595,
+      1075.814933505599,
+      23667.928537122385
+    ],
+    "reaction_moment_Nm": [
+      734.046743694644,
+      -1075.8150810272,
+      -23667.9281691714
+    ],
+    "force_equilibrium_relative_error": 4.9311857432188e-09,
+    "moment_equilibrium_relative_error": 4.1419829882522506e-09,
+    "strain_energy_J": 1.68141049221366,
+    "artificial_energy_J": 0.000132606267201121,
+    "total_stiffness_energy_J": 1.68154309848086,
+    "half_external_work_J": 1.6815430876424289,
+    "energy_work_relative_error": 6.445526802851415e-09,
+    "strain_only_work_relative_difference": 7.885342322977905e-05,
+    "artificial_energy_fraction_of_total": 7.885986824894359e-05,
+    "stress_nodes": 12648,
+    "stress_scope": "Corner-node extrema; native displayed stress can include other display interpolation",
+    "energy_definition": "ANSYS SENE and AENE reported separately; total stiffness energy=SENE+AENE",
+    "UY_min_m": -0.000411508730352185,
+    "UY_max_m": 0.000520999331138125,
+    "UZ_min_m": -0.000494242172424362,
+    "UZ_max_m": 0.00015493719687175,
+    "shell_top_VM_corner_max_Pa": 10510770.7568046,
+    "shell_bottom_VM_corner_max_Pa": 9110579.2880545,
+    "numerical_checks_passed": true
+  },
+  {
+    "id": "shell_test_ID_0064",
+    "level": "quadratic_reference",
+    "load": 2,
+    "coefficients": [
+      -0.44271887242357305,
+      0.5692099788303082,
+      -0.25298221281347033,
+      0.5059644256269407,
+      0.12649110640673517,
+      -0.3794733192202055
+    ],
+    "element_type": "SHELL281",
+    "port_displacement_m": [
+      -0.000169533502221082,
+      0.000134331297809991,
+      -7.12548911799975e-05,
+      0.000603246023180967,
+      0.000604602389015083,
+      0.000254883237914801
+    ],
+    "basis_displacement_m": [
+      -0.00016953350222118728,
+      0.00013433129780979742,
+      -7.12548911801251e-05,
+      0.0006032460231837654,
+      0.0006046023890181456,
+      0.00025488323791639564
+    ],
+    "superposition_relative_error": 4.839124138743388e-12,
+    "applied_force_N": [
+      0.0,
+      -1264.91106406733,
+      2529.8221281347146
+    ],
+    "reaction_force_N": [
+      -2.88841743376622e-05,
+      1264.91099166286,
+      -2529.82213182168
+    ],
+    "applied_moment_Nm": [
+      1392.9900039978766,
+      6757.625125636486,
+      -1126.2708542726864
+    ],
+    "reaction_moment_Nm": [
+      -1392.99003424534,
+      -6757.62513927061,
+      1126.27056421733
+    ],
+    "force_equilibrium_relative_error": 2.798989720722363e-09,
+    "moment_equilibrium_relative_error": 3.1230800006265537e-09,
+    "strain_energy_J": 2.27241186636374,
+    "artificial_energy_J": 0.000193542964531072,
+    "total_stiffness_energy_J": 2.27260540932827,
+    "half_external_work_J": 2.2726054030827636,
+    "energy_work_relative_error": 2.7481701512509288e-09,
+    "strain_only_work_relative_difference": 8.516072291355496e-05,
+    "artificial_energy_fraction_of_total": 8.51634708500843e-05,
+    "stress_nodes": 12648,
+    "stress_scope": "Corner-node extrema; native displayed stress can include other display interpolation",
+    "energy_definition": "ANSYS SENE and AENE reported separately; total stiffness energy=SENE+AENE",
+    "UY_min_m": -0.000355638920542335,
+    "UY_max_m": 0.00031762085535625,
+    "UZ_min_m": 0.0,
+    "UZ_max_m": 0.000706851920361523,
+    "shell_top_VM_corner_max_Pa": 13380885.6052917,
+    "shell_bottom_VM_corner_max_Pa": 10174378.8354988,
+    "numerical_checks_passed": true
+  },
+  {
+    "id": "shell_test_ID_0064",
+    "level": "quadratic_reference",
+    "load": 3,
+    "coefficients": [
+      0.24665056639128297,
+      0.1849879247934622,
+      -0.49330113278256593,
+      -0.3083132079891037,
+      0.6166264159782074,
+      0.4316384911847452
+    ],
+    "element_type": "SHELL281",
+    "port_displacement_m": [
+      -9.61512907773787e-06,
+      -0.000125841631994366,
+      -0.00031285163701258797,
+      0.0012670644336784502,
+      0.00205542145591403,
+      0.0015754142965993501
+    ],
+    "basis_displacement_m": [
+      -9.615129077443285e-06,
+      -0.00012584163199394336,
+      -0.00031285163701228266,
+      0.0012670644336805936,
+      0.0020554214559142165,
+      0.001575414296597827
+    ],
+    "superposition_relative_error": 9.313123340094676e-13,
+    "applied_force_N": [
+      0.0,
+      -616.6264159782401,
+      7399.516991738458
+    ],
+    "reaction_force_N": [
+      -3.7322698050346e-05,
+      616.626162210578,
+      -7399.51700291001
+    ],
+    "applied_moment_Nm": [
+      3762.1951840563625,
+      -39530.970485909544,
+      -15373.155188964973
+    ],
+    "reaction_moment_Nm": [
+      -3762.1952790864,
+      39530.9705681272,
+      15373.1539820447
+    ],
+    "force_equilibrium_relative_error": 9.323981932896497e-09,
+    "moment_equilibrium_relative_error": 1.1418933290146997e-08,
+    "strain_energy_J": 8.42654249020609,
+    "artificial_energy_J": 0.000773686264113366,
+    "total_stiffness_energy_J": 8.4273161764702,
+    "half_external_work_J": 8.427316114633388,
+    "energy_work_relative_error": 7.337663662538115e-09,
+    "strain_only_work_relative_difference": 9.179962122871641e-05,
+    "artificial_energy_fraction_of_total": 9.180695821922114e-05,
+    "stress_nodes": 12648,
+    "stress_scope": "Corner-node extrema; native displayed stress can include other display interpolation",
+    "energy_definition": "ANSYS SENE and AENE reported separately; total stiffness energy=SENE+AENE",
+    "UY_min_m": -0.000635916380089547,
+    "UY_max_m": 0.000575326098473058,
+    "UZ_min_m": 0.0,
+    "UZ_max_m": 0.00207730987783124,
+    "shell_top_VM_corner_max_Pa": 19756187.6391061,
+    "shell_bottom_VM_corner_max_Pa": 20193483.1092281,
+    "numerical_checks_passed": true
+  }
+]

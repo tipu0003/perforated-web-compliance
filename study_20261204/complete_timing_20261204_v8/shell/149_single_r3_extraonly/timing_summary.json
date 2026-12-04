@@ -1,0 +1,32 @@
+{
+  "acquisition": {
+    "actual_rhs_per_geometry": 6,
+    "formulation": "p1",
+    "levels": [
+      "extra"
+    ],
+    "model_input_levels": [],
+    "purpose": "online_operator_acquisition",
+    "rhs": "basis"
+  },
+  "actual_rhs_requested": 6,
+  "amortized_wall_seconds_per_geometry": 22.107643700001063,
+  "directory": "149_single_r3_extraonly",
+  "failures": [],
+  "fem_workflow_wall_seconds": 22.107643700001063,
+  "geometry_ids": [
+    "shell_selection_0001"
+  ],
+  "index": 149,
+  "inference": {},
+  "levels": [
+    "extra"
+  ],
+  "mode": "single",
+  "repetition": 3,
+  "requested_records": 1,
+  "status": "complete",
+  "successful_records": 1,
+  "workers": 1,
+  "workflow": "extraonly"
+}

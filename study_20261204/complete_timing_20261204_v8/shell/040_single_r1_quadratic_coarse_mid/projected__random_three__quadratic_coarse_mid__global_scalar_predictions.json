@@ -1,0 +1,95 @@
+{
+  "C": [
+    [
+      [
+        43.03008169077441,
+        17.142330670144077,
+        6.350657047091149,
+        -6.231275759027353,
+        -7.864945890959108,
+        -5.096840536391797
+      ],
+      [
+        17.142330670144077,
+        50.861944076166644,
+        17.252441563549922,
+        -7.82320737603178,
+        -11.244335263770665,
+        -7.819679660076815
+      ],
+      [
+        6.350657047091149,
+        17.252441563549922,
+        43.218368005128816,
+        -5.09428868984899,
+        -7.855117667075978,
+        -6.2231496607005
+      ],
+      [
+        -6.231275759027353,
+        -7.82320737603178,
+        -5.09428868984899,
+        72.66210684819703,
+        87.87115754215927,
+        55.664983201761586
+      ],
+      [
+        -7.864945890959108,
+        -11.244335263770665,
+        -7.855117667075978,
+        87.87115754215927,
+        128.33089700501495,
+        87.87086870472393
+      ],
+      [
+        -5.096840536391797,
+        -7.819679660076815,
+        -6.2231496607005,
+        55.664983201761586,
+        87.87086870472393,
+        72.662083899626
+      ]
+    ]
+  ],
+  "adapter_call_seconds": 0.09413959999801591,
+  "ids": [
+    "shell_selection_0001"
+  ],
+  "minimum_eigenvalues": [
+    4.058857726390779
+  ],
+  "model_metadata": {
+    "actual_input_rhs_per_geometry": 12,
+    "archived_benchmark_reference_loads": 6,
+    "campaign_three_rhs_budget_claim": false,
+    "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+    "formulation_identity_preserved": true,
+    "partial_lock_sha256": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+    "partial_route": {
+      "centers": 128,
+      "family": "global_scalar",
+      "pair": "quadratic_coarse_mid",
+      "required_FE_levels": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "selection_key": "random_three__quadratic_coarse_mid__global_scalar",
+      "strategy": "random_three",
+      "study": "projected"
+    },
+    "production_training_reference_loads": 3,
+    "query_cohort_ids": [
+      "shell_selection_0001"
+    ],
+    "raw_label_archives_opened": false,
+    "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+    "reference_operator_read": false,
+    "required_FE_levels": [
+      "quadratic_coarse",
+      "quadratic_mid"
+    ],
+    "risk_policy": "none"
+  },
+  "nonpositive_operator_count": 0,
+  "nonsymmetric_operator_count": 0
+}

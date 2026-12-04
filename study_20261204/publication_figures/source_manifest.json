@@ -1,0 +1,12 @@
+{
+  "reproduce_manuscript_figures.py": "66d2a6a8360ce487513155828ffee7ab61bd5becdda465385eb57568e5c4bb2b",
+  "all_models_confirmed_summary.csv": "d63a32e7aa2b3697ec72e4a759080d9b6e737948ac0b270ce29ae83065db4e9c",
+  "development_operators.json": "952728fdb28545c69864922313d760cf071103793ed27920b532917f9a8a953c",
+  "README.md": "adcf791e5ee935e7f69af2bf371e9c4de90c16b360f28c4799142b861f0b0647",
+  "original_scripts/build_original_method_schematics.py": "8d0adc8639e3bd7744770f66ba045ec8e196ab0a0b63a31b90ff80e13ed043e1",
+  "original_scripts/build_development_convergence.py": "a5255e4eee47f68e2f5d95b2ce2dfa75beaa5ae1867bbbde07295dc092c1a926",
+  "original_scripts/build_confirmed_shell_figures.py": "e893cfb82a69f623f3388180d8132fede435bccfee2eff2d94091b63c1d22e29",
+  "original_scripts/build_2d_q8_comparison.py": "16c65311d2fc1a174ba206aa7bdd34343047c7a398d695d3d1155415b5595a26",
+  "original_scripts/build_final_cost_section.py": "57e3913d781add0d91f0f3809e11f31b52f9ca7f80ec35e0da7e96708b1b63ce",
+  "original_scripts/prepare_shell_figure_inputs.py": "bba65aee753fd8eed236fbf46ff10bdaec13eb3944b260de0b2a82af1f79af9a"
+}

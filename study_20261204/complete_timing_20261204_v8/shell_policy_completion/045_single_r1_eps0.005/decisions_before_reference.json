@@ -1,0 +1,20 @@
+{
+  "accepted": [
+    true
+  ],
+  "decision_sha256": "c9bb3cd5969e937454fdcfae112bf20d5246a9420c5b3f4abfdc0b5dfbd39664",
+  "direct_reference_wall_seconds": 21.89113709999947,
+  "geometry_ids": [
+    "shell_selection_0026"
+  ],
+  "index": 45,
+  "input_workflow_wall_seconds": 7.755212999996729,
+  "mode": "single",
+  "policy_inference_wall_seconds": 1.7197506000229623,
+  "prediction_file": "E:\\FEM_ML_Q1_Extension_20261204\\complete_timing_20261204_v8\\shell\\062_single_r1_quadratic_coarse_mid\\frozen_primary_policy_predictions.json",
+  "prediction_sha256": "2d32b152c0550a76cc78b3100102ff1041b8ac894f259442cc457e5d78b0014d",
+  "rejected_ids": [],
+  "repetition": 1,
+  "tolerance": 0.005,
+  "tolerance_index": 1
+}

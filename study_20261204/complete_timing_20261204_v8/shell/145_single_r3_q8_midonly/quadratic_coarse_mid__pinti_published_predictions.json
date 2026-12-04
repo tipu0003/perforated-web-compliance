@@ -1,0 +1,81 @@
+{
+  "C": [
+    [
+      [
+        43.029556572696464,
+        17.142427087812795,
+        6.3509871159898745,
+        -6.231446562763349,
+        -7.865052810305228,
+        -5.096908805263935
+      ],
+      [
+        17.142427087812795,
+        50.862042702509584,
+        17.25247663591197,
+        -7.82325649794634,
+        -11.244479536155685,
+        -7.819724627495294
+      ],
+      [
+        6.3509871159898745,
+        17.25247663591197,
+        43.21778712585416,
+        -5.0943526494574485,
+        -7.855216964473788,
+        -6.22331867726091
+      ],
+      [
+        -6.231446562763349,
+        -7.82325649794634,
+        -5.0943526494574485,
+        72.66473070607533,
+        87.87422830931592,
+        55.66691200178688
+      ],
+      [
+        -7.865052810305228,
+        -11.244479536155685,
+        -7.855216964473788,
+        87.87422830931592,
+        128.335436961311,
+        87.87392048597896
+      ],
+      [
+        -5.096908805263935,
+        -7.819724627495294,
+        -6.22331867726091,
+        55.66691200178688,
+        87.87392048597896,
+        72.66469908081717
+      ]
+    ]
+  ],
+  "adapter_call_seconds": 0.1538998000032734,
+  "ids": [
+    "shell_selection_0001"
+  ],
+  "minimum_eigenvalues": [
+    4.059071029656703
+  ],
+  "model_metadata": {
+    "accuracy_cohort_equivalence_assumed": false,
+    "actual_input_rhs_per_geometry": 6,
+    "anchor_level": "quadratic_mid",
+    "batch_dependent": true,
+    "formulation_identity_preserved": true,
+    "graph_rebuilt_for_this_cohort": true,
+    "labeled_training_nodes": 320,
+    "query_cohort_ids": [
+      "shell_selection_0001"
+    ],
+    "query_nodes": 1,
+    "raw_label_archives_opened": false,
+    "reference_operator_read": false,
+    "required_FE_levels": [
+      "quadratic_mid"
+    ]
+  },
+  "nonpositive_operator_count": 0,
+  "nonsymmetric_operator_count": 0
+}

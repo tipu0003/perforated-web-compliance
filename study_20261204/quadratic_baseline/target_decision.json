@@ -1,0 +1,69 @@
+{
+  "schema_version": 2,
+  "decided_utc": "2026-12-04T07:01:21.033132+00:00",
+  "case_family": "shell3d",
+  "reference_level": "quadratic_reference",
+  "element": "SHELL281",
+  "mesh_level": "fine",
+  "nominal_h": 0.04,
+  "reason": "The six prespecified SHELL281 fine-to-extra audits passed the fixed 0.025 percent criterion with maximum 0.005639486822310243 percent. The fine quadratic reference reduces discretization uncertainty before any shell model selection; all original SHELL181 results remain classical comparators.",
+  "threshold_pct": 0.025,
+  "scope": "Six fixed mesh-convergence checks, not a population-wide or exact-solution guarantee.",
+  "audit_path": "quadratic_baseline\\audit_reference",
+  "audit_hashes": {
+    "plan.json": "7554db5117264fd0177f36fc15fdc2df9e8ac07eaf15c5437861f920be5ce702",
+    "records.json": "cda7efb80664aa57cfeebfd837313a00c9a791abedde50680ff664c03b481ef1",
+    "summary.json": "390a2e45af52bcedb3ab38303400556ce9586233248c2102815170aa72a64cad",
+    "audit_report.json": "d70127fdcf38175aa4ee044e933b0c0f9aeecc0dfbab1b86767c560bfb85d2c4"
+  },
+  "audit_results": [
+    {
+      "id": "pilot_000",
+      "fine_to_extra_worst_energy_pct": 0.0037719797022486164
+    },
+    {
+      "id": "pilot_003",
+      "fine_to_extra_worst_energy_pct": 0.001835749497408862
+    },
+    {
+      "id": "shell_selection_0044",
+      "fine_to_extra_worst_energy_pct": 0.002176298332664957
+    },
+    {
+      "id": "shell_selection_0060",
+      "fine_to_extra_worst_energy_pct": 0.005639486822310243
+    },
+    {
+      "id": "shell_selection_0018",
+      "fine_to_extra_worst_energy_pct": 0.0014664424812736508
+    },
+    {
+      "id": "shell_selection_0048",
+      "fine_to_extra_worst_energy_pct": 0.002322874838452712
+    }
+  ],
+  "ledger_sha256": "493811214fe56e996a85146dd348b73c488010570ebb2746f470382736992f79",
+  "source_sha256": {
+    "quadratic_baseline\\quadratic_campaign_v2.py": "e31f5a28a5ac4cf5f8cbcbb12e7bb5c46a6aa967e96e05f83a5bbfc94c07fe7d",
+    "quadratic_baseline\\quadratic_campaign.py": "3a321de0f6ad604d4bf2d996b9d7f776cffb36eb685b8adf3105909020cdf4da",
+    "quadratic_baseline\\quadratic_baseline.py": "3697b6dfa03e5ff29c01e00487caa50c8f3e2d7addd9d6bff3cfb5ddde05df17",
+    "quadratic_baseline\\quadratic_baseline_report.py": "460d692d3e009f238369c87ae8ec492fb4114738607055701347f804c08896cd",
+    "continuum2d\\continuum_fem.py": "58c00dddae14a006c6790ac9d43adccf01fb774c4552ce2b90aa49ebeed05343",
+    "shell3d\\run_shell.py": "efdd84d941975a75de6fc46e9b97f68eeb488d0ee2602f7a2d4dc8018a97cfba"
+  },
+  "model_data_input_hashes": {
+    "geometry_ledger": "493811214fe56e996a85146dd348b73c488010570ebb2746f470382736992f79",
+    "audit_records": "cda7efb80664aa57cfeebfd837313a00c9a791abedde50680ff664c03b481ef1",
+    "generator_sources": {
+      "quadratic_baseline\\quadratic_campaign_v2.py": "e31f5a28a5ac4cf5f8cbcbb12e7bb5c46a6aa967e96e05f83a5bbfc94c07fe7d",
+      "quadratic_baseline\\quadratic_campaign.py": "3a321de0f6ad604d4bf2d996b9d7f776cffb36eb685b8adf3105909020cdf4da",
+      "quadratic_baseline\\quadratic_baseline.py": "3697b6dfa03e5ff29c01e00487caa50c8f3e2d7addd9d6bff3cfb5ddde05df17",
+      "quadratic_baseline\\quadratic_baseline_report.py": "460d692d3e009f238369c87ae8ec492fb4114738607055701347f804c08896cd",
+      "continuum2d\\continuum_fem.py": "58c00dddae14a006c6790ac9d43adccf01fb774c4552ce2b90aa49ebeed05343",
+      "shell3d\\run_shell.py": "efdd84d941975a75de6fc46e9b97f68eeb488d0ee2602f7a2d4dc8018a97cfba"
+    }
+  },
+  "model_selection_started": false,
+  "test_labels_used": false,
+  "richardson_scope": "Finite-h P1 Richardson factors do not extrapolate to this Q8 target; retain continuum-form extrapolation or an explicitly labelled P1 target."
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "merged_utc": "2026-12-04T11:40:17.919850+00:00",
+  "stage": "test",
+  "reference_level": "quadratic_reference",
+  "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+  "geometry_count": 192,
+  "operator_count": 1344,
+  "original_p1_preserved": "records_p1.json",
+  "input_sha256": {
+    "shell3d\\test\\records_p1.json": "6826ca0d65f674bef5b9b9beabef728b8dfdcb67c7eb0f188f1cf565d6c63237",
+    "quadratic_baseline\\q8_test\\records.json": "4c805468e2931bd8b9b881e7d4e32eafc4459c10aec6c14feee7ecb6cc83f3f9",
+    "quadratic_baseline\\q8_test\\execution_plan.json": "9a00188bca32eb4efe5b0d063e50912f64a3ce70cd30c9169bf2f88f86507a42",
+    "quadratic_baseline\\q8_test\\summary.json": "147931548ce29c5811000e2a8c4068a58e8523d18efed4c3be6fbaa9530094f9",
+    "quadratic_baseline\\target_decision.json": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+    "shell3d\\designs_locked_v2.json": "493811214fe56e996a85146dd348b73c488010570ebb2746f470382736992f79",
+    "shell3d\\test\\worker_00\\status.json": "c393ebc07233d782077a2ab6927b099e132029624af14955acf0cb730b058cfc",
+    "shell3d\\test\\worker_01\\status.json": "2ce788d50c13c7e9ed3548f05bd3c01a1be8e655ae504f76ba59b05106dadf29",
+    "shell3d\\test\\worker_02\\status.json": "549e10bbd51a4a205eafd348d4c67b3864d3702fafb3358205d7aabc22f6d076",
+    "shell3d\\test\\worker_03\\status.json": "051f49d5af175bb6e1cadfbd76ebf7e881eeddcd3eaddc544531413dd585e4d8",
+    "quadratic_baseline\\q8_test\\worker_00\\status.json": "60c92fe2a02e22ca8ee697dadca95acc3502e3c40cb6f429619a36b3135f55db",
+    "quadratic_baseline\\q8_test\\worker_01\\status.json": "b7b5de599f88d45799626e857ac577bd2efedc006a94b0ff61fa1cb6c36671d5",
+    "quadratic_baseline\\q8_test\\worker_02\\status.json": "3f5f417a292de335ae9f461b2a0007e5d6e41abc3d267ed9d0a6617aa6a8a8fa",
+    "quadratic_baseline\\q8_test\\worker_03\\status.json": "ebc3f9b93c57859e98340c22c7bf78711762f824f53e651705c71be5e5013229"
+  },
+  "intended_label_role": "independent confirmation only",
+  "scope": "Data assembly and integrity checks only; no prediction or model selection",
+  "merged_records_sha256": "79ad8a21c2088a4c3e8b8be0c77573694348a0762f4e64d5f9c7e2734c3dccee"
+}

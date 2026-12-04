@@ -1,0 +1,390 @@
+{
+  "schema_version": 1,
+  "evaluated_utc": "2026-12-04T06:47:45.033477+00:00",
+  "primary_model": "mid_fine__gram_equivariant",
+  "risk_freeze_sha256": "51aaec07f4356acb9c23799ba8648c8d9a5498b1a1d1252f8cc198dcbc2bedfd",
+  "calibrated_policies_sha256": "1d876a5198716cc25d9b2f75768d4b581bf44f38ac78a4e148b72406e138aed3",
+  "predictions_sha256": "c50c85cc29bbb23757c658a8f8c11c032a2c33e41b5190375cc015dcb1c3a2ed",
+  "decisions_sha256": "c41250bf289af65afcb136afe42214d0cfdf7faf6951dd6da4f3adfb0bb17a95",
+  "errors_sha256": "075ef0c211d00c3b784b82035d74d30e893dd1a07c0ee13a429e6339cebf8507",
+  "features_sha256": "f6afbc3af8e6b749615b40b63c5fdf8e2cb8f45c2f818cdb75b57194eee94c18",
+  "evaluation_report_sha256": "57bdd7595a1b90ef02b7d180d8738a028fea0a2a1a95c966282a2837a8e94c15",
+  "records_sha256": "3c59c60b5b530cf3e7371c298466d25f6b11061c8fc761ae1f2a76f637b40d0f",
+  "metrics": [
+    {
+      "eps": 0.0025,
+      "split": "test_ID",
+      "policy_status": "certified_selective",
+      "test_distribution": "iid",
+      "test_size": 128,
+      "accepted": 128,
+      "fallback": 0,
+      "acceptance_fraction": 1.0,
+      "nonfinite_scores_rejected": 0,
+      "accepted_failures": 1,
+      "accepted_conditional_failure_rate": 0.0078125,
+      "accepted_conditional_failure_interval": [
+        0.00019777581466176472,
+        0.042759031914220404
+      ],
+      "empirical_accepted_risk_exceeds_alpha": false,
+      "full_policy_failures": 1,
+      "full_policy_failure_rate": 0.0078125,
+      "full_policy_failure_interval": [
+        0.00019777581466176472,
+        0.042759031914220404
+      ],
+      "interval_confidence": 0.95,
+      "interval_assumption": "independent IID test observations; intervals do not certify distribution transfer",
+      "corrected_error_all_cases": {
+        "median": 0.000497168637840717,
+        "p90": 0.0015023305033384782,
+        "maximum": 0.0036227558492814005
+      },
+      "corrected_error_accepted_cases": {
+        "median": 0.000497168637840717,
+        "p90": 0.0015023305033384782,
+        "maximum": 0.0036227558492814005
+      },
+      "final_policy_error_relative_to_numerical_reference": {
+        "median": 0.000497168637840717,
+        "p90": 0.0015023305033384782,
+        "maximum": 0.0036227558492814005
+      },
+      "calibration_guarantee_applicable": true,
+      "calibration_bound": 0.08407232717618397,
+      "ood_guarantee": false,
+      "test_intervals_used_for_selection": false,
+      "reference_scope": "fallback error is zero only against the specified numerical reference"
+    },
+    {
+      "eps": 0.0025,
+      "split": "test_shift",
+      "policy_status": "certified_selective",
+      "test_distribution": "shifted",
+      "test_size": 64,
+      "accepted": 64,
+      "fallback": 0,
+      "acceptance_fraction": 1.0,
+      "nonfinite_scores_rejected": 0,
+      "accepted_failures": 28,
+      "accepted_conditional_failure_rate": 0.4375,
+      "accepted_conditional_failure_interval": [
+        0.31373475354849606,
+        0.5672410999335402
+      ],
+      "empirical_accepted_risk_exceeds_alpha": true,
+      "full_policy_failures": 28,
+      "full_policy_failure_rate": 0.4375,
+      "full_policy_failure_interval": [
+        0.31373475354849606,
+        0.5672410999335402
+      ],
+      "interval_confidence": 0.95,
+      "interval_assumption": "independent IID test observations; intervals do not certify distribution transfer",
+      "corrected_error_all_cases": {
+        "median": 0.0019713707319733986,
+        "p90": 0.008365338624043208,
+        "maximum": 0.04221919383561401
+      },
+      "corrected_error_accepted_cases": {
+        "median": 0.0019713707319733986,
+        "p90": 0.008365338624043208,
+        "maximum": 0.04221919383561401
+      },
+      "final_policy_error_relative_to_numerical_reference": {
+        "median": 0.0019713707319733986,
+        "p90": 0.008365338624043208,
+        "maximum": 0.04221919383561401
+      },
+      "calibration_guarantee_applicable": false,
+      "calibration_bound": null,
+      "ood_guarantee": false,
+      "test_intervals_used_for_selection": false,
+      "reference_scope": "fallback error is zero only against the specified numerical reference"
+    },
+    {
+      "eps": 0.005,
+      "split": "test_ID",
+      "policy_status": "certified_selective",
+      "test_distribution": "iid",
+      "test_size": 128,
+      "accepted": 128,
+      "fallback": 0,
+      "acceptance_fraction": 1.0,
+      "nonfinite_scores_rejected": 0,
+      "accepted_failures": 0,
+      "accepted_conditional_failure_rate": 0.0,
+      "accepted_conditional_failure_interval": [
+        0.0,
+        0.02840805344354391
+      ],
+      "empirical_accepted_risk_exceeds_alpha": false,
+      "full_policy_failures": 0,
+      "full_policy_failure_rate": 0.0,
+      "full_policy_failure_interval": [
+        0.0,
+        0.02840805344354391
+      ],
+      "interval_confidence": 0.95,
+      "interval_assumption": "independent IID test observations; intervals do not certify distribution transfer",
+      "corrected_error_all_cases": {
+        "median": 0.000497168637840717,
+        "p90": 0.0015023305033384782,
+        "maximum": 0.0036227558492814005
+      },
+      "corrected_error_accepted_cases": {
+        "median": 0.000497168637840717,
+        "p90": 0.0015023305033384782,
+        "maximum": 0.0036227558492814005
+      },
+      "final_policy_error_relative_to_numerical_reference": {
+        "median": 0.000497168637840717,
+        "p90": 0.0015023305033384782,
+        "maximum": 0.0036227558492814005
+      },
+      "calibration_guarantee_applicable": true,
+      "calibration_bound": 0.06257139786795546,
+      "ood_guarantee": false,
+      "test_intervals_used_for_selection": false,
+      "reference_scope": "fallback error is zero only against the specified numerical reference"
+    },
+    {
+      "eps": 0.005,
+      "split": "test_shift",
+      "policy_status": "certified_selective",
+      "test_distribution": "shifted",
+      "test_size": 64,
+      "accepted": 64,
+      "fallback": 0,
+      "acceptance_fraction": 1.0,
+      "nonfinite_scores_rejected": 0,
+      "accepted_failures": 10,
+      "accepted_conditional_failure_rate": 0.15625,
+      "accepted_conditional_failure_interval": [
+        0.07755733180012322,
+        0.26863424426625704
+      ],
+      "empirical_accepted_risk_exceeds_alpha": true,
+      "full_policy_failures": 10,
+      "full_policy_failure_rate": 0.15625,
+      "full_policy_failure_interval": [
+        0.07755733180012322,
+        0.26863424426625704
+      ],
+      "interval_confidence": 0.95,
+      "interval_assumption": "independent IID test observations; intervals do not certify distribution transfer",
+      "corrected_error_all_cases": {
+        "median": 0.0019713707319733986,
+        "p90": 0.008365338624043208,
+        "maximum": 0.04221919383561401
+      },
+      "corrected_error_accepted_cases": {
+        "median": 0.0019713707319733986,
+        "p90": 0.008365338624043208,
+        "maximum": 0.04221919383561401
+      },
+      "final_policy_error_relative_to_numerical_reference": {
+        "median": 0.0019713707319733986,
+        "p90": 0.008365338624043208,
+        "maximum": 0.04221919383561401
+      },
+      "calibration_guarantee_applicable": false,
+      "calibration_bound": null,
+      "ood_guarantee": false,
+      "test_intervals_used_for_selection": false,
+      "reference_scope": "fallback error is zero only against the specified numerical reference"
+    },
+    {
+      "eps": 0.01,
+      "split": "test_ID",
+      "policy_status": "certified_selective",
+      "test_distribution": "iid",
+      "test_size": 128,
+      "accepted": 128,
+      "fallback": 0,
+      "acceptance_fraction": 1.0,
+      "nonfinite_scores_rejected": 0,
+      "accepted_failures": 0,
+      "accepted_conditional_failure_rate": 0.0,
+      "accepted_conditional_failure_interval": [
+        0.0,
+        0.02840805344354391
+      ],
+      "empirical_accepted_risk_exceeds_alpha": false,
+      "full_policy_failures": 0,
+      "full_policy_failure_rate": 0.0,
+      "full_policy_failure_interval": [
+        0.0,
+        0.02840805344354391
+      ],
+      "interval_confidence": 0.95,
+      "interval_assumption": "independent IID test observations; intervals do not certify distribution transfer",
+      "corrected_error_all_cases": {
+        "median": 0.000497168637840717,
+        "p90": 0.0015023305033384782,
+        "maximum": 0.0036227558492814005
+      },
+      "corrected_error_accepted_cases": {
+        "median": 0.000497168637840717,
+        "p90": 0.0015023305033384782,
+        "maximum": 0.0036227558492814005
+      },
+      "final_policy_error_relative_to_numerical_reference": {
+        "median": 0.000497168637840717,
+        "p90": 0.0015023305033384782,
+        "maximum": 0.0036227558492814005
+      },
+      "calibration_guarantee_applicable": true,
+      "calibration_bound": 0.06257139786795546,
+      "ood_guarantee": false,
+      "test_intervals_used_for_selection": false,
+      "reference_scope": "fallback error is zero only against the specified numerical reference"
+    },
+    {
+      "eps": 0.01,
+      "split": "test_shift",
+      "policy_status": "certified_selective",
+      "test_distribution": "shifted",
+      "test_size": 64,
+      "accepted": 64,
+      "fallback": 0,
+      "acceptance_fraction": 1.0,
+      "nonfinite_scores_rejected": 0,
+      "accepted_failures": 4,
+      "accepted_conditional_failure_rate": 0.0625,
+      "accepted_conditional_failure_interval": [
+        0.01729002738105528,
+        0.15236347342269677
+      ],
+      "empirical_accepted_risk_exceeds_alpha": false,
+      "full_policy_failures": 4,
+      "full_policy_failure_rate": 0.0625,
+      "full_policy_failure_interval": [
+        0.01729002738105528,
+        0.15236347342269677
+      ],
+      "interval_confidence": 0.95,
+      "interval_assumption": "independent IID test observations; intervals do not certify distribution transfer",
+      "corrected_error_all_cases": {
+        "median": 0.0019713707319733986,
+        "p90": 0.008365338624043208,
+        "maximum": 0.04221919383561401
+      },
+      "corrected_error_accepted_cases": {
+        "median": 0.0019713707319733986,
+        "p90": 0.008365338624043208,
+        "maximum": 0.04221919383561401
+      },
+      "final_policy_error_relative_to_numerical_reference": {
+        "median": 0.0019713707319733986,
+        "p90": 0.008365338624043208,
+        "maximum": 0.04221919383561401
+      },
+      "calibration_guarantee_applicable": false,
+      "calibration_bound": null,
+      "ood_guarantee": false,
+      "test_intervals_used_for_selection": false,
+      "reference_scope": "fallback error is zero only against the specified numerical reference"
+    },
+    {
+      "eps": 0.02,
+      "split": "test_ID",
+      "policy_status": "certified_selective",
+      "test_distribution": "iid",
+      "test_size": 128,
+      "accepted": 128,
+      "fallback": 0,
+      "acceptance_fraction": 1.0,
+      "nonfinite_scores_rejected": 0,
+      "accepted_failures": 0,
+      "accepted_conditional_failure_rate": 0.0,
+      "accepted_conditional_failure_interval": [
+        0.0,
+        0.02840805344354391
+      ],
+      "empirical_accepted_risk_exceeds_alpha": false,
+      "full_policy_failures": 0,
+      "full_policy_failure_rate": 0.0,
+      "full_policy_failure_interval": [
+        0.0,
+        0.02840805344354391
+      ],
+      "interval_confidence": 0.95,
+      "interval_assumption": "independent IID test observations; intervals do not certify distribution transfer",
+      "corrected_error_all_cases": {
+        "median": 0.000497168637840717,
+        "p90": 0.0015023305033384782,
+        "maximum": 0.0036227558492814005
+      },
+      "corrected_error_accepted_cases": {
+        "median": 0.000497168637840717,
+        "p90": 0.0015023305033384782,
+        "maximum": 0.0036227558492814005
+      },
+      "final_policy_error_relative_to_numerical_reference": {
+        "median": 0.000497168637840717,
+        "p90": 0.0015023305033384782,
+        "maximum": 0.0036227558492814005
+      },
+      "calibration_guarantee_applicable": true,
+      "calibration_bound": 0.06257139786795546,
+      "ood_guarantee": false,
+      "test_intervals_used_for_selection": false,
+      "reference_scope": "fallback error is zero only against the specified numerical reference"
+    },
+    {
+      "eps": 0.02,
+      "split": "test_shift",
+      "policy_status": "certified_selective",
+      "test_distribution": "shifted",
+      "test_size": 64,
+      "accepted": 64,
+      "fallback": 0,
+      "acceptance_fraction": 1.0,
+      "nonfinite_scores_rejected": 0,
+      "accepted_failures": 1,
+      "accepted_conditional_failure_rate": 0.015625,
+      "accepted_conditional_failure_interval": [
+        0.0003955125140506643,
+        0.08401032643435369
+      ],
+      "empirical_accepted_risk_exceeds_alpha": false,
+      "full_policy_failures": 1,
+      "full_policy_failure_rate": 0.015625,
+      "full_policy_failure_interval": [
+        0.0003955125140506643,
+        0.08401032643435369
+      ],
+      "interval_confidence": 0.95,
+      "interval_assumption": "independent IID test observations; intervals do not certify distribution transfer",
+      "corrected_error_all_cases": {
+        "median": 0.0019713707319733986,
+        "p90": 0.008365338624043208,
+        "maximum": 0.04221919383561401
+      },
+      "corrected_error_accepted_cases": {
+        "median": 0.0019713707319733986,
+        "p90": 0.008365338624043208,
+        "maximum": 0.04221919383561401
+      },
+      "final_policy_error_relative_to_numerical_reference": {
+        "median": 0.0019713707319733986,
+        "p90": 0.008365338624043208,
+        "maximum": 0.04221919383561401
+      },
+      "calibration_guarantee_applicable": false,
+      "calibration_bound": null,
+      "ood_guarantee": false,
+      "test_intervals_used_for_selection": false,
+      "reference_scope": "fallback error is zero only against the specified numerical reference"
+    }
+  ],
+  "test_selection_performed": false,
+  "timings_used_for_decisions": false,
+  "reporting": "All four fixed tolerances and all splits are retained, including always-fallback policies",
+  "confidence_scope": "Calibration family confidence is 95%; descriptive test intervals are pointwise 95%, not simultaneous",
+  "reference_scope": "Fallback error is zero only relative to the specified numerical reference",
+  "ood_guarantee": false,
+  "continuum_guarantee": false
+}

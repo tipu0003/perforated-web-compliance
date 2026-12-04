@@ -1,0 +1,5832 @@
+{
+  "actual_mixed_basis_checks": [],
+  "ended_utc": "2026-12-04T15:57:57.118122+00:00",
+  "executor_schema": "complete-fem-workflow-timing-v2",
+  "failure": "RuntimeError('Idle-workstation guard: [{\"pid\": 17052, \"name\": \"pythonw.exe\", \"reason\": \"other solver or Python process\"}]')",
+  "grouped_fem": {
+    "batch:coarse_mid": {
+      "maximum_seconds": 13.95736400000169,
+      "median_seconds": 7.911210399994161,
+      "minimum_seconds": 7.675283299991861,
+      "n": 3,
+      "sample_standard_deviation_seconds": 3.560809198127945,
+      "wall_seconds": [
+        7.675283299991861,
+        7.911210399994161,
+        13.95736400000169
+      ]
+    },
+    "batch:extraonly": {
+      "maximum_seconds": 9.856182199990144,
+      "median_seconds": 9.820203200011747,
+      "minimum_seconds": 8.670972100022482,
+      "n": 3,
+      "sample_standard_deviation_seconds": 0.6741351979496074,
+      "wall_seconds": [
+        9.856182199990144,
+        9.820203200011747,
+        8.670972100022482
+      ]
+    },
+    "batch:fineonly": {
+      "maximum_seconds": 5.938104700006079,
+      "median_seconds": 5.678023900021799,
+      "minimum_seconds": 5.6455279999936465,
+      "n": 3,
+      "sample_standard_deviation_seconds": 0.16036371754507917,
+      "wall_seconds": [
+        5.938104700006079,
+        5.678023900021799,
+        5.6455279999936465
+      ]
+    },
+    "batch:mid_fine": {
+      "maximum_seconds": 15.846849400026258,
+      "median_seconds": 14.490951900021173,
+      "minimum_seconds": 8.631060799991246,
+      "n": 3,
+      "sample_standard_deviation_seconds": 3.8350225304667425,
+      "wall_seconds": [
+        15.846849400026258,
+        8.631060799991246,
+        14.490951900021173
+      ]
+    },
+    "batch:q8_coarseonly": {
+      "maximum_seconds": 6.881415799987735,
+      "median_seconds": 5.798453499999596,
+      "minimum_seconds": 5.742330000008224,
+      "n": 3,
+      "sample_standard_deviation_seconds": 0.6420635547672113,
+      "wall_seconds": [
+        5.798453499999596,
+        5.742330000008224,
+        6.881415799987735
+      ]
+    },
+    "batch:q8_midonly": {
+      "maximum_seconds": 12.446266099985223,
+      "median_seconds": 6.182870299991919,
+      "minimum_seconds": 6.057596699974965,
+      "n": 3,
+      "sample_standard_deviation_seconds": 3.6528736889573756,
+      "wall_seconds": [
+        12.446266099985223,
+        6.057596699974965,
+        6.182870299991919
+      ]
+    },
+    "batch:referenceonly": {
+      "maximum_seconds": 19.17991289999918,
+      "median_seconds": 18.677985899994383,
+      "minimum_seconds": 18.465451499971095,
+      "n": 3,
+      "sample_standard_deviation_seconds": 0.3668688859018453,
+      "wall_seconds": [
+        18.465451499971095,
+        18.677985899994383,
+        19.17991289999918
+      ]
+    },
+    "batch:three_mesh": {
+      "maximum_seconds": 10.401957499998389,
+      "median_seconds": 10.31427000000258,
+      "minimum_seconds": 9.66111450002063,
+      "n": 3,
+      "sample_standard_deviation_seconds": 0.40479409486557266,
+      "wall_seconds": [
+        10.31427000000258,
+        10.401957499998389,
+        9.66111450002063
+      ]
+    },
+    "single:coarse_mid:dec04_selection_001": {
+      "maximum_seconds": 3.570141699980013,
+      "median_seconds": 3.4442170499823987,
+      "minimum_seconds": 3.3182923999847844,
+      "n": 2,
+      "sample_standard_deviation_seconds": 0.1780843478637113,
+      "wall_seconds": [
+        3.570141699980013,
+        3.3182923999847844
+      ]
+    },
+    "single:coarse_mid:dec04_selection_026": {
+      "maximum_seconds": 3.63977330000489,
+      "median_seconds": 3.5855335000087507,
+      "minimum_seconds": 3.413569299998926,
+      "n": 3,
+      "sample_standard_deviation_seconds": 0.11809734092923688,
+      "wall_seconds": [
+        3.413569299998926,
+        3.5855335000087507,
+        3.63977330000489
+      ]
+    },
+    "single:coarse_mid:dec04_selection_049": {
+      "maximum_seconds": 10.933933100022841,
+      "median_seconds": 3.5167699999874458,
+      "minimum_seconds": 3.3739807000092696,
+      "n": 3,
+      "sample_standard_deviation_seconds": 4.324110265460898,
+      "wall_seconds": [
+        3.5167699999874458,
+        10.933933100022841,
+        3.3739807000092696
+      ]
+    },
+    "single:coarse_mid:dec04_selection_059": {
+      "maximum_seconds": 3.7697213000210468,
+      "median_seconds": 3.504334050012403,
+      "minimum_seconds": 3.2389468000037596,
+      "n": 2,
+      "sample_standard_deviation_seconds": 0.3753142482431231,
+      "wall_seconds": [
+        3.7697213000210468,
+        3.2389468000037596
+      ]
+    },
+    "single:extraonly:dec04_selection_001": {
+      "maximum_seconds": 3.7870890999911353,
+      "median_seconds": 3.6745617499982473,
+      "minimum_seconds": 3.562034400005359,
+      "n": 2,
+      "sample_standard_deviation_seconds": 0.15913770449784628,
+      "wall_seconds": [
+        3.7870890999911353,
+        3.562034400005359
+      ]
+    },
+    "single:extraonly:dec04_selection_026": {
+      "maximum_seconds": 5.031896800006507,
+      "median_seconds": 4.359166649999679,
+      "minimum_seconds": 3.686436499992851,
+      "n": 2,
+      "sample_standard_deviation_seconds": 0.9513841019569427,
+      "wall_seconds": [
+        3.686436499992851,
+        5.031896800006507
+      ]
+    },
+    "single:extraonly:dec04_selection_049": {
+      "maximum_seconds": 3.6470303000241984,
+      "median_seconds": 3.572609000009834,
+      "minimum_seconds": 3.4981876999954693,
+      "n": 2,
+      "sample_standard_deviation_seconds": 0.10524761180975134,
+      "wall_seconds": [
+        3.6470303000241984,
+        3.4981876999954693
+      ]
+    },
+    "single:extraonly:dec04_selection_059": {
+      "maximum_seconds": 3.757824200001778,
+      "median_seconds": 3.715872050001053,
+      "minimum_seconds": 3.673919900000328,
+      "n": 2,
+      "sample_standard_deviation_seconds": 0.05932929950173566,
+      "wall_seconds": [
+        3.757824200001778,
+        3.673919900000328
+      ]
+    },
+    "single:fineonly:dec04_selection_001": {
+      "maximum_seconds": 3.4108012999931816,
+      "median_seconds": 3.3753841999860015,
+      "minimum_seconds": 3.3399670999788214,
+      "n": 2,
+      "sample_standard_deviation_seconds": 0.050087343170078374,
+      "wall_seconds": [
+        3.4108012999931816,
+        3.3399670999788214
+      ]
+    },
+    "single:fineonly:dec04_selection_026": {
+      "maximum_seconds": 3.4275372000120115,
+      "median_seconds": 3.38449490001949,
+      "minimum_seconds": 3.341452600026969,
+      "n": 2,
+      "sample_standard_deviation_seconds": 0.06087100440515498,
+      "wall_seconds": [
+        3.4275372000120115,
+        3.341452600026969
+      ]
+    },
+    "single:fineonly:dec04_selection_049": {
+      "maximum_seconds": 3.416738500003703,
+      "median_seconds": 3.3664198000042234,
+      "minimum_seconds": 3.2639504999970086,
+      "n": 3,
+      "sample_standard_deviation_seconds": 0.0778632368961243,
+      "wall_seconds": [
+        3.2639504999970086,
+        3.416738500003703,
+        3.3664198000042234
+      ]
+    },
+    "single:fineonly:dec04_selection_059": {
+      "maximum_seconds": 3.3632412999868393,
+      "median_seconds": 3.2414025499892887,
+      "minimum_seconds": 3.119563799991738,
+      "n": 2,
+      "sample_standard_deviation_seconds": 0.172306012669121,
+      "wall_seconds": [
+        3.3632412999868393,
+        3.119563799991738
+      ]
+    },
+    "single:mid_fine:dec04_selection_001": {
+      "maximum_seconds": 3.6692229000036605,
+      "median_seconds": 3.6133238500042353,
+      "minimum_seconds": 3.55742480000481,
+      "n": 2,
+      "sample_standard_deviation_seconds": 0.07905319463295885,
+      "wall_seconds": [
+        3.55742480000481,
+        3.6692229000036605
+      ]
+    },
+    "single:mid_fine:dec04_selection_026": {
+      "maximum_seconds": 3.730437599995639,
+      "median_seconds": 3.4928934999916237,
+      "minimum_seconds": 3.4527054999780376,
+      "n": 3,
+      "sample_standard_deviation_seconds": 0.15009851996383175,
+      "wall_seconds": [
+        3.4527054999780376,
+        3.730437599995639,
+        3.4928934999916237
+      ]
+    },
+    "single:mid_fine:dec04_selection_049": {
+      "maximum_seconds": 3.535463799984427,
+      "median_seconds": 3.4619629499939037,
+      "minimum_seconds": 3.3884621000033803,
+      "n": 2,
+      "sample_standard_deviation_seconds": 0.1039458989025486,
+      "wall_seconds": [
+        3.3884621000033803,
+        3.535463799984427
+      ]
+    },
+    "single:mid_fine:dec04_selection_059": {
+      "maximum_seconds": 3.7969054999994114,
+      "median_seconds": 3.5225546000001486,
+      "minimum_seconds": 3.4797531999938656,
+      "n": 3,
+      "sample_standard_deviation_seconds": 0.1720881351574008,
+      "wall_seconds": [
+        3.5225546000001486,
+        3.7969054999994114,
+        3.4797531999938656
+      ]
+    },
+    "single:q8_coarseonly:dec04_selection_001": {
+      "maximum_seconds": 3.470298100000946,
+      "median_seconds": 3.359238999983063,
+      "minimum_seconds": 3.2733737000089604,
+      "n": 3,
+      "sample_standard_deviation_seconds": 0.09873043498049643,
+      "wall_seconds": [
+        3.359238999983063,
+        3.2733737000089604,
+        3.470298100000946
+      ]
+    },
+    "single:q8_coarseonly:dec04_selection_026": {
+      "maximum_seconds": 3.518286900012754,
+      "median_seconds": 3.445270399999572,
+      "minimum_seconds": 3.339305900008185,
+      "n": 3,
+      "sample_standard_deviation_seconds": 0.08999452103251919,
+      "wall_seconds": [
+        3.518286900012754,
+        3.339305900008185,
+        3.445270399999572
+      ]
+    },
+    "single:q8_coarseonly:dec04_selection_049": {
+      "maximum_seconds": 3.3932930000009947,
+      "median_seconds": 3.348486699978821,
+      "minimum_seconds": 3.0590299000032246,
+      "n": 3,
+      "sample_standard_deviation_seconds": 0.18144083681919967,
+      "wall_seconds": [
+        3.3932930000009947,
+        3.0590299000032246,
+        3.348486699978821
+      ]
+    },
+    "single:q8_coarseonly:dec04_selection_059": {
+      "maximum_seconds": 3.2623789999925066,
+      "median_seconds": 3.2567948499927297,
+      "minimum_seconds": 3.251210699992953,
+      "n": 2,
+      "sample_standard_deviation_seconds": 0.007897180664010144,
+      "wall_seconds": [
+        3.2623789999925066,
+        3.251210699992953
+      ]
+    },
+    "single:q8_midonly:dec04_selection_001": {
+      "maximum_seconds": 3.5406888999859802,
+      "median_seconds": 3.538713599991752,
+      "minimum_seconds": 3.5367382999975234,
+      "n": 2,
+      "sample_standard_deviation_seconds": 0.0027934960415933107,
+      "wall_seconds": [
+        3.5406888999859802,
+        3.5367382999975234
+      ]
+    },
+    "single:q8_midonly:dec04_selection_026": {
+      "maximum_seconds": 3.4538721999851987,
+      "median_seconds": 3.3404293000057805,
+      "minimum_seconds": 3.19187549999333,
+      "n": 3,
+      "sample_standard_deviation_seconds": 0.1313898739505882,
+      "wall_seconds": [
+        3.4538721999851987,
+        3.19187549999333,
+        3.3404293000057805
+      ]
+    },
+    "single:q8_midonly:dec04_selection_049": {
+      "maximum_seconds": 3.490560700010974,
+      "median_seconds": 3.3747844000026817,
+      "minimum_seconds": 3.2590080999943893,
+      "n": 2,
+      "sample_standard_deviation_seconds": 0.16373241367310326,
+      "wall_seconds": [
+        3.2590080999943893,
+        3.490560700010974
+      ]
+    },
+    "single:q8_midonly:dec04_selection_059": {
+      "maximum_seconds": 3.6300235000089742,
+      "median_seconds": 3.60262839999632,
+      "minimum_seconds": 3.3827528999827337,
+      "n": 3,
+      "sample_standard_deviation_seconds": 0.13554733284494197,
+      "wall_seconds": [
+        3.6300235000089742,
+        3.3827528999827337,
+        3.60262839999632
+      ]
+    },
+    "single:referenceonly:dec04_selection_001": {
+      "maximum_seconds": 5.277327799994964,
+      "median_seconds": 5.191672599990852,
+      "minimum_seconds": 5.10601739998674,
+      "n": 2,
+      "sample_standard_deviation_seconds": 0.12113474553359514,
+      "wall_seconds": [
+        5.277327799994964,
+        5.10601739998674
+      ]
+    },
+    "single:referenceonly:dec04_selection_026": {
+      "maximum_seconds": 5.1929328000114765,
+      "median_seconds": 5.093465800004196,
+      "minimum_seconds": 4.993998799996916,
+      "n": 2,
+      "sample_standard_deviation_seconds": 0.14066758041886032,
+      "wall_seconds": [
+        5.1929328000114765,
+        4.993998799996916
+      ]
+    },
+    "single:referenceonly:dec04_selection_049": {
+      "maximum_seconds": 5.290323299996089,
+      "median_seconds": 5.223069849991589,
+      "minimum_seconds": 5.1558163999870885,
+      "n": 2,
+      "sample_standard_deviation_seconds": 0.09511074111274527,
+      "wall_seconds": [
+        5.1558163999870885,
+        5.290323299996089
+      ]
+    },
+    "single:referenceonly:dec04_selection_059": {
+      "maximum_seconds": 5.152131300012115,
+      "median_seconds": 5.148095099983038,
+      "minimum_seconds": 5.131429400003981,
+      "n": 3,
+      "sample_standard_deviation_seconds": 0.010974251154509212,
+      "wall_seconds": [
+        5.152131300012115,
+        5.148095099983038,
+        5.131429400003981
+      ]
+    },
+    "single:three_mesh:dec04_selection_001": {
+      "maximum_seconds": 4.817528999992646,
+      "median_seconds": 4.254775199995493,
+      "minimum_seconds": 3.692021399998339,
+      "n": 2,
+      "sample_standard_deviation_seconds": 0.795854056232971,
+      "wall_seconds": [
+        3.692021399998339,
+        4.817528999992646
+      ]
+    },
+    "single:three_mesh:dec04_selection_026": {
+      "maximum_seconds": 3.725987699988764,
+      "median_seconds": 3.673988199996529,
+      "minimum_seconds": 3.6219887000042945,
+      "n": 2,
+      "sample_standard_deviation_seconds": 0.07353839812563787,
+      "wall_seconds": [
+        3.725987699988764,
+        3.6219887000042945
+      ]
+    },
+    "single:three_mesh:dec04_selection_049": {
+      "maximum_seconds": 3.7189653999812435,
+      "median_seconds": 3.6277891999925487,
+      "minimum_seconds": 3.536613000003854,
+      "n": 2,
+      "sample_standard_deviation_seconds": 0.12894261858965392,
+      "wall_seconds": [
+        3.536613000003854,
+        3.7189653999812435
+      ]
+    },
+    "single:three_mesh:dec04_selection_059": {
+      "maximum_seconds": 3.9652095999917947,
+      "median_seconds": 3.8986561999918194,
+      "minimum_seconds": 3.832102799991844,
+      "n": 2,
+      "sample_standard_deviation_seconds": 0.09412072090200652,
+      "wall_seconds": [
+        3.832102799991844,
+        3.9652095999917947
+      ]
+    }
+  },
+  "hardware": {
+    "blas_threads": 1,
+    "cpu_sampling_seconds": 0.1,
+    "logical_cores": 28,
+    "memory_available_bytes": 49011625984,
+    "memory_total_bytes": 68390989824,
+    "os": "Windows",
+    "os_release": "11",
+    "physical_cores": 20,
+    "psutil_version": "7.2.2",
+    "python_version": "3.12.10"
+  },
+  "jobs": [
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 96,
+      "amortized_wall_seconds_per_geometry": 0.4797052062494913,
+      "directory": "000_batch_r1_coarse_mid",
+      "failures": [],
+      "fem_workflow_wall_seconds": 7.675283299991861,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 0,
+      "inference": {},
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "batch",
+      "repetition": 1,
+      "requested_records": 32,
+      "status": "complete",
+      "successful_records": 32,
+      "workers": 4,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 48,
+      "amortized_wall_seconds_per_geometry": 0.37113154375037993,
+      "directory": "001_batch_r1_fineonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 5.938104700006079,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 1,
+      "inference": {},
+      "levels": [
+        "fine"
+      ],
+      "mode": "batch",
+      "repetition": 1,
+      "requested_records": 16,
+      "status": "complete",
+      "successful_records": 16,
+      "workers": 4,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 48,
+      "amortized_wall_seconds_per_geometry": 0.616011387499384,
+      "directory": "002_batch_r1_extraonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 9.856182199990144,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 2,
+      "inference": {},
+      "levels": [
+        "extra"
+      ],
+      "mode": "batch",
+      "repetition": 1,
+      "requested_records": 16,
+      "status": "complete",
+      "successful_records": 16,
+      "workers": 4,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 144,
+      "amortized_wall_seconds_per_geometry": 0.6446418750001612,
+      "directory": "003_batch_r1_three_mesh",
+      "failures": [],
+      "fem_workflow_wall_seconds": 10.31427000000258,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 3,
+      "inference": {
+        "three_mesh": {
+          "adapter_call_seconds": 0.11592740000924096,
+          "complete_inference_wall_seconds": 1.6335792999889236,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 9,
+            "field_reconstruction_claim": false,
+            "model_key": "three_mesh__three_mesh_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "coarse",
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 11.947849299991503,
+          "worker_seconds": 0.13715169997885823
+        }
+      },
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "batch",
+      "repetition": 1,
+      "requested_records": 48,
+      "status": "complete",
+      "successful_records": 48,
+      "workers": 4,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 48,
+      "amortized_wall_seconds_per_geometry": 0.36240334374997474,
+      "directory": "004_batch_r1_q8_coarseonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 5.798453499999596,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 4,
+      "inference": {},
+      "levels": [
+        "coarse"
+      ],
+      "mode": "batch",
+      "repetition": 1,
+      "requested_records": 16,
+      "status": "complete",
+      "successful_records": 16,
+      "workers": 4,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 48,
+      "amortized_wall_seconds_per_geometry": 1.1540907187481935,
+      "directory": "005_batch_r1_referenceonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 18.465451499971095,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 5,
+      "inference": {},
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "batch",
+      "repetition": 1,
+      "requested_records": 16,
+      "status": "complete",
+      "successful_records": 16,
+      "workers": 4,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 96,
+      "amortized_wall_seconds_per_geometry": 0.9904280875016411,
+      "directory": "006_batch_r1_mid_fine",
+      "failures": [],
+      "fem_workflow_wall_seconds": 15.846849400026258,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 6,
+      "inference": {
+        "full_additive": {
+          "adapter_call_seconds": 0.1152388000045903,
+          "complete_inference_wall_seconds": 1.4600145000149496,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__additive_full_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 17.306863900041208,
+          "worker_seconds": 0.12974629999371246
+        },
+        "full_packed": {
+          "adapter_call_seconds": 0.14399660000344738,
+          "complete_inference_wall_seconds": 1.65420289998292,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__packed_full_log_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 17.501052300009178,
+          "worker_seconds": 0.16177010000683367
+        },
+        "global_scalar": {
+          "adapter_call_seconds": 0.10502060002181679,
+          "complete_inference_wall_seconds": 1.745584999996936,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__global_scalar",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 17.592434400023194,
+          "worker_seconds": 0.12063399999169633
+        },
+        "gram": {
+          "adapter_call_seconds": 0.13993889998528175,
+          "complete_inference_wall_seconds": 1.5811801999807358,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__gram_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 17.428029600006994,
+          "worker_seconds": 0.16263840001192875
+        }
+      },
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "batch",
+      "repetition": 1,
+      "requested_records": 32,
+      "status": "complete",
+      "successful_records": 32,
+      "workers": 4,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 48,
+      "amortized_wall_seconds_per_geometry": 0.7778916312490765,
+      "directory": "007_batch_r1_q8_midonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 12.446266099985223,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 7,
+      "inference": {},
+      "levels": [
+        "mid"
+      ],
+      "mode": "batch",
+      "repetition": 1,
+      "requested_records": 16,
+      "status": "complete",
+      "successful_records": 16,
+      "workers": 4,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 48,
+      "amortized_wall_seconds_per_geometry": 0.35487649375136243,
+      "directory": "008_batch_r2_fineonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 5.678023900021799,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 8,
+      "inference": {},
+      "levels": [
+        "fine"
+      ],
+      "mode": "batch",
+      "repetition": 2,
+      "requested_records": 16,
+      "status": "complete",
+      "successful_records": 16,
+      "workers": 4,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 48,
+      "amortized_wall_seconds_per_geometry": 0.37859979374843533,
+      "directory": "009_batch_r2_q8_midonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 6.057596699974965,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 9,
+      "inference": {},
+      "levels": [
+        "mid"
+      ],
+      "mode": "batch",
+      "repetition": 2,
+      "requested_records": 16,
+      "status": "complete",
+      "successful_records": 16,
+      "workers": 4,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 144,
+      "amortized_wall_seconds_per_geometry": 0.6501223437498993,
+      "directory": "010_batch_r2_three_mesh",
+      "failures": [],
+      "fem_workflow_wall_seconds": 10.401957499998389,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 10,
+      "inference": {
+        "three_mesh": {
+          "adapter_call_seconds": 0.11929609999060631,
+          "complete_inference_wall_seconds": 1.5308378000045195,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 9,
+            "field_reconstruction_claim": false,
+            "model_key": "three_mesh__three_mesh_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "coarse",
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 11.932795300002908,
+          "worker_seconds": 0.14210860000457615
+        }
+      },
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "batch",
+      "repetition": 2,
+      "requested_records": 48,
+      "status": "complete",
+      "successful_records": 48,
+      "workers": 4,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 48,
+      "amortized_wall_seconds_per_geometry": 0.358895625000514,
+      "directory": "011_batch_r2_q8_coarseonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 5.742330000008224,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 11,
+      "inference": {},
+      "levels": [
+        "coarse"
+      ],
+      "mode": "batch",
+      "repetition": 2,
+      "requested_records": 16,
+      "status": "complete",
+      "successful_records": 16,
+      "workers": 4,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 96,
+      "amortized_wall_seconds_per_geometry": 0.5394412999994529,
+      "directory": "012_batch_r2_mid_fine",
+      "failures": [],
+      "fem_workflow_wall_seconds": 8.631060799991246,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 12,
+      "inference": {
+        "full_additive": {
+          "adapter_call_seconds": 0.12070040000253357,
+          "complete_inference_wall_seconds": 1.467947400000412,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__additive_full_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 10.099008199991658,
+          "worker_seconds": 0.13632779999170452
+        },
+        "full_packed": {
+          "adapter_call_seconds": 0.11172260000603274,
+          "complete_inference_wall_seconds": 1.5184017000137828,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__packed_full_log_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 10.14946250000503,
+          "worker_seconds": 0.12708370000473224
+        },
+        "global_scalar": {
+          "adapter_call_seconds": 0.09181549999630079,
+          "complete_inference_wall_seconds": 1.438904700014973,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__global_scalar",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 10.06996550000622,
+          "worker_seconds": 0.10634440000285394
+        },
+        "gram": {
+          "adapter_call_seconds": 0.10395419999258593,
+          "complete_inference_wall_seconds": 1.485112599999411,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__gram_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 10.116173399990657,
+          "worker_seconds": 0.12448329999460839
+        }
+      },
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "batch",
+      "repetition": 2,
+      "requested_records": 32,
+      "status": "complete",
+      "successful_records": 32,
+      "workers": 4,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 96,
+      "amortized_wall_seconds_per_geometry": 0.49445064999963506,
+      "directory": "013_batch_r2_coarse_mid",
+      "failures": [],
+      "fem_workflow_wall_seconds": 7.911210399994161,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 13,
+      "inference": {},
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "batch",
+      "repetition": 2,
+      "requested_records": 32,
+      "status": "complete",
+      "successful_records": 32,
+      "workers": 4,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 48,
+      "amortized_wall_seconds_per_geometry": 0.6137627000007342,
+      "directory": "014_batch_r2_extraonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 9.820203200011747,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 14,
+      "inference": {},
+      "levels": [
+        "extra"
+      ],
+      "mode": "batch",
+      "repetition": 2,
+      "requested_records": 16,
+      "status": "complete",
+      "successful_records": 16,
+      "workers": 4,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 48,
+      "amortized_wall_seconds_per_geometry": 1.167374118749649,
+      "directory": "015_batch_r2_referenceonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 18.677985899994383,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 15,
+      "inference": {},
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "batch",
+      "repetition": 2,
+      "requested_records": 16,
+      "status": "complete",
+      "successful_records": 16,
+      "workers": 4,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 96,
+      "amortized_wall_seconds_per_geometry": 0.9056844937513233,
+      "directory": "016_batch_r3_mid_fine",
+      "failures": [],
+      "fem_workflow_wall_seconds": 14.490951900021173,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 16,
+      "inference": {
+        "full_additive": {
+          "adapter_call_seconds": 0.10351240000454709,
+          "complete_inference_wall_seconds": 1.3547579000005499,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__additive_full_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 15.845709800021723,
+          "worker_seconds": 0.11896429999615066
+        },
+        "full_packed": {
+          "adapter_call_seconds": 0.11856640002224594,
+          "complete_inference_wall_seconds": 1.4309472999884747,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__packed_full_log_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 15.921899200009648,
+          "worker_seconds": 0.13282230001641437
+        },
+        "global_scalar": {
+          "adapter_call_seconds": 0.08090959998662584,
+          "complete_inference_wall_seconds": 1.3761125000019092,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__global_scalar",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 15.867064400023082,
+          "worker_seconds": 0.09485220001079142
+        },
+        "gram": {
+          "adapter_call_seconds": 0.1459313000086695,
+          "complete_inference_wall_seconds": 1.527677300007781,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__gram_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 16.018629200028954,
+          "worker_seconds": 0.16582500000367872
+        }
+      },
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "batch",
+      "repetition": 3,
+      "requested_records": 32,
+      "status": "complete",
+      "successful_records": 32,
+      "workers": 4,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 48,
+      "amortized_wall_seconds_per_geometry": 1.1987445562499488,
+      "directory": "017_batch_r3_referenceonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 19.17991289999918,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 17,
+      "inference": {},
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "batch",
+      "repetition": 3,
+      "requested_records": 16,
+      "status": "complete",
+      "successful_records": 16,
+      "workers": 4,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 48,
+      "amortized_wall_seconds_per_geometry": 0.3864293937494949,
+      "directory": "018_batch_r3_q8_midonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 6.182870299991919,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 18,
+      "inference": {},
+      "levels": [
+        "mid"
+      ],
+      "mode": "batch",
+      "repetition": 3,
+      "requested_records": 16,
+      "status": "complete",
+      "successful_records": 16,
+      "workers": 4,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 48,
+      "amortized_wall_seconds_per_geometry": 0.5419357562514051,
+      "directory": "019_batch_r3_extraonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 8.670972100022482,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 19,
+      "inference": {},
+      "levels": [
+        "extra"
+      ],
+      "mode": "batch",
+      "repetition": 3,
+      "requested_records": 16,
+      "status": "complete",
+      "successful_records": 16,
+      "workers": 4,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 48,
+      "amortized_wall_seconds_per_geometry": 0.43008848749923345,
+      "directory": "020_batch_r3_q8_coarseonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 6.881415799987735,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 20,
+      "inference": {},
+      "levels": [
+        "coarse"
+      ],
+      "mode": "batch",
+      "repetition": 3,
+      "requested_records": 16,
+      "status": "complete",
+      "successful_records": 16,
+      "workers": 4,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 96,
+      "amortized_wall_seconds_per_geometry": 0.8723352500001056,
+      "directory": "021_batch_r3_coarse_mid",
+      "failures": [],
+      "fem_workflow_wall_seconds": 13.95736400000169,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 21,
+      "inference": {},
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "batch",
+      "repetition": 3,
+      "requested_records": 32,
+      "status": "complete",
+      "successful_records": 32,
+      "workers": 4,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 144,
+      "amortized_wall_seconds_per_geometry": 0.6038196562512894,
+      "directory": "022_batch_r3_three_mesh",
+      "failures": [],
+      "fem_workflow_wall_seconds": 9.66111450002063,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 22,
+      "inference": {
+        "three_mesh": {
+          "adapter_call_seconds": 0.14258409998728894,
+          "complete_inference_wall_seconds": 1.6125996999908239,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 9,
+            "field_reconstruction_claim": false,
+            "model_key": "three_mesh__three_mesh_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "coarse",
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 11.273714200011455,
+          "worker_seconds": 0.17183839998324402
+        }
+      },
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "batch",
+      "repetition": 3,
+      "requested_records": 48,
+      "status": "complete",
+      "successful_records": 48,
+      "workers": 4,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 48,
+      "amortized_wall_seconds_per_geometry": 0.3528454999996029,
+      "directory": "023_batch_r3_fineonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 5.6455279999936465,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 23,
+      "inference": {},
+      "levels": [
+        "fine"
+      ],
+      "mode": "batch",
+      "repetition": 3,
+      "requested_records": 16,
+      "status": "complete",
+      "successful_records": 16,
+      "workers": 4,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.5406888999859802,
+      "directory": "024_single_r1_q8_midonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.5406888999859802,
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 24,
+      "inference": {},
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.757824200001778,
+      "directory": "025_single_r1_extraonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.757824200001778,
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 25,
+      "inference": {},
+      "levels": [
+        "extra"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 6,
+      "amortized_wall_seconds_per_geometry": 3.570141699980013,
+      "directory": "026_single_r1_coarse_mid",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.570141699980013,
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 26,
+      "inference": {},
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 2,
+      "status": "complete",
+      "successful_records": 2,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.3932930000009947,
+      "directory": "027_single_r1_q8_coarseonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.3932930000009947,
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 27,
+      "inference": {},
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 9,
+      "amortized_wall_seconds_per_geometry": 3.536613000003854,
+      "directory": "028_single_r1_three_mesh",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.536613000003854,
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 28,
+      "inference": {
+        "three_mesh": {
+          "adapter_call_seconds": 0.1618767000036314,
+          "complete_inference_wall_seconds": 1.5548133999982383,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 9,
+            "field_reconstruction_claim": false,
+            "model_key": "three_mesh__three_mesh_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "coarse",
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.091426400002092,
+          "worker_seconds": 0.183434100006707
+        }
+      },
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 3,
+      "status": "complete",
+      "successful_records": 3,
+      "workers": 1,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.686436499992851,
+      "directory": "029_single_r1_extraonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.686436499992851,
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 29,
+      "inference": {},
+      "levels": [
+        "extra"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 5.277327799994964,
+      "directory": "030_single_r1_referenceonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 5.277327799994964,
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 30,
+      "inference": {},
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.6470303000241984,
+      "directory": "031_single_r1_extraonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.6470303000241984,
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 31,
+      "inference": {},
+      "levels": [
+        "extra"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 6,
+      "amortized_wall_seconds_per_geometry": 3.413569299998926,
+      "directory": "032_single_r1_coarse_mid",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.413569299998926,
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 32,
+      "inference": {},
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 2,
+      "status": "complete",
+      "successful_records": 2,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 5.1558163999870885,
+      "directory": "033_single_r1_referenceonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 5.1558163999870885,
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 33,
+      "inference": {},
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 6,
+      "amortized_wall_seconds_per_geometry": 3.5225546000001486,
+      "directory": "034_single_r1_mid_fine",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.5225546000001486,
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 34,
+      "inference": {
+        "full_additive": {
+          "adapter_call_seconds": 0.10277470000437461,
+          "complete_inference_wall_seconds": 1.5165447000181302,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__additive_full_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.039099300018279,
+          "worker_seconds": 0.20253190002404153
+        },
+        "full_packed": {
+          "adapter_call_seconds": 0.1009042999939993,
+          "complete_inference_wall_seconds": 1.3774201000051107,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__packed_full_log_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.899974700005259,
+          "worker_seconds": 0.11430749998544343
+        },
+        "global_scalar": {
+          "adapter_call_seconds": 0.08248740000999533,
+          "complete_inference_wall_seconds": 1.31060189998243,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__global_scalar",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.833156499982579,
+          "worker_seconds": 0.09514199997647665
+        },
+        "gram": {
+          "adapter_call_seconds": 0.10385889999452047,
+          "complete_inference_wall_seconds": 1.401215299993055,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__gram_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.923769899993204,
+          "worker_seconds": 0.12311919999774545
+        }
+      },
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 2,
+      "status": "complete",
+      "successful_records": 2,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 5.1929328000114765,
+      "directory": "035_single_r1_referenceonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 5.1929328000114765,
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 35,
+      "inference": {},
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 9,
+      "amortized_wall_seconds_per_geometry": 3.692021399998339,
+      "directory": "036_single_r1_three_mesh",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.692021399998339,
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 36,
+      "inference": {
+        "three_mesh": {
+          "adapter_call_seconds": 0.14318420001654886,
+          "complete_inference_wall_seconds": 1.4617570999835152,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 9,
+            "field_reconstruction_claim": false,
+            "model_key": "three_mesh__three_mesh_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "coarse",
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.153778499981854,
+          "worker_seconds": 0.1659454999899026
+        }
+      },
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 3,
+      "status": "complete",
+      "successful_records": 3,
+      "workers": 1,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.2590080999943893,
+      "directory": "037_single_r1_q8_midonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.2590080999943893,
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 37,
+      "inference": {},
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 5.152131300012115,
+      "directory": "038_single_r1_referenceonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 5.152131300012115,
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 38,
+      "inference": {},
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 6,
+      "amortized_wall_seconds_per_geometry": 3.7697213000210468,
+      "directory": "039_single_r1_coarse_mid",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.7697213000210468,
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 39,
+      "inference": {},
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 2,
+      "status": "complete",
+      "successful_records": 2,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.7870890999911353,
+      "directory": "040_single_r1_extraonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.7870890999911353,
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 40,
+      "inference": {},
+      "levels": [
+        "extra"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.6300235000089742,
+      "directory": "041_single_r1_q8_midonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.6300235000089742,
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 41,
+      "inference": {},
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 6,
+      "amortized_wall_seconds_per_geometry": 3.5167699999874458,
+      "directory": "042_single_r1_coarse_mid",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.5167699999874458,
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 42,
+      "inference": {},
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 2,
+      "status": "complete",
+      "successful_records": 2,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.518286900012754,
+      "directory": "043_single_r1_q8_coarseonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.518286900012754,
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 43,
+      "inference": {},
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.2623789999925066,
+      "directory": "044_single_r1_q8_coarseonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.2623789999925066,
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 44,
+      "inference": {},
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 6,
+      "amortized_wall_seconds_per_geometry": 3.3884621000033803,
+      "directory": "045_single_r1_mid_fine",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.3884621000033803,
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 45,
+      "inference": {
+        "full_additive": {
+          "adapter_call_seconds": 0.11255349998828024,
+          "complete_inference_wall_seconds": 1.4658832999994047,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__additive_full_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.854345400002785,
+          "worker_seconds": 0.12593670000205748
+        },
+        "full_packed": {
+          "adapter_call_seconds": 0.11363780000829138,
+          "complete_inference_wall_seconds": 1.4098340999917127,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__packed_full_log_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.798296199995093,
+          "worker_seconds": 0.12780930000008084
+        },
+        "global_scalar": {
+          "adapter_call_seconds": 0.09278609999455512,
+          "complete_inference_wall_seconds": 1.5432683000108227,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__global_scalar",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.931730400014203,
+          "worker_seconds": 0.1077497000223957
+        },
+        "gram": {
+          "adapter_call_seconds": 0.10596809998969547,
+          "complete_inference_wall_seconds": 1.377762200019788,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__gram_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.766224300023168,
+          "worker_seconds": 0.12631219998002052
+        }
+      },
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 2,
+      "status": "complete",
+      "successful_records": 2,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 6,
+      "amortized_wall_seconds_per_geometry": 3.4527054999780376,
+      "directory": "046_single_r1_mid_fine",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.4527054999780376,
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 46,
+      "inference": {
+        "full_additive": {
+          "adapter_call_seconds": 0.12696289998712018,
+          "complete_inference_wall_seconds": 1.4259679000242613,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__additive_full_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.878673400002299,
+          "worker_seconds": 0.14745590000529774
+        },
+        "full_packed": {
+          "adapter_call_seconds": 0.11571149999508634,
+          "complete_inference_wall_seconds": 1.355608800018672,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__packed_full_log_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.8083142999967095,
+          "worker_seconds": 0.12990060000447556
+        },
+        "global_scalar": {
+          "adapter_call_seconds": 0.08830409997608513,
+          "complete_inference_wall_seconds": 1.3472634000063408,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__global_scalar",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.799968899984378,
+          "worker_seconds": 0.10092060000170022
+        },
+        "gram": {
+          "adapter_call_seconds": 0.10616460000164807,
+          "complete_inference_wall_seconds": 1.382154899998568,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__gram_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.8348603999766055,
+          "worker_seconds": 0.12886430000071414
+        }
+      },
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 2,
+      "status": "complete",
+      "successful_records": 2,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.4108012999931816,
+      "directory": "047_single_r1_fineonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.4108012999931816,
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 47,
+      "inference": {},
+      "levels": [
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 9,
+      "amortized_wall_seconds_per_geometry": 3.832102799991844,
+      "directory": "048_single_r1_three_mesh",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.832102799991844,
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 48,
+      "inference": {
+        "three_mesh": {
+          "adapter_call_seconds": 0.09617960001924075,
+          "complete_inference_wall_seconds": 1.3446276999893598,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 9,
+            "field_reconstruction_claim": false,
+            "model_key": "three_mesh__three_mesh_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "coarse",
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.176730499981204,
+          "worker_seconds": 0.11498690000735223
+        }
+      },
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 3,
+      "status": "complete",
+      "successful_records": 3,
+      "workers": 1,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 9,
+      "amortized_wall_seconds_per_geometry": 3.725987699988764,
+      "directory": "049_single_r1_three_mesh",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.725987699988764,
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 49,
+      "inference": {
+        "three_mesh": {
+          "adapter_call_seconds": 0.09474719999707304,
+          "complete_inference_wall_seconds": 1.3269947999797296,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 9,
+            "field_reconstruction_claim": false,
+            "model_key": "three_mesh__three_mesh_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "coarse",
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.052982499968493,
+          "worker_seconds": 0.11272849998204038
+        }
+      },
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 3,
+      "status": "complete",
+      "successful_records": 3,
+      "workers": 1,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.2639504999970086,
+      "directory": "050_single_r1_fineonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.2639504999970086,
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 50,
+      "inference": {},
+      "levels": [
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.3632412999868393,
+      "directory": "051_single_r1_fineonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.3632412999868393,
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 51,
+      "inference": {},
+      "levels": [
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 6,
+      "amortized_wall_seconds_per_geometry": 3.55742480000481,
+      "directory": "052_single_r1_mid_fine",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.55742480000481,
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 52,
+      "inference": {
+        "full_additive": {
+          "adapter_call_seconds": 0.10412370000267401,
+          "complete_inference_wall_seconds": 1.3682685000239871,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__additive_full_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.925693300028797,
+          "worker_seconds": 0.11850860001868568
+        },
+        "full_packed": {
+          "adapter_call_seconds": 0.10068689999752678,
+          "complete_inference_wall_seconds": 1.3961708999995608,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__packed_full_log_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.953595700004371,
+          "worker_seconds": 0.11466230000951327
+        },
+        "global_scalar": {
+          "adapter_call_seconds": 0.08994850001181476,
+          "complete_inference_wall_seconds": 1.3746500000124797,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__global_scalar",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.93207480001729,
+          "worker_seconds": 0.1049572000047192
+        },
+        "gram": {
+          "adapter_call_seconds": 0.1061145999992732,
+          "complete_inference_wall_seconds": 1.3898999000084586,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__gram_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.947324700013269,
+          "worker_seconds": 0.1266085999959614
+        }
+      },
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 2,
+      "status": "complete",
+      "successful_records": 2,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.4538721999851987,
+      "directory": "053_single_r1_q8_midonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.4538721999851987,
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 53,
+      "inference": {},
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.4275372000120115,
+      "directory": "054_single_r1_fineonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.4275372000120115,
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 54,
+      "inference": {},
+      "levels": [
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.359238999983063,
+      "directory": "055_single_r1_q8_coarseonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.359238999983063,
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 55,
+      "inference": {},
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 1,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.339305900008185,
+      "directory": "056_single_r2_q8_coarseonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.339305900008185,
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 56,
+      "inference": {},
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 9,
+      "amortized_wall_seconds_per_geometry": 3.7189653999812435,
+      "directory": "057_single_r2_three_mesh",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.7189653999812435,
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 57,
+      "inference": {
+        "three_mesh": {
+          "adapter_call_seconds": 0.0997909999859985,
+          "complete_inference_wall_seconds": 1.3565281000046525,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 9,
+            "field_reconstruction_claim": false,
+            "model_key": "three_mesh__three_mesh_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "coarse",
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.075493499985896,
+          "worker_seconds": 0.11766039999201894
+        }
+      },
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 3,
+      "status": "complete",
+      "successful_records": 3,
+      "workers": 1,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 5.031896800006507,
+      "directory": "058_single_r2_extraonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 5.031896800006507,
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 58,
+      "inference": {},
+      "levels": [
+        "extra"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.119563799991738,
+      "directory": "059_single_r2_fineonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.119563799991738,
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 59,
+      "inference": {},
+      "levels": [
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 6,
+      "amortized_wall_seconds_per_geometry": 3.2389468000037596,
+      "directory": "060_single_r2_coarse_mid",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.2389468000037596,
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 60,
+      "inference": {},
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 2,
+      "status": "complete",
+      "successful_records": 2,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 9,
+      "amortized_wall_seconds_per_geometry": 4.817528999992646,
+      "directory": "061_single_r2_three_mesh",
+      "failures": [],
+      "fem_workflow_wall_seconds": 4.817528999992646,
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 61,
+      "inference": {
+        "three_mesh": {
+          "adapter_call_seconds": 0.10149729999830015,
+          "complete_inference_wall_seconds": 1.3404062000045087,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 9,
+            "field_reconstruction_claim": false,
+            "model_key": "three_mesh__three_mesh_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "coarse",
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 6.157935199997155,
+          "worker_seconds": 0.1192010999948252
+        }
+      },
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 3,
+      "status": "complete",
+      "successful_records": 3,
+      "workers": 1,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.19187549999333,
+      "directory": "062_single_r2_q8_midonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.19187549999333,
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 62,
+      "inference": {},
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 5.148095099983038,
+      "directory": "063_single_r2_referenceonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 5.148095099983038,
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 63,
+      "inference": {},
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 9,
+      "amortized_wall_seconds_per_geometry": 3.6219887000042945,
+      "directory": "064_single_r2_three_mesh",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.6219887000042945,
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 64,
+      "inference": {
+        "three_mesh": {
+          "adapter_call_seconds": 0.10739680001279339,
+          "complete_inference_wall_seconds": 1.4135027999873273,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 9,
+            "field_reconstruction_claim": false,
+            "model_key": "three_mesh__three_mesh_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "coarse",
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.035491499991622,
+          "worker_seconds": 0.12670030002482235
+        }
+      },
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 3,
+      "status": "complete",
+      "successful_records": 3,
+      "workers": 1,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.490560700010974,
+      "directory": "065_single_r2_q8_midonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.490560700010974,
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 65,
+      "inference": {},
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 6,
+      "amortized_wall_seconds_per_geometry": 3.5855335000087507,
+      "directory": "066_single_r2_coarse_mid",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.5855335000087507,
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 66,
+      "inference": {},
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 2,
+      "status": "complete",
+      "successful_records": 2,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 9,
+      "amortized_wall_seconds_per_geometry": 3.9652095999917947,
+      "directory": "067_single_r2_three_mesh",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.9652095999917947,
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 67,
+      "inference": {
+        "three_mesh": {
+          "adapter_call_seconds": 0.11771829999634065,
+          "complete_inference_wall_seconds": 1.5450836999807507,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 9,
+            "field_reconstruction_claim": false,
+            "model_key": "three_mesh__three_mesh_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "coarse",
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.510293299972545,
+          "worker_seconds": 0.1377539999957662
+        }
+      },
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 3,
+      "status": "complete",
+      "successful_records": 3,
+      "workers": 1,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 6,
+      "amortized_wall_seconds_per_geometry": 3.730437599995639,
+      "directory": "068_single_r2_mid_fine",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.730437599995639,
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 68,
+      "inference": {
+        "full_additive": {
+          "adapter_call_seconds": 0.10972820001188666,
+          "complete_inference_wall_seconds": 1.4554092999896966,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__additive_full_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.185846899985336,
+          "worker_seconds": 0.12453030000324361
+        },
+        "full_packed": {
+          "adapter_call_seconds": 0.11651120000169612,
+          "complete_inference_wall_seconds": 1.4987330999865662,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__packed_full_log_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.229170699982205,
+          "worker_seconds": 0.13145069999154657
+        },
+        "global_scalar": {
+          "adapter_call_seconds": 0.09142340000835247,
+          "complete_inference_wall_seconds": 1.473556799988728,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__global_scalar",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.203994399984367,
+          "worker_seconds": 0.10685749998083338
+        },
+        "gram": {
+          "adapter_call_seconds": 0.10898040002211928,
+          "complete_inference_wall_seconds": 1.5641235999937635,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__gram_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.294561199989403,
+          "worker_seconds": 0.12835329998051748
+        }
+      },
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 2,
+      "status": "complete",
+      "successful_records": 2,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.3399670999788214,
+      "directory": "069_single_r2_fineonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.3399670999788214,
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 69,
+      "inference": {},
+      "levels": [
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.2733737000089604,
+      "directory": "070_single_r2_q8_coarseonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.2733737000089604,
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 70,
+      "inference": {},
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.341452600026969,
+      "directory": "071_single_r2_fineonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.341452600026969,
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 71,
+      "inference": {},
+      "levels": [
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.416738500003703,
+      "directory": "072_single_r2_fineonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.416738500003703,
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 72,
+      "inference": {},
+      "levels": [
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 6,
+      "amortized_wall_seconds_per_geometry": 3.3182923999847844,
+      "directory": "073_single_r2_coarse_mid",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.3182923999847844,
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 73,
+      "inference": {},
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 2,
+      "status": "complete",
+      "successful_records": 2,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 6,
+      "amortized_wall_seconds_per_geometry": 10.933933100022841,
+      "directory": "074_single_r2_coarse_mid",
+      "failures": [],
+      "fem_workflow_wall_seconds": 10.933933100022841,
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 74,
+      "inference": {},
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 2,
+      "status": "complete",
+      "successful_records": 2,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.251210699992953,
+      "directory": "075_single_r2_q8_coarseonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.251210699992953,
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 75,
+      "inference": {},
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.4981876999954693,
+      "directory": "076_single_r2_extraonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.4981876999954693,
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 76,
+      "inference": {},
+      "levels": [
+        "extra"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 5.290323299996089,
+      "directory": "077_single_r2_referenceonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 5.290323299996089,
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 77,
+      "inference": {},
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.5367382999975234,
+      "directory": "078_single_r2_q8_midonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.5367382999975234,
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 78,
+      "inference": {},
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 6,
+      "amortized_wall_seconds_per_geometry": 3.7969054999994114,
+      "directory": "079_single_r2_mid_fine",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.7969054999994114,
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 79,
+      "inference": {
+        "full_additive": {
+          "adapter_call_seconds": 0.11806060001254082,
+          "complete_inference_wall_seconds": 1.5668914999987464,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__additive_full_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.363796999998158,
+          "worker_seconds": 0.13224770000670105
+        },
+        "full_packed": {
+          "adapter_call_seconds": 0.12027419998776168,
+          "complete_inference_wall_seconds": 1.5080196000053547,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__packed_full_log_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.304925100004766,
+          "worker_seconds": 0.137039499997627
+        },
+        "global_scalar": {
+          "adapter_call_seconds": 0.10072090002358891,
+          "complete_inference_wall_seconds": 1.5109421999950428,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__global_scalar",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.307847699994454,
+          "worker_seconds": 0.11436870001489297
+        },
+        "gram": {
+          "adapter_call_seconds": 0.11108010000316426,
+          "complete_inference_wall_seconds": 1.5308710999961477,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__gram_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.327776599995559,
+          "worker_seconds": 0.13356600000406615
+        }
+      },
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 2,
+      "status": "complete",
+      "successful_records": 2,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 4.993998799996916,
+      "directory": "080_single_r2_referenceonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 4.993998799996916,
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 80,
+      "inference": {},
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.562034400005359,
+      "directory": "081_single_r2_extraonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.562034400005359,
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 81,
+      "inference": {},
+      "levels": [
+        "extra"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.673919900000328,
+      "directory": "082_single_r2_extraonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.673919900000328,
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 82,
+      "inference": {},
+      "levels": [
+        "extra"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.3827528999827337,
+      "directory": "083_single_r2_q8_midonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.3827528999827337,
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 83,
+      "inference": {},
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 6,
+      "amortized_wall_seconds_per_geometry": 3.535463799984427,
+      "directory": "084_single_r2_mid_fine",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.535463799984427,
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 84,
+      "inference": {
+        "full_additive": {
+          "adapter_call_seconds": 0.10136229998897761,
+          "complete_inference_wall_seconds": 1.363592499983497,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__additive_full_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.899056299967924,
+          "worker_seconds": 0.11503430001903325
+        },
+        "full_packed": {
+          "adapter_call_seconds": 0.12337279997882433,
+          "complete_inference_wall_seconds": 1.4794987000059336,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__packed_full_log_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.014962499990361,
+          "worker_seconds": 0.13874700001906604
+        },
+        "global_scalar": {
+          "adapter_call_seconds": 0.08291500000632368,
+          "complete_inference_wall_seconds": 1.3727596000244375,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__global_scalar",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.908223400008865,
+          "worker_seconds": 0.09601460001431406
+        },
+        "gram": {
+          "adapter_call_seconds": 0.10592580001684837,
+          "complete_inference_wall_seconds": 1.3616677999962121,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__gram_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.897131599980639,
+          "worker_seconds": 0.12492820000625215
+        }
+      },
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 2,
+      "status": "complete",
+      "successful_records": 2,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.0590299000032246,
+      "directory": "085_single_r2_q8_coarseonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.0590299000032246,
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 85,
+      "inference": {},
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 5.10601739998674,
+      "directory": "086_single_r2_referenceonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 5.10601739998674,
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 86,
+      "inference": {},
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 6,
+      "amortized_wall_seconds_per_geometry": 3.6692229000036605,
+      "directory": "087_single_r2_mid_fine",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.6692229000036605,
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 87,
+      "inference": {
+        "full_additive": {
+          "adapter_call_seconds": 0.11162270000204444,
+          "complete_inference_wall_seconds": 1.4990857999946456,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__additive_full_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.168308699998306,
+          "worker_seconds": 0.1255197999998927
+        },
+        "full_packed": {
+          "adapter_call_seconds": 0.14765170001192018,
+          "complete_inference_wall_seconds": 1.4961561000091024,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__packed_full_log_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.165379000012763,
+          "worker_seconds": 0.1621346000174526
+        },
+        "global_scalar": {
+          "adapter_call_seconds": 0.0887176999822259,
+          "complete_inference_wall_seconds": 1.4524359999923036,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__global_scalar",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.121658899995964,
+          "worker_seconds": 0.10379149997606874
+        },
+        "gram": {
+          "adapter_call_seconds": 0.11724710001726635,
+          "complete_inference_wall_seconds": 1.4958248999901116,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__gram_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.165047799993772,
+          "worker_seconds": 0.13983259999076836
+        }
+      },
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 2,
+      "requested_records": 2,
+      "status": "complete",
+      "successful_records": 2,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 6,
+      "amortized_wall_seconds_per_geometry": 3.4797531999938656,
+      "directory": "088_single_r3_mid_fine",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.4797531999938656,
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 88,
+      "inference": {
+        "full_additive": {
+          "adapter_call_seconds": 0.10714060001191683,
+          "complete_inference_wall_seconds": 1.4606884999957401,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__additive_full_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.940441699989606,
+          "worker_seconds": 0.12242759999935515
+        },
+        "full_packed": {
+          "adapter_call_seconds": 0.1077334999863524,
+          "complete_inference_wall_seconds": 1.48741329999757,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__packed_full_log_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.967166499991436,
+          "worker_seconds": 0.12524819999816827
+        },
+        "global_scalar": {
+          "adapter_call_seconds": 0.08741410000948235,
+          "complete_inference_wall_seconds": 1.4214331000111997,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__global_scalar",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.901186300005065,
+          "worker_seconds": 0.1047643999918364
+        },
+        "gram": {
+          "adapter_call_seconds": 0.10489690001122653,
+          "complete_inference_wall_seconds": 1.493775699986145,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__gram_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.9735288999800105,
+          "worker_seconds": 0.12383749999571592
+        }
+      },
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "requested_records": 2,
+      "status": "complete",
+      "successful_records": 2,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.3664198000042234,
+      "directory": "089_single_r3_fineonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.3664198000042234,
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 89,
+      "inference": {},
+      "levels": [
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.470298100000946,
+      "directory": "090_single_r3_q8_coarseonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.470298100000946,
+      "geometry_ids": [
+        "dec04_selection_001"
+      ],
+      "index": 90,
+      "inference": {},
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "refined_reference"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 5.131429400003981,
+      "directory": "091_single_r3_referenceonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 5.131429400003981,
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 91,
+      "inference": {},
+      "levels": [
+        "refined_reference"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "referenceonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.60262839999632,
+      "directory": "092_single_r3_q8_midonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.60262839999632,
+      "geometry_ids": [
+        "dec04_selection_059"
+      ],
+      "index": 92,
+      "inference": {},
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 6,
+      "amortized_wall_seconds_per_geometry": 3.4928934999916237,
+      "directory": "093_single_r3_mid_fine",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.4928934999916237,
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 93,
+      "inference": {
+        "full_additive": {
+          "adapter_call_seconds": 0.11565229998086579,
+          "complete_inference_wall_seconds": 1.477630900015356,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__additive_full_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.97052440000698,
+          "worker_seconds": 0.13347059997613542
+        },
+        "full_packed": {
+          "adapter_call_seconds": 0.11443989997496828,
+          "complete_inference_wall_seconds": 1.5263157000008505,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__packed_full_log_krr",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.019209199992474,
+          "worker_seconds": 0.13282490000710823
+        },
+        "global_scalar": {
+          "adapter_call_seconds": 0.0881185999896843,
+          "complete_inference_wall_seconds": 1.4978070000070147,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__global_scalar",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 4.990700499998638,
+          "worker_seconds": 0.10147110000252724
+        },
+        "gram": {
+          "adapter_call_seconds": 0.1199272999947425,
+          "complete_inference_wall_seconds": 1.5141186999971978,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 6,
+            "field_reconstruction_claim": false,
+            "model_key": "mid_fine__gram_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 5.0070121999888215,
+          "worker_seconds": 0.15164589998312294
+        }
+      },
+      "levels": [
+        "mid",
+        "fine"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "requested_records": 2,
+      "status": "complete",
+      "successful_records": 2,
+      "workers": 1,
+      "workflow": "mid_fine"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "mid"
+        ],
+        "nominal_corner_h_m": 0.15,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.3404293000057805,
+      "directory": "094_single_r3_q8_midonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.3404293000057805,
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 94,
+      "inference": {},
+      "levels": [
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "q8_midonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.445270399999572,
+      "directory": "095_single_r3_q8_coarseonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.445270399999572,
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 95,
+      "inference": {},
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 6,
+      "amortized_wall_seconds_per_geometry": 3.63977330000489,
+      "directory": "096_single_r3_coarse_mid",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.63977330000489,
+      "geometry_ids": [
+        "dec04_selection_026"
+      ],
+      "index": 96,
+      "inference": {},
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "requested_records": 2,
+      "status": "complete",
+      "successful_records": 2,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 3,
+      "amortized_wall_seconds_per_geometry": 3.348486699978821,
+      "directory": "097_single_r3_q8_coarseonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.348486699978821,
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 97,
+      "inference": {},
+      "levels": [
+        "coarse"
+      ],
+      "mode": "single",
+      "repetition": 3,
+      "requested_records": 1,
+      "status": "complete",
+      "successful_records": 1,
+      "workers": 1,
+      "workflow": "q8_coarseonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 6,
+      "amortized_wall_seconds_per_geometry": 3.3739807000092696,
+      "directory": "098_single_r3_coarse_mid",
+      "failures": [],
+      "fem_workflow_wall_seconds": 3.3739807000092696,
+      "geometry_ids": [
+        "dec04_selection_049"
+      ],
+      "index": 98,
+      "inference": {},
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "single",
+      "post_acquisition_failure": "RuntimeError('Idle-workstation guard: [{\"pid\": 17052, \"name\": \"pythonw.exe\", \"reason\": \"other solver or Python process\"}]')",
+      "repetition": 3,
+      "requested_records": 2,
+      "status": "failed",
+      "successful_records": 2,
+      "workers": 1,
+      "workflow": "coarse_mid"
+    }
+  ],
+  "joint_workflow_order_seed": 2026120807,
+  "method_amortization": {
+    "full_additive:batch": {
+      "batch_assumption": "Every nonempty partial batch is charged as a complete measured batch; no extrapolated one-query batch throughput.",
+      "batch_size": 16,
+      "break_even_queries": null,
+      "offline_seconds": null,
+      "online_seconds_per_query_at_full_batch": 0.9903568625013577,
+      "prediction_validity": [
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        },
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        },
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        }
+      ],
+      "query_counts": [
+        {
+          "charged_batches": 1,
+          "method_total_seconds": null,
+          "queries": 1,
+          "reference_total_seconds": 18.677985899994383
+        },
+        {
+          "charged_batches": 1,
+          "method_total_seconds": null,
+          "queries": 10,
+          "reference_total_seconds": 18.677985899994383
+        },
+        {
+          "charged_batches": 7,
+          "method_total_seconds": null,
+          "queries": 100,
+          "reference_total_seconds": 130.74590129996068
+        },
+        {
+          "charged_batches": 63,
+          "method_total_seconds": null,
+          "queries": 1000,
+          "reference_total_seconds": 1176.713111699646
+        },
+        {
+          "charged_batches": 625,
+          "method_total_seconds": null,
+          "queries": 10000,
+          "reference_total_seconds": 11673.74118749649
+        }
+      ],
+      "reason": "Offline evidence incomplete",
+      "reference_seconds_per_query_at_full_batch": 1.167374118749649
+    },
+    "full_additive:single:dec04_selection_059": {
+      "batch_assumption": "Every nonempty partial batch is charged as a complete measured batch; no extrapolated one-query batch throughput.",
+      "batch_size": 1,
+      "break_even_queries": null,
+      "offline_seconds": null,
+      "online_seconds_per_query_at_full_batch": 5.039099300018279,
+      "prediction_validity": [
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        },
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        },
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        }
+      ],
+      "query_counts": [
+        {
+          "charged_batches": 1,
+          "method_total_seconds": null,
+          "queries": 1,
+          "reference_total_seconds": 5.148095099983038
+        },
+        {
+          "charged_batches": 10,
+          "method_total_seconds": null,
+          "queries": 10,
+          "reference_total_seconds": 51.480950999830384
+        },
+        {
+          "charged_batches": 100,
+          "method_total_seconds": null,
+          "queries": 100,
+          "reference_total_seconds": 514.8095099983038
+        },
+        {
+          "charged_batches": 1000,
+          "method_total_seconds": null,
+          "queries": 1000,
+          "reference_total_seconds": 5148.095099983038
+        },
+        {
+          "charged_batches": 10000,
+          "method_total_seconds": null,
+          "queries": 10000,
+          "reference_total_seconds": 51480.950999830384
+        }
+      ],
+      "reason": "Offline evidence incomplete",
+      "reference_seconds_per_query_at_full_batch": 5.148095099983038
+    },
+    "full_packed:batch": {
+      "batch_assumption": "Every nonempty partial batch is charged as a complete measured batch; no extrapolated one-query batch throughput.",
+      "batch_size": 16,
+      "break_even_queries": null,
+      "offline_seconds": null,
+      "online_seconds_per_query_at_full_batch": 0.995118700000603,
+      "prediction_validity": [
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        },
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        },
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        }
+      ],
+      "query_counts": [
+        {
+          "charged_batches": 1,
+          "method_total_seconds": null,
+          "queries": 1,
+          "reference_total_seconds": 18.677985899994383
+        },
+        {
+          "charged_batches": 1,
+          "method_total_seconds": null,
+          "queries": 10,
+          "reference_total_seconds": 18.677985899994383
+        },
+        {
+          "charged_batches": 7,
+          "method_total_seconds": null,
+          "queries": 100,
+          "reference_total_seconds": 130.74590129996068
+        },
+        {
+          "charged_batches": 63,
+          "method_total_seconds": null,
+          "queries": 1000,
+          "reference_total_seconds": 1176.713111699646
+        },
+        {
+          "charged_batches": 625,
+          "method_total_seconds": null,
+          "queries": 10000,
+          "reference_total_seconds": 11673.74118749649
+        }
+      ],
+      "reason": "Offline evidence incomplete",
+      "reference_seconds_per_query_at_full_batch": 1.167374118749649
+    },
+    "full_packed:single:dec04_selection_059": {
+      "batch_assumption": "Every nonempty partial batch is charged as a complete measured batch; no extrapolated one-query batch throughput.",
+      "batch_size": 1,
+      "break_even_queries": null,
+      "offline_seconds": null,
+      "online_seconds_per_query_at_full_batch": 4.967166499991436,
+      "prediction_validity": [
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        },
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        },
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        }
+      ],
+      "query_counts": [
+        {
+          "charged_batches": 1,
+          "method_total_seconds": null,
+          "queries": 1,
+          "reference_total_seconds": 5.148095099983038
+        },
+        {
+          "charged_batches": 10,
+          "method_total_seconds": null,
+          "queries": 10,
+          "reference_total_seconds": 51.480950999830384
+        },
+        {
+          "charged_batches": 100,
+          "method_total_seconds": null,
+          "queries": 100,
+          "reference_total_seconds": 514.8095099983038
+        },
+        {
+          "charged_batches": 1000,
+          "method_total_seconds": null,
+          "queries": 1000,
+          "reference_total_seconds": 5148.095099983038
+        },
+        {
+          "charged_batches": 10000,
+          "method_total_seconds": null,
+          "queries": 10000,
+          "reference_total_seconds": 51480.950999830384
+        }
+      ],
+      "reason": "Offline evidence incomplete",
+      "reference_seconds_per_query_at_full_batch": 5.148095099983038
+    },
+    "global_scalar:batch": {
+      "batch_assumption": "Every nonempty partial batch is charged as a complete measured batch; no extrapolated one-query batch throughput.",
+      "batch_size": 16,
+      "break_even_queries": null,
+      "offline_seconds": null,
+      "online_seconds_per_query_at_full_batch": 0.9916915250014426,
+      "prediction_validity": [
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        },
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        },
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        }
+      ],
+      "query_counts": [
+        {
+          "charged_batches": 1,
+          "method_total_seconds": null,
+          "queries": 1,
+          "reference_total_seconds": 18.677985899994383
+        },
+        {
+          "charged_batches": 1,
+          "method_total_seconds": null,
+          "queries": 10,
+          "reference_total_seconds": 18.677985899994383
+        },
+        {
+          "charged_batches": 7,
+          "method_total_seconds": null,
+          "queries": 100,
+          "reference_total_seconds": 130.74590129996068
+        },
+        {
+          "charged_batches": 63,
+          "method_total_seconds": null,
+          "queries": 1000,
+          "reference_total_seconds": 1176.713111699646
+        },
+        {
+          "charged_batches": 625,
+          "method_total_seconds": null,
+          "queries": 10000,
+          "reference_total_seconds": 11673.74118749649
+        }
+      ],
+      "reason": "Offline evidence incomplete",
+      "reference_seconds_per_query_at_full_batch": 1.167374118749649
+    },
+    "global_scalar:single:dec04_selection_059": {
+      "batch_assumption": "Every nonempty partial batch is charged as a complete measured batch; no extrapolated one-query batch throughput.",
+      "batch_size": 1,
+      "break_even_queries": null,
+      "offline_seconds": null,
+      "online_seconds_per_query_at_full_batch": 4.901186300005065,
+      "prediction_validity": [
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        },
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        },
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        }
+      ],
+      "query_counts": [
+        {
+          "charged_batches": 1,
+          "method_total_seconds": null,
+          "queries": 1,
+          "reference_total_seconds": 5.148095099983038
+        },
+        {
+          "charged_batches": 10,
+          "method_total_seconds": null,
+          "queries": 10,
+          "reference_total_seconds": 51.480950999830384
+        },
+        {
+          "charged_batches": 100,
+          "method_total_seconds": null,
+          "queries": 100,
+          "reference_total_seconds": 514.8095099983038
+        },
+        {
+          "charged_batches": 1000,
+          "method_total_seconds": null,
+          "queries": 1000,
+          "reference_total_seconds": 5148.095099983038
+        },
+        {
+          "charged_batches": 10000,
+          "method_total_seconds": null,
+          "queries": 10000,
+          "reference_total_seconds": 51480.950999830384
+        }
+      ],
+      "reason": "Offline evidence incomplete",
+      "reference_seconds_per_query_at_full_batch": 5.148095099983038
+    },
+    "gram:batch": {
+      "batch_assumption": "Every nonempty partial batch is charged as a complete measured batch; no extrapolated one-query batch throughput.",
+      "batch_size": 16,
+      "break_even_queries": null,
+      "offline_seconds": null,
+      "online_seconds_per_query_at_full_batch": 1.0011643250018096,
+      "prediction_validity": [
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        },
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        },
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        }
+      ],
+      "query_counts": [
+        {
+          "charged_batches": 1,
+          "method_total_seconds": null,
+          "queries": 1,
+          "reference_total_seconds": 18.677985899994383
+        },
+        {
+          "charged_batches": 1,
+          "method_total_seconds": null,
+          "queries": 10,
+          "reference_total_seconds": 18.677985899994383
+        },
+        {
+          "charged_batches": 7,
+          "method_total_seconds": null,
+          "queries": 100,
+          "reference_total_seconds": 130.74590129996068
+        },
+        {
+          "charged_batches": 63,
+          "method_total_seconds": null,
+          "queries": 1000,
+          "reference_total_seconds": 1176.713111699646
+        },
+        {
+          "charged_batches": 625,
+          "method_total_seconds": null,
+          "queries": 10000,
+          "reference_total_seconds": 11673.74118749649
+        }
+      ],
+      "reason": "Offline evidence incomplete",
+      "reference_seconds_per_query_at_full_batch": 1.167374118749649
+    },
+    "gram:single:dec04_selection_059": {
+      "batch_assumption": "Every nonempty partial batch is charged as a complete measured batch; no extrapolated one-query batch throughput.",
+      "batch_size": 1,
+      "break_even_queries": null,
+      "offline_seconds": null,
+      "online_seconds_per_query_at_full_batch": 4.9735288999800105,
+      "prediction_validity": [
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        },
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        },
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        }
+      ],
+      "query_counts": [
+        {
+          "charged_batches": 1,
+          "method_total_seconds": null,
+          "queries": 1,
+          "reference_total_seconds": 5.148095099983038
+        },
+        {
+          "charged_batches": 10,
+          "method_total_seconds": null,
+          "queries": 10,
+          "reference_total_seconds": 51.480950999830384
+        },
+        {
+          "charged_batches": 100,
+          "method_total_seconds": null,
+          "queries": 100,
+          "reference_total_seconds": 514.8095099983038
+        },
+        {
+          "charged_batches": 1000,
+          "method_total_seconds": null,
+          "queries": 1000,
+          "reference_total_seconds": 5148.095099983038
+        },
+        {
+          "charged_batches": 10000,
+          "method_total_seconds": null,
+          "queries": 10000,
+          "reference_total_seconds": 51480.950999830384
+        }
+      ],
+      "reason": "Offline evidence incomplete",
+      "reference_seconds_per_query_at_full_batch": 5.148095099983038
+    },
+    "three_mesh:batch": {
+      "batch_assumption": "Every nonempty partial batch is charged as a complete measured batch; no extrapolated one-query batch throughput.",
+      "batch_size": 16,
+      "break_even_queries": null,
+      "offline_seconds": null,
+      "online_seconds_per_query_at_full_batch": 0.7457997062501818,
+      "prediction_validity": [
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        },
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        },
+        {
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0
+        }
+      ],
+      "query_counts": [
+        {
+          "charged_batches": 1,
+          "method_total_seconds": null,
+          "queries": 1,
+          "reference_total_seconds": 18.677985899994383
+        },
+        {
+          "charged_batches": 1,
+          "method_total_seconds": null,
+          "queries": 10,
+          "reference_total_seconds": 18.677985899994383
+        },
+        {
+          "charged_batches": 7,
+          "method_total_seconds": null,
+          "queries": 100,
+          "reference_total_seconds": 130.74590129996068
+        },
+        {
+          "charged_batches": 63,
+          "method_total_seconds": null,
+          "queries": 1000,
+          "reference_total_seconds": 1176.713111699646
+        },
+        {
+          "charged_batches": 625,
+          "method_total_seconds": null,
+          "queries": 10000,
+          "reference_total_seconds": 11673.74118749649
+        }
+      ],
+      "reason": "Offline evidence incomplete",
+      "reference_seconds_per_query_at_full_batch": 1.167374118749649
+    }
+  },
+  "plan_sha256": "d681ec1dd78b341e91f13ba647923dd2dfcd0b19938097fb71929abf9606354b",
+  "schema": "complete-plane-q8-workflow-timing-v1",
+  "started_utc": "2026-12-04T15:47:04.363269+00:00",
+  "status": "failed",
+  "traceback": "Traceback (most recent call last):\n  File \"E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\benchmark_complete_workflows_v2.py\", line 565, in execute_plan\n    preflight(job['workers'], plan['allowed_idle_processes'])\n  File \"E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\benchmark_complete_workflows_v2.py\", line 335, in preflight\n    raise RuntimeError('Idle-workstation guard: ' + json.dumps(conflicts))\nRuntimeError: Idle-workstation guard: [{\"pid\": 17052, \"name\": \"pythonw.exe\", \"reason\": \"other solver or Python process\"}]\n"
+}

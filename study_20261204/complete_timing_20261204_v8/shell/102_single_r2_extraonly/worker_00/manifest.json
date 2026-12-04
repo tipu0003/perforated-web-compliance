@@ -1,0 +1,31 @@
+[
+  {
+    "B": 0.3526772381791082,
+    "L": 6.3278838269063735,
+    "cx": 2.3266548392945423,
+    "cy": 0.01363501177152499,
+    "eccentric": true,
+    "formulation": "p1",
+    "h": 0.02,
+    "hole": true,
+    "id": "shell_selection_0026",
+    "input_sha256": "ff160d327b702201987467a041a38a06261059c71295f82cc65883134e9ff28a",
+    "level": "extra",
+    "max_edge_aspect": 6.087427019664079,
+    "minjac": 9.28110123931346e-06,
+    "ndof_total": 272328,
+    "nelems": 44824,
+    "nflange_half": 16,
+    "nnodes": 45388,
+    "nports": 6,
+    "nradial": 48,
+    "pin": 12962,
+    "rhs": "basis",
+    "rx": 0.23735205161707182,
+    "ry": 0.20034481429261813,
+    "split": "selection",
+    "tag": "shell_selection_0026_p1_extra",
+    "tf": 0.021678034627856183,
+    "tw": 0.0110941491463049
+  }
+]

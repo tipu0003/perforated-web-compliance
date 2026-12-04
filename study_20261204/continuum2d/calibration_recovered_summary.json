@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "geometries": 100,
+  "operators": 500,
+  "basis_solves": 1500,
+  "design_sha256": "459c299d9ffb3f820daff7cbee3d9f052b6795e179ec02bdb613d2ab29f20b85",
+  "aggregate_records_sha256": "ab0a52bdda48045e12523013406c45708aaa498f4b500ad2b4ad074a5def0e06",
+  "recovery_provenance": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\calibration\\recovery_provenance.json",
+  "no_calibration_model_error_evaluated": true
+}

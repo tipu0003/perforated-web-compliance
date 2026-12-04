@@ -1,0 +1,37 @@
+{
+  "requested": 3,
+  "successful": 3,
+  "wall_seconds": 12.431245899992064,
+  "workers": 2,
+  "cores_per_worker": 2,
+  "worker_status": [
+    {
+      "worker": 0,
+      "requested": 2,
+      "successful": 2,
+      "returncode": 0,
+      "errors": [
+        "0"
+      ],
+      "warnings": [
+        "0"
+      ],
+      "elapsed": 12.16207520000171,
+      "failed": []
+    },
+    {
+      "worker": 1,
+      "requested": 1,
+      "successful": 1,
+      "returncode": 0,
+      "errors": [
+        "0"
+      ],
+      "warnings": [
+        "0"
+      ],
+      "elapsed": 3.7246738000249024,
+      "failed": []
+    }
+  ]
+}

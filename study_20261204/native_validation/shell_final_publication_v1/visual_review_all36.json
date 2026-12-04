@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "native_case_ids": [
+    "shell_test_ID_0000",
+    "shell_test_ID_0064",
+    "shell_test_OOD_0000",
+    "shell_test_OOD_0032"
+  ],
+  "native_png_count": 36,
+  "bytes_verified_against_native_export_sha256": true,
+  "visual_checks": [
+    "All prescribed meshes, opening views, displacement, surface stress, element energy and deformed shape present",
+    "Native numeric legends separated and unclipped",
+    "No field recoloring, resampling or pixel modification",
+    "Automatic per-field scales remain visible; no common-scale claim"
+  ],
+  "remaining_layout_check": "Final manuscript placement/DPI/legibility",
+  "first_case_review_preceded_remaining_rendering": true
+}

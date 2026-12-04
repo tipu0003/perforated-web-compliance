@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "synthetic_integration_tests": 5,
+  "production_data_read": false,
+  "remote_jobs_run": false,
+  "completed_utc": "2026-12-04T05:45:39.315059+00:00",
+  "checks": [
+    "fixed scorer and finite threshold freeze",
+    "persisted decisions before label reads",
+    "complete input-plus-fallback cost accounting",
+    "nonfinite feature rejection",
+    "IID versus OOD scope",
+    "honest always-fallback policies",
+    "source/scorer hash enforcement",
+    "phase overwrite refusal",
+    "feature schema and ID disjointness"
+  ],
+  "source_sha256": {
+    "calibrate_and_evaluate_policy.py": "53650cfdca4036a749cfb4355cc126dd5821d2986ad4369883822d935101ae49",
+    "selective_refinement.py": "d35d841fbcaec7269be333c27c77b2dc6dcad29921defb9aec307e55d78ed901",
+    "test_risk_driver.py": "f9cc300b44240cb59ad74ec6968272cc0972b2611362f7e362f5dd2e3c3e4e58"
+  }
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "C": [
+      [
+        24.9647636593488,
+        29.6200220634222,
+        18.6366890554413
+      ],
+      [
+        29.6200220634222,
+        43.82857993012,
+        29.4829831164617
+      ],
+      [
+        18.6366890554413,
+        29.4829831164617,
+        24.981998180354
+      ]
+    ],
+    "L": 7.365518990034182,
+    "checked_condition": 44.40348376406136,
+    "checked_space": "full",
+    "cx": 4.002655046346262,
+    "cy": -0.029824112062014706,
+    "formulation": "p1",
+    "id": "dec04_selection_001",
+    "input_sha256": "e04db606d73bcea3fb815050919b7e01aeb432bb06dff1aee9446271472b86e9",
+    "level": "refined_reference",
+    "minimum_checked_eigenvalue": 1.9257870247766247,
+    "minjac": 1.2426330543626728e-05,
+    "nelems": 15885,
+    "nnodes": 16308,
+    "nports": 3,
+    "reciprocity": 0.0,
+    "rhs": "basis",
+    "rx": 0.1686854069325188,
+    "ry": 0.14578231586528223,
+    "split": "selection",
+    "tag": "dec04_selection_001_p1_refined_reference"
+  }
+]

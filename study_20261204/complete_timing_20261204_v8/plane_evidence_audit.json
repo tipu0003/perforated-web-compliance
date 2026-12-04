@@ -1,0 +1,15 @@
+{
+  "accuracy_or_superiority_claim": false,
+  "actual_rhs": 2160,
+  "all_actual_inputs_hashed": true,
+  "all_raw_responses_reparsed": true,
+  "competing_prediction_flags": [],
+  "jobs": 120,
+  "literal_warning_logs": [],
+  "operators": 720,
+  "plan_sha256": "fe9e1668ef9f21d4a731278c9480445e184ca68af6524d70c85a87cf1a9bed88",
+  "standalone_full_acquisition_charged": true,
+  "status": "PASS",
+  "unknown_offline_costs_remain_null": true,
+  "warning_rule": "Inherited runner checks warning summaries, not late literal warning markers. Any literal warning needs explicit independent review before reporting; this audit neither removes warnings nor accepts them."
+}

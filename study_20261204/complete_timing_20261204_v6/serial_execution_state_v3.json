@@ -1,0 +1,15 @@
+﻿{
+    "status":  "failed_preserved",
+    "started_utc":  "2026-12-04T15:38:00.8338011Z",
+    "controller_pid":  16104,
+    "steps":  [
+
+              ],
+    "monitor_closed":  true,
+    "monitor_restored":  true,
+    "monitor_original_pid":  42088,
+    "monitor_original_created":  "12/04/2026 21:02:23",
+    "error":  "Traceback (most recent call last):",
+    "monitor_new_pid":  42384,
+    "finished_utc":  "2026-12-04T15:38:29.0501001Z"
+}

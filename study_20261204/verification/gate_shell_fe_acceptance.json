@@ -1,0 +1,14 @@
+{
+  "gate_id": "shell_fe_acceptance",
+  "status": "passed",
+  "completed": true,
+  "raw_response_parity": true,
+  "reference_adoption_before_selection": true,
+  "no_unreviewed_fatal_accepted": true,
+  "evidence_sha256": {
+    "quadratic_baseline/target_decision.json": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+    "shell3d/independent_confirmation_review.json": "cb1a444d042ce6b59863f3ef7b6022bdf06e947793d17992ae03e6ae3fe87ad6",
+    "verification/compact_evidence_index.json": "f71113ea15170ace27d1930a4888bf2a848edce2f0ccfc0a048f117861511434",
+    "verification/raw_operator_verification_v1.json": "532175fbfa1c5a41c268c286128db7da19004ffd239aeda8e410d1ba439de99d"
+  }
+}

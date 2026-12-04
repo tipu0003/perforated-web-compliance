@@ -1,0 +1,3324 @@
+{
+  "status": "PASS",
+  "task": "Recover failed calibration solver batch only",
+  "design_sha256": "459c299d9ffb3f820daff7cbee3d9f052b6795e179ec02bdb613d2ab29f20b85",
+  "generator_sha256": "58c00dddae14a006c6790ac9d43adccf01fb774c4552ce2b90aa49ebeed05343",
+  "recovery_script_sha256": "5643c7f687534ac0927232853afc4fcc4c58dbd5709d41c2fe5cde7978e71577",
+  "campaign_script_sha256": "960bc1c2aacb59249153a08e55909f25309d928020f43e08955df681ac80799c",
+  "original_attempt": "calibration",
+  "retry_attempt": "calibration_retry_worker03",
+  "retry_worker": 3,
+  "retry_operators": 125,
+  "workers": 1,
+  "processors_per_worker": 2,
+  "no_calibration_model_error_evaluated": true,
+  "calibration_prediction_and_risk_analysis_performed": false,
+  "original_workers": [
+    {
+      "worker": 0,
+      "attempt": "calibration",
+      "clean": true,
+      "exit": 0,
+      "errors": [
+        0
+      ],
+      "warnings": [
+        0
+      ],
+      "literal_error": false,
+      "complete": true,
+      "operators": 125,
+      "original_status": {
+        "worker": 0,
+        "requested": 125,
+        "successful": 125,
+        "exit": 0,
+        "errors": [
+          "0"
+        ],
+        "warnings": [
+          "0"
+        ],
+        "elapsed": 392.2351167000015
+      },
+      "log_sha256": "68bcacec3dccbbdcef26b2d71242f9ae5728c4ba5d09883490c27ccd63eff502",
+      "batch_input_sha256": "898c39e936b7d4312e0980995a8a9f4c8d59f0f979d1bfcbb233b2c1e993f90b",
+      "case_hashes": [
+        {
+          "tag": "dec04_calibration_000_coarse",
+          "input_sha256": "ad0386b98ca7f4bc53c7044d0b32809110a1373c5948c8a75bf71e4d75ab4e54",
+          "result_sha256": "91bb5cd7d8edd7908b7ef44e4fdfd0375608db3aece549926639c9fbd88705eb"
+        },
+        {
+          "tag": "dec04_calibration_000_refined_reference",
+          "input_sha256": "ca75c0a588c147e3a9f8b80f893d6fbc20af4550b44fc9fabde85e2037ca2984",
+          "result_sha256": "b548ba26d5944073fd95347741877d6d3e6149b1167c7f2e4d6331535bb3ea2e"
+        },
+        {
+          "tag": "dec04_calibration_001_extra",
+          "input_sha256": "a212b5685d3d4c066eff3c9e0d46626fcf325277060a5be489a78b8198252050",
+          "result_sha256": "a058d9c9ae54164e2cc224a2aa209f8bab5b141995aef47be4ec74eadd4846a1"
+        },
+        {
+          "tag": "dec04_calibration_002_fine",
+          "input_sha256": "df2f2a313236369507d462411ab43a520b7c46a7fcb7a1055e63fb3bfb9f8679",
+          "result_sha256": "be618c9e772de27c688915b40f4b56ec71e51d7676f4e46082d3d12905d1910d"
+        },
+        {
+          "tag": "dec04_calibration_003_mid",
+          "input_sha256": "727d95dacd58eb2209bfa5fc116dc0961269275c1f9465e596f8275b3ac04983",
+          "result_sha256": "a0c092be0a414470db4da0089ba9fe2e7ee741d34e0a573e3ef1bbb221064d23"
+        },
+        {
+          "tag": "dec04_calibration_004_coarse",
+          "input_sha256": "2cf1417af54f1654d6dd64f04baa932bc092427c310f8650b56f299294540a0d",
+          "result_sha256": "99684a0cd49dcf2e7f76e6a16e3b886f1eb62e36f0e9bd40c5dd403d16255b9c"
+        },
+        {
+          "tag": "dec04_calibration_004_refined_reference",
+          "input_sha256": "fcd3a01bdefaa4b11b0463b5c38fd691614dae1e3535cd9718b372844616bbe3",
+          "result_sha256": "2735143315c0146f74b558fb47809c21526096a849f73aecdb43ac2660b50bdb"
+        },
+        {
+          "tag": "dec04_calibration_005_extra",
+          "input_sha256": "bf4fdd97093fbce9d563cc15baac6c0a11007d881e41678ccd47eb92f40c1983",
+          "result_sha256": "476afc439f220b1032bff8d9373a09f3c485d9e4e209186fe4a043d013cdc36c"
+        },
+        {
+          "tag": "dec04_calibration_006_fine",
+          "input_sha256": "5576a0d6ffff7db69be01d5232998ad17479ecb805662e9639e296678153e8c8",
+          "result_sha256": "d5a6183873350d0c19cffe7b3471c9796024a42e39871118109e7998f970c73a"
+        },
+        {
+          "tag": "dec04_calibration_007_mid",
+          "input_sha256": "8a0754fef17ff130c2f1a7857d36ad4392985a5db0a6227a7cc47d6c6cc61f15",
+          "result_sha256": "4b5681e3f98f551b476184934f848c50db7b8e9ee6a97210820cfa8029ec5e22"
+        },
+        {
+          "tag": "dec04_calibration_008_coarse",
+          "input_sha256": "2b191e026822b14adeee33394cdab3a2ee4d2b7e43d77dbdb89026ccf9e05821",
+          "result_sha256": "72f7e0cb96f63ace8111e7288339eeecb91af52a6015cedd69a1f480673564e6"
+        },
+        {
+          "tag": "dec04_calibration_008_refined_reference",
+          "input_sha256": "501db6855689311d89f7d0f6ed451dfd8851f281c2976b19b0025a3b6b7ced09",
+          "result_sha256": "0ef7d7437114605e3d48a53b0d552e31605858bfd761aeefd1fb1cff08c6ebc8"
+        },
+        {
+          "tag": "dec04_calibration_009_extra",
+          "input_sha256": "2ba93a6a85e32e62c8d6d1a3562ddbffd3c888fb4223a8c5fb0f771ce6cb4511",
+          "result_sha256": "4dbee297733d2eff34e7e2f059ff676af3c57f9f7069dd01480f636fa33aa59e"
+        },
+        {
+          "tag": "dec04_calibration_010_fine",
+          "input_sha256": "f00db5f011137a786a165feda641d9167ca77c4be2df77d382dfc85b9e6bfd02",
+          "result_sha256": "d726f51371d226e4646df1c9af765738e3cc5685a5005333f9a2c65fd3aa26ab"
+        },
+        {
+          "tag": "dec04_calibration_011_mid",
+          "input_sha256": "14c7f278267bb125bb8c68518a45118223b4fe31412609384e8b459963abc0ae",
+          "result_sha256": "a3ade9ef1ea40b0bc3b3f38bfe6f68f44c0b5360832db6a51c366951f3b94a1a"
+        },
+        {
+          "tag": "dec04_calibration_012_coarse",
+          "input_sha256": "7ee3efe506401ceeba72415263204e15d7f94abd4a0297670c4646d21a3fa43e",
+          "result_sha256": "97815c18a07c06f8d3f7c877fd0b8e54eddd7fa1d1bb2507242e3fa79f8e275e"
+        },
+        {
+          "tag": "dec04_calibration_012_refined_reference",
+          "input_sha256": "1dff3e374b36afe61445b7fc95af38f662134f1731a024f81a8ae114de6af522",
+          "result_sha256": "fd680d3f0e09880021daccaba0ce0c7495e59d7412e36fa7eaea2619a9461108"
+        },
+        {
+          "tag": "dec04_calibration_013_extra",
+          "input_sha256": "52b50503da67b5b798504859a59d76e491ccb5e19df647fc8fdcbe61d9c562da",
+          "result_sha256": "7363367634fd734dbfe685863b1deed3a1e026202519d9c62d0f2eb85683c7da"
+        },
+        {
+          "tag": "dec04_calibration_014_fine",
+          "input_sha256": "0103520e289a1fbe58cb38474a072b8cf42f32cbd218493d7e3b6f4dbbc0abbf",
+          "result_sha256": "e3e1e5aa2a4a3253761c954346f090b0d102b616fb5438e97404eef7da68a0bd"
+        },
+        {
+          "tag": "dec04_calibration_015_mid",
+          "input_sha256": "ff246d7116a673851ae50c147180c103a173af2199b876f94c8dcb5db529bf15",
+          "result_sha256": "bfa725865b3d502f16de2170bab1940a1725a85309e5676f9a0979aec4f50ea6"
+        },
+        {
+          "tag": "dec04_calibration_016_coarse",
+          "input_sha256": "e65830b3baebfc8cf855a4ff2c0839b26d9f38f9b30f5bd400c2f0cfdca38f66",
+          "result_sha256": "02c264b0904928a0013b51040bc15dba5d81e3f97f4be66021e21ae44d7b81c7"
+        },
+        {
+          "tag": "dec04_calibration_016_refined_reference",
+          "input_sha256": "064c0afbe1fa33b3be835b30651f17ee53a7893b78c4e6fba7b8064c08b353f1",
+          "result_sha256": "8d06d4e34930447e1395578a53922c76ce17a1a9a9038cfa3895ef2998798f33"
+        },
+        {
+          "tag": "dec04_calibration_017_extra",
+          "input_sha256": "112fe2205b4a07099897bbf51af8059c82afda5299385ac66c20cc81ebe1a24c",
+          "result_sha256": "ff5bd7f08f6c2b27ce6bd6fd167a65f7184dc8bdf10d90cbdb4564bbc0ba00d0"
+        },
+        {
+          "tag": "dec04_calibration_018_fine",
+          "input_sha256": "d72717ac4136096599cf857b39510b593d2621c552df3ed22b64819939af8ee9",
+          "result_sha256": "994641813da4fcb2758dd82b3f7f1ce4815c848413a0fcee642125d480c73127"
+        },
+        {
+          "tag": "dec04_calibration_019_mid",
+          "input_sha256": "0ef04e52befe28cd56e7a52a78310092422a5ae2b456bca0a93ca4854345da2f",
+          "result_sha256": "6098c0dae38bba7053b49b215f1c7fae7879f916bf35431e4c48ddd24983193c"
+        },
+        {
+          "tag": "dec04_calibration_020_coarse",
+          "input_sha256": "fd548a5f8b313e3823e47ac951b69f45f6b8eccad4b2e889fd2acdd49236c633",
+          "result_sha256": "5c48addef023348b50c566071c221e69797b5f6027035141f9a73c28efde8508"
+        },
+        {
+          "tag": "dec04_calibration_020_refined_reference",
+          "input_sha256": "072fed486ecfb6360756404dfdbe44145df5ad482fe47cc7f6f6a91df1431dd8",
+          "result_sha256": "7c619ee8ba81e3f6d8db2f7caa4db28921b8508a2ffe1e344bb2058e90f44237"
+        },
+        {
+          "tag": "dec04_calibration_021_extra",
+          "input_sha256": "9627a5f09d2927a41a47c382e420a415ae26ad2e6578dcbb5a98762611010e40",
+          "result_sha256": "bcf9092af53a61b5e21cdf1d42e1386f090c5e550d77742a21238a7c47962d02"
+        },
+        {
+          "tag": "dec04_calibration_022_fine",
+          "input_sha256": "199b9134b3ef50a66055e6664a2cf2b0e1d0de733380758280e997494467ef7e",
+          "result_sha256": "292be2d7c88ffbe27b3be4b2026597a2b3e1306b19a24ec2c483c8383bcdb7cd"
+        },
+        {
+          "tag": "dec04_calibration_023_mid",
+          "input_sha256": "6df8e715c9e7f5195efea74d523079e40168ae2d21f88f053d7c554a9dba101e",
+          "result_sha256": "3288f0a972ad9f83fb4676966b482157d31c68f3528d4de24ec6e456e7712f57"
+        },
+        {
+          "tag": "dec04_calibration_024_coarse",
+          "input_sha256": "2cea6438bbc89073cd39bb6966c69769a9d601a1ef88a2b1796d4961016a57ec",
+          "result_sha256": "68381d052d579899f695edb3037d3470f95eaa5006aae6ecbd048bca8701e99f"
+        },
+        {
+          "tag": "dec04_calibration_024_refined_reference",
+          "input_sha256": "7f3e47c2eb814765acb3dc3f6615abadb78056ce5c81c76bca2c26d0953e8155",
+          "result_sha256": "8632d9dc0cba864c413782e12fc5b0ae8bf7e23ce89cf5850ce7ae6725ac2491"
+        },
+        {
+          "tag": "dec04_calibration_025_extra",
+          "input_sha256": "4b441ca50381991d0d5c9a24acdee0061d6521a94589e7bb66cb93e9af77edf9",
+          "result_sha256": "2821dc2e0b1bf6921b030a20f404124dd1dd42381de86d1548a0dd62ed161b6c"
+        },
+        {
+          "tag": "dec04_calibration_026_fine",
+          "input_sha256": "d723dc7db1a68bed6fada6e6c97264bbad5b8ad12130ed7d77d13eb4e87a2d4e",
+          "result_sha256": "d47b7df97330b1895c2e84dc5d3e0862ad83839be309ad47ef1f2f3716f0d15b"
+        },
+        {
+          "tag": "dec04_calibration_027_mid",
+          "input_sha256": "002b6a8a32c62ac15e3cbb554ac1566d24363b304f306b6fe034dc9638da764a",
+          "result_sha256": "325e8787cf5a4f8b6f783eabfa11a3845cf559135fbdb6cb5afaa43a30776f48"
+        },
+        {
+          "tag": "dec04_calibration_028_coarse",
+          "input_sha256": "93898027f1a49d47e36a53b582dcc26f1de36509e33331a29d1df45ed75ac7cd",
+          "result_sha256": "ea27f2edb951915fcae574824ee29f78cf16a53f1a0c1c8920de315c8880c5e8"
+        },
+        {
+          "tag": "dec04_calibration_028_refined_reference",
+          "input_sha256": "73742d6028c137067e0c82e1231614e0b4f0e1e0bcfa58026f03fdba7c680901",
+          "result_sha256": "e7cb56a2555cc753f226ed8263f2cad5af34cef2618a05c55661d9cdf1b0c356"
+        },
+        {
+          "tag": "dec04_calibration_029_extra",
+          "input_sha256": "61d7aed93e5d870669935aa0e898a711d4db2b7b3c425d70694b63b3366a696d",
+          "result_sha256": "f3c831b1dd46bfff4691670b60ad8fc2368b639353f9ebbdb57203cd6da13881"
+        },
+        {
+          "tag": "dec04_calibration_030_fine",
+          "input_sha256": "a62b42a56b52b64df62bc7c34dfe35a34fc0d77918bcdd9764a610905e7496d6",
+          "result_sha256": "b59a0e13191664439912cfd04de8e96ca51fd590876024510228b05450d43b5c"
+        },
+        {
+          "tag": "dec04_calibration_031_mid",
+          "input_sha256": "a7d16e2241309e0cd6f44574b4131eb336ebb2fa785d15194b2c57d709991e86",
+          "result_sha256": "423f59c5f18a242f40743ed05130599c57c727aab2a58bc451ee80bfb8eccd93"
+        },
+        {
+          "tag": "dec04_calibration_032_coarse",
+          "input_sha256": "65a2c7f9f5392130768f96b35abcc05bdaad96e1b0b4d9d0070694bb4b9c916a",
+          "result_sha256": "4c779454ebf9da0e51678492400abd6b442cb23b63488bdddc12b267d2b69b42"
+        },
+        {
+          "tag": "dec04_calibration_032_refined_reference",
+          "input_sha256": "fe18c29012c6776b950786c97d8a47a2576523537b26089323b58278266ef836",
+          "result_sha256": "cb06767c955197bbff333509e2e5aa71beac22f8ae986d3410b4fee1ddb6a63c"
+        },
+        {
+          "tag": "dec04_calibration_033_extra",
+          "input_sha256": "85227f53a093d4ca681b4dfb23f17a5b869244cc2f0a8367ffd5d00d4b3cfe5d",
+          "result_sha256": "a9e4cfbf529c886cbf9691ccde03c5be9363221d3ce7a5cad9405835db8e9d84"
+        },
+        {
+          "tag": "dec04_calibration_034_fine",
+          "input_sha256": "28088f64c612f319d27c0c30abc9db55677f0292220a332ede610d7be0651cd9",
+          "result_sha256": "31f3a2e38e14db8791bb4b3692c1fe4992db5babd7536d3735e7b61f0ba7bcb7"
+        },
+        {
+          "tag": "dec04_calibration_035_mid",
+          "input_sha256": "1f36b2b0b1f4ee8636519f4f606c18d2f4469fd5c5a2b793866cba0ebf78cd03",
+          "result_sha256": "adc7b12b01a492db5b1dd5fc7487448dbedb85212f415aa19a9b5b76dfc7db27"
+        },
+        {
+          "tag": "dec04_calibration_036_coarse",
+          "input_sha256": "ac046ac8ae77be1698a2a315c0e151300d5ff3e616b31e8c1deb987ce9a79be4",
+          "result_sha256": "0d8c057913c6653b3d3c447c2da3a7eaa0f8e2f5603e41d375db3ad881c5e9b1"
+        },
+        {
+          "tag": "dec04_calibration_036_refined_reference",
+          "input_sha256": "6be0924bc0662c8b23ce7a7620aca77e81b7b57e1f4b4ae9a71de682e7783729",
+          "result_sha256": "b81f0a46b242c6ef12fee9ea97164a9a3ad851514ab76f8918d9bccb34fe8436"
+        },
+        {
+          "tag": "dec04_calibration_037_extra",
+          "input_sha256": "7711167480146d21d3cca12e763c4260b1b430b4d563cd93115d42db9b7bd237",
+          "result_sha256": "930c6abe4e75a79e68ee7c992a7c462ff1b4f9b2dae65a748dc8dccdf77c6d18"
+        },
+        {
+          "tag": "dec04_calibration_038_fine",
+          "input_sha256": "9f799d3ffb68d742a37fe02e101c8ee82ba176e1ce68fef68069c1e14358a0ba",
+          "result_sha256": "a8003865b023e66701bbf9a9bfd667efe9324dcad7b3a27400eb953cd537af75"
+        },
+        {
+          "tag": "dec04_calibration_039_mid",
+          "input_sha256": "a37e7efc3588d1e36f49dc6a751922322033261483339a17e921ac08bba76ee2",
+          "result_sha256": "174c87d5b22f56078eae608cc29aca12b6a4b91c4568a2ff6d91ec5c86f32b1a"
+        },
+        {
+          "tag": "dec04_calibration_040_coarse",
+          "input_sha256": "638eabd34346988e26c34e0ff01b350cda78f9230e45bd289dd4c024db3e7c06",
+          "result_sha256": "b8807da2588aea8b66fd19d054088fbafc0e616ec6759b243a34e39c4f888d4e"
+        },
+        {
+          "tag": "dec04_calibration_040_refined_reference",
+          "input_sha256": "8cb9b7815bab726346f2af4d5084aed3daf19120659c66fd2e0d8c1b46ce0679",
+          "result_sha256": "e870278354aa44ae76536284ed3dfd24550d6edcec969186ba376f35d3d4fd60"
+        },
+        {
+          "tag": "dec04_calibration_041_extra",
+          "input_sha256": "eae54231738f1fbe033a9064535f712ce2a0e74b98555b867d71c5fc81a396e4",
+          "result_sha256": "80b5ab632b77ad1b1aa88b338ab1d6d3fb8ca15b3c111e19a795aa9813572297"
+        },
+        {
+          "tag": "dec04_calibration_042_fine",
+          "input_sha256": "12108f1f9f0fa8192d1a7f7cdad950ad5a09ae8b243a65f2d5ece8c0f8b0f6c8",
+          "result_sha256": "223ca2969c6c302a9f2f45138acc41b0c5b087c1141154e22038a2eb9175593a"
+        },
+        {
+          "tag": "dec04_calibration_043_mid",
+          "input_sha256": "d14d44192f7da8ca0ae67fe880f106bbaf83f34617feab93192162c8d7ca620a",
+          "result_sha256": "daabd331dbe09046d1763707a59b1aa0607df9012155527ae55f9d4fa3378963"
+        },
+        {
+          "tag": "dec04_calibration_044_coarse",
+          "input_sha256": "505e2d0ce74362d00ca3660f0acfb1779c196a661a175169a6d0647e547b33e1",
+          "result_sha256": "8d95c9129e75cf860aa84b189d068b1b228f4076c17230dfe2e03ec8a4831310"
+        },
+        {
+          "tag": "dec04_calibration_044_refined_reference",
+          "input_sha256": "b36a2e54bd88cfe36688313771b2b385b81fc73c279c5812d27ce9a15bc45b8e",
+          "result_sha256": "240d27a82a8190851ddf384f444fb8c799573daaf6a1e158cf90031dbbab2d0c"
+        },
+        {
+          "tag": "dec04_calibration_045_extra",
+          "input_sha256": "76b108f9e51deeef2174eb5446dde2a5bd3deb51521a03869fe2bf3e2f150a61",
+          "result_sha256": "ef7060d68cccac75c8f951a4d6c122c5c6d8ba763e36e5e2cb2ddafc032f48a8"
+        },
+        {
+          "tag": "dec04_calibration_046_fine",
+          "input_sha256": "5b776d91d54485f8a2cbf78a45a7359d98177ab6bdef19c4e50b8afcf9c02fd9",
+          "result_sha256": "f97369e683559dccd84c2fd2ea4186baaf2e18c95069a17b7cd07bfe4bda63be"
+        },
+        {
+          "tag": "dec04_calibration_047_mid",
+          "input_sha256": "0ebbe0b4eb78758c4a9ddafd4330b28f2c6a400b84f6aa08ef46c7e8d5824108",
+          "result_sha256": "3cbcf4f9808e08147bf99357930ecf0563d5f29da2b206b96290ad978ef06265"
+        },
+        {
+          "tag": "dec04_calibration_048_coarse",
+          "input_sha256": "5a57f721ea6f0de7aa380ad82c4401760b5ff06fb760ed4463875f39c2d85fb6",
+          "result_sha256": "bc89aea9b761f42f7c90553528dd9670c626115f5a2453c213f328e21bda951b"
+        },
+        {
+          "tag": "dec04_calibration_048_refined_reference",
+          "input_sha256": "b26fd849091681f0a799ecd120e61930d12217a53fc666246e13e284d41f6045",
+          "result_sha256": "eec55f7c0b68f08952a0d8b4ac386b07c1a5e1982b10c20b4c569738dc02bf33"
+        },
+        {
+          "tag": "dec04_calibration_049_extra",
+          "input_sha256": "0f3087cc843e165ab7eed132d8c627f6b90fa6f821aabff8c63a739360e97bc5",
+          "result_sha256": "d1a32c175b3b257702694118d796d9016b8a596f268786a24f48a44e2db1b666"
+        },
+        {
+          "tag": "dec04_calibration_050_fine",
+          "input_sha256": "7b373d2f122cf84bd2a8218b51c360f7fc271c79b3963eaa9bd02c78fca68f56",
+          "result_sha256": "91260472aa7a1ea1319f55acc8e3ea74d6de9ce2112be9c04d36374d06770023"
+        },
+        {
+          "tag": "dec04_calibration_051_mid",
+          "input_sha256": "f3369e4865f07c3d15ba65a5fd02f18ff9fa490312b69d50f0fad4c5e46337a0",
+          "result_sha256": "2bb549a4b0409b091a7ae3cb3ad7adc9637a39ba86ef8cee1b65b6d89e68e017"
+        },
+        {
+          "tag": "dec04_calibration_052_coarse",
+          "input_sha256": "ee00db389323fd274393937ad3bb0d3f778d5938c779cb48e687b7f52302506b",
+          "result_sha256": "335fe07d34a23450e451c155c04f0d2649cc964b3a53054a65beb5e84cb1888b"
+        },
+        {
+          "tag": "dec04_calibration_052_refined_reference",
+          "input_sha256": "348e5e81ea4add2911c123bc36f1303cec9fbe69369ffa701478b483fb188a34",
+          "result_sha256": "9abb474aad05bcd1db88bf75a50c29a83677af564e94bb39965d790541f3f622"
+        },
+        {
+          "tag": "dec04_calibration_053_extra",
+          "input_sha256": "0e6da3f870fe73d45d65e3f735c3c3487474553b0ad8b32f271f8b25afadd0be",
+          "result_sha256": "f60f24c2623a2ddf556dfeafbdddc611ca2f3d82640bad0a5a5e217395756885"
+        },
+        {
+          "tag": "dec04_calibration_054_fine",
+          "input_sha256": "e94b93f409fffa9b57eb4c0cd2608dc7e058145fa9099e73696807f3e38fa1b8",
+          "result_sha256": "d41dda94227d601b2ace8ea9f8d5a816ef45ae6796e306294a53b90df304ef73"
+        },
+        {
+          "tag": "dec04_calibration_055_mid",
+          "input_sha256": "319aee98d4bccaa8e9b0634064f6fe9c79f1f1234501a0af19137a525e253457",
+          "result_sha256": "990221571d895867394bb28628a27b54f3bc317cf1e2d72a13b56f71bd35eeff"
+        },
+        {
+          "tag": "dec04_calibration_056_coarse",
+          "input_sha256": "1d6dc3d5a5975a7a6cd43f9622ffb37f43b764b9309a482e51bd4801e1a7f3d4",
+          "result_sha256": "87b9a80a44645bd55ba1a867362fbf939167a5f73949fe114548ec8091ed7f0f"
+        },
+        {
+          "tag": "dec04_calibration_056_refined_reference",
+          "input_sha256": "fd96bb409c26100afb106d7cd2f2009f84f724e9b02999cb4960ad7a7ba38382",
+          "result_sha256": "2c42a9d88729d1d2ec1f97df5c5d5e80275011186bbdbe196946e1c622d23afb"
+        },
+        {
+          "tag": "dec04_calibration_057_extra",
+          "input_sha256": "5ec7aa81074ca457f70a11b77393537165757ecde947d0b01bdc7adf9162de62",
+          "result_sha256": "7a41933442c987228a0915f6c869cd6f6e50880c9d1e680f196bc92917359b90"
+        },
+        {
+          "tag": "dec04_calibration_058_fine",
+          "input_sha256": "571c2c47c61e14fca2adb13ffe1b3a42e5baac6b277135d0ad684921dbe59bfe",
+          "result_sha256": "eec53b8c21e4544eb1580e5898b9c4df5b7897f37e82dc0232dbf71738912c62"
+        },
+        {
+          "tag": "dec04_calibration_059_mid",
+          "input_sha256": "fe04d2b9fd8d27b26840e98dbfe0145f98fbefa444feee9755d26f6dc86be965",
+          "result_sha256": "8ac6d45bb85f55880dd4e56509b72c564c9c2a78556e3ba646f7fe88c3d7675f"
+        },
+        {
+          "tag": "dec04_calibration_060_coarse",
+          "input_sha256": "6c3703dafdbf8a095717c528452342d8fbed6c3ecd769f0603bb6cb0c5deb832",
+          "result_sha256": "5243e827894bd9541b545fd8dc5e1bb4ce4c2107235d93b2d131066f9b98e50e"
+        },
+        {
+          "tag": "dec04_calibration_060_refined_reference",
+          "input_sha256": "cd6a79762cd27450e983e6bed6f0fd499752ea6e40ff1b39b6555c6ce9d7600e",
+          "result_sha256": "55b42309c318754f2d850e1865ab08398dafa2c164b68ba57f701251c77f3b0f"
+        },
+        {
+          "tag": "dec04_calibration_061_extra",
+          "input_sha256": "3ae929157c48ea34b70c3692a485d90e39605cebb8303c46e7509dccccfd40be",
+          "result_sha256": "34a4be5f1c49c289c52f29eec68a16c728a457915cb11a84c4c1050b65367bb5"
+        },
+        {
+          "tag": "dec04_calibration_062_fine",
+          "input_sha256": "00fdcb555a951a43966ca2339f1ca89a148d9c5eb838a2617b0af088d62ae6bb",
+          "result_sha256": "9c9f7e3cf1598988676a03aa496dcdc81d709413b1489e81bee77828eb225e6a"
+        },
+        {
+          "tag": "dec04_calibration_063_mid",
+          "input_sha256": "026ddf134817a9289cbac9dc8b24cbd9ecc9731d562523873e423c5649ea35b0",
+          "result_sha256": "d38ebadfa79774f8d6f6aff01faa5500ec43134591cd7156c683fd8c8f5ee604"
+        },
+        {
+          "tag": "dec04_calibration_064_coarse",
+          "input_sha256": "a7aab23722ca0de044f65b7bd4c1dd6b3e68f1b1e2167d51ec19c94d8e2ebf99",
+          "result_sha256": "ae320fd4f1b5ca6fc82ea91831342cca73bb7bfffbc1a2389727ca04524df3aa"
+        },
+        {
+          "tag": "dec04_calibration_064_refined_reference",
+          "input_sha256": "bf5c5a269821dfa796bf16884e94d8bd8c4581b7f46d8bb17b8193b16f227766",
+          "result_sha256": "d7ecd632a3c5ae7a99684e008c2080f1d932b310ca96c5958e7508644a6ada43"
+        },
+        {
+          "tag": "dec04_calibration_065_extra",
+          "input_sha256": "48ac6220eb96e2a4bc3810b283140fcfc7238f8e67049ee609f5f74735b625ef",
+          "result_sha256": "3618e5698da324e5df9d4aa1950a57b38ded2274c9e8a103ea449308c88a5fb6"
+        },
+        {
+          "tag": "dec04_calibration_066_fine",
+          "input_sha256": "00eee6a3331d04de52a383a87069b64744bfd8ac7c8020924246300955aa5d0e",
+          "result_sha256": "c55c76e61692cbd23d87bda92e429d5e1c90e1621425ed26fe98f9c741254d7a"
+        },
+        {
+          "tag": "dec04_calibration_067_mid",
+          "input_sha256": "267ff8faccb5f27049462897aefb3243703f54737d3e6fc65f00bcc8dca2ff8f",
+          "result_sha256": "01df3e79cb1b07a26e969a7690e5a8500fda00facd40659d1501d4ced4c5a809"
+        },
+        {
+          "tag": "dec04_calibration_068_coarse",
+          "input_sha256": "bc51ba40f4dacce883fb79f2398ddbc64aa52ab23c9f9a6d5bcf29f6571613e8",
+          "result_sha256": "3a2e5391a97a61ec0f7d314b6a5d7f628f33ff2d64e0b75cf8c7f45d300db249"
+        },
+        {
+          "tag": "dec04_calibration_068_refined_reference",
+          "input_sha256": "01ca76cf2e68c661f24107487489e42d836be99cd8ca10ca9e917c8847daf93c",
+          "result_sha256": "7fe80b4e6c445a6aeab854cbfaf333a4b3d381339ccd3eae88250efd99b65c1a"
+        },
+        {
+          "tag": "dec04_calibration_069_extra",
+          "input_sha256": "2de32cbe950a652a5c22044c081813f4c3f228fec4760672ffef5ca6f9fcd6e1",
+          "result_sha256": "96046fdb6bb05aa861424d5c390b8160f4b56dc00cb3aec7eb4166443fd4354e"
+        },
+        {
+          "tag": "dec04_calibration_070_fine",
+          "input_sha256": "bdd41047dbef5e92dbe46db30052457ffdf759baf1e8c2da71873395c4c36013",
+          "result_sha256": "7f3187e8e09f2ab025c64cc326344b1e98e20ee45bc2003364e12cbc03d9b78c"
+        },
+        {
+          "tag": "dec04_calibration_071_mid",
+          "input_sha256": "e5043914c00784fbb17facc15418426492a57baaf21c6e65cb6a7f42356f5412",
+          "result_sha256": "891ab0b90056da20c83e912cdf25c2f869ba4d94a4cea9e7bb5a99d085103bfa"
+        },
+        {
+          "tag": "dec04_calibration_072_coarse",
+          "input_sha256": "cf8d8eed1a5999c7477a2653726af2da1f087a8b080cc844c9d53950f32f31fe",
+          "result_sha256": "c0417c9367095d9d89571feaa27a5eb9fe4533c900a4123e15016f50a55bcc8c"
+        },
+        {
+          "tag": "dec04_calibration_072_refined_reference",
+          "input_sha256": "2eb90ad36a4f334f0699309b10cdba726b5a376dd5e95c7618c0460e8b32e808",
+          "result_sha256": "3ef24fd6f5ff345d1dd3ed5e8dcbfdcb19cecb00c517f618b5f995214d67bc32"
+        },
+        {
+          "tag": "dec04_calibration_073_extra",
+          "input_sha256": "8d4f79d71cc37c88ffe83a15524c818854c41c59ced6bef682bf11f435fa8d80",
+          "result_sha256": "9847dabe68316957b99f4e1a6d20e0bb6b9f0cd97477e5cd0f55c0151cfe2305"
+        },
+        {
+          "tag": "dec04_calibration_074_fine",
+          "input_sha256": "38ab706e05b8e49c15a57b60ba6e57b8a7089ecf84f18a34858fa8a32e4afb65",
+          "result_sha256": "b022a2c51125f1602ffacb77ddac8c5c5ca0495c10b63fc7a65a432e071b08c9"
+        },
+        {
+          "tag": "dec04_calibration_075_mid",
+          "input_sha256": "4faf3eb63bf46e41620f8aa65581a7d64a3141823f7ec1266af16bba5451d130",
+          "result_sha256": "e4287b14e8da5b545009e1c2fca5245934576069a85744dec76cd2d2b7b6e493"
+        },
+        {
+          "tag": "dec04_calibration_076_coarse",
+          "input_sha256": "a036d75d5e5fe33acb5468465149447b19d065306afc3d61679d03c6a5f9c6f1",
+          "result_sha256": "7ab3de9ac30f009af862ebb6265cd7cc4589d7b4ff9432c554e4041b9c8b0551"
+        },
+        {
+          "tag": "dec04_calibration_076_refined_reference",
+          "input_sha256": "23db4a2763bce695038508e8a1a7c451fbad36dd901581268a7b178cf71a471b",
+          "result_sha256": "7a09c9c12bcccb3254dbe2869bb43523d21363a1acc3a6b3eb58f368cbb81107"
+        },
+        {
+          "tag": "dec04_calibration_077_extra",
+          "input_sha256": "5fb1bbd5dd5e4260aab66f349042ab9c2d5c4a84b72ddb0c84712884981fb391",
+          "result_sha256": "03c4071ea17cc69bf73798db96ff0b4edb4e009c24c9b62b69a07c5846cc8e48"
+        },
+        {
+          "tag": "dec04_calibration_078_fine",
+          "input_sha256": "e7414f498a9da8667ba834068aaadb2daa659048bf158afc779e547ac10dee60",
+          "result_sha256": "820dd8f0935204acb8f5ba2a406db84e655837aa31fbe578e7ff1d69f7e9bfe1"
+        },
+        {
+          "tag": "dec04_calibration_079_mid",
+          "input_sha256": "c734b998a148ddbd0889457ba5e8cf6ac9a92370330d746692a9a90bd707ed65",
+          "result_sha256": "8045230d25d119c6281b6dc39012cc2719a5e72b83208270a013f6144315c9ac"
+        },
+        {
+          "tag": "dec04_calibration_080_coarse",
+          "input_sha256": "cd8fd48a9e3347484e24faedf3e0e65bb03c655cc19b4f5fd9d7eeebef733e55",
+          "result_sha256": "ea784fccd73e4a128293baa07b3e8f8e89dad07412cafff86f4c92d01b0f829c"
+        },
+        {
+          "tag": "dec04_calibration_080_refined_reference",
+          "input_sha256": "3de94708b29bb0324bd5a0b0161fd192b2c4b07ab0b2a88c33b701d84c5339b4",
+          "result_sha256": "0072d03976df1de60695f8913412399a74606aa66f11668bc54602fe3e603039"
+        },
+        {
+          "tag": "dec04_calibration_081_extra",
+          "input_sha256": "296d392215d247afc4672ebea911feb4d4d3848f15680dc7654ac744ecbc01e5",
+          "result_sha256": "ebbc9ad904fe3ad4fa6aedb4926d960059da51de109e36fa10840e8ff68ffa46"
+        },
+        {
+          "tag": "dec04_calibration_082_fine",
+          "input_sha256": "9a18e4a0e97e103513f273bc04a39881eb9e1a55464903adbcaab6fc2d39a534",
+          "result_sha256": "78e396364dd1f567e6886e9a7c9aa400e8a0b9a9b6c98091696ab2a937320111"
+        },
+        {
+          "tag": "dec04_calibration_083_mid",
+          "input_sha256": "1a2c2414cc3f0fe215c4fe716bc0f889bcbf40293bcc07b249cf5e9d563b08b5",
+          "result_sha256": "9beb4e970d5db1a1e6ae894aeb74f17437008b01ead228db327fac30076e1347"
+        },
+        {
+          "tag": "dec04_calibration_084_coarse",
+          "input_sha256": "48265388f5a70b3b62c6b06afd7e1cdf71a1e641b84b5a61e40931d3525bb212",
+          "result_sha256": "38e76ce2b06a82d2f73db607d0248dfac30627aea0a38ba77b96fd04bd38639a"
+        },
+        {
+          "tag": "dec04_calibration_084_refined_reference",
+          "input_sha256": "fc0e97d3f493a8400003a850dd6ce2892f41e3da78459b4e739cfbd11ef21e33",
+          "result_sha256": "d1510d8e51391949eff01f991ab5aff164df29b778fa4e262a44cc273dc855a5"
+        },
+        {
+          "tag": "dec04_calibration_085_extra",
+          "input_sha256": "5eee638ef2bd0c46d02cd11c0e7542b8a5edc74b0a4a627f2815821aca7d4688",
+          "result_sha256": "62378e75d0688e439b3ac05c68e18cf78601877b32879d85f2611746582116f9"
+        },
+        {
+          "tag": "dec04_calibration_086_fine",
+          "input_sha256": "11d8dfc431a0a9866ec77c321393b145d4f8833c083965246e620b7551dda3c0",
+          "result_sha256": "edb9979529665833e81efc6a7028ccb67dc5f2526c63c7ec7572cfd83216f22a"
+        },
+        {
+          "tag": "dec04_calibration_087_mid",
+          "input_sha256": "cb9153c0ad52444d79020ca96bdf14ccbcbd5b13f9b472870b42db5cd3a48055",
+          "result_sha256": "70f494613ec0abbf8bb5a21e011ad62c71e61524ad410e0bf44edf695733f42d"
+        },
+        {
+          "tag": "dec04_calibration_088_coarse",
+          "input_sha256": "e0905bccbfaabe52defc07c26a061d4e572b7fdeb778d75310ed3a39a0fb6115",
+          "result_sha256": "7de1da1aa1ac9a68a89f4604b05dd3a3fd305d970ef5543eebe2c987879a43d2"
+        },
+        {
+          "tag": "dec04_calibration_088_refined_reference",
+          "input_sha256": "14e99aa6b27b6a5830355ce671ac3a495b1af680d2cf89f355b8d040a84aa922",
+          "result_sha256": "3f4e328086554fa3b59b57978fa816f64f1ee42d93bf55fea7a26aab2dc68195"
+        },
+        {
+          "tag": "dec04_calibration_089_extra",
+          "input_sha256": "98f7bf0e5504f3c15e1cdf264c40e9784b0a8172571add4b62acaa8a21c2017b",
+          "result_sha256": "0c9fcb012684e8c4464b39ab7fd1c6af1290b41c32bf4cdccaa625b6a6c48bc4"
+        },
+        {
+          "tag": "dec04_calibration_090_fine",
+          "input_sha256": "ceac0abaecb30ff6441e0cf6849a315e4bd532f9705b97c2f1424c209356b108",
+          "result_sha256": "bdf28ee2f6b5bd443a217de7989a030f261359145db7be80532b8735e17f7ce7"
+        },
+        {
+          "tag": "dec04_calibration_091_mid",
+          "input_sha256": "061e841fb3a6238e86989be19276745c95067c2e5952c251b1cf3e846356a323",
+          "result_sha256": "516c4ccc463c46b97ace160ffb7c91d9f6d3db997084c064a31017dd37f57959"
+        },
+        {
+          "tag": "dec04_calibration_092_coarse",
+          "input_sha256": "a4e13ed44f21e956d2c6059a6afc82e2642212b1530fcf64e114a7258123c9ca",
+          "result_sha256": "73cd330e8d7cd96832dcb2b0eedcfcfbfa67b7e83a463849ca6bab8e0b6598e7"
+        },
+        {
+          "tag": "dec04_calibration_092_refined_reference",
+          "input_sha256": "5f8300b24ef6b33dde76bc6f28f32184f94da8cd801de31aec922e79dd19cff5",
+          "result_sha256": "88311cca15206508d6e4f5988758baeb29f5ee3759b9f16c7b308157ab78e008"
+        },
+        {
+          "tag": "dec04_calibration_093_extra",
+          "input_sha256": "ccb00b61087c19e72009a8ea9ebd2318b94212c39dd4a63ac8dbaad2da25888b",
+          "result_sha256": "379ad8c09e1f57d70e336dea72713d4eaed4c552c363e62a28ae990b10ab3205"
+        },
+        {
+          "tag": "dec04_calibration_094_fine",
+          "input_sha256": "843a4f9b8cfd3abfd43056292d9eb4be7745b1288a8ee751769096b18998929c",
+          "result_sha256": "9834718af9dbf6b442094a94216582dfcc0fb4d5f47e9f2c8f7b5ab28d698ddf"
+        },
+        {
+          "tag": "dec04_calibration_095_mid",
+          "input_sha256": "48f1165a60d231c83b255372bb2d8769f7d527f599249370ff60f7b82149d069",
+          "result_sha256": "f533f58680f3c3d7b41f198136dceb2a1c82b1c205c60b1d85b124a98464a349"
+        },
+        {
+          "tag": "dec04_calibration_096_coarse",
+          "input_sha256": "81041b6dcad6bbc64177eba6aea50cbd918978167470dd8fcc45181a995c0b89",
+          "result_sha256": "0e4f2923561bf60de46b9e544c5a0afde5763cd207134113475032747a70ec71"
+        },
+        {
+          "tag": "dec04_calibration_096_refined_reference",
+          "input_sha256": "e0f4d77b2a55672388abb599434400f8e9feaa553ab7a36042708971e3924ca5",
+          "result_sha256": "f972a8a9942e636a35ffc02b70e02fa6d297c5b7e6a97b5051e5040f9441b331"
+        },
+        {
+          "tag": "dec04_calibration_097_extra",
+          "input_sha256": "93fda61f044f8af35af9cae850105e173f006b444c26e1bf1cf6b9ec29da1a54",
+          "result_sha256": "35a7490bbf04849ecf79fa249be347918ddcefef4301c0eedd1c4b27ce344a33"
+        },
+        {
+          "tag": "dec04_calibration_098_fine",
+          "input_sha256": "28fc5c6954391077322a57f62cfca0af79707a28d7f21fdd6a21ed352c5c1f39",
+          "result_sha256": "fb7bd27e3b1e78590804613082306a8b279e1d685e5f40e2278c2947ae589722"
+        },
+        {
+          "tag": "dec04_calibration_099_mid",
+          "input_sha256": "12541319244d44682c46d6699083fcadbb6ec58dc9b044a534e52820e24124fe",
+          "result_sha256": "5e9f7c8480d9178183cf08801a4a300c6f269e2cf3c535ae51840962e008a4b7"
+        }
+      ]
+    },
+    {
+      "worker": 1,
+      "attempt": "calibration",
+      "clean": true,
+      "exit": 0,
+      "errors": [
+        0
+      ],
+      "warnings": [
+        0
+      ],
+      "literal_error": false,
+      "complete": true,
+      "operators": 125,
+      "original_status": {
+        "worker": 1,
+        "requested": 125,
+        "successful": 125,
+        "exit": 0,
+        "errors": [
+          "0"
+        ],
+        "warnings": [
+          "0"
+        ],
+        "elapsed": 389.01485129998764
+      },
+      "log_sha256": "7f52835d57f9ffa6f9320106f708c4d80b06caba6674f1b809987c9d317e5039",
+      "batch_input_sha256": "d7b05c6d2c4c2b12e0227cef4f43b7bf2445046714b46db9133ec219ef696730",
+      "case_hashes": [
+        {
+          "tag": "dec04_calibration_000_mid",
+          "input_sha256": "2c201a4165251059526afee09a6f928ed4ac64d83ae64a65fd627508d00ec29b",
+          "result_sha256": "afdef21db172df711c342a40dcea2557f52a54ef6d902d2ae29ce9f757af26cf"
+        },
+        {
+          "tag": "dec04_calibration_001_coarse",
+          "input_sha256": "807934174a2cc70092f3e72e944762c5c84ef0d51b9e5eaa8ca2b948b22cb0a5",
+          "result_sha256": "67910c58dde713a51c5e183169baa9dc23bde21229b2b5b984be5c64531ac0a2"
+        },
+        {
+          "tag": "dec04_calibration_001_refined_reference",
+          "input_sha256": "89037b7dc79574bfe6b6e1320c6e0173757b8fd106a63635b553972e56b61b8f",
+          "result_sha256": "5339fb0191fd539109a02a4ef29eabf15a6a6cadda4c300407569733f8ca0834"
+        },
+        {
+          "tag": "dec04_calibration_002_extra",
+          "input_sha256": "2e57e353b71fdfe93bfdfabda36b60769625e0561fcf7450321be58d9e982bf3",
+          "result_sha256": "e3c03abbe8a012f8acff27514828aa6eaef90440db0513023fd2c15106b409f5"
+        },
+        {
+          "tag": "dec04_calibration_003_fine",
+          "input_sha256": "832aa4c6393a0b9bb9e828d61af93d6ad6b17b91a81c0cc71822a0f56931f2f0",
+          "result_sha256": "b8e4ceb3821ea30164387a6240c5e8ca89abb02d39ca7d0a659796c37366326a"
+        },
+        {
+          "tag": "dec04_calibration_004_mid",
+          "input_sha256": "5b546015031478917196535eee08f5d2fe262cc796636ae95975221b6daada37",
+          "result_sha256": "86738e3dd44ad62856d9b68102223761ae40d91153a0599c963c58655b5d1d8a"
+        },
+        {
+          "tag": "dec04_calibration_005_coarse",
+          "input_sha256": "57e2b3348e72eefeb2f6d4b542aebfa141ac97a37bbe22b3eed6c5647a30e8c2",
+          "result_sha256": "1c26e447934d1b3e705216c75dab344d8a9c243f764b7f7a2a0b83a16148d32b"
+        },
+        {
+          "tag": "dec04_calibration_005_refined_reference",
+          "input_sha256": "0181e5ca56094f77df22f7be618b4f7f7f85e8abbf53fa4df4772cffbbc71ad8",
+          "result_sha256": "ad6a07d9c6764896b2fb9ed82b1f0abd3f40212e75961907c65040987c15a3fc"
+        },
+        {
+          "tag": "dec04_calibration_006_extra",
+          "input_sha256": "d8d4eff6af08bb1491d8f7c56a39036a779aafcf1bf81051e0018b0175ec6346",
+          "result_sha256": "5a6900191885b59a393f2ec01793d8c26b735946cd67ad8f425ae74f192d4020"
+        },
+        {
+          "tag": "dec04_calibration_007_fine",
+          "input_sha256": "5024bbd8e73cafddb8fc03fae24e945693279597a07ce85cbe11d6117924f7e7",
+          "result_sha256": "a3c1c875c836d13bdfbd9168975da264927cf44d2de7ecbd6719388d3f9f77d7"
+        },
+        {
+          "tag": "dec04_calibration_008_mid",
+          "input_sha256": "59e54278af9ceb4ded003d5cd8046a78443ce477bd8e110a98a5e7888bcc4569",
+          "result_sha256": "8bbf92ad4b8425474d70d6cab83ace64f1b16a3857bfdebd3ed79ce125005216"
+        },
+        {
+          "tag": "dec04_calibration_009_coarse",
+          "input_sha256": "f5a11b7465146e80d07aa65b120045fefd5d09418bdaeaf27547208edf720e21",
+          "result_sha256": "ab308a7a93b370266fb10daeb04e393636dc217cd472ab558357dec0602a7637"
+        },
+        {
+          "tag": "dec04_calibration_009_refined_reference",
+          "input_sha256": "31f9c869423f3987771216ef2201f241c65690ae81ee6c9caa9aff50985f122e",
+          "result_sha256": "2deb91231cd7d0e80225b39cbff6701bd8b26260a24dfa71dadad04a3827c7a8"
+        },
+        {
+          "tag": "dec04_calibration_010_extra",
+          "input_sha256": "d0c41b17d542a77418f55686f7edb383f212973bf29e33db9dac9f9647b6920e",
+          "result_sha256": "1ee8a33dbdc280690380edc972a6f73c195ee17376ae9e1bd2c6279af8e7d2b8"
+        },
+        {
+          "tag": "dec04_calibration_011_fine",
+          "input_sha256": "f47c55dbe97ffb07cf734356411ca86d1bbb87247cc8ce7ea3f2a03a51ee40dc",
+          "result_sha256": "1377a3867ff353d0e64cb0e903d7c75ae4da65051a002552ccb35facb4e722be"
+        },
+        {
+          "tag": "dec04_calibration_012_mid",
+          "input_sha256": "24422578842a84445f1ddea545eb78a2768f286f3a7e8466d9f7ddaaf3b7000c",
+          "result_sha256": "00bcc84974e106eeec00bd197734c4543091571fea41f77e4d933e76a1c420a8"
+        },
+        {
+          "tag": "dec04_calibration_013_coarse",
+          "input_sha256": "7057f521e31af0846fdca0a4cbdba3a3ea60e476710d74267d141767f758006a",
+          "result_sha256": "cd5b18dda7ad1d5fa5169feded470ec84c70d4016e3ecb6577e2ecf7e60ae411"
+        },
+        {
+          "tag": "dec04_calibration_013_refined_reference",
+          "input_sha256": "24348a4a58fd59e669891d1ff320b420c9865639972df06a43518f163eb34ee3",
+          "result_sha256": "8072b644e3075ee8d8007b6a87f6aaaf4b34bf550aff142201decf9f1f42c68a"
+        },
+        {
+          "tag": "dec04_calibration_014_extra",
+          "input_sha256": "04c3e0c19cabae91cd117a91f1d4b0e6975f80a41a547283e18a00cd54d7f349",
+          "result_sha256": "0ee98ea4b337bed1c71e623426e2843901f20610295f75030d51a2d4bdcff15c"
+        },
+        {
+          "tag": "dec04_calibration_015_fine",
+          "input_sha256": "b7587ab39c2eaa92dd396bb629f6e99e6cb176fef8dda97267a8d9a86d9b4bb7",
+          "result_sha256": "10d07676ab48109509e9f9a8ffed4e6becb3a5a6aad5061bceb0249792951818"
+        },
+        {
+          "tag": "dec04_calibration_016_mid",
+          "input_sha256": "8cf319f4402c257e79eb8aea8bbd1a0da486924c500e0e17749e3693c5f50c30",
+          "result_sha256": "527d4dfb78ae0528eb0a2298216c950a511ca4219ad0201a3cbad2cc000ab67a"
+        },
+        {
+          "tag": "dec04_calibration_017_coarse",
+          "input_sha256": "eb74a52d565e1282f385c3bf950449204548b9cf3abcf4effc7d6bdd72bfb350",
+          "result_sha256": "4dcf4af907dba75fc283d574a14fef10ffd8d2ab5ad2b066c679fc4a29a8b54d"
+        },
+        {
+          "tag": "dec04_calibration_017_refined_reference",
+          "input_sha256": "3f79dfc3e16bd46330c3d2677dd9e62600d0393dd9bec0f0ef1f5710644ab093",
+          "result_sha256": "a7f9d94d44809c8f23b451b4d745d0b1a126b18eaf31622090f237ef4a4e27e5"
+        },
+        {
+          "tag": "dec04_calibration_018_extra",
+          "input_sha256": "f6ef5adc26329bb80b2db1a8325342e5444242d43c209642cb5ce0fb456a1649",
+          "result_sha256": "e94df9e12523964138a62ce2847f0dcd52e3b6173ffa1e888c73e582b722634e"
+        },
+        {
+          "tag": "dec04_calibration_019_fine",
+          "input_sha256": "51adb20242afa1ff89a49f45cfb94d56e9978f3fb2c53825c3372d7410811d56",
+          "result_sha256": "dcece473f91737318a76f64a57ae2f26dd71cf70adeffc976feb7c6ef3c569af"
+        },
+        {
+          "tag": "dec04_calibration_020_mid",
+          "input_sha256": "a459dff0627631504eca15c1e4f41709eed74e1ec74116046a48303035e515c2",
+          "result_sha256": "920b894c9399255a80f34cafcee5f763687218e29c9a56610fd240ae38742fad"
+        },
+        {
+          "tag": "dec04_calibration_021_coarse",
+          "input_sha256": "f7df616292efa64e4a5509d9adff6080ee3df01bed709b6e61f839a3074bc178",
+          "result_sha256": "dcd64ae4c8c3afcaed7d06bebe47a1a1187482bd90ea9ccf3b61a9947832107d"
+        },
+        {
+          "tag": "dec04_calibration_021_refined_reference",
+          "input_sha256": "c614d006c44345e9c56add0b4896e3bf1588d00f0354589ac5be77e08d342595",
+          "result_sha256": "880b99b8fc2ab08cb7928e18855cd89c7b5ca8af6efdb36805e93045c13b9b5d"
+        },
+        {
+          "tag": "dec04_calibration_022_extra",
+          "input_sha256": "728ff3367c6066c498872ce199c0bc2e530e3c312a15db71718498390c3365f7",
+          "result_sha256": "9434065c02b70928ad9a4d13a8b73fdc24d862d2d4b003dfa466e46def479fd8"
+        },
+        {
+          "tag": "dec04_calibration_023_fine",
+          "input_sha256": "5e3dd5fdfc4a1fe18f65ed173aca7af2c0148c8d28a456387035d4c91b42be41",
+          "result_sha256": "495dafb829f39d751fbbb13ae014d798d3a00d81eadd2f23a492c94ea70980b1"
+        },
+        {
+          "tag": "dec04_calibration_024_mid",
+          "input_sha256": "b9d487b8710b2a1374b52055c508512bca05c1465dca9f942e06712bb4d6f67f",
+          "result_sha256": "81fe22ac028ce31705adb00ed562f58600199bc54a94be6052257fe0ba43ae2e"
+        },
+        {
+          "tag": "dec04_calibration_025_coarse",
+          "input_sha256": "dd7b66149227237dc2bd6074546435cbc68cfeb5d957418ace84ce19eb539a4d",
+          "result_sha256": "54a00ffaeedde3f1437e98dc9cfd21017329171f7a029c617527d84a971d1711"
+        },
+        {
+          "tag": "dec04_calibration_025_refined_reference",
+          "input_sha256": "3de28df53dc1c2f35c93d06e35ed35cdca42920f34e051a2c34d485e139745b4",
+          "result_sha256": "f8f095fb4218f30558f39dcdb0029bbf6386f95156c3a842c5502cd7716d2c87"
+        },
+        {
+          "tag": "dec04_calibration_026_extra",
+          "input_sha256": "5d9a82422673d047d6196eb98c2c8f838864bd94fb7a6d667ee72d9d2ba50a0a",
+          "result_sha256": "3b74029901c8ad3dd220f7198a747e4134081cf4bbe69b0bf9a954ff6d6f922a"
+        },
+        {
+          "tag": "dec04_calibration_027_fine",
+          "input_sha256": "f2cc06881c3b26ac2c2e9ee256a4d304a9951f615a9ef73d6efb1a891b0153ea",
+          "result_sha256": "33fa6d35963b1da13ec6f68ac02c5dc0d00bf19e9522ddb9ed45831b07c5beee"
+        },
+        {
+          "tag": "dec04_calibration_028_mid",
+          "input_sha256": "e8ceb9ca841277bb20697cda7b09009676e5e7090764cbe391c8b8e2a72c76df",
+          "result_sha256": "539aca37838f1afd753ed608c2e76b581d5a01ce6c5eee1408eaaafcceb8a0cb"
+        },
+        {
+          "tag": "dec04_calibration_029_coarse",
+          "input_sha256": "69e347ddecdb3e560fb3dd2dbae2378af55bf25aa789bb83eb2f13efec950374",
+          "result_sha256": "e0181e3591c65ee5ca6937d984b4bdf1a3149e0216f335a14b6a96b5d07607d8"
+        },
+        {
+          "tag": "dec04_calibration_029_refined_reference",
+          "input_sha256": "2266f7d07574e8096923bf046f0529f593bf472aae7085f46b150047ddf98736",
+          "result_sha256": "8404a372586972ac71b500b73d1a8adff274067e7d07d6811957241804043391"
+        },
+        {
+          "tag": "dec04_calibration_030_extra",
+          "input_sha256": "73dd143c64e9a86a1b021975164578c8737fd12d83cbd07c872fd44ab26c214e",
+          "result_sha256": "d7026003bb6ff7c868ba241e3737bc59c75eb796393aad3eb177f1d7414e3fba"
+        },
+        {
+          "tag": "dec04_calibration_031_fine",
+          "input_sha256": "171158d3eaff41d687a0028380c20f9e2dc6ce443b98d5a7de0eec5434303a4d",
+          "result_sha256": "c25813bd3290c58c7aae5c6a4599d68c33483fee0d03d991c88e0cc1585d8bd5"
+        },
+        {
+          "tag": "dec04_calibration_032_mid",
+          "input_sha256": "a30e0c1b571b887087795c381e8f54fb6fb89aa6dfc2b9ec585d93b03d327a2b",
+          "result_sha256": "f1ba80c47e527eb6da60b39562b81e54f1e18d150c7d788b9094a5ea3689efe3"
+        },
+        {
+          "tag": "dec04_calibration_033_coarse",
+          "input_sha256": "151cd125deda4f3e9b5ed63e2b4db6a91341c0db83eed4ddc8d790f525c55a0b",
+          "result_sha256": "28e6babf90e58073c12f1b994e449a97c84f5de83aab6e00890e87553ae1bffc"
+        },
+        {
+          "tag": "dec04_calibration_033_refined_reference",
+          "input_sha256": "78ff469e9021da215cbed6a3a0ba2a112d91b45bbed4e25b6e161696c0edd09b",
+          "result_sha256": "54bfcfbe703c0a2842a15e26b35f43948603e9354c1bc20ef21b7763eee71032"
+        },
+        {
+          "tag": "dec04_calibration_034_extra",
+          "input_sha256": "46826fcb2074746ad334dc467f96943e0087dbc0cdf6da2eff1dea3b3081a574",
+          "result_sha256": "432b576af7fd39497e653a14ac088d656136db02fb6ad37cffa0dc51389b6e71"
+        },
+        {
+          "tag": "dec04_calibration_035_fine",
+          "input_sha256": "b06dd0e0e93b0c596ad32a528ac4610648ecb274a5cb3c3a91ce31f0626693fa",
+          "result_sha256": "5f7cd337cbb85a26f62f9a03020524f312f248810c23a9c1a77b5df7bda232c2"
+        },
+        {
+          "tag": "dec04_calibration_036_mid",
+          "input_sha256": "2a27abe77f8eebba4fd27d0b2eb0f75b3a11fa9525bfc70eaf5b21d66cc28487",
+          "result_sha256": "b4efc227ff779debae7a557bf80e5db3411fe98b6a2b6bb37b4f6ce6066aa878"
+        },
+        {
+          "tag": "dec04_calibration_037_coarse",
+          "input_sha256": "8fc8d22b59019042c19cd621edc94efb953211be39ca9474476b6de30bbfca49",
+          "result_sha256": "bc28f7df0b395d82a76160b08e40508aec43ecf0cc11aa4e04c63b3745856148"
+        },
+        {
+          "tag": "dec04_calibration_037_refined_reference",
+          "input_sha256": "d9a0d1424d36c6323fed7ed65898482707ce93ae78f2808588876fb67efc3717",
+          "result_sha256": "65ffab44bfaa1053903e01bfef53de3df3c89e75694dd429c1a66132e191a042"
+        },
+        {
+          "tag": "dec04_calibration_038_extra",
+          "input_sha256": "42d9bd7d82dd743b5ab5514c4f6dafa1616cf44b4c3e23c3afd6f05b25673362",
+          "result_sha256": "23d5173687cb50c4f40f57e87bb8970d6d2e09c43e865454cb42031c312c737c"
+        },
+        {
+          "tag": "dec04_calibration_039_fine",
+          "input_sha256": "864ca33dd33795ac8b980e20a88645cac81ccb42cf36245b6ae46db5b873d4ea",
+          "result_sha256": "f44f114ab3ca6b4e1d3d8678881a5ea9a69f4b3fa90b6a3834fc10a04fff2d6a"
+        },
+        {
+          "tag": "dec04_calibration_040_mid",
+          "input_sha256": "78ed1ac2e4f452a082a4efd1674d07b6aa45ffa466a5797b446d480a35086ef8",
+          "result_sha256": "9baa1b73498ce22f8db686cc9a35ea4be038523b15e33769bec2170227f2080f"
+        },
+        {
+          "tag": "dec04_calibration_041_coarse",
+          "input_sha256": "3b7424d940830474b8d72e6e62c3b32756be6a78b547f97ed12eafde1083458f",
+          "result_sha256": "fa172ef1dcffe1389afbc2214f1193e6b321c03b51cc3da0361fc647ec90f6ac"
+        },
+        {
+          "tag": "dec04_calibration_041_refined_reference",
+          "input_sha256": "d4d3ff7109275f37a09a0a0137445e57e7ec65f911f169579f36033bbf11c387",
+          "result_sha256": "83f8328f542a93da2a5eb55eb052317d74c5c81d1a3bf5c1898230c59780dfa9"
+        },
+        {
+          "tag": "dec04_calibration_042_extra",
+          "input_sha256": "5a5cefd83f47f6f23d6c393ace3e558b82c0674a266edf4fd0d5dcd0c8b55d92",
+          "result_sha256": "ed65a9022235e6c307407efde57a198f35116d14ff9e1fc6c6568569fb3ac3f2"
+        },
+        {
+          "tag": "dec04_calibration_043_fine",
+          "input_sha256": "9c7d7d0ad8d92b80081e1b99d069e012047552177e7c9ef0a5dff26e20d76bd1",
+          "result_sha256": "872b66f7b92a4774c4f7ff0bd50799ab4537bafd4833989541e79a04bac0a304"
+        },
+        {
+          "tag": "dec04_calibration_044_mid",
+          "input_sha256": "86a7b21f922972ef42f6648fa74dd5b4072373ff61a2e6d80b597be0e883360e",
+          "result_sha256": "4e4dc5057dc4c9a2dfabc3bf090598ba3a3128fa52d42955bee2c9b428d478cd"
+        },
+        {
+          "tag": "dec04_calibration_045_coarse",
+          "input_sha256": "89b992658ebc73de51b998f532dd414fcf5c49cb25bb2888bd0960f58b2463e8",
+          "result_sha256": "e2056f6cb08ae95e9d4ac44e310581a5554dc4da900622ab9a75072a89a3c4d4"
+        },
+        {
+          "tag": "dec04_calibration_045_refined_reference",
+          "input_sha256": "91942d3ad346941f98ccd198bdefe856fda67eace6da92cfd4812397b54c1a3d",
+          "result_sha256": "5faa1afa2e2e2bf5c93eca81116f8b1f5c7a1ab72a9e6a3d633c09a4cc701959"
+        },
+        {
+          "tag": "dec04_calibration_046_extra",
+          "input_sha256": "b1baf8c4385263ef70b1cf3e2b1ce0463e71be060f1393ab4d14614f7b154b0c",
+          "result_sha256": "11b24d0ebf569e5c59ae5cb0ef1e7a22dfba098a35732221e92e3bcc66825305"
+        },
+        {
+          "tag": "dec04_calibration_047_fine",
+          "input_sha256": "c6dd2f4d2bbb151b894941750f8f84518b8eccd6eda1941c8b47ee16289237c6",
+          "result_sha256": "6e8cf5fc9798abd6ef3dc6a2b9e45876d9a038d1d3cfdec975736e63981864e8"
+        },
+        {
+          "tag": "dec04_calibration_048_mid",
+          "input_sha256": "3f32dc39571a33778770a871363c835b1c2691bee4c6be4425acb8cc090cc1b8",
+          "result_sha256": "d9e04d62f9617d2c43a45bacb47ee168d9177c25c396a35fed3fb3ee589388d9"
+        },
+        {
+          "tag": "dec04_calibration_049_coarse",
+          "input_sha256": "2d6ef73b29e46bd238f9f1dc2fe3984304574b4ba9fad1cefe3672d59ab61c5b",
+          "result_sha256": "94f47f7bdce4d6217918ce3b5991271728c41f2a1adb229bcf25bd823ac557d4"
+        },
+        {
+          "tag": "dec04_calibration_049_refined_reference",
+          "input_sha256": "92757e175c3fe4db5ff6324152dccc7705cafcdbedd6c39bd342f21875a686c0",
+          "result_sha256": "fee10b6fab16bcb0cf2fa2696f72ba6660cfe3e48d0fd2f271c2ab7167731d8f"
+        },
+        {
+          "tag": "dec04_calibration_050_extra",
+          "input_sha256": "5f73f839b723d0f250046d32f27f138a8035a22833d382b149d14820c2cc7f55",
+          "result_sha256": "b5196f53ee3aee55614eb2f0d8ba44c9a3732e1db39d89ce6874ff241263e302"
+        },
+        {
+          "tag": "dec04_calibration_051_fine",
+          "input_sha256": "1d557e6eab293c0276c35458a94f676710e481b2e94930a91b20b93c100ae426",
+          "result_sha256": "6796a38e17943f00547798d1ae675eed958c981b8e9b3f076b48c62dcf58a772"
+        },
+        {
+          "tag": "dec04_calibration_052_mid",
+          "input_sha256": "5d5527458be0c03b09c34e5c6e78fbbabb8515b912acff81d0b4834b87f3066c",
+          "result_sha256": "c0e9712275b47a189c2dc1b1b8fbda98aa83aae802b538e922144c79d6e33a40"
+        },
+        {
+          "tag": "dec04_calibration_053_coarse",
+          "input_sha256": "dcb52e8c02a1a622b7638ab171e742152043de6bfcbe86c0dba589240238c5d6",
+          "result_sha256": "d9465262ee5cae1f59ffae17e171999a53df421da28659a5ac4a5c6cdbfe6f7d"
+        },
+        {
+          "tag": "dec04_calibration_053_refined_reference",
+          "input_sha256": "25184b58b5d62d3234f16db82899879367c2d1c71dbb6b72d5833c2da34e14e9",
+          "result_sha256": "ffaf7d1c72460e557a8ac14ea7fac59326534494baf110975be5fc9498dd841c"
+        },
+        {
+          "tag": "dec04_calibration_054_extra",
+          "input_sha256": "901be15619a5629167d583d66fcbcde45b78e9d9a3d82e4aca5399f3fba0db20",
+          "result_sha256": "04562a519117b3a3171a6ef5497986210d6fce01d45021c28a75e7a46b41abce"
+        },
+        {
+          "tag": "dec04_calibration_055_fine",
+          "input_sha256": "336adc9dbd68e2208f2e78a96f2e7f28397aa0100d90326163a13dd13a341638",
+          "result_sha256": "97dd738664f72cd05e964eab3d71d864f1938ede1f0927022c1aba85a3b765b6"
+        },
+        {
+          "tag": "dec04_calibration_056_mid",
+          "input_sha256": "e8aebb73a8badff9000be81f60c92d477b6bf5acfeb64c88eba01e4c1cdfe17e",
+          "result_sha256": "255c1aa5e8df34c2bc7b281f90c35018a1b469554ab886aae2fe3c1f1d669b81"
+        },
+        {
+          "tag": "dec04_calibration_057_coarse",
+          "input_sha256": "d6ea0a6d34b12a1be3ac139f21968dd9ee4e7ffdda7ace884e9181509854527f",
+          "result_sha256": "2e5334daa9b24b43883e0ddc38b3149c014d0c262ee888eb0018be648d305763"
+        },
+        {
+          "tag": "dec04_calibration_057_refined_reference",
+          "input_sha256": "42416b16536fd8b7c44284e7653f367741772b3a485e1817294a91b9b57fe9c7",
+          "result_sha256": "f8a0ed95bca467875e50991c869631a88facd92171873a025fbb66073d5e91cc"
+        },
+        {
+          "tag": "dec04_calibration_058_extra",
+          "input_sha256": "e06942d02417ee0e95d8f74f63f399fc8930b37061d8db7cd826f82452a7eff7",
+          "result_sha256": "b8e2875b931a85ea95208282a275a77b7e6b7bd8a84267d892f7599df81cd4bd"
+        },
+        {
+          "tag": "dec04_calibration_059_fine",
+          "input_sha256": "9c9fd5706ff693b677bbd9eb8e58803f5f6c997026f75403bab87e795023028e",
+          "result_sha256": "bfac2aed1625a52a154765cca797420d45b63958a863f1a119edc84a11d7a672"
+        },
+        {
+          "tag": "dec04_calibration_060_mid",
+          "input_sha256": "3a1cf03e082fedba5d4d8dea2affe7f1be56c3b7c873814f1e3d70d8767db76b",
+          "result_sha256": "987fdfb3d381676af761c86bbfffa02951d29ccf7a410bd22186f606e3a08659"
+        },
+        {
+          "tag": "dec04_calibration_061_coarse",
+          "input_sha256": "8510cce889c407f68672bb7e52865d57cba19c3398c8b3f988fd62a49f906acb",
+          "result_sha256": "a299a41a505c0c3a81575807558eab64258a1752ede98d17674313ced44f9efd"
+        },
+        {
+          "tag": "dec04_calibration_061_refined_reference",
+          "input_sha256": "8a4556b4b8b982b466163456c05cfc9d07d270feb9193ef0125735be621ce389",
+          "result_sha256": "a0cf260e1f7a0662c225878f3d2236fbd3953e2e091c5543ec1683323b2b033f"
+        },
+        {
+          "tag": "dec04_calibration_062_extra",
+          "input_sha256": "6f6964a9101f14f74fd99d21790b40f5cc5519b73dbed79b8e5e0b7607ffa56d",
+          "result_sha256": "86902fc47778329cb9f29efd92b10f5a675e44f3e1f29cd09f20f11c6321ffc5"
+        },
+        {
+          "tag": "dec04_calibration_063_fine",
+          "input_sha256": "909d075a2f5bbdeb70caf05f44ebdf66155d0e2c520b3acc8c21183b37a5a572",
+          "result_sha256": "0e112359d4f4eb5f7e74a1ba77229ad2873855f793cc74ebe09b4ff76f791b89"
+        },
+        {
+          "tag": "dec04_calibration_064_mid",
+          "input_sha256": "ffff9a52040b5aaf9c318e31b1174de8d73797e0de687ef12a4210ed620e1240",
+          "result_sha256": "5edda0a79cee5fbc3821f40a3e12ee3677f7ecd40cc2cc67cf9e7cd716f43c0e"
+        },
+        {
+          "tag": "dec04_calibration_065_coarse",
+          "input_sha256": "f23a51e3442aabc3e3ed44af443143eaf246ae41ae3c9f9c48bd96270dc58790",
+          "result_sha256": "ca7c123433b6ed393a3fa7f69a1fce96da6992fadbffe0d13726d8ab7411996f"
+        },
+        {
+          "tag": "dec04_calibration_065_refined_reference",
+          "input_sha256": "2809d39ca21ea247e05dc71b863336826434824105ea44ba37070a35e747e8c7",
+          "result_sha256": "64ca38f72f9f020265b3875014e53d4aa1a70c4481d1b3483c838a12baaa92e6"
+        },
+        {
+          "tag": "dec04_calibration_066_extra",
+          "input_sha256": "488b6b2f021ac3d69fe6a59c2d4767e078ca3c91ae3049681961461233108de3",
+          "result_sha256": "744470bb8d8ac85eff5c432865bdc84eb9e2578d862a25b9aedb41563adf52da"
+        },
+        {
+          "tag": "dec04_calibration_067_fine",
+          "input_sha256": "bcd2e9e14eb74a96a83df3e321e3c49fe6a8aa1aaa499937b473671e18391f35",
+          "result_sha256": "90cacee2c54690bb7bcc0c5aa80b85ab286fdf43875169c376e4418f4911f407"
+        },
+        {
+          "tag": "dec04_calibration_068_mid",
+          "input_sha256": "2b08a1a682441c54a85be88c280a2318d161e43caae0da4db3e0fffb26ca04fc",
+          "result_sha256": "dee84e8bab86ed8f66dd96c4a44d48eda5c95683b8b6f7125bb69ad0256cdb40"
+        },
+        {
+          "tag": "dec04_calibration_069_coarse",
+          "input_sha256": "821fb61bb5f140e9d5ca83ba1786ebe20f48810b61e921b8b4ad42c0aa2e1436",
+          "result_sha256": "3b27361673d274e1e948cb8d7054a98f8242a3c17308bfce77a1563f49312faf"
+        },
+        {
+          "tag": "dec04_calibration_069_refined_reference",
+          "input_sha256": "ba5e8c1fc501b272fd6582972125b34b572a10c63eeaeda7c4aa59aeedb89522",
+          "result_sha256": "e2fa9592000a0bffaa5181ab8f67e508df2ede3f1dbb2ea82873318b29ae738c"
+        },
+        {
+          "tag": "dec04_calibration_070_extra",
+          "input_sha256": "3cfb10a671c971fd52db5f7fc000315c7bf1083c7da92b54b97cd6ca44971310",
+          "result_sha256": "dd35b1228a5f4999374c0f1f08a623fa022597b5d11eb5f64d540962169115a4"
+        },
+        {
+          "tag": "dec04_calibration_071_fine",
+          "input_sha256": "8d1271b8338e7910c490a0b0194483d161e04d9f5de091ff467897656c824793",
+          "result_sha256": "0a4ce8db25b9e3cc6b8291ada67f484d366fdab7e9fbe8e20e63bdd6e37592e0"
+        },
+        {
+          "tag": "dec04_calibration_072_mid",
+          "input_sha256": "1d371116b5240ac87a57aa7ea28c7572732d59df8365cc9bb42a1debf4166fa8",
+          "result_sha256": "d452eee6093e3f7707e4015cd55f1035fa2bfb5f4bd7b0db898c804fcd72c825"
+        },
+        {
+          "tag": "dec04_calibration_073_coarse",
+          "input_sha256": "02d9b4c4d856152b736b3e2c7901ee43769cec617b691b6c051a576cda7feb12",
+          "result_sha256": "3fc7ee522d446f8cd78e37612ee613bf29f315469a43625973f1e0fa0aa48cbd"
+        },
+        {
+          "tag": "dec04_calibration_073_refined_reference",
+          "input_sha256": "6f2a47358aade68ced95ced59fb94c225b4d226e2676b5f940843a01db5ad26d",
+          "result_sha256": "c9a4778f5d5608dba7490e8b01793e5b1f1a0d4dbbd1a0eef47d3eaa48d0dc99"
+        },
+        {
+          "tag": "dec04_calibration_074_extra",
+          "input_sha256": "1c9d5e18c7f9d1e1b3449ad35e16abbe6f7479772738db0b0a03203345d9ec71",
+          "result_sha256": "b98576480e70717f7949d87e128f23576e99c0a796e361125f5470b14579b9f3"
+        },
+        {
+          "tag": "dec04_calibration_075_fine",
+          "input_sha256": "13cc4785fb8cc44dd473fc90fa6f47e7fb30b25e0e2b2f73e6b264d7af51d836",
+          "result_sha256": "5ec452271288dbdc74c39cd8a22d23f947f46daade9ca32a2caae0bf8395cf2d"
+        },
+        {
+          "tag": "dec04_calibration_076_mid",
+          "input_sha256": "43962d750cab048de455d56503b5baaeb2d75f497e3f7539d24fada4aea0d8b7",
+          "result_sha256": "8c106c8c2c9618ae5f1f253014471f52db7a450b95e2960683914d130e17e68f"
+        },
+        {
+          "tag": "dec04_calibration_077_coarse",
+          "input_sha256": "ddb5be39ccd2cf5f9ac09ac2a3aa88303163e437bcabe4a6dc0d06ef095e100d",
+          "result_sha256": "bca16e5f29cdb8fc5ad150858bd7aee8a33472e2d2a4762e1a1e694690061244"
+        },
+        {
+          "tag": "dec04_calibration_077_refined_reference",
+          "input_sha256": "29710a6d66e404bcbad3d459760453ff0f26bd07799d9a56fd1b19b41125f39e",
+          "result_sha256": "eb8b7baaeb1e3a005b8a283d167fa701878cd96d9e9ac8316b54bc6e6aea4475"
+        },
+        {
+          "tag": "dec04_calibration_078_extra",
+          "input_sha256": "cf6b953ba39abcb2447de0a1a544293e90f4e115aa695c9b8b0314feb270b50b",
+          "result_sha256": "bbc9e667171deb239a8bba914f106e05538d70d0cdfe8fb04c058571cc8a7e9f"
+        },
+        {
+          "tag": "dec04_calibration_079_fine",
+          "input_sha256": "0e74b418460f4155515a5d252a600279245a4425d6c183cbd48ae942fabf444b",
+          "result_sha256": "7d186c9fcf1efe9cd1cdf558627544b02510188b845fdc3f67071ac7033f878d"
+        },
+        {
+          "tag": "dec04_calibration_080_mid",
+          "input_sha256": "af76e2b5ed8dacf5d0600d3d915f61bebcc550a58de4b8815955da2e234db7a2",
+          "result_sha256": "c0a71ec822b2339b5f947b35e485915c3103387b28601f90e8ff334800f3c88e"
+        },
+        {
+          "tag": "dec04_calibration_081_coarse",
+          "input_sha256": "d1ac088b752e6b7036b820848321cdf59a93527838a84743198ba48ae1889af5",
+          "result_sha256": "6f08773f65624edecf71b02c085a7a6bac72b4eafcae0d6c1935e1a4be474443"
+        },
+        {
+          "tag": "dec04_calibration_081_refined_reference",
+          "input_sha256": "b3aa4d0b696600de76723b0047be0dcd9176634275f88d36a35acfc0f647bbaa",
+          "result_sha256": "7c2dc0de37b85e72d3c4a9b57030d3d98cafccbcd3289dcd7a5062e5503d8317"
+        },
+        {
+          "tag": "dec04_calibration_082_extra",
+          "input_sha256": "3846bb98d1c1a1f79d7e647be67c17425eb3b163c9ca6e1a97d9737995ab28d2",
+          "result_sha256": "05e7e38e763e6d80d67612111ca04037e004f3273220432ece62aee481968245"
+        },
+        {
+          "tag": "dec04_calibration_083_fine",
+          "input_sha256": "5b8baccef57e9568c47997ca9610000499295f2c563d3819b045a14f3281140e",
+          "result_sha256": "576b9e04a398408b6e7b83966f1f828af3f1f320a9a35aebab6dc0ca772e058a"
+        },
+        {
+          "tag": "dec04_calibration_084_mid",
+          "input_sha256": "e464c199dbc1410d6b3d1055bc171d6f305f9be874065449251244376ddf582f",
+          "result_sha256": "6d4f98459c4b9358b15eeaaf98cb84e61378b5ed02e31f079c3cec36af0e92e9"
+        },
+        {
+          "tag": "dec04_calibration_085_coarse",
+          "input_sha256": "c7bb0fc74132135b6e67a0991d763871f9f1ade9d6e5ef95188830c0f29f2b80",
+          "result_sha256": "b7aaa45738849790b7baa1be3b70e95aa8dc1e0f41cf1d55c59966f3625f607f"
+        },
+        {
+          "tag": "dec04_calibration_085_refined_reference",
+          "input_sha256": "00f894478e2809dcbb3d58628eac0d2314ee5990179df0d44f86eec2fcbbd621",
+          "result_sha256": "73f9c00d3847711105bdfbf8cbb7b560ad68c653efea034b01ebf090edb61237"
+        },
+        {
+          "tag": "dec04_calibration_086_extra",
+          "input_sha256": "34b69f66d8fa6683deb0a7858f6139f203245c21e2fc45528cb595d49c40b084",
+          "result_sha256": "8d2f8df9d51ab6401ae2b720307c26a22d23d3c6984dba97f61a1ed8474e7acf"
+        },
+        {
+          "tag": "dec04_calibration_087_fine",
+          "input_sha256": "6ca7456e7c778ec4a9f849abf431395bf129dfc243b84f29c4829da613040bc2",
+          "result_sha256": "6121c692c65811c4477a443f831e6d1d38c1d6e6c45d247ece50c9fa149b379f"
+        },
+        {
+          "tag": "dec04_calibration_088_mid",
+          "input_sha256": "909ee88a2421bbf505d8707a04d713af8f2ee0d59a864193b5c086a324cb8742",
+          "result_sha256": "02326d19040203bf41a0a05490dc0ce8651bea704aabb1c14d237da9215736dc"
+        },
+        {
+          "tag": "dec04_calibration_089_coarse",
+          "input_sha256": "5645adc2f870818e3089e3a98433ea8bf2f19e46aba0ad7691acacce2d783db5",
+          "result_sha256": "a9f2e7d257b22da3985b6d5a9a6e38407d00fc6acd1f58b6aba78c8c6a6a7efc"
+        },
+        {
+          "tag": "dec04_calibration_089_refined_reference",
+          "input_sha256": "01098bcb04e003954016c5f47e503efd5c4d3248042dd8b37108108d41afe7d7",
+          "result_sha256": "615af4763b2801b6e026dff3756fcbfdd8d19801c4cdac0c888ff98ad291418b"
+        },
+        {
+          "tag": "dec04_calibration_090_extra",
+          "input_sha256": "da31586cb6eda716593b91f6138483dd120d9e95a8ed88a48c16e916a960414a",
+          "result_sha256": "f5e7454ab9abc57cb69086d427e25e7a917f9d846c595e1777b4a4337785f74d"
+        },
+        {
+          "tag": "dec04_calibration_091_fine",
+          "input_sha256": "c80cf5b63e8236df91331911d73984fc937b157a3c5b078bfcddc0eec9eb30ac",
+          "result_sha256": "aaffd8b8deb3d47ab63806e1dfe2985e7b1b91ac6d002699bfd3c2baa00ef50e"
+        },
+        {
+          "tag": "dec04_calibration_092_mid",
+          "input_sha256": "39b10ed4a6658c016d637be517a223be060e9e895292573a13d2a52a108c1413",
+          "result_sha256": "1437aadf4df4dcb9ff1c6ba5f91a291864672a4a1ec5b2d5d3b50f42f98e722b"
+        },
+        {
+          "tag": "dec04_calibration_093_coarse",
+          "input_sha256": "fdfde507910e10bb88956cf57f8af13d3343ed20a2f6d9e87e2e924e5d610e45",
+          "result_sha256": "ebe7fc175694bfd47a8eb4363b6d31ae4f783c5ef0d495ad5f3f5b7b316d6493"
+        },
+        {
+          "tag": "dec04_calibration_093_refined_reference",
+          "input_sha256": "4ede8b0b612e4f1f59af0ada5672c703159dc63fbc07673ae63d90af28e2fbea",
+          "result_sha256": "7af076d91ce5dae09548a4defa98ce6f1787c1c6b2b288402a60d5bec1f97fde"
+        },
+        {
+          "tag": "dec04_calibration_094_extra",
+          "input_sha256": "0b738fafaecd72d281125ee4f3fc198ad1813a3f9d250e84d6be57e94c4d6b39",
+          "result_sha256": "54faa536be7c1550ba0b7a5c04ccbe3758fe037cdd9d9d7a416339e1fd5f5230"
+        },
+        {
+          "tag": "dec04_calibration_095_fine",
+          "input_sha256": "d4c897d9f59d1395c99ba567f9316685e9330a3972364378ffdcef1a6fd638a1",
+          "result_sha256": "c1b04532d0feefdf0e70a1bfd50152b09a82028346762f850826378f489a62c4"
+        },
+        {
+          "tag": "dec04_calibration_096_mid",
+          "input_sha256": "9f96af3dc6bb51110d5d627b334d8c75e5af7b39d3b0bb9842557bf53776dc34",
+          "result_sha256": "94e9d7633e03f0b74a992527922c9760d2e73c4ee2ea604cc8a75dbd191b1668"
+        },
+        {
+          "tag": "dec04_calibration_097_coarse",
+          "input_sha256": "8d184a6db191fe0dd877ca1ae56790eadc2098de61c63b48790b4231240a56ff",
+          "result_sha256": "2ce1e2a33b5a35427fb1e289d041aa0a24657bfddc70e092ce09b5d9af3c72be"
+        },
+        {
+          "tag": "dec04_calibration_097_refined_reference",
+          "input_sha256": "9766bfe9b5ea6b6d4478fe475816371193e6acf958c32b14f270f1e22051a3a0",
+          "result_sha256": "01d9ffcf825340c04792fc207dda87d561e9888b5db1857db91be89d7f8cf290"
+        },
+        {
+          "tag": "dec04_calibration_098_extra",
+          "input_sha256": "d62bdc9af88921ce9f888c8763b06392990f92c7ba0b62b95767de3d9b44fb8f",
+          "result_sha256": "2eda14f387756219302db6ddccfeb45c63f1115ba61cc9cf7ec46b63149c495e"
+        },
+        {
+          "tag": "dec04_calibration_099_fine",
+          "input_sha256": "3232119425affc97bc62e5ddc1b58d83acd99eecea51c965dba6de3af499ba4e",
+          "result_sha256": "a03086d5a86187d2155af40e856c3202e599b6310f2c8ef7d4ddd0f7c14cf302"
+        }
+      ]
+    },
+    {
+      "worker": 2,
+      "attempt": "calibration",
+      "clean": true,
+      "exit": 0,
+      "errors": [
+        0
+      ],
+      "warnings": [
+        0
+      ],
+      "literal_error": false,
+      "complete": true,
+      "operators": 125,
+      "original_status": {
+        "worker": 2,
+        "requested": 125,
+        "successful": 125,
+        "exit": 0,
+        "errors": [
+          "0"
+        ],
+        "warnings": [
+          "0"
+        ],
+        "elapsed": 380.2608681000129
+      },
+      "log_sha256": "aa5bc32957677f1bd1cd2243165232c7ab6152e6e0e3e1a18afee6874ed6d9f6",
+      "batch_input_sha256": "81873505b60cd2c911d2ea2522edea1876f61afe7fde2ee365d6fa01a1ae5b5b",
+      "case_hashes": [
+        {
+          "tag": "dec04_calibration_000_fine",
+          "input_sha256": "ac98aa94274c24faffbc65d52b1edb1d4aa5ea1067d80eb72cd1d825527bdf62",
+          "result_sha256": "1cbd970ec635828f2b23a0c4e5720a5e47830851f8c324fd9b9fbe4c4ea08892"
+        },
+        {
+          "tag": "dec04_calibration_001_mid",
+          "input_sha256": "acadd428a8685c95c79d038e5584b6f1d2eaade43de21b1c800b0953af7da7ad",
+          "result_sha256": "45693f0bb1b3893f67cf6ae246edbfc3d54ec3020c4774c13fc613c098da837d"
+        },
+        {
+          "tag": "dec04_calibration_002_coarse",
+          "input_sha256": "91d74792676e10b3765526b0c4fa5eb3cc93fcdcc9dd510acd006bc215e5c676",
+          "result_sha256": "a960687b00ae1cd3fb4679af778fa0b21111557185637e57884ae2914b1ef761"
+        },
+        {
+          "tag": "dec04_calibration_002_refined_reference",
+          "input_sha256": "f5705f20258834b3370b00a12667e6950f72154d5d7679c9a5f294b205a62690",
+          "result_sha256": "d0f3949445350a1dc2b5cb199a4ec3ce8575cf9138d731853320bb8abe705416"
+        },
+        {
+          "tag": "dec04_calibration_003_extra",
+          "input_sha256": "47e670a1358582dcfb2673124dcd3e0be51517d390cfa08eb9a65a20ad42a042",
+          "result_sha256": "26d8add136c585e092e940c4a6d4dbcccceea93f7a8f8d8e3eae963261ab46e5"
+        },
+        {
+          "tag": "dec04_calibration_004_fine",
+          "input_sha256": "a8a273995c49fde57656387380938783ba5b84bcfd56135fe5916d3644d63478",
+          "result_sha256": "5818e52ccd58d1947582ee055c05b804ecde7954c5d888edf1c5a826ca1da205"
+        },
+        {
+          "tag": "dec04_calibration_005_mid",
+          "input_sha256": "2920e8752acafe6ee3cb0f0a7f81a0242b922e4f9a894e2952e955ac4e30dae1",
+          "result_sha256": "93b9d2178a9477b52a462b191fbd05ebbbd08ac1e833a6492aa26b690a09d821"
+        },
+        {
+          "tag": "dec04_calibration_006_coarse",
+          "input_sha256": "3eb17fbc2790f527b2c038a5f0fe82a33782c329b0b104bb56ad5cd37aaedab3",
+          "result_sha256": "f53f29728105c3d6d08a29981a73862687d2bae2e265481abf6dc85f41f1161b"
+        },
+        {
+          "tag": "dec04_calibration_006_refined_reference",
+          "input_sha256": "666e4ecef502724e5d6b16966096282c4f95db4cd83966c3ea07f5fbf57f86ec",
+          "result_sha256": "afcb6240d0a5e21a1691e425189a66b51771eb1a61d9994f3e491930795dc9aa"
+        },
+        {
+          "tag": "dec04_calibration_007_extra",
+          "input_sha256": "87eb81c3f84bd29a4971ac3f55c1869c961b66e023d0aca630889aa6f4cb06db",
+          "result_sha256": "c61d53973497b9c908fa1ae8242eefb821b144f26f5ce11d0f76879865b917b4"
+        },
+        {
+          "tag": "dec04_calibration_008_fine",
+          "input_sha256": "900582e4fa8c76b65aab48733bd13804ad545eac7fa6a898c59d977372575184",
+          "result_sha256": "daf3adc5cefd4a47dd05178862fe874b30c8e4d1e687b47dd9e5733f58d08688"
+        },
+        {
+          "tag": "dec04_calibration_009_mid",
+          "input_sha256": "99fc87b6ebd5227e315ef09955ff2e13f0a37bd8759946aab3332b54d88fce09",
+          "result_sha256": "0af0ffb4830a3a7ae16b15ddbaf54d4553f7728c12deee944bb6f00084cdc228"
+        },
+        {
+          "tag": "dec04_calibration_010_coarse",
+          "input_sha256": "ffaaad4fc6e75010b095462482815fec3bf416f8bb6b922a3c544151d22c5271",
+          "result_sha256": "c9fed19e1d5e6bb9a0b672e8dc33316f86dbd1acd5101d0d91bfb53cb848d068"
+        },
+        {
+          "tag": "dec04_calibration_010_refined_reference",
+          "input_sha256": "7826eb4104d1e94a47af63128d0e4c0d08bcb7a224d4171de1a4d4380099e1f8",
+          "result_sha256": "b523c197722d351f5073cea0068c9017031a5ef25fb19d405896f87d7a2af38c"
+        },
+        {
+          "tag": "dec04_calibration_011_extra",
+          "input_sha256": "26b0738e5eb3a3e32a129e0aa2c8b68a8cfd9cd878b9238de1ab10ffe87957da",
+          "result_sha256": "bfd75e13a31537dc647b101ba03b35131201fac36590c6350b303fee0bad2437"
+        },
+        {
+          "tag": "dec04_calibration_012_fine",
+          "input_sha256": "46e5df25dba84f7717d00bb48d497884b7a7de873d8fb19c46656a3d449de24f",
+          "result_sha256": "b2803c5219fe2a7d02ccac06607f45009bb35f9c214254e69ea7369840c14be2"
+        },
+        {
+          "tag": "dec04_calibration_013_mid",
+          "input_sha256": "8711778dcd8331409638c02c7a6e355b7f0bea0320ce86f80d0c6374aaa87a1d",
+          "result_sha256": "3894dc05c88b47548a024f57bfae9765cc837914e7e3fa1f4cc1d23582ca9e63"
+        },
+        {
+          "tag": "dec04_calibration_014_coarse",
+          "input_sha256": "aaada11ce0fbb6b493f3084716576a4e473ff873a47272e70cfc5a9a42da4d4a",
+          "result_sha256": "04980ffece59c0caef23453654818dbe9e8f4ec9d096bf411753109dfcdd8466"
+        },
+        {
+          "tag": "dec04_calibration_014_refined_reference",
+          "input_sha256": "c12e1ab88a8a8616044b79a053d8b480fc10631f859bcfc54c88b06fffe9ef76",
+          "result_sha256": "255e2ef3af34de95717d19bdd80197000a6ee5d8581aa0fc2445b43b8836b448"
+        },
+        {
+          "tag": "dec04_calibration_015_extra",
+          "input_sha256": "8322c261df88d1dff87a39a9b4672ad0475abed75058d21a14b9962eaeaa673e",
+          "result_sha256": "800b947f1a3146de253d938685d70d8fa13c182c6765b5d397a147f978663259"
+        },
+        {
+          "tag": "dec04_calibration_016_fine",
+          "input_sha256": "8f4af2726c9b2cde21427cf05031928dd4bc96e64630e3504f7e2092127a72ef",
+          "result_sha256": "3fdb987271e6eb31648d5c4bb95e8867dde4991b2eb2366a23e54d074bfa4e22"
+        },
+        {
+          "tag": "dec04_calibration_017_mid",
+          "input_sha256": "9d6d53cfd9790472d118aa8a3b99b8cc7181af3c42f035ec8bf565224ab3a305",
+          "result_sha256": "6ba5cc2f07468904362047b4c9774edad422386fe8cc6c77bd05e8c467e2e784"
+        },
+        {
+          "tag": "dec04_calibration_018_coarse",
+          "input_sha256": "81f0a86dce974c2f52df010133d8d8691771684bfa91a6a4a9410175631065e8",
+          "result_sha256": "b63f5ae691575480cf110fd763f8ee66b9583a0119ccdc35ffab20a21498edad"
+        },
+        {
+          "tag": "dec04_calibration_018_refined_reference",
+          "input_sha256": "79cdf6a72d62f84192a9cb218ee42f46b104d1211fa5134e367b5c6eb22218c0",
+          "result_sha256": "be4b45ad0f573b7881d1ce63a95b4ada122b482bb068baaa312a9240073ef67a"
+        },
+        {
+          "tag": "dec04_calibration_019_extra",
+          "input_sha256": "dd5c23dcfa07695443f0c4b120e7ef733ad90eda96e55537bdd1f10b592f677e",
+          "result_sha256": "47708ffffff4782a5084e6dfd3da94b208ba9ce46964fe07e4a4fa7c9fcb7462"
+        },
+        {
+          "tag": "dec04_calibration_020_fine",
+          "input_sha256": "15a65ff43a76f373a3ae946da1cfb99db061f56d3ee727703a9abe31ea73aee2",
+          "result_sha256": "e0f7fcae7c2e01abb37537f80f32f46b8cecdf07b56df8ff18f0f105c6c381fb"
+        },
+        {
+          "tag": "dec04_calibration_021_mid",
+          "input_sha256": "eef7c1edbbd646ada5bef2b5591df48dba85231b575e66bbf3e8b7c40a586f36",
+          "result_sha256": "c51023c975bd2ca56d9b8db32718b1ca585a4b1fa0f7d1d9ae2b3cf6ca7b824e"
+        },
+        {
+          "tag": "dec04_calibration_022_coarse",
+          "input_sha256": "aef92f9d89af3f6665d3b2d6212a5fa9937b8539b983bd5779c05a7a65453f56",
+          "result_sha256": "1795504f38e4d827d36cd98609db2435a3c6cfe85fdbe9e2a5b4187378c54b45"
+        },
+        {
+          "tag": "dec04_calibration_022_refined_reference",
+          "input_sha256": "3a44671f6597024dfdb4c72dd0f202937858b3e0b94da3a2be609bf4470624d1",
+          "result_sha256": "2a7b286f5bd5cfbf093dc5b391a57d0c53f48023432141ef2afdb045d61d5eb3"
+        },
+        {
+          "tag": "dec04_calibration_023_extra",
+          "input_sha256": "677f0ab6740e90aee61178b63470ccf4f5f7c0d80b0fea541b1a572df2995bec",
+          "result_sha256": "2fc82f11cd69d8702ef7cecdb34af567c5c47bbde482d2dbc3357222e67b6ff0"
+        },
+        {
+          "tag": "dec04_calibration_024_fine",
+          "input_sha256": "89db58b90294ac1082a503d003f622b542efdb61815cb2aca0f5e4212d0fd8c7",
+          "result_sha256": "fca97c7b5007e1ff487095eeb008bf7c018cec1cf6ba66051f001aac4f798102"
+        },
+        {
+          "tag": "dec04_calibration_025_mid",
+          "input_sha256": "6e22b570b3e8d68b14fd7b860cff0ceef09e55c71332bc77b4b1ef00e6c079ad",
+          "result_sha256": "1152a7c45bf1fb8cf0f5e8452afc3c42e77bf74dda4bd96cfcf9a94a95ba778f"
+        },
+        {
+          "tag": "dec04_calibration_026_coarse",
+          "input_sha256": "e9c8bb0820113764e484326a2b121a508a67944cd80d35ed3cb7bf71d8d6c715",
+          "result_sha256": "1e412e968466ff6a66c44c761394ae8edabec7551abcee49f41513bb30206ed0"
+        },
+        {
+          "tag": "dec04_calibration_026_refined_reference",
+          "input_sha256": "b9b6b3367b1fb6c270ccce360643e8c78cd06515ef035b4c2933ac10316ed424",
+          "result_sha256": "15c2a727b57504b883bb15ef75f87142f4dd641aab63e04eba62736a0c00f215"
+        },
+        {
+          "tag": "dec04_calibration_027_extra",
+          "input_sha256": "a8e68761c9a76e4c054f4d49c65498f14f1846279aedf87fd19d7a366e59ddfd",
+          "result_sha256": "ce99811905463ac120d8a014f5f46b85262f1440f148d27c3eead9f3b7d93b43"
+        },
+        {
+          "tag": "dec04_calibration_028_fine",
+          "input_sha256": "f4253ee22c20ecf5b63946e4afe5e9160e1b2147d98fe1c152c73eeb1f6aeb15",
+          "result_sha256": "677c3512779df8e8602212221730a8032d82832b0b18888df3ba22756e1a9ad6"
+        },
+        {
+          "tag": "dec04_calibration_029_mid",
+          "input_sha256": "302642f383e15de99c2cc0d92b3c78f6b309daf3e6796c282f645b3d0715a768",
+          "result_sha256": "ef972f7268adc04555a9e2c50fe1f0390f75ad19ea407a73557471f8ecb82b9b"
+        },
+        {
+          "tag": "dec04_calibration_030_coarse",
+          "input_sha256": "0c4a918b64c72c0f9e37aebde26f9f7a88c62fc0bcb8fe06916670c52696b928",
+          "result_sha256": "db833aa618f4efe2ffd58d94e534422e2d86ee32aaaf0d20a35b30010b1bce49"
+        },
+        {
+          "tag": "dec04_calibration_030_refined_reference",
+          "input_sha256": "d3c86f7b5aebfb9254144c029e1cef4e6e5007e0e2044f1c138f9a9f359341a3",
+          "result_sha256": "d85012bf732d6d788a9d41e843233df3802d2a97fdee2ee9ba764adaf5b9df4e"
+        },
+        {
+          "tag": "dec04_calibration_031_extra",
+          "input_sha256": "fb3c0b320b4459cf50963d222600fee16f0da407c589f570bbc0de06dfa0e8ce",
+          "result_sha256": "700bdcae9abce9937b104eaa11ec6cac2f0a7c3e93eeb53500be21d89eb37a0c"
+        },
+        {
+          "tag": "dec04_calibration_032_fine",
+          "input_sha256": "75e0f0706435e830718ac18446a8f38f1a1073c2002305f63c8866ba5044735c",
+          "result_sha256": "0e413a3ec917c348b54ea234ba73f6e51487bcf19ef4e51b3ac47efcf8180686"
+        },
+        {
+          "tag": "dec04_calibration_033_mid",
+          "input_sha256": "aba1199a0e806610cac994c6aacaac54dced4e22df952923bb9f4539799b924d",
+          "result_sha256": "232df7dec4960a57dc455af788032183dc1f0b49d1c0043813aaf94ee642ed85"
+        },
+        {
+          "tag": "dec04_calibration_034_coarse",
+          "input_sha256": "a557d4af29d0e7322a537c00b56a911822925df5172b715c6e7e4f9bfc8938df",
+          "result_sha256": "9e3e9b9b4c99cdb7a2e244bcee9897a544d898aa77d480825027d778275446a2"
+        },
+        {
+          "tag": "dec04_calibration_034_refined_reference",
+          "input_sha256": "19179c2712ecf41cc7b14fc9b487f141f4063c2449d71f568de3138ec872f03c",
+          "result_sha256": "eab20786fb61a8890934bcf5ac3afc6d08bf4aca7352c58fa3d5d73da75ac128"
+        },
+        {
+          "tag": "dec04_calibration_035_extra",
+          "input_sha256": "9b177c2548a3d065eef8d646b7129f6a1a273b535be69f96cc5b9e7299cd79a3",
+          "result_sha256": "88d45e535232361b3372a2e44a82d4c5db5905885374098a3282771c42a0755c"
+        },
+        {
+          "tag": "dec04_calibration_036_fine",
+          "input_sha256": "4814195893603971a9664a70d157664a8ba31e5615cbfa0d00b43ebf9b53f61c",
+          "result_sha256": "07566da1040f6168a279d9eeeaaf936a1f2724bc615e43c3a96ebd1b8dff03c8"
+        },
+        {
+          "tag": "dec04_calibration_037_mid",
+          "input_sha256": "762d1d0fdf2b2b954d4479c0aa872069a01cb6739faa6b04773ee935615e54af",
+          "result_sha256": "64429db94dcfd219e8bc4212be82b60e1455dc0edfe7fa9cd83157452fba2bcc"
+        },
+        {
+          "tag": "dec04_calibration_038_coarse",
+          "input_sha256": "f6082895847402343434e7c3a70a7de00bc7fa0c7850b72593ca1a276040c153",
+          "result_sha256": "0602e86d79142dde9d4f28f17754d84b2ef36cf5fd2cdbbe58a5143c352c09e4"
+        },
+        {
+          "tag": "dec04_calibration_038_refined_reference",
+          "input_sha256": "4154e819ac51cba46402436df7f0ebd1dda12d89033cffede2af204ad181fadc",
+          "result_sha256": "d9ed277fd7e39d373fb4c033a83fda23b7947845112e5434d2d50d9b4f189ec9"
+        },
+        {
+          "tag": "dec04_calibration_039_extra",
+          "input_sha256": "eb215722504c63b2a7b18c57584642f2d44826fb9cc624356c28e0965e20d20b",
+          "result_sha256": "c78eda36ad93149be44cbebad7e2c6c8f5befd78a9243b427e317fcae49f4bd3"
+        },
+        {
+          "tag": "dec04_calibration_040_fine",
+          "input_sha256": "31243795c3e01d22ceb8848646df7bf7c2a2161975a302d7b8e431c4ee4ff815",
+          "result_sha256": "bf2f247dc319c829f8c306b617891c22cf85a37e70b740b6b8c33ba84cc14f02"
+        },
+        {
+          "tag": "dec04_calibration_041_mid",
+          "input_sha256": "bf48167938b8655398df4f71153d8cb21dac2523b54210a6a0c1231b143f4929",
+          "result_sha256": "8246acfb9e8875f7ea9410959beed1811782494986fce778bcd4e14bc66e6a38"
+        },
+        {
+          "tag": "dec04_calibration_042_coarse",
+          "input_sha256": "8e36e2d474520766354eb63f5b1db6b316847c0e52dc5b130991564e50c14aef",
+          "result_sha256": "7c1c449a3de7b7efc75df80494f29e95461e68dfe90d6cfd0b7e611a6fa61354"
+        },
+        {
+          "tag": "dec04_calibration_042_refined_reference",
+          "input_sha256": "fcc82070ea40d150f73cabf64b56a9a11d5faedf48b87d4141746b8e9456a059",
+          "result_sha256": "087d9508c2fef660c8d805ad430a12bd4480bab2841b6efeea0f8f45933b8612"
+        },
+        {
+          "tag": "dec04_calibration_043_extra",
+          "input_sha256": "422667dcae7944faffa95fc1c27739f1d2dc818a4f6d943190d8776f5b6f6ffb",
+          "result_sha256": "457e1925a399392c66618c1b94efe0a942f7ef724ea5f4aa1b04d23ca38581b1"
+        },
+        {
+          "tag": "dec04_calibration_044_fine",
+          "input_sha256": "005b6794cf0b086f3ad32e07721c9ffb33167bc73344873f6a4d711ed47b4fbc",
+          "result_sha256": "de08ac140b6af5a7401ca04d1cd557c5c06d38ceb2772c3bc9f8dc23159209aa"
+        },
+        {
+          "tag": "dec04_calibration_045_mid",
+          "input_sha256": "dd04e987eb8ff073bebbdd25f11b3c75d17124395d0bda72da6be0294259ca77",
+          "result_sha256": "81a635ab291b58c989e501d20fa9dc6ce84759ca100703f34616f0a359498e1f"
+        },
+        {
+          "tag": "dec04_calibration_046_coarse",
+          "input_sha256": "30fc84439c7a1c3463277956c606ee96503a7ca342f3fa96fab67019ee0b1b39",
+          "result_sha256": "f6cc84f4a32f0bba3fd58b4d90f0a0fd7fc7d0682cb59b409219e96b7940eb98"
+        },
+        {
+          "tag": "dec04_calibration_046_refined_reference",
+          "input_sha256": "7913039bbcdeb61566ae9151bade7ef753736021b2d3911b315d6fd1af0ab2a4",
+          "result_sha256": "a664f87ef6fdfc6fbf22c093721cbaf60cc63a33fd2770add040dd4ae43fb29b"
+        },
+        {
+          "tag": "dec04_calibration_047_extra",
+          "input_sha256": "10f89ac4db79ae8daa4eed95dfb4848181dbf398f6f36b359d45859995180964",
+          "result_sha256": "a39f2e6ab502eb3b125b91a33ebc4c9857d41df303e8be471e45a3063d5fec47"
+        },
+        {
+          "tag": "dec04_calibration_048_fine",
+          "input_sha256": "861e32d5e5be0f00775ad9f532eb925f1353949e0887b81ea18205c0cf668a25",
+          "result_sha256": "5e1bd195a0953da5b9f0b0c1650a06b72cbe869ac859c604e96bd8a8e0d0c6e8"
+        },
+        {
+          "tag": "dec04_calibration_049_mid",
+          "input_sha256": "c0a35ee546545be5cf2c984f8aa4f4f21fa6fca17eb620cb04d1d673af644620",
+          "result_sha256": "f74342fc61005a583bd63a2abf7ffb9e8339aa3efab6c9745340ea6167ddcc20"
+        },
+        {
+          "tag": "dec04_calibration_050_coarse",
+          "input_sha256": "29f70de1d5673ee1261d9fb2a6927552af8c2e308453197d470d5bf8e8463a44",
+          "result_sha256": "69784095a3a8c5390d841cc7f2da58a3ca4c4a12d5546e8cbdc94eccebb732e0"
+        },
+        {
+          "tag": "dec04_calibration_050_refined_reference",
+          "input_sha256": "b32139545ea6ee8e817d87144a75ec4c63d4661ee49b09c6695160d6feced9a4",
+          "result_sha256": "15baaa4813a1d576f580f3b9e59d4e26aa7cee0c37cfdbb22758ae2fc97edad9"
+        },
+        {
+          "tag": "dec04_calibration_051_extra",
+          "input_sha256": "769dd954853de4452e813f4291455f445926f3c4f96868fb02661a6d78689564",
+          "result_sha256": "6be6a24dbba43791673144b5740b1394a2aacacd6c2a254c6d58261ba226df96"
+        },
+        {
+          "tag": "dec04_calibration_052_fine",
+          "input_sha256": "c032dc17008ed0ebbdd23ff982f62d776c056c8142b553ccf5d81348da34c77f",
+          "result_sha256": "30e5efe2744c7bebfd5f29be177f18391dc258124ba018950e52164f8f5d16aa"
+        },
+        {
+          "tag": "dec04_calibration_053_mid",
+          "input_sha256": "ba45c0b68acb6ad5fbf299db9a1f3b4dbb954fcd97dbcbae049346576945694a",
+          "result_sha256": "e93e590f4d686de8a1a1ece466b607e75b444d2cf02a5e1ea65ba18fb623f40d"
+        },
+        {
+          "tag": "dec04_calibration_054_coarse",
+          "input_sha256": "bee91da4bef47622b32335ecae58f2b2741f65de4acad1cec18c9bd777a6abf6",
+          "result_sha256": "9c82b3c722b407adb1bb965fda627da6ee4591a72936929c34b7156190734fd1"
+        },
+        {
+          "tag": "dec04_calibration_054_refined_reference",
+          "input_sha256": "c93994a0f8a3c7486b4bf52e0c12e36ec15910112da33ddfff560ff0c25eed4a",
+          "result_sha256": "7baf90d768aa80f7818db34016eb38b73457faa15196a4e3633f6b870f863811"
+        },
+        {
+          "tag": "dec04_calibration_055_extra",
+          "input_sha256": "79ebc90377a08d1868f3773834c52043faaadadd255457d569585348b850a4b2",
+          "result_sha256": "1aa9f824c8b8cf739aeec574ce01b1f63b9051d2303966d99d07f340bd48f836"
+        },
+        {
+          "tag": "dec04_calibration_056_fine",
+          "input_sha256": "4d697919edab74b6ed42d518ce534ac79d99f943dabb9994b95e0149bc111bba",
+          "result_sha256": "2525e10399ca028aaa2ad7c8c2ca807a81f80dc18ec993140d5ff8c4a8936971"
+        },
+        {
+          "tag": "dec04_calibration_057_mid",
+          "input_sha256": "a29f5eb0ea7e777686c9424601460e126446f870b772fe92f51a7791a76e8324",
+          "result_sha256": "166221adeaeda451253f2377d7bd0668c606e102d12aa0648bd9aacef6dc6fb8"
+        },
+        {
+          "tag": "dec04_calibration_058_coarse",
+          "input_sha256": "b160137c315e2d504be1c72a48512a0bd665a4331321fd9a4c00f1625880dbed",
+          "result_sha256": "fefd74efd3b7bf03fb81836693f2fe1e98d4c4e7a0be5ab3c19c4407a4c9868f"
+        },
+        {
+          "tag": "dec04_calibration_058_refined_reference",
+          "input_sha256": "18acb7bf7eab69a50d4a7ea606e1c25df17bee5c6f1947866a8234cc394d627a",
+          "result_sha256": "18894c47c6467e31c0d891d707508020e68db8706f4dcf16edf377f72dc78071"
+        },
+        {
+          "tag": "dec04_calibration_059_extra",
+          "input_sha256": "d4498c92a3241be0065e300fbb7e3f03e29b68bcac73d3517450951e7770af6c",
+          "result_sha256": "b21c418e404a5a7a795d05617198c64ed9e45c11a09552940d05e95e7b5b56a9"
+        },
+        {
+          "tag": "dec04_calibration_060_fine",
+          "input_sha256": "57c95be55a681dada547d8b50fa6cf4f8fba21ff28ba285ba228be61ec1c3f36",
+          "result_sha256": "48badf6de3720e37f98b8bbf5eb0ec3c523d7297ddae27949793d97821b694ac"
+        },
+        {
+          "tag": "dec04_calibration_061_mid",
+          "input_sha256": "35ff27c64d101c325287f846be227a53f6e7b70986f7b288e44ceef9aaf8de86",
+          "result_sha256": "5f090e14b2cd541b4847d1e56f473e87b9843e40097856ab0a0534df8182218c"
+        },
+        {
+          "tag": "dec04_calibration_062_coarse",
+          "input_sha256": "9cdbf7db027448b4442633d8c3217263b45059104c227408e8e426299ca9c2b1",
+          "result_sha256": "78848badf2adf495cfcdb8c61d33da7da481c932ce3f2ade47cba31e18fd641d"
+        },
+        {
+          "tag": "dec04_calibration_062_refined_reference",
+          "input_sha256": "bedfb1c264b7e19c2f49ed41f40f94f97da6246df8fcdc2e2721224d4879e99e",
+          "result_sha256": "e70f460ca8bd5df2e026e1005dcd4d785c6b78b5ab17d037ac485928824cfc99"
+        },
+        {
+          "tag": "dec04_calibration_063_extra",
+          "input_sha256": "ca92f2940c5e0d7f748f4f9e34a8771b6d941c2eea949d9a49484430d1f24cfe",
+          "result_sha256": "b486ffd0bca72c11fd1fd60ab889447ab89f820e5a52215eb9c069f932304148"
+        },
+        {
+          "tag": "dec04_calibration_064_fine",
+          "input_sha256": "214816f19d4441ba45dc1bc41e2bdc7d8fd83fe31d6979429eb89a45a0639c96",
+          "result_sha256": "71e1bb7b8a9606cbba6659cc9ccf9af5968d4e2ee9dc729af21640efd2c5aeda"
+        },
+        {
+          "tag": "dec04_calibration_065_mid",
+          "input_sha256": "ba7a60a7adcd1c296e516825236d1699434622867a538552f2a61026725eea14",
+          "result_sha256": "7ec6e8eb60472480249f6c5e4b9534945792f52082e6846beb179b7a92b48167"
+        },
+        {
+          "tag": "dec04_calibration_066_coarse",
+          "input_sha256": "a92657ffd89a176b938624fd39faaa01f307b458f2c16ccdcca57547bd79d722",
+          "result_sha256": "0f30089db3b5f161e0205a4330d7479b47ab40d9f56f623c16de42af5fdd3f1b"
+        },
+        {
+          "tag": "dec04_calibration_066_refined_reference",
+          "input_sha256": "ae7e4a8182bd3af966bfe5cca486886a7961529f67699d01990881e4f2ed085c",
+          "result_sha256": "edfc5d711ba090e2d3b5696576be7eee78868e7e9d1ad87f5459046a0b17c8c6"
+        },
+        {
+          "tag": "dec04_calibration_067_extra",
+          "input_sha256": "3b8d41ba28b1a327db6d8c0bf8fa1100dbecb3885e6371ead413c32895888133",
+          "result_sha256": "0d4357000aba31a53a32ba1e212f19b9215fc700bce1b4054e11fa4014749406"
+        },
+        {
+          "tag": "dec04_calibration_068_fine",
+          "input_sha256": "7acb53fb8ce89e01d850f579784d77e783c1f254d6b692658d2606dd60c0a900",
+          "result_sha256": "5b1b4af80f382e72da2e335a654e9f23978bcb825c6005ee77eedfb088dbc028"
+        },
+        {
+          "tag": "dec04_calibration_069_mid",
+          "input_sha256": "0b58deae4368de977c61394e60f5f33b9a2bc34b191ef987ee7bf66ca449bca8",
+          "result_sha256": "b14992ad2f5e692644fbf2df15b47486c0edc151b4978572b028082f0e3778b5"
+        },
+        {
+          "tag": "dec04_calibration_070_coarse",
+          "input_sha256": "0a85b3e54f127c9cac1ac4c0ed47d352324624b0cdf93df8fa3da8c13e162676",
+          "result_sha256": "a5f7fbc68c32d081bff3cf6b91d5e4b186ab30d44a3f0d94121daf191c0962db"
+        },
+        {
+          "tag": "dec04_calibration_070_refined_reference",
+          "input_sha256": "7b9ade9fbe9c4a9745f776332b486fedcaf2742ee8a2d5c22ec6a269b4fb3529",
+          "result_sha256": "9e4d7acbc0b2ba7a54781f1f5fff00e7a9ec8109ab75f74063af53d9399bb657"
+        },
+        {
+          "tag": "dec04_calibration_071_extra",
+          "input_sha256": "05707d70e41a722121e8d37052aeb40c556d2e1959d513c7c2df852957d202b1",
+          "result_sha256": "b112ccf2ac860f3648a1928e9564ae43b471545bfafc4a93e226cf5c254bc841"
+        },
+        {
+          "tag": "dec04_calibration_072_fine",
+          "input_sha256": "ffe0fc6a09c2734e1edfe613e97509a59207d055baecc7115e765bbee5a95703",
+          "result_sha256": "f85a92e59a71b43b9f4930566f28aa51f8130a7ded3792320fae0b5e024b4415"
+        },
+        {
+          "tag": "dec04_calibration_073_mid",
+          "input_sha256": "a6d938a5361a27cad23dd710fabf989cd8b6516a18a116b3971493cc68b866ba",
+          "result_sha256": "ea1ceeb6bae948fb06ee3468abc31c21051f52fa59a7f5b8040b71ea6626c230"
+        },
+        {
+          "tag": "dec04_calibration_074_coarse",
+          "input_sha256": "3ac4d713c98235fe3c5df2f4b8d909cd7d9c42fd4a647068527b34f6a944d897",
+          "result_sha256": "9c1f6b62acf50db6650d5688e9e62e1b7c6f10236d6f157c35896a6bff49ff99"
+        },
+        {
+          "tag": "dec04_calibration_074_refined_reference",
+          "input_sha256": "9c94c67f9b1a7f2c33baf805c25a6f779cfde48f30799c65460d37ea9b808ce0",
+          "result_sha256": "1fb90524168fd3b3f8e277d799a67e6f34ea2bf5eed6c6f1ce0c34de4a445431"
+        },
+        {
+          "tag": "dec04_calibration_075_extra",
+          "input_sha256": "8091e17bd342c6c04bd785fc2cebcdff7b0f978c097d1d35bee2d83402f0d351",
+          "result_sha256": "a516aa563e8d822c9ba424eed08993471e33d29c6fa87a8342f788e08f1a43a7"
+        },
+        {
+          "tag": "dec04_calibration_076_fine",
+          "input_sha256": "2d62b5eb0eb86d5b51c66a61fde493f5b7cbd707903b90641cca3036a5145967",
+          "result_sha256": "c431900bd129b88abf0bad12be94e51cfedb2be815d3f57213e3e2525d70fb8a"
+        },
+        {
+          "tag": "dec04_calibration_077_mid",
+          "input_sha256": "8df7b3d4285a355bee62f9e6db5c995e88d4ff3ff8ddbea5f8470143bb47ca10",
+          "result_sha256": "8cd0f055ac5c3035ec44042d96b1df8ba9ad5729385a09c0a47af78da4d444fd"
+        },
+        {
+          "tag": "dec04_calibration_078_coarse",
+          "input_sha256": "7a8470756f674116e8ac3398708d92534fcddf5e04204753afb43957f9628293",
+          "result_sha256": "ac84842c6e969abf468d3fecc36672539bfc5fca5d81c6d93d888a82dafc9743"
+        },
+        {
+          "tag": "dec04_calibration_078_refined_reference",
+          "input_sha256": "5eccd947729bef47171c9f51c19065e52dd63548c3fab73ada2b823f1f9b5464",
+          "result_sha256": "4d5948a27b3641fd895ea247f289c30dc6117f1673fe5cec3df9fd984abe3f72"
+        },
+        {
+          "tag": "dec04_calibration_079_extra",
+          "input_sha256": "80c340ec48c27d19b765434e87338d86c59ef2d50390a10efb739cf959858134",
+          "result_sha256": "b1386ddbd04fc2db899c7b7caca32be6c0cb781f52cf9373ac593a37310d6b42"
+        },
+        {
+          "tag": "dec04_calibration_080_fine",
+          "input_sha256": "36ca857bce18853ae6f26480ade1cffdc108abd036d87c1edfc6c36e540d0560",
+          "result_sha256": "367d3edbf1c7866a2f883fe53c29fe482d368f8cc611f47478cb43e6fe23fdd3"
+        },
+        {
+          "tag": "dec04_calibration_081_mid",
+          "input_sha256": "31d2066509318ea75289bcb22f1db92b0c9795181156fb93bf9f227c38ca66d3",
+          "result_sha256": "3a527c8f3004be25e6081b4167d9f547848829046de8c0e0960299d212d2648b"
+        },
+        {
+          "tag": "dec04_calibration_082_coarse",
+          "input_sha256": "ec31dd2a822e3fbcc08e174e021eff79d7b88a33d62df8d3aff8e17b6dd11ba4",
+          "result_sha256": "9580b0a90e8ece115d757879a168c16f448142d1503107e5a4987447d866279d"
+        },
+        {
+          "tag": "dec04_calibration_082_refined_reference",
+          "input_sha256": "9f9ea4fc358e1f736ad936503684b74e7c487be5b5f95a281abff161f1ef5899",
+          "result_sha256": "3708ea1129f8697ae946304cc887d007cf5e9c0b4baa702528a7e3c53a9b17a1"
+        },
+        {
+          "tag": "dec04_calibration_083_extra",
+          "input_sha256": "c250a04b853ec899e58ad05435f1d04a5779269800f7ec1590924d2fea0d0abb",
+          "result_sha256": "5ff92b881ddfb4e3af8d0d4d034da9e225ece0cfcdc164d579ac8f83eef8875d"
+        },
+        {
+          "tag": "dec04_calibration_084_fine",
+          "input_sha256": "191cc2d52c690ac1b4d4d7f2cb38d1443c79ba63b7d1de1652ed551444b1110c",
+          "result_sha256": "e6d6f3fe2eb631d34a89d8834320de642f4fdf18db049099e8ac06c9c34c4a9f"
+        },
+        {
+          "tag": "dec04_calibration_085_mid",
+          "input_sha256": "28edfcc6296375a5d5003e8977bb44b07fe240a5f3ed6999d43ca23fe8480e78",
+          "result_sha256": "583dc6949dfb976975ddf1ab14a96e879b79ecce866467861cabe318be4bf267"
+        },
+        {
+          "tag": "dec04_calibration_086_coarse",
+          "input_sha256": "aad9380874bf16565a6fe10cc214c83a85cb25865e9303c71f6d6138d4903fc2",
+          "result_sha256": "8abfe474506d1f06b58523d5b2388f7a602fbf769c8cda3ba9ebf8cd6b0ed1ba"
+        },
+        {
+          "tag": "dec04_calibration_086_refined_reference",
+          "input_sha256": "8dacab5bc64634ab2e420872d859f02b551c93d175a1261d15f8fdf1a1b721b0",
+          "result_sha256": "4f1079068e1ff933ddf86ef11dbd64c59c0ab3090664e720c5b0d8d4c099a009"
+        },
+        {
+          "tag": "dec04_calibration_087_extra",
+          "input_sha256": "f406a91ee6d37e3562c08dcce65885a1f93afe18a823b371659d21e73292948b",
+          "result_sha256": "1ca729ed100dc15b55e8b4759ea46aeafc185057fcfee188aa55fa71b780fd26"
+        },
+        {
+          "tag": "dec04_calibration_088_fine",
+          "input_sha256": "2537fbb6f67a7fb56ed148c0fa243b502c48c5e1e90f7dbd6243f6d9b941db30",
+          "result_sha256": "8070407cca2a4e3e941a27468b1c7f8b847bec8f12e1ad0a685ac4d8c76e5b02"
+        },
+        {
+          "tag": "dec04_calibration_089_mid",
+          "input_sha256": "393c0de464bff74a3ff5abdec479b3ced99227a508bd9ba153c0b1d0fe9ef769",
+          "result_sha256": "9cc3cae407d08911539946b7f888fa09a5e0afc5ed885719ec0176e6f006e2b5"
+        },
+        {
+          "tag": "dec04_calibration_090_coarse",
+          "input_sha256": "32b1379abfa49369883451c72e6f3f460543d6ba3f7573e2ca5dff4ecd6289fd",
+          "result_sha256": "017dec3ad366e06c2a3aa6325f674448a750bf8ba6db496a7c6353864d415585"
+        },
+        {
+          "tag": "dec04_calibration_090_refined_reference",
+          "input_sha256": "605d767f4d22fb60e1fd1a78b858b3debb86d6ca30c4b459f1a92d7739f4341c",
+          "result_sha256": "ddf6273ab7381c1554a0dda1b73c98f9d924f82e91879880413b365194f792a4"
+        },
+        {
+          "tag": "dec04_calibration_091_extra",
+          "input_sha256": "1f031e1f782b028861023c101bb9ef77e403ac6efc9e50f1eb1d924bae655167",
+          "result_sha256": "9a7c0d1bc002f6277d2a600ff744a7448b16b31b5cbb59fe6a83233ab447fc44"
+        },
+        {
+          "tag": "dec04_calibration_092_fine",
+          "input_sha256": "beab4016606ffb32078caf5531a4159a61bc88c634d41f95f289e14a7c51b6fb",
+          "result_sha256": "f61fcdec0b787130ee49aa8c5e6c7a268ce1a39f6ffdf91539ee2b38e4c5b767"
+        },
+        {
+          "tag": "dec04_calibration_093_mid",
+          "input_sha256": "eb8c5aa0f0492aa6ec716c6f888c36a86cb729aa12af08ce348242a3daab4966",
+          "result_sha256": "0fddfcfe335caabdaba19b333c63c3307f03d8fc274fa651163ce29d3f20a204"
+        },
+        {
+          "tag": "dec04_calibration_094_coarse",
+          "input_sha256": "bd80606320beb74320342eff7a532d5f62c0872d1b2bd89aa6cd3f59a9ca783a",
+          "result_sha256": "2c74d28a237923e545ba79572b6cf27aa529d76d0805ad23551dd4b34a07f161"
+        },
+        {
+          "tag": "dec04_calibration_094_refined_reference",
+          "input_sha256": "faf55dcd2936bd906bf7c57ef3a2951d5dbb0db74b9e5bacc717a6dd1d72cf57",
+          "result_sha256": "aa96b2fdd1baf51447d4288038f555fec8c2c4a37b592e460ea1ec11161a5499"
+        },
+        {
+          "tag": "dec04_calibration_095_extra",
+          "input_sha256": "943fab34e213bd4978e3592cca42df7bd9d96e95c100c5ed3d6eb9292ce3ed54",
+          "result_sha256": "ccfa232f3ef56a6f967595baf3f204f39e8d96bb362f15ce74966ab011a587e3"
+        },
+        {
+          "tag": "dec04_calibration_096_fine",
+          "input_sha256": "4326b608a8f18a36ba85e617f1dfa365eab6586999fd6b92ac8b94f0223c2efd",
+          "result_sha256": "5180cfcb1bc851e924e6f27b2062b633390142455d9a40134b92eb51228ded14"
+        },
+        {
+          "tag": "dec04_calibration_097_mid",
+          "input_sha256": "73d96a42de178bb2f99416d9075cdbea7c6271197b38808190c195d49971c6d7",
+          "result_sha256": "144b7e3e5c50888cf1721bc8e9cac24936f40bde1dd9bb2264d9d63f95b8c540"
+        },
+        {
+          "tag": "dec04_calibration_098_coarse",
+          "input_sha256": "380feccdf96cb2e84ebebbe78f4c75587df0f555d8141d474e24ad6498265b7d",
+          "result_sha256": "f2517ebbd6bdc1e84a39518d604e46ca6ec27d73084716c8844109caea9aa8a7"
+        },
+        {
+          "tag": "dec04_calibration_098_refined_reference",
+          "input_sha256": "29243a0926116ca81c9318bef9d81810e345ebb8cc8aa9383835e67a1d3e65aa",
+          "result_sha256": "9a79ebdf6749a6e91f14fc0ccfd1366c604b4b2949ccf3f58741d5fb2cea45a8"
+        },
+        {
+          "tag": "dec04_calibration_099_extra",
+          "input_sha256": "ee5a0d0776e6c029f2c4cfeba15bc6663bba5a9819dd468ccddb32d7345d0547",
+          "result_sha256": "0795cc924602da190dfc5d3d31b681f633c4b13e2d89555e859f83d4960fe6f3"
+        }
+      ]
+    },
+    {
+      "worker": 3,
+      "attempt": "calibration",
+      "clean": false,
+      "exit": 1,
+      "errors": [
+        0
+      ],
+      "warnings": [
+        0
+      ],
+      "literal_error": true,
+      "complete": true,
+      "operators": 125,
+      "original_status": {
+        "worker": 3,
+        "requested": 125,
+        "successful": 125,
+        "exit": 1,
+        "errors": [
+          "0"
+        ],
+        "warnings": [
+          "0"
+        ],
+        "elapsed": 380.861751599994
+      },
+      "log_sha256": "4585df21fef555cd2b0920f2c1e3649f72e2e8855365ae67f1cb3f98f92db462",
+      "batch_input_sha256": "0f1b42d931abde3e1b05cb357172ce85695bf3554ec03211874ed39cbb234e11",
+      "case_hashes": [
+        {
+          "tag": "dec04_calibration_000_extra",
+          "input_sha256": "2abf9fedc184f7dc8a9bc6a39d6dc7b4ff4ec9edfdced0845847e12d32ca6910",
+          "result_sha256": "4840569c7e9c8614000d420047bed37b9a69be815d751dbec62576b7ceb86ed3"
+        },
+        {
+          "tag": "dec04_calibration_001_fine",
+          "input_sha256": "5e9181af9b5a69009c9c7b6ae468d6d3d0ce9e1eb5f578f600d6fe952ae00e3f",
+          "result_sha256": "b9cf7b13f2f6ba86ed8cad0b025004816ec096b37843295706fcfb9739ec470f"
+        },
+        {
+          "tag": "dec04_calibration_002_mid",
+          "input_sha256": "8119e6defa318d39adf299748c94bca4dd52a1c12e2d1b3a7d3a630b2c3b92db",
+          "result_sha256": "3a82211b27da005a1cc2ed35429a0b0c5ab4ebe5d45e2885b6cd0b924728e42c"
+        },
+        {
+          "tag": "dec04_calibration_003_coarse",
+          "input_sha256": "e3e873a99458dc845030d87b63c036fc11afc8c73e12f81b5d4f46e375d014b2",
+          "result_sha256": "2eb98e3dea274be4ebd7e549624ca9e33cde2d21640f776e641a8efe79d5f500"
+        },
+        {
+          "tag": "dec04_calibration_003_refined_reference",
+          "input_sha256": "8880aa0c151242aa951ac5a50db5fc037bd040701a8f147a012e746fc3c5fd24",
+          "result_sha256": "3235646610d5e1fc9cebb2a6db35006dc7389f378f558b23a59972306cd39469"
+        },
+        {
+          "tag": "dec04_calibration_004_extra",
+          "input_sha256": "9e079b13a83cb4588e530d4541a455b5f4162f6745d75c32491f75197f428a4e",
+          "result_sha256": "adaad1d3463ce3f4315b759121612490b505c61bf2b9789bad015fb1a30f39da"
+        },
+        {
+          "tag": "dec04_calibration_005_fine",
+          "input_sha256": "b5345dad8583c4ed2a302d147585e0ed8d849a0055bc53f7574b0f8b315a9e45",
+          "result_sha256": "3388eaf9a8c41aa03a99bfeae96634778f7e25412594a0334c2c0c2298a6f35f"
+        },
+        {
+          "tag": "dec04_calibration_006_mid",
+          "input_sha256": "21bdf66ed5757ca7dde764a812d44055c86951790237aaa90c17d0bb4baf297d",
+          "result_sha256": "c5633ce9c7d6fd59f1dd30b70a3da0d2af2fc5009a06bced76b7351a373966ee"
+        },
+        {
+          "tag": "dec04_calibration_007_coarse",
+          "input_sha256": "5d7be43d0cf13a37fe2cbeb5469b57250145c79f873413c10ceb80a5eec18788",
+          "result_sha256": "c12e6c26bfe781d1bc251d1de506f7121b9660690b366b1ee43ffa2c33ea90e8"
+        },
+        {
+          "tag": "dec04_calibration_007_refined_reference",
+          "input_sha256": "f951e9b7ca3d54234fa656d044894f018f81c96acd842d95eca35b3d9c69c62c",
+          "result_sha256": "03869efe8427470bf42809123121147fed68ad73b6b57c223fc8592d5b74818b"
+        },
+        {
+          "tag": "dec04_calibration_008_extra",
+          "input_sha256": "482e561e2732c6ac5fd4d2cedd0ce0d9ee2099b451a50d0d9a69fca2c46622ba",
+          "result_sha256": "f1a38878cc623d46b1b8c65c98a4f941122b3f404a6e196ddb0d909c13674287"
+        },
+        {
+          "tag": "dec04_calibration_009_fine",
+          "input_sha256": "7002a97eb425b7993a3052c10b0fe53a51da36a53d8b263427d140b10589c63f",
+          "result_sha256": "59c4f120a11b46906817f4e09e010fcd2fea45744ee51ce750ce70c8876a9bed"
+        },
+        {
+          "tag": "dec04_calibration_010_mid",
+          "input_sha256": "277844b5d1ee0d432033cb5b6908e75bc0eb1e708d51ef0427e3190bd874c789",
+          "result_sha256": "1de31c6d6cd6569b0ce67a5b3f93dcb01c5b3aea718a090d7e683f2432e26154"
+        },
+        {
+          "tag": "dec04_calibration_011_coarse",
+          "input_sha256": "819b7bbfe83385e606ffde3ef942818076ecd718c194b1b58f9529f0541123f1",
+          "result_sha256": "18b6a4fd0620ae269621005d9bcb4a1411bdc27f7569d7d900eb3381013c2172"
+        },
+        {
+          "tag": "dec04_calibration_011_refined_reference",
+          "input_sha256": "bce1eca681d75a93d20b31f291cf64c125e11bd4c06cff8814c78d3d5d829b34",
+          "result_sha256": "7aac48aee3e5c6e4247e64b7733a0e0828dbc8d576ce93e3f13f40769a3d4de1"
+        },
+        {
+          "tag": "dec04_calibration_012_extra",
+          "input_sha256": "f0e42b5546371c0155df1f96ebe6077da0ad2e95da0afb25f644815247523d61",
+          "result_sha256": "7bf2f2eca24ffeac1dfc9327d8026f8d3e10452783e9006d6784fcb2ea83cb0f"
+        },
+        {
+          "tag": "dec04_calibration_013_fine",
+          "input_sha256": "e1919e6e150499924e762fd709a7bea2204b57ac4aa491718994d80b67326862",
+          "result_sha256": "80655adf5e2a5a5a66720368e7285c2117bf74b29a86909bb12ace2bd5ed6b19"
+        },
+        {
+          "tag": "dec04_calibration_014_mid",
+          "input_sha256": "ceaaa5935efb19f15446c3d3e0ea4b6a3a846e4097bc4cdf4c0b0d14160f5574",
+          "result_sha256": "acaa52485c99eb5a9a20915803c4360a2dea8212bc9c8ab8af8e8f38477d38ee"
+        },
+        {
+          "tag": "dec04_calibration_015_coarse",
+          "input_sha256": "80cfad9e8af07920a14b1e3c7cfed196c36aede5e323886e0edf18a13a4012f6",
+          "result_sha256": "7737d02c09d6a759b3e2113472f2c1118b9c8b7e3cd6e22723f8a3ccc147cb16"
+        },
+        {
+          "tag": "dec04_calibration_015_refined_reference",
+          "input_sha256": "4833073e0439acb38d0751064a27a092391d57d77eddfe1514032e1028a48d7e",
+          "result_sha256": "9796935b1e0cd27391a5de53475f3d55e1281c20db17426c68daf6ac655dd1a7"
+        },
+        {
+          "tag": "dec04_calibration_016_extra",
+          "input_sha256": "ad4df85da770a3076be37144d97baf646307d8950065e71d5a9c2c4aeb923d05",
+          "result_sha256": "9d999007fb3a494395c68ec2100aed3dd1322d9e208e8ab36f170de2523749b6"
+        },
+        {
+          "tag": "dec04_calibration_017_fine",
+          "input_sha256": "783773974927e7a3541b5ba1a9ff51a7d148d2c222aec634489c74a76c023329",
+          "result_sha256": "6d1694eb445e1ba3e08c1d66168f28014d50e70cf494e59a9fc06c70fb80cfbb"
+        },
+        {
+          "tag": "dec04_calibration_018_mid",
+          "input_sha256": "25bb37e2f9f1bf23545e2d1e18491e6570c556ddda9dd383d3a490fcda236ef6",
+          "result_sha256": "5bf51dc2bea9c6bd8d4693afa1fe92086611f10ab3b25eb6b11fa725f63fef14"
+        },
+        {
+          "tag": "dec04_calibration_019_coarse",
+          "input_sha256": "b34576099654bb49e481ab064de7f24a487e4a073013939fb3999a5d30186777",
+          "result_sha256": "99b1bde8226d1c721630250df89d165c919f79c099a40cacd798008d9b92ceae"
+        },
+        {
+          "tag": "dec04_calibration_019_refined_reference",
+          "input_sha256": "b0bbec3b76cc858250d066cc111e52aa07cb836e3aad1f36f5fb231ca5e3712a",
+          "result_sha256": "e1f863145ccabb7bb0711ee924d65521f6c28e27c5dc027baf0d8cf8d6bfcf35"
+        },
+        {
+          "tag": "dec04_calibration_020_extra",
+          "input_sha256": "230776bd6cdfba09c6bc016912bff610e5e44e0de8b776cc4adda95208def949",
+          "result_sha256": "ecb42928b209d6ed2f23f16676d289160e73c362a138088bfbc5033fcffbed8a"
+        },
+        {
+          "tag": "dec04_calibration_021_fine",
+          "input_sha256": "23928a898b3b0bacd467edfa6bb4acfa56a8bb0ae5fda5f5de50bdd2126d35e5",
+          "result_sha256": "ac6b43c2b0f2c741220f777bd080b24bc852fc362854f0747efedebc30d20eaf"
+        },
+        {
+          "tag": "dec04_calibration_022_mid",
+          "input_sha256": "9acb41784ff9de50d59d6b5ffcf0605ee1916b9f6f901841b0e51c974432cda5",
+          "result_sha256": "4fe46dd9aecb76db757e9328eeb2a2605124e4ae0cf5a20695f8505bc676801b"
+        },
+        {
+          "tag": "dec04_calibration_023_coarse",
+          "input_sha256": "90cf4f2efb0aeea2666bef8b428093d25bbec62d07ccb27f931af9066b719031",
+          "result_sha256": "43196feec154c87abb90dbe7c5fa257985a9538d63faa8ed31fbc03936b7c6eb"
+        },
+        {
+          "tag": "dec04_calibration_023_refined_reference",
+          "input_sha256": "4bded4776a43e0f7c61f1b9cb6813b9f425ad7f6cf0f8e8c2cb6b92b67200946",
+          "result_sha256": "9144eec7fdc022d163adcd2bb0cc8d6fe89ca8e777525cea191d809e64c5222d"
+        },
+        {
+          "tag": "dec04_calibration_024_extra",
+          "input_sha256": "b0ff02461e38ff1ca25a5693c1e970a46f953713c0e4cd739fc3f48fc8857666",
+          "result_sha256": "797e41f4958da4cbd44d1b0865397273e44d49cb1b1a7ff567cb94fd842caee1"
+        },
+        {
+          "tag": "dec04_calibration_025_fine",
+          "input_sha256": "e6f70aa4a886d8e38b4985c2b0ed778a3f9eb1b75db6ac8f2a68c22b8ac0e6b2",
+          "result_sha256": "0c3180945e7e6988857c8bb2e439fef06799487513b1724266b0d83fcc050019"
+        },
+        {
+          "tag": "dec04_calibration_026_mid",
+          "input_sha256": "9be5ab30cb43bfdffc88d238a17fd8aa315a661756786f5068c08077b4d29d11",
+          "result_sha256": "865eee3ad92b9e3ba8ea5c9e6c03b361eb3e69ecbfbec0a2a65d6585940523b7"
+        },
+        {
+          "tag": "dec04_calibration_027_coarse",
+          "input_sha256": "9a3b774daa272d6a8c400120ff8ceb74ff1c8281b61bd54b69720c4c7155c943",
+          "result_sha256": "5c6938d1ee0b2ec7a13ab6c9bdf5285b47c0c37797c200e3e4890dc15b55c4a5"
+        },
+        {
+          "tag": "dec04_calibration_027_refined_reference",
+          "input_sha256": "fda87b3b5157d82fa69d7d7b6742fb34d759233fb1277baa446431ed5ebb48e4",
+          "result_sha256": "d8bca659502ba80fc6aa0fab7c0f0cc70bc126b9fe9905433b3d40d28b9921c0"
+        },
+        {
+          "tag": "dec04_calibration_028_extra",
+          "input_sha256": "278911ac7cebc36c9c671620b6ec7ab935d2c69052f0d05ca632a26542f892fa",
+          "result_sha256": "b2431020e4627e771b6106813aea6d6a2170b96cee55b202027bd87419fe1eda"
+        },
+        {
+          "tag": "dec04_calibration_029_fine",
+          "input_sha256": "68cd4c7151977fb0e98eb761d6a069e248c116ff5b6431a1ea6f48f261156b18",
+          "result_sha256": "4033cc9beb7ceaa2ff7f456591d8b07681b72812ae0b27e434a39dcb069092c6"
+        },
+        {
+          "tag": "dec04_calibration_030_mid",
+          "input_sha256": "c8d911435ea7553654314a3e42f4f158b2fdbdabb9d5bfbbe271c74ef33a8dae",
+          "result_sha256": "dae0d60145ecc89c3ba19326618fc9dd3ad56de178a1b1e0b815a2a20c635c56"
+        },
+        {
+          "tag": "dec04_calibration_031_coarse",
+          "input_sha256": "ec5b9606cddbaa5c2cec0aa4c31042a5f6dec9ce2117162a70732d53e78c210c",
+          "result_sha256": "7f0c38456496779456761280ee1e0d5b563a089bc2b88f55386ef45dece7c798"
+        },
+        {
+          "tag": "dec04_calibration_031_refined_reference",
+          "input_sha256": "fe570b9c66bd9c7b47c55aab1c5cd740d3bee6c56c3a7ca71975791578666c38",
+          "result_sha256": "a1a9575edecfaa8f2d5d7827f9dfbc2ce739f85d92f4946921cfb58097098456"
+        },
+        {
+          "tag": "dec04_calibration_032_extra",
+          "input_sha256": "2a8c937f9b3b72650fe8e330b35b4d58f5d845ba5a04ffec3d21c4b488da665f",
+          "result_sha256": "cbcb03501ef2b0848002788037767992ac9d6c77b4bac7ee70a9ee7f6a9ff8c9"
+        },
+        {
+          "tag": "dec04_calibration_033_fine",
+          "input_sha256": "2313490e18b607178973447d0b25945b68d7d4df552633ccbe87993f7825823a",
+          "result_sha256": "4ae57088eaaed4dfd1c2b1abe7317a19493318730297ff31ee7a87f76b0c0673"
+        },
+        {
+          "tag": "dec04_calibration_034_mid",
+          "input_sha256": "5613fd25ffb419716e80de5358d072b49d3c4dd1692bc811e3cca002f19b6127",
+          "result_sha256": "6b726de741ba585229ba226d2d42daf614663b8af558b9a9e9f9d8c16b29f2ef"
+        },
+        {
+          "tag": "dec04_calibration_035_coarse",
+          "input_sha256": "dce577f936621a0038d2874000b160058190e2ce9fb2a3bb880cba6ab4d54462",
+          "result_sha256": "821f8e8458c67da0e6b19f857bfdc52a5777d88c7b49b696a39acbe0d594bfba"
+        },
+        {
+          "tag": "dec04_calibration_035_refined_reference",
+          "input_sha256": "6a7795c974742b2b66585a008c6d478944b78ab2b37319f352bb063de025e356",
+          "result_sha256": "063dd035218c90e5d3ed3e921056ceb1989c5032052d17d3befe34ca047702ce"
+        },
+        {
+          "tag": "dec04_calibration_036_extra",
+          "input_sha256": "c25a33f0630a434b207712f5929efc884e45400ae57d2753583297c813569e66",
+          "result_sha256": "5e38c51d28fe8bfe3aeb1aefd16ca39d4b9581a6bfb9fed69c35f2c5ceb80d90"
+        },
+        {
+          "tag": "dec04_calibration_037_fine",
+          "input_sha256": "d9c9fdc7fd04d2098013c276de64d452b2e638d0ece6499c68f7833b809cbe2a",
+          "result_sha256": "e128436f1d095defe790146663518b2d9fc7cc6fba896968a7f6fb8df346ca10"
+        },
+        {
+          "tag": "dec04_calibration_038_mid",
+          "input_sha256": "893f28d7348d3e40af6e835b39b38b2e3eb07913145a788e5c0ae0a68cc9ce47",
+          "result_sha256": "39ed26bf48d54ddfb366a78b442d2405bfbfd72adeb7128874cafab4fe3e713a"
+        },
+        {
+          "tag": "dec04_calibration_039_coarse",
+          "input_sha256": "f208c7ac332cd6813523645e8f0520588c958bf0c8b7a3e1caa8a1fdabc564f8",
+          "result_sha256": "dd1708275785d1d5fecfc4bc3af0d81e0dcffb8caef2903f8e7fafc563554a55"
+        },
+        {
+          "tag": "dec04_calibration_039_refined_reference",
+          "input_sha256": "3d704a5f789a36bc8ca5f8622a596f6b6be1bcbb9006e07a4195ee506c3a6337",
+          "result_sha256": "946a2256b56c8431a72da3117a5d36ce3a84e4c939b98592e6d9df76760ab8f1"
+        },
+        {
+          "tag": "dec04_calibration_040_extra",
+          "input_sha256": "fc57b4db86e4ed485e6b6072f81527ff37f496296fe602920eca581fc0c19be5",
+          "result_sha256": "b55defc8a86fbc9c7ca5803e5f53834761422c023d8717d1d41c1eafea6ad7c2"
+        },
+        {
+          "tag": "dec04_calibration_041_fine",
+          "input_sha256": "6f6d395c517d6f42ce1cbcbef7f34af9ab25ec66cb3cd3b4c693c1af9b449819",
+          "result_sha256": "3cd60151896b94dfd17a84bbb0ebb55f21b815bdd20c62a1d82c95e93f453314"
+        },
+        {
+          "tag": "dec04_calibration_042_mid",
+          "input_sha256": "2c5b0842ad062b5268b4ebc486f64a808056de42e865907cad66176451ecd728",
+          "result_sha256": "2d85acd19ecf2c3869a86d28723d49e7212f344a24976258401f5430da24fd48"
+        },
+        {
+          "tag": "dec04_calibration_043_coarse",
+          "input_sha256": "25405e6ffbcccf0a0b3ce4e998a5f474313999bd40d3d563b3f005c4b30d0fdb",
+          "result_sha256": "7ab6c30f00b3dfaf884b7f6b896aaffd6f970e94f081605c322f5a953078b076"
+        },
+        {
+          "tag": "dec04_calibration_043_refined_reference",
+          "input_sha256": "349edc08af1add3c8e40f09ffb30b3365de7ed29ac3c56da3c3c2cd935c70515",
+          "result_sha256": "7e881836e81c341e44392721229f34ff786ccb6e890a9ba9c737bbba1a25dc67"
+        },
+        {
+          "tag": "dec04_calibration_044_extra",
+          "input_sha256": "a7b9c989d1f5cd1624c74137e5bb72ab5856e533bb7836ccd348e0ecf4cd168c",
+          "result_sha256": "b3aec0696a4bed96f8ed7db23347db0de6a3af3ae19b578946e493e076c76008"
+        },
+        {
+          "tag": "dec04_calibration_045_fine",
+          "input_sha256": "53274cc50890bd15e484360a43e80779286ea9498a001fab27f855d3acfc6870",
+          "result_sha256": "afe87ad1caba01c47fea3d54c122aba9616201596c6a613a74fd44b82e49591e"
+        },
+        {
+          "tag": "dec04_calibration_046_mid",
+          "input_sha256": "3ae02eb3ae1402121d9fbd6f807c34dfbcce9c80aedd21f7608968b64e71eaef",
+          "result_sha256": "ed6f5da4163d5d2c5827ba06688b1782ba5c29c770f5eeaa232d26bb79f724b9"
+        },
+        {
+          "tag": "dec04_calibration_047_coarse",
+          "input_sha256": "a06e6354b529f432d922f0255db6e3943f7093adc7e3378b049c58e0a72bd0c6",
+          "result_sha256": "ae1277c1cc5801f6f72ec05bd7bc3686e8af4824ed70b55c7b77b888c14a2276"
+        },
+        {
+          "tag": "dec04_calibration_047_refined_reference",
+          "input_sha256": "b5108241b0b20725f014ffe77d35ab980310a4cbe0bf48486f59fdfdba26bfb5",
+          "result_sha256": "18778e43dcf29101f45a86b9512922eb00c76f72e7f04200414527777af22f55"
+        },
+        {
+          "tag": "dec04_calibration_048_extra",
+          "input_sha256": "c678c2f13df468a8479a412d71574904b6b4412759d192e59c31739c3bf8a773",
+          "result_sha256": "2e273ad82dedcf7d750af034d8879daf1fcd87d46e5b4deeac5a37df16762108"
+        },
+        {
+          "tag": "dec04_calibration_049_fine",
+          "input_sha256": "461fefb386c02aac00a7235ff24ee51adfb6b34e63113541bd8abd632551d806",
+          "result_sha256": "44c443136c4923a13ce75eec72f3f83c431925096aa31c78d6c52e376a1dc028"
+        },
+        {
+          "tag": "dec04_calibration_050_mid",
+          "input_sha256": "1c85d1882fc959de0afc1ca4b123e8c38a1ff53158ce19475febd71559134b77",
+          "result_sha256": "84a5af1434500e477bcda01cca96ee40cba89b1c7e57f153385bf30f6541e713"
+        },
+        {
+          "tag": "dec04_calibration_051_coarse",
+          "input_sha256": "48e5f667df4029b98fcc35ba6f790fd5294b1a4d7a5ff3c80b05c8e4fa184a45",
+          "result_sha256": "ddf94c94d0bc856929e65e9f6bada6474610b8c698f21fcf27ebb4bb63ada0bc"
+        },
+        {
+          "tag": "dec04_calibration_051_refined_reference",
+          "input_sha256": "b042f5785ab98c1619d6a37c73a07e726bfc97b3c2e588070dbd4750cffbca0f",
+          "result_sha256": "4c5a163eb40f3958781ef0c9542ecc42557e701220a1414a0b1f68a63b28194b"
+        },
+        {
+          "tag": "dec04_calibration_052_extra",
+          "input_sha256": "b14bcfa34a7a34bb919878d0495b04166ed07740860acb87c1b7530db135d1c7",
+          "result_sha256": "9713bf219d56c8f5ffa3405d58d5b0ebfbd00703125438355020b51e415a7e7e"
+        },
+        {
+          "tag": "dec04_calibration_053_fine",
+          "input_sha256": "722ed32fb2a4682155c53f01cd73908947cb66b2c033ced887eebd92f1855a9a",
+          "result_sha256": "15679304c10cd89406a5de49d16c06fdb6c406f9ccd59cbc55817879c018424a"
+        },
+        {
+          "tag": "dec04_calibration_054_mid",
+          "input_sha256": "ba44bae046c2d4af4db423bd3e7a8cfd3a219905d34b1baf50717b673156e7e4",
+          "result_sha256": "a48d44aa5c6eff4063d5fb4396f46a8956e273967226a1726aa9fe587b7bf53f"
+        },
+        {
+          "tag": "dec04_calibration_055_coarse",
+          "input_sha256": "e49fcf4ef8a071180719faf69c6ce7d5bdb3305862a28fc64758b8883fd96eb6",
+          "result_sha256": "59355a39b045848714802f4c0a55915eae498f8433b416e5703870eac751eee5"
+        },
+        {
+          "tag": "dec04_calibration_055_refined_reference",
+          "input_sha256": "71d36f0a385df5837e8c1f536037b96a186b8135069b5280004696c29b9043d0",
+          "result_sha256": "19cdbc69fcfabd7e4a9c889124dc33f49960c8e0aad6a23884aba8ef43845771"
+        },
+        {
+          "tag": "dec04_calibration_056_extra",
+          "input_sha256": "f210283fc856c37f16af0376681b0831e96b7978cf3fcbfddd70dd0e6b7356f7",
+          "result_sha256": "ef4746483bf6c9a08ea185ab912f6f4fae969ade2fb8a5bd9b740d7adaed46af"
+        },
+        {
+          "tag": "dec04_calibration_057_fine",
+          "input_sha256": "9e3a6183621a6b1589e6e643d2422eb915088d9ab7cdee53f3563f16fc3a3102",
+          "result_sha256": "8b6521ea0e37452572b87ed7f96452277cf263c70a27838399644d04f9c45130"
+        },
+        {
+          "tag": "dec04_calibration_058_mid",
+          "input_sha256": "5184e8262293958a685d24f1fb651c570aabebb31af615bd9afe6b8a935d1245",
+          "result_sha256": "50de0adebd6b324ceb84a6936335d0018f3d530dc9f0de9da2523e5391e7274e"
+        },
+        {
+          "tag": "dec04_calibration_059_coarse",
+          "input_sha256": "785600aa7549c22da008d439ccfd8fb627f65d923871a41800abc3b22a8bc3f0",
+          "result_sha256": "dc6551231afdc2a0bdbe329f3ae7c926b4a3d75d6cfe9bb7be422d0fa5cdf49d"
+        },
+        {
+          "tag": "dec04_calibration_059_refined_reference",
+          "input_sha256": "18d1380e52d1f3a92f6831169c2880e82c22ed86702ef0463e86c637ef69c310",
+          "result_sha256": "db580ed93e80e941b01bc1393f6d0a3368ea9f9a112c1bec12519b0a08e31302"
+        },
+        {
+          "tag": "dec04_calibration_060_extra",
+          "input_sha256": "057f4993dd1369da71b53a3ee8627acc1939630acf549037bbdc6f9089892b14",
+          "result_sha256": "88c4785b7547a878f69cddc352dcb2670aa9a46e452d2054f88fa337cfe66e66"
+        },
+        {
+          "tag": "dec04_calibration_061_fine",
+          "input_sha256": "acc519fd7df76d0d2417802403c0cc99fbb266638aee184d32800da9e6fd7aa0",
+          "result_sha256": "0a4036f4f71fc67822e0a38c3310b6917783849134158d6a4b898ab1cecd4392"
+        },
+        {
+          "tag": "dec04_calibration_062_mid",
+          "input_sha256": "fd849ab566c9c7fb3efbfbf16aab72c20bd7380fcbb887b41c490a8dd77fc8af",
+          "result_sha256": "95006240ac6a339f6d213991893d950762b5ca0499c0d8a92066990a2480b5b0"
+        },
+        {
+          "tag": "dec04_calibration_063_coarse",
+          "input_sha256": "d133ad2b748a46730ddf2a8eaa227709c6bd1c129f59decf40e94c04f7df4045",
+          "result_sha256": "839f5d221952c24dabe67fea17fdbffa000c6924980da33bb90eca83b83e5f0d"
+        },
+        {
+          "tag": "dec04_calibration_063_refined_reference",
+          "input_sha256": "beb9094d2998f79580e76daa3af25f2238516b32bef72133e9ca1839cdf30cd0",
+          "result_sha256": "94a8c9c7391c6bea647b760691d129bef159ef4e4db3d475c74c39cacbf3df01"
+        },
+        {
+          "tag": "dec04_calibration_064_extra",
+          "input_sha256": "ea52194a48d623532797c1c1fb270c269ac4eb306accbe6d4c800c524eb9aee4",
+          "result_sha256": "464b11bc575456f195616319180c2e9f5dba91b689d0f6abab6bdc34077180ca"
+        },
+        {
+          "tag": "dec04_calibration_065_fine",
+          "input_sha256": "8410b8523a2dd1a0e787befa2e7340e5415ade278d10e74fb2ac120c8b561a0e",
+          "result_sha256": "ee0d8b4a1bff33ef18ecc43479ce8c876da8bb5674da3e4d4d353c20585b3fe4"
+        },
+        {
+          "tag": "dec04_calibration_066_mid",
+          "input_sha256": "82d15500e5c9969f6965883102433881d2338322bb3bdb1ffdbaf769e10201dd",
+          "result_sha256": "8bfb990b70ff2644ff59ec66337a04bc81729837bb5f77dbe469354ed0c92f24"
+        },
+        {
+          "tag": "dec04_calibration_067_coarse",
+          "input_sha256": "a703642d6c3d39f2f710d349a84738d2c7694c51b94047c6e2c0c3725f74d5c8",
+          "result_sha256": "7fb57331d261dc76259f3cbb5c5e444cae40d30fffb65910a15d1fc2747a7530"
+        },
+        {
+          "tag": "dec04_calibration_067_refined_reference",
+          "input_sha256": "a41b056d498e1deb1be34ab00c6a66f6eba7f0a836d9a13252abbb9ac7865f1c",
+          "result_sha256": "436fd9ccc03a5c925346d406acbffd20440b3c9b9b2d0f16729583682a9b64bc"
+        },
+        {
+          "tag": "dec04_calibration_068_extra",
+          "input_sha256": "e113a8ef7af18da350a1e35eaaa8159a0aa116f3edba8347ee3de3e5bbae7834",
+          "result_sha256": "47bc5fc894d4c69ee56f53485c46eb76275a4ab44c8ea132ada79abbf2310192"
+        },
+        {
+          "tag": "dec04_calibration_069_fine",
+          "input_sha256": "5dbc6287f8dae65506a8827b40212e4836c26481a1e5ff7feef33d731cf6749a",
+          "result_sha256": "ceb842903c0fdeb290f2c3f4c11c257d5d1c40ca4c689fbe55329d1dc281d85e"
+        },
+        {
+          "tag": "dec04_calibration_070_mid",
+          "input_sha256": "e92c9eb0052ad73eb1a289e454a9b0e1eab8374e74189425a49ef4fc2bed9d8d",
+          "result_sha256": "a5c7d0d0a850428c4d37aaf0061f1cc35a1c1cdd2a0e85728ae02b5d79d789ad"
+        },
+        {
+          "tag": "dec04_calibration_071_coarse",
+          "input_sha256": "5f0e17729f53b0cf4ea3c8fef0f0ff533303d9eba454fd6f53e4718aa6b6196a",
+          "result_sha256": "23e7df94edca4f94df0593192b444782e7c1bae094adf1364a1e070db88c50b3"
+        },
+        {
+          "tag": "dec04_calibration_071_refined_reference",
+          "input_sha256": "6164da123cd3f59be527bb898a709c4d3eacb1bc18ae31af0a655b647155aade",
+          "result_sha256": "67f02d416027a210a664c60678849ab33c75e9bdc60136adf9896b9730c6b220"
+        },
+        {
+          "tag": "dec04_calibration_072_extra",
+          "input_sha256": "e669dbb0e632bf93cd71f3191adf4f7ce871c757eae338f56f2a4d52402958ea",
+          "result_sha256": "fbd945ea4955b46372219a407df31102993f5b70dde4371d2da3d0af9a8933a1"
+        },
+        {
+          "tag": "dec04_calibration_073_fine",
+          "input_sha256": "7374787311d3845fbc36026bd844b028cfba5b8fd1e932da4a2c332ea576726b",
+          "result_sha256": "4f41af0d15e680b735423e4249406e5427236cbbef7fe2e8779f1712143fe6ce"
+        },
+        {
+          "tag": "dec04_calibration_074_mid",
+          "input_sha256": "9b1c8575c4ac5f127733da53e52ea3ec1a547d2f85a9b8ac3d999c7ee0ab984a",
+          "result_sha256": "2926b15a6410b459ffa7358a54060b9c68bf7d09adf089e120f11b641ffcce6d"
+        },
+        {
+          "tag": "dec04_calibration_075_coarse",
+          "input_sha256": "305a0fb79ee338cff19068c67b16efa1802fe76cb40d5b1c601765c43a4326f7",
+          "result_sha256": "1b2fcc7376fa7c364049e69a0e290db2991107a8bfce0f3a39c4d3ee901e15cd"
+        },
+        {
+          "tag": "dec04_calibration_075_refined_reference",
+          "input_sha256": "b311dfdb87efcee4c4a4ee516547585c5b540a10be3c97681a7db0d510deeece",
+          "result_sha256": "51f7ee8d2774752258c756b14eb5bcc5176f0fa881cb2f469303ff36248e1033"
+        },
+        {
+          "tag": "dec04_calibration_076_extra",
+          "input_sha256": "cc7d70063ff74dbd1913b5381350d54eaf4967d89390a83c4050b98b25e61977",
+          "result_sha256": "964ed339408ca1930c09cd23edc0560e6b8682a01dd2884fc4d7c54800d2497e"
+        },
+        {
+          "tag": "dec04_calibration_077_fine",
+          "input_sha256": "6967a14b0ca53b8d0c9f7e90916a879c31e35985b85a06f0d1cfc2f5b09f33a2",
+          "result_sha256": "ca2d483d41d69f66177e53bdbb30d0d74e3ef1d5aadf9d17ad6cd0456e96f7e3"
+        },
+        {
+          "tag": "dec04_calibration_078_mid",
+          "input_sha256": "f2c4df1c3a345a4333687e5582b970de34b6b3cd3acd0f317c19ea6703cfe953",
+          "result_sha256": "86d27696e9663084533d1e1ade1d8e3cbcfc196873368b692e8aad1b8aafa2a1"
+        },
+        {
+          "tag": "dec04_calibration_079_coarse",
+          "input_sha256": "cb2f94cf624e392f14db727539d2e4cb4c8884ce23f61e2cdfe70837840a48e6",
+          "result_sha256": "c621c984f7de59f93bece6d13865b3e8139513468320bb88f92e161870a43f34"
+        },
+        {
+          "tag": "dec04_calibration_079_refined_reference",
+          "input_sha256": "3a57a867ee3b6172e623f6d3ea7c4932a202d096f48290205cbb8556de6a9fe6",
+          "result_sha256": "e03d0c4e184eb5edcfbdf5505a4ce99216d32082f58ef6bb6df9074a539ef436"
+        },
+        {
+          "tag": "dec04_calibration_080_extra",
+          "input_sha256": "20465fee1e5578821f105870ad8f6789f9c83237708f44f361650c4938170d9d",
+          "result_sha256": "cd390d9ae28cb4bea74632db40682296a49fe9d560ed645c6108e1080be8b481"
+        },
+        {
+          "tag": "dec04_calibration_081_fine",
+          "input_sha256": "cf89e45e27d1a5868863969695b393e84b8fbec4a47059be5c1f20a1a73cfce7",
+          "result_sha256": "66821d3ae3106fe352eac40272ff0fb010dc293dae1082b3b8ccc9eeda75f9da"
+        },
+        {
+          "tag": "dec04_calibration_082_mid",
+          "input_sha256": "3154b51c69ff007bf6a066416ffcd9380c3e50f3465d7276885e3df27f3356d6",
+          "result_sha256": "2adfd85d86401f475eddb4070be7d30b71da85ab98fe329b2d03e2e2a3538e41"
+        },
+        {
+          "tag": "dec04_calibration_083_coarse",
+          "input_sha256": "4d72c3e354b487054d0290026af407549ce7b141f7e4c9070e781d7419420068",
+          "result_sha256": "c5c00e10973771c9f1e07c166c9f2696278bb33025f3abe0cca1b7d3bbcb6d1d"
+        },
+        {
+          "tag": "dec04_calibration_083_refined_reference",
+          "input_sha256": "ec8d7f5b056c968585e78392f0dc83b35f7a9e156c0f63b8eb8817d8c45adf7a",
+          "result_sha256": "bbe154a9e88d90a4657863a04f0db5114effc022f67f444d6e1c2999907f20e3"
+        },
+        {
+          "tag": "dec04_calibration_084_extra",
+          "input_sha256": "f6a0ac23014eb7eac0c6a118804be51f1509933b3b564320882ffd6d469f20aa",
+          "result_sha256": "29778104f4cfbda32c4b31ede1e57f5bbaa6365c64454d0bc5c49d62857d5c11"
+        },
+        {
+          "tag": "dec04_calibration_085_fine",
+          "input_sha256": "d3cb12db48174f2586004b1c69b4c4f67a4fe5f85fdde94017df7480c4696c9b",
+          "result_sha256": "95da30fa1d2bb835e2e7ccda65f07a9436ceb4617006986b8b18aadf12a02b51"
+        },
+        {
+          "tag": "dec04_calibration_086_mid",
+          "input_sha256": "4fd12257d923aa464ed171d2306298479eadeb9ce38003ac8abff7b7a0b901bc",
+          "result_sha256": "dcaaf5500b5e8335df287bfb491582e4253057ec0d3fe4088830eefad2d1ed6f"
+        },
+        {
+          "tag": "dec04_calibration_087_coarse",
+          "input_sha256": "1326dbffb41b678cf424b9f559dd924ecd93210d6b5513aff67c2b16dcc36d86",
+          "result_sha256": "ac8fcc2032d2d939779ce8c24b7ff02609a95cf856b737f0b5fe3254a5bee838"
+        },
+        {
+          "tag": "dec04_calibration_087_refined_reference",
+          "input_sha256": "72fd641a38e91757efe837144edd172a3cc13d729d396b27cabd97db746cc841",
+          "result_sha256": "68963fe2001bfe0ab726aa892acd398d14e633c9eb8015c5931f3d0ed5c224aa"
+        },
+        {
+          "tag": "dec04_calibration_088_extra",
+          "input_sha256": "2d6e3c73fe1b5d020e56135a5e59b3d0985f2a9eb947e9d2de2f38e1f8cdba6b",
+          "result_sha256": "ef5131f5d385a29d3c5c80013ae996f6a85a2cbb9e1a51f13e0c43270ec98948"
+        },
+        {
+          "tag": "dec04_calibration_089_fine",
+          "input_sha256": "63bf2f77a443a12913f3f33c2e7a411963d27a4023fd685946aa4050be653cd2",
+          "result_sha256": "c5aa05a795eed4ae81ea1296ad62360c562d954ba82c75d1848f3dde27173cbd"
+        },
+        {
+          "tag": "dec04_calibration_090_mid",
+          "input_sha256": "a5590ccd3eeb41565cee7b4bb5b9076b6c8a6b1cf4dd48c7aa91430a8c913a32",
+          "result_sha256": "6b0a2afb3f6be77842e6f31816a763b3735da905302578051fcd18391a6e00e1"
+        },
+        {
+          "tag": "dec04_calibration_091_coarse",
+          "input_sha256": "9ea1b4567c4be6d375c4352020e6671084240b19927f304daa7bdb65be8481b1",
+          "result_sha256": "3e58bd8ae4375d6a1ff08dfabe4c8b919093a0ebf1c8128c02cd56657ba934d1"
+        },
+        {
+          "tag": "dec04_calibration_091_refined_reference",
+          "input_sha256": "a07fc4d7dc9b54192251b04d798036415f844f2980f53d1c06f868ec76c53beb",
+          "result_sha256": "623de591ea7bbae03d9c601c04a70b48a51c2adfddf3da9ea5b4240ce88566d0"
+        },
+        {
+          "tag": "dec04_calibration_092_extra",
+          "input_sha256": "554285040e3df4f6e58fc856a1db1556013983a2135564c48bfd16d7727645b8",
+          "result_sha256": "9e4e07385f3782388570afe504ba1da81788d4405493f37095b6d399f0064dcb"
+        },
+        {
+          "tag": "dec04_calibration_093_fine",
+          "input_sha256": "1627824218fe63c764eddf8feb3da11392413c848da0f0859be0a822ebf5e560",
+          "result_sha256": "0e1c4b3d3dac418658e1b60e8e84126748f6ab69abfcf07e351b15a9d6159d0f"
+        },
+        {
+          "tag": "dec04_calibration_094_mid",
+          "input_sha256": "1b732cc1482d7326ec0a7270fb4edbd1413c99bcddd741509a63eaaf68024544",
+          "result_sha256": "a728c5db0fdaa5d9ecc54aa2751de0ec86401ef80fe619da66729d085e2e537e"
+        },
+        {
+          "tag": "dec04_calibration_095_coarse",
+          "input_sha256": "9430d4fefecd5ba0a759a3bd3b1ec294f443326b2009b5cca99cfa5e82dfeb51",
+          "result_sha256": "347acecd3f4e3a01856b5dbf8e1bc21f91eea167b421a82fae5258cdb3ce0d8d"
+        },
+        {
+          "tag": "dec04_calibration_095_refined_reference",
+          "input_sha256": "455a399e57f2d527f40fbee228ad9cd73fe6e204182fd982dd5aaad3bf799e5b",
+          "result_sha256": "ef17fa45f79f570093dd843597764b4d205f4583bc10d472c88f13323410ee2e"
+        },
+        {
+          "tag": "dec04_calibration_096_extra",
+          "input_sha256": "98acb83ddfbfabc37108da504e9345151ddcfbc82f63cd79a92e188d53eaa95d",
+          "result_sha256": "67ce10da2336f11f6229d5fa6f60d3bd67f3c40c01d7e457adf2d57e3bcd6ba7"
+        },
+        {
+          "tag": "dec04_calibration_097_fine",
+          "input_sha256": "54827ca9c5e6eb1b7cc3bcc8e6f0eea91e07490897c6712caad7ee887c1db9db",
+          "result_sha256": "bfaebef49cf94505d8494103aeb760c3ef4debd5e5fad6a22f438d24ed52a649"
+        },
+        {
+          "tag": "dec04_calibration_098_mid",
+          "input_sha256": "1f431594ba5c4b9c963dabc973e948e16f53449f5e8417fb1c3c4be25bfe85d3",
+          "result_sha256": "e50164f6cb24942f17e2ed29ea8840e786474414cdf98e39198d730ed00edb0e"
+        },
+        {
+          "tag": "dec04_calibration_099_coarse",
+          "input_sha256": "3a5e8e8782a9a476fd19db12be5d77d588f7decd291d5e3dcccd0ec5c80398f4",
+          "result_sha256": "689b4e97ac59de5427b0a2279727c1a211afe28ee8f132ff28c79d317816363c"
+        },
+        {
+          "tag": "dec04_calibration_099_refined_reference",
+          "input_sha256": "89d5026d8dc29a8aaa1afb934ae32dc739b6696551e8815c88f97e7997a46ffc",
+          "result_sha256": "687f518069ccc2cffc4012c7db7e5cf57c409571719decfbe639e80e92cbc473"
+        }
+      ]
+    }
+  ],
+  "retry": {
+    "worker": 3,
+    "attempt": "calibration_retry_worker03",
+    "clean": true,
+    "exit": 0,
+    "errors": [
+      0
+    ],
+    "warnings": [
+      0
+    ],
+    "literal_error": false,
+    "complete": true,
+    "operators": 125,
+    "original_status": {
+      "worker": 3,
+      "requested": 125,
+      "successful": 125,
+      "exit": 0,
+      "errors": [
+        "0"
+      ],
+      "warnings": [
+        "0"
+      ],
+      "literal_error": false,
+      "complete": true,
+      "elapsed": 235.31428459999734
+    },
+    "log_sha256": "f3a46a35f92caac60865177f0ff54b25a26305764bb259f9fce21b37bcb67df4",
+    "batch_input_sha256": "0f1b42d931abde3e1b05cb357172ce85695bf3554ec03211874ed39cbb234e11",
+    "case_hashes": [
+      {
+        "tag": "dec04_calibration_000_extra",
+        "input_sha256": "2abf9fedc184f7dc8a9bc6a39d6dc7b4ff4ec9edfdced0845847e12d32ca6910",
+        "result_sha256": "14553e5faa5c2294ccc908a7001e362a8712052fd3a4905233e2d5d3afe4f92d"
+      },
+      {
+        "tag": "dec04_calibration_001_fine",
+        "input_sha256": "5e9181af9b5a69009c9c7b6ae468d6d3d0ce9e1eb5f578f600d6fe952ae00e3f",
+        "result_sha256": "c83b4d439536f0641b479998dd1e46234db40b4f39c347cbe21773b97eb16091"
+      },
+      {
+        "tag": "dec04_calibration_002_mid",
+        "input_sha256": "8119e6defa318d39adf299748c94bca4dd52a1c12e2d1b3a7d3a630b2c3b92db",
+        "result_sha256": "2d04f72a56802c718a582c6a7edc971ececad89d78c28c6f00f6a3dbe36d5a5c"
+      },
+      {
+        "tag": "dec04_calibration_003_coarse",
+        "input_sha256": "e3e873a99458dc845030d87b63c036fc11afc8c73e12f81b5d4f46e375d014b2",
+        "result_sha256": "bc5ed09f332a24801ffeadd4bd703e636420691f9e70dc76dd7677e909f8ee14"
+      },
+      {
+        "tag": "dec04_calibration_003_refined_reference",
+        "input_sha256": "8880aa0c151242aa951ac5a50db5fc037bd040701a8f147a012e746fc3c5fd24",
+        "result_sha256": "ed06066bd5242ee4a3e99077d256853ae6c2da313b9ceb7d452f43c004dd5fbf"
+      },
+      {
+        "tag": "dec04_calibration_004_extra",
+        "input_sha256": "9e079b13a83cb4588e530d4541a455b5f4162f6745d75c32491f75197f428a4e",
+        "result_sha256": "3b9acb89aff651a708fb3cdce0c99c18248eac01a415cb775779c05f59604e01"
+      },
+      {
+        "tag": "dec04_calibration_005_fine",
+        "input_sha256": "b5345dad8583c4ed2a302d147585e0ed8d849a0055bc53f7574b0f8b315a9e45",
+        "result_sha256": "c0b0da40f5f4e9c845cb6af989bd97c18457b41d3edc9d6a293bc11c1bf96170"
+      },
+      {
+        "tag": "dec04_calibration_006_mid",
+        "input_sha256": "21bdf66ed5757ca7dde764a812d44055c86951790237aaa90c17d0bb4baf297d",
+        "result_sha256": "d30d302883c8ac49310cddaf59496a3f22aa44367629a13832959d5b1fb306fa"
+      },
+      {
+        "tag": "dec04_calibration_007_coarse",
+        "input_sha256": "5d7be43d0cf13a37fe2cbeb5469b57250145c79f873413c10ceb80a5eec18788",
+        "result_sha256": "18fad0ae0b86fdec8d00e4d662a63c1ebdfd0d7f092d9d8d6fd29c00868bc3b2"
+      },
+      {
+        "tag": "dec04_calibration_007_refined_reference",
+        "input_sha256": "f951e9b7ca3d54234fa656d044894f018f81c96acd842d95eca35b3d9c69c62c",
+        "result_sha256": "6047982b09a45a169084dba194eaef564079ae0a62ca7fa0c5a50473213c3171"
+      },
+      {
+        "tag": "dec04_calibration_008_extra",
+        "input_sha256": "482e561e2732c6ac5fd4d2cedd0ce0d9ee2099b451a50d0d9a69fca2c46622ba",
+        "result_sha256": "9f48f0652053574d5516c9cad9f7326e33bfb4bb58abb18fb0663bf25bb9ec2a"
+      },
+      {
+        "tag": "dec04_calibration_009_fine",
+        "input_sha256": "7002a97eb425b7993a3052c10b0fe53a51da36a53d8b263427d140b10589c63f",
+        "result_sha256": "252e3b30c99d5e16e853bef9a1c9c9def341ca4880609ea85f9c48c8228d5c2e"
+      },
+      {
+        "tag": "dec04_calibration_010_mid",
+        "input_sha256": "277844b5d1ee0d432033cb5b6908e75bc0eb1e708d51ef0427e3190bd874c789",
+        "result_sha256": "80fdf50adcac1b85ab47a0af223444c908896d028e6645d39972843e2852610d"
+      },
+      {
+        "tag": "dec04_calibration_011_coarse",
+        "input_sha256": "819b7bbfe83385e606ffde3ef942818076ecd718c194b1b58f9529f0541123f1",
+        "result_sha256": "369c88c6ecb4073ffde33e7a112ee4566140682e04d0ed322182b78c83a0fc8b"
+      },
+      {
+        "tag": "dec04_calibration_011_refined_reference",
+        "input_sha256": "bce1eca681d75a93d20b31f291cf64c125e11bd4c06cff8814c78d3d5d829b34",
+        "result_sha256": "176e8b9471a3f1848cecbc5066277d3d4f380a77e2a7e9c5da7d249bae5bbcd1"
+      },
+      {
+        "tag": "dec04_calibration_012_extra",
+        "input_sha256": "f0e42b5546371c0155df1f96ebe6077da0ad2e95da0afb25f644815247523d61",
+        "result_sha256": "a697261ca54a6d0d5b08f4a048c166a49a19e6b3e099d9a5865b5b589a977ed8"
+      },
+      {
+        "tag": "dec04_calibration_013_fine",
+        "input_sha256": "e1919e6e150499924e762fd709a7bea2204b57ac4aa491718994d80b67326862",
+        "result_sha256": "a7facd8c12af9fea31cee91ac41da515afecca980b84b0731735a0b9c0c03569"
+      },
+      {
+        "tag": "dec04_calibration_014_mid",
+        "input_sha256": "ceaaa5935efb19f15446c3d3e0ea4b6a3a846e4097bc4cdf4c0b0d14160f5574",
+        "result_sha256": "c1acf66d186727394cd920bb8595dead90709994d9c903bfde64bbd8032b33bf"
+      },
+      {
+        "tag": "dec04_calibration_015_coarse",
+        "input_sha256": "80cfad9e8af07920a14b1e3c7cfed196c36aede5e323886e0edf18a13a4012f6",
+        "result_sha256": "20d8657111306b6e9162fa10de7afa5c7872c8b146380623ffe5ad303df86fcc"
+      },
+      {
+        "tag": "dec04_calibration_015_refined_reference",
+        "input_sha256": "4833073e0439acb38d0751064a27a092391d57d77eddfe1514032e1028a48d7e",
+        "result_sha256": "e75cb0a3f248c01894ef426e8c638648d15fe0e7b31c57fb6c8ca78f540f5dae"
+      },
+      {
+        "tag": "dec04_calibration_016_extra",
+        "input_sha256": "ad4df85da770a3076be37144d97baf646307d8950065e71d5a9c2c4aeb923d05",
+        "result_sha256": "0214df081419834701629d14af83cef1642f121b17f9cf01e96f07850c71e035"
+      },
+      {
+        "tag": "dec04_calibration_017_fine",
+        "input_sha256": "783773974927e7a3541b5ba1a9ff51a7d148d2c222aec634489c74a76c023329",
+        "result_sha256": "6eb7de39ce47ac4a32809c8bfc7125d4892995f3e7ef67fc29ec6d502f0c0107"
+      },
+      {
+        "tag": "dec04_calibration_018_mid",
+        "input_sha256": "25bb37e2f9f1bf23545e2d1e18491e6570c556ddda9dd383d3a490fcda236ef6",
+        "result_sha256": "21462d8b05daa3b013071f48927b4214df65546ae85dc1a87c845426c7080f87"
+      },
+      {
+        "tag": "dec04_calibration_019_coarse",
+        "input_sha256": "b34576099654bb49e481ab064de7f24a487e4a073013939fb3999a5d30186777",
+        "result_sha256": "f86f6c4c9fbd4a5d8183bc2a1774d3bf314ea731f4458ff1e2f5e3e0b71cbc77"
+      },
+      {
+        "tag": "dec04_calibration_019_refined_reference",
+        "input_sha256": "b0bbec3b76cc858250d066cc111e52aa07cb836e3aad1f36f5fb231ca5e3712a",
+        "result_sha256": "3815465a147c3736943f0ec0e55972f97aab29f75958694bbb9fa745eb1b8f8a"
+      },
+      {
+        "tag": "dec04_calibration_020_extra",
+        "input_sha256": "230776bd6cdfba09c6bc016912bff610e5e44e0de8b776cc4adda95208def949",
+        "result_sha256": "c9ab69324f991d32e7c620688c22dedec700a2e98beca2516c846367dd92721b"
+      },
+      {
+        "tag": "dec04_calibration_021_fine",
+        "input_sha256": "23928a898b3b0bacd467edfa6bb4acfa56a8bb0ae5fda5f5de50bdd2126d35e5",
+        "result_sha256": "469c83771a1d63150b5d1e33c8a62327534a1b21da7d83d027afec49ac47c708"
+      },
+      {
+        "tag": "dec04_calibration_022_mid",
+        "input_sha256": "9acb41784ff9de50d59d6b5ffcf0605ee1916b9f6f901841b0e51c974432cda5",
+        "result_sha256": "2a02a3d3a0dbfa38757d1104aa046ebd5cd357f5267c8096b440065602b50f58"
+      },
+      {
+        "tag": "dec04_calibration_023_coarse",
+        "input_sha256": "90cf4f2efb0aeea2666bef8b428093d25bbec62d07ccb27f931af9066b719031",
+        "result_sha256": "89eab91617979d58b3f6b466fe6366547c824e8ab9c52ddb78ceda76e461c788"
+      },
+      {
+        "tag": "dec04_calibration_023_refined_reference",
+        "input_sha256": "4bded4776a43e0f7c61f1b9cb6813b9f425ad7f6cf0f8e8c2cb6b92b67200946",
+        "result_sha256": "e515ba9288693ac1324cea1f27450e5fccbd19a0c490fe8bc8e39f4f02888b6b"
+      },
+      {
+        "tag": "dec04_calibration_024_extra",
+        "input_sha256": "b0ff02461e38ff1ca25a5693c1e970a46f953713c0e4cd739fc3f48fc8857666",
+        "result_sha256": "8f35ddaf2d3fd9772379aedf0208db80be79b87945bdbe303c8ec5615d03d675"
+      },
+      {
+        "tag": "dec04_calibration_025_fine",
+        "input_sha256": "e6f70aa4a886d8e38b4985c2b0ed778a3f9eb1b75db6ac8f2a68c22b8ac0e6b2",
+        "result_sha256": "eed29b236265ad6e623e7520bf6f842806e5829515d9b2164c4361eb4daecb06"
+      },
+      {
+        "tag": "dec04_calibration_026_mid",
+        "input_sha256": "9be5ab30cb43bfdffc88d238a17fd8aa315a661756786f5068c08077b4d29d11",
+        "result_sha256": "7453cdd393d1151d818e863d44f009293913f0dc9956baccfa045d9fe2835f02"
+      },
+      {
+        "tag": "dec04_calibration_027_coarse",
+        "input_sha256": "9a3b774daa272d6a8c400120ff8ceb74ff1c8281b61bd54b69720c4c7155c943",
+        "result_sha256": "09d7c6d2a7623e394e0d119be1f7093f9df25f976c722c5189e08998bfb98077"
+      },
+      {
+        "tag": "dec04_calibration_027_refined_reference",
+        "input_sha256": "fda87b3b5157d82fa69d7d7b6742fb34d759233fb1277baa446431ed5ebb48e4",
+        "result_sha256": "04dd3fca1dd6f6cae60ba49ea67b63838252dd73317361a95dd66b07683eefe8"
+      },
+      {
+        "tag": "dec04_calibration_028_extra",
+        "input_sha256": "278911ac7cebc36c9c671620b6ec7ab935d2c69052f0d05ca632a26542f892fa",
+        "result_sha256": "489bbb4e4c71b4844dc21e461e01c7394e6611d0351493e7f17b553466d685f0"
+      },
+      {
+        "tag": "dec04_calibration_029_fine",
+        "input_sha256": "68cd4c7151977fb0e98eb761d6a069e248c116ff5b6431a1ea6f48f261156b18",
+        "result_sha256": "a8d3930f7677c168ed2a6033531a72f46ece57c61aba2f3e0b7640d2276e35c3"
+      },
+      {
+        "tag": "dec04_calibration_030_mid",
+        "input_sha256": "c8d911435ea7553654314a3e42f4f158b2fdbdabb9d5bfbbe271c74ef33a8dae",
+        "result_sha256": "a0d85f021eba92c1d88163f63b8c728b07b5d2c0ed03977b0044e9f59eeeb0b0"
+      },
+      {
+        "tag": "dec04_calibration_031_coarse",
+        "input_sha256": "ec5b9606cddbaa5c2cec0aa4c31042a5f6dec9ce2117162a70732d53e78c210c",
+        "result_sha256": "732218b9cc11cff51a8fd3858e53b4592444d12a282c12f48681e39fb8bbcda6"
+      },
+      {
+        "tag": "dec04_calibration_031_refined_reference",
+        "input_sha256": "fe570b9c66bd9c7b47c55aab1c5cd740d3bee6c56c3a7ca71975791578666c38",
+        "result_sha256": "32d6b171fb29790c7d04cb2878e0488760af073978fa0e1492c77b104ac00af9"
+      },
+      {
+        "tag": "dec04_calibration_032_extra",
+        "input_sha256": "2a8c937f9b3b72650fe8e330b35b4d58f5d845ba5a04ffec3d21c4b488da665f",
+        "result_sha256": "36abe3cb9e94641a9af0ba82dd8404368eb2a8b68671a8f556d281dcff871011"
+      },
+      {
+        "tag": "dec04_calibration_033_fine",
+        "input_sha256": "2313490e18b607178973447d0b25945b68d7d4df552633ccbe87993f7825823a",
+        "result_sha256": "5dd228b2123be4938ee7980442680aeae52dd58d0a411fe2f682f53f7b064dee"
+      },
+      {
+        "tag": "dec04_calibration_034_mid",
+        "input_sha256": "5613fd25ffb419716e80de5358d072b49d3c4dd1692bc811e3cca002f19b6127",
+        "result_sha256": "a0f95a55ce8475b1103e2df88e9874569c73e1ae4e5a20870780a6eb51329dfe"
+      },
+      {
+        "tag": "dec04_calibration_035_coarse",
+        "input_sha256": "dce577f936621a0038d2874000b160058190e2ce9fb2a3bb880cba6ab4d54462",
+        "result_sha256": "96d2c9c3f919699953caac7a71833345964e3ca8a5f58d8227665364dcca6c63"
+      },
+      {
+        "tag": "dec04_calibration_035_refined_reference",
+        "input_sha256": "6a7795c974742b2b66585a008c6d478944b78ab2b37319f352bb063de025e356",
+        "result_sha256": "8352839503a497bd0a7618e96af7d7e3194ad7f9c13e177c90fa14ca343c25d0"
+      },
+      {
+        "tag": "dec04_calibration_036_extra",
+        "input_sha256": "c25a33f0630a434b207712f5929efc884e45400ae57d2753583297c813569e66",
+        "result_sha256": "51d9ef207e11fff6a8a6e70fee71a453d36561066e706ef3b6cd3fa3c010138d"
+      },
+      {
+        "tag": "dec04_calibration_037_fine",
+        "input_sha256": "d9c9fdc7fd04d2098013c276de64d452b2e638d0ece6499c68f7833b809cbe2a",
+        "result_sha256": "a554baaee4141a3773047218b9d1f8d3606bb11848323966bcd5e1d289aab347"
+      },
+      {
+        "tag": "dec04_calibration_038_mid",
+        "input_sha256": "893f28d7348d3e40af6e835b39b38b2e3eb07913145a788e5c0ae0a68cc9ce47",
+        "result_sha256": "a0fee02b85344bc233452e03a2fc0303f5f64b73b6e532bf69f30e9d1fe58ce3"
+      },
+      {
+        "tag": "dec04_calibration_039_coarse",
+        "input_sha256": "f208c7ac332cd6813523645e8f0520588c958bf0c8b7a3e1caa8a1fdabc564f8",
+        "result_sha256": "01275bb1e3a403cbae2534f90b98bcd09ac134bb9faad4499b0f432fa0795d03"
+      },
+      {
+        "tag": "dec04_calibration_039_refined_reference",
+        "input_sha256": "3d704a5f789a36bc8ca5f8622a596f6b6be1bcbb9006e07a4195ee506c3a6337",
+        "result_sha256": "dbdd4ebcdbc13264ad707b9b4f6f766cd65ddd727dcefd4a55d4725658dc2329"
+      },
+      {
+        "tag": "dec04_calibration_040_extra",
+        "input_sha256": "fc57b4db86e4ed485e6b6072f81527ff37f496296fe602920eca581fc0c19be5",
+        "result_sha256": "a79bb2c1cc17841fbe5bc107aca2855a4f50e885dedd672576abd2c2843c03ca"
+      },
+      {
+        "tag": "dec04_calibration_041_fine",
+        "input_sha256": "6f6d395c517d6f42ce1cbcbef7f34af9ab25ec66cb3cd3b4c693c1af9b449819",
+        "result_sha256": "fef9208849f9f92dc7fee9d30a894b626aeb5eb8b68e95ae94a1277514b28679"
+      },
+      {
+        "tag": "dec04_calibration_042_mid",
+        "input_sha256": "2c5b0842ad062b5268b4ebc486f64a808056de42e865907cad66176451ecd728",
+        "result_sha256": "b51c625b6cbf5a28760896867155da0c14752bbeaeda6d1feddc3bc974c53ae7"
+      },
+      {
+        "tag": "dec04_calibration_043_coarse",
+        "input_sha256": "25405e6ffbcccf0a0b3ce4e998a5f474313999bd40d3d563b3f005c4b30d0fdb",
+        "result_sha256": "8bb004838184d9ab9cbe950b50b00e1375f2757e31a07ba9706623d203066f32"
+      },
+      {
+        "tag": "dec04_calibration_043_refined_reference",
+        "input_sha256": "349edc08af1add3c8e40f09ffb30b3365de7ed29ac3c56da3c3c2cd935c70515",
+        "result_sha256": "d5f6e4411174ca119f3fb492f51bdc59e4ecfac05381fb3753702cc7d1d37459"
+      },
+      {
+        "tag": "dec04_calibration_044_extra",
+        "input_sha256": "a7b9c989d1f5cd1624c74137e5bb72ab5856e533bb7836ccd348e0ecf4cd168c",
+        "result_sha256": "eef31d81b604ebcb04ec4fa61be261cb3a3cbf7f2bd4429bac555a7f1159ce3d"
+      },
+      {
+        "tag": "dec04_calibration_045_fine",
+        "input_sha256": "53274cc50890bd15e484360a43e80779286ea9498a001fab27f855d3acfc6870",
+        "result_sha256": "4be09c8b855c1a144bc62c594dd790fcfb1de2516015e8face60e40ca210a087"
+      },
+      {
+        "tag": "dec04_calibration_046_mid",
+        "input_sha256": "3ae02eb3ae1402121d9fbd6f807c34dfbcce9c80aedd21f7608968b64e71eaef",
+        "result_sha256": "6eda7ab5813a66ea445a3aef4bd85e6b35cac1363b01a2442be60e97e3524ed0"
+      },
+      {
+        "tag": "dec04_calibration_047_coarse",
+        "input_sha256": "a06e6354b529f432d922f0255db6e3943f7093adc7e3378b049c58e0a72bd0c6",
+        "result_sha256": "43920a202d1c97070a944a411d6059a3f7f4f5b3e2a472b96ed84d624179bee8"
+      },
+      {
+        "tag": "dec04_calibration_047_refined_reference",
+        "input_sha256": "b5108241b0b20725f014ffe77d35ab980310a4cbe0bf48486f59fdfdba26bfb5",
+        "result_sha256": "41a09a1310cd390dccb42c2bc9beac57891dd2a599d678c567883da5989e2e04"
+      },
+      {
+        "tag": "dec04_calibration_048_extra",
+        "input_sha256": "c678c2f13df468a8479a412d71574904b6b4412759d192e59c31739c3bf8a773",
+        "result_sha256": "1ff7583cf03ffb636cc5013b694b99affc7e4708ea2379f0b57fb9c01e3d8904"
+      },
+      {
+        "tag": "dec04_calibration_049_fine",
+        "input_sha256": "461fefb386c02aac00a7235ff24ee51adfb6b34e63113541bd8abd632551d806",
+        "result_sha256": "eece868166ffc8dbc8339bc116eac226032b8986bec69ce718ced2605a1f3277"
+      },
+      {
+        "tag": "dec04_calibration_050_mid",
+        "input_sha256": "1c85d1882fc959de0afc1ca4b123e8c38a1ff53158ce19475febd71559134b77",
+        "result_sha256": "cf9a23b3716dc201af2f5f8738adaf7bf59b775a2abf09cf0443b3cf2ec8d11c"
+      },
+      {
+        "tag": "dec04_calibration_051_coarse",
+        "input_sha256": "48e5f667df4029b98fcc35ba6f790fd5294b1a4d7a5ff3c80b05c8e4fa184a45",
+        "result_sha256": "d546a3fe97f65a328db44c5479a1b3015387c7efa9cabcff050a1d0fafefc136"
+      },
+      {
+        "tag": "dec04_calibration_051_refined_reference",
+        "input_sha256": "b042f5785ab98c1619d6a37c73a07e726bfc97b3c2e588070dbd4750cffbca0f",
+        "result_sha256": "60d2639cb469fc51bcee3f12fe10c794fe81958c1811bb3bb67e571c5984f195"
+      },
+      {
+        "tag": "dec04_calibration_052_extra",
+        "input_sha256": "b14bcfa34a7a34bb919878d0495b04166ed07740860acb87c1b7530db135d1c7",
+        "result_sha256": "179a9a4505574a7768adfcaba54f43233ed400163d4649013d322e421b045e90"
+      },
+      {
+        "tag": "dec04_calibration_053_fine",
+        "input_sha256": "722ed32fb2a4682155c53f01cd73908947cb66b2c033ced887eebd92f1855a9a",
+        "result_sha256": "721a92241dad0bbdf8a81710809004aaa551c012bc27a4c5701cd4f80c80119b"
+      },
+      {
+        "tag": "dec04_calibration_054_mid",
+        "input_sha256": "ba44bae046c2d4af4db423bd3e7a8cfd3a219905d34b1baf50717b673156e7e4",
+        "result_sha256": "4f6b58433ea34d9f6f62ed4978f0778c44bd8ea6ebfc7f9474a134f618b97930"
+      },
+      {
+        "tag": "dec04_calibration_055_coarse",
+        "input_sha256": "e49fcf4ef8a071180719faf69c6ce7d5bdb3305862a28fc64758b8883fd96eb6",
+        "result_sha256": "cfb64ff77cf61ecd0f6336a2a1c148f64a568a4bd56690e02747bf8d334e2a95"
+      },
+      {
+        "tag": "dec04_calibration_055_refined_reference",
+        "input_sha256": "71d36f0a385df5837e8c1f536037b96a186b8135069b5280004696c29b9043d0",
+        "result_sha256": "97df7b443a5a585ef6a03441784c169ab4147830eda234c61c8f924c103c723e"
+      },
+      {
+        "tag": "dec04_calibration_056_extra",
+        "input_sha256": "f210283fc856c37f16af0376681b0831e96b7978cf3fcbfddd70dd0e6b7356f7",
+        "result_sha256": "0adfa4a0760efdf57b53681d54a4c1c2cc660ee243bdc767cb5a59c89828e4ad"
+      },
+      {
+        "tag": "dec04_calibration_057_fine",
+        "input_sha256": "9e3a6183621a6b1589e6e643d2422eb915088d9ab7cdee53f3563f16fc3a3102",
+        "result_sha256": "1b1451d845539d61940eb799346dcc6dde2a17ae9e45c671ce89037232cb5c13"
+      },
+      {
+        "tag": "dec04_calibration_058_mid",
+        "input_sha256": "5184e8262293958a685d24f1fb651c570aabebb31af615bd9afe6b8a935d1245",
+        "result_sha256": "4f668808cf95008c5a4301cfcf570e0e3ba1db086295e2c2ed2c0ee4ab2815e1"
+      },
+      {
+        "tag": "dec04_calibration_059_coarse",
+        "input_sha256": "785600aa7549c22da008d439ccfd8fb627f65d923871a41800abc3b22a8bc3f0",
+        "result_sha256": "d1061c14a4096112360332dfe4533c471aa7cb4264e8280c54f4e9f39a7eea0c"
+      },
+      {
+        "tag": "dec04_calibration_059_refined_reference",
+        "input_sha256": "18d1380e52d1f3a92f6831169c2880e82c22ed86702ef0463e86c637ef69c310",
+        "result_sha256": "569cd24058f42353f152386f9c070e0e84633ab105992553feab58c6b14b5722"
+      },
+      {
+        "tag": "dec04_calibration_060_extra",
+        "input_sha256": "057f4993dd1369da71b53a3ee8627acc1939630acf549037bbdc6f9089892b14",
+        "result_sha256": "9946667cee911ea94d0c73dc1c911738ea121a0f0a190c0365a06650926cd016"
+      },
+      {
+        "tag": "dec04_calibration_061_fine",
+        "input_sha256": "acc519fd7df76d0d2417802403c0cc99fbb266638aee184d32800da9e6fd7aa0",
+        "result_sha256": "8ea3683ff2d0d887a8526f40866a9134688ec400b335628a3be560b48142dc5b"
+      },
+      {
+        "tag": "dec04_calibration_062_mid",
+        "input_sha256": "fd849ab566c9c7fb3efbfbf16aab72c20bd7380fcbb887b41c490a8dd77fc8af",
+        "result_sha256": "332fcae99ac04001d616e127a3b71f2e319352f6f0ba4fd168296e01f5e0c3cd"
+      },
+      {
+        "tag": "dec04_calibration_063_coarse",
+        "input_sha256": "d133ad2b748a46730ddf2a8eaa227709c6bd1c129f59decf40e94c04f7df4045",
+        "result_sha256": "839f5d221952c24dabe67fea17fdbffa000c6924980da33bb90eca83b83e5f0d"
+      },
+      {
+        "tag": "dec04_calibration_063_refined_reference",
+        "input_sha256": "beb9094d2998f79580e76daa3af25f2238516b32bef72133e9ca1839cdf30cd0",
+        "result_sha256": "49a9b4315533a549fd0da5d766c0560a91054e7e1be643c0271d8d6e06364091"
+      },
+      {
+        "tag": "dec04_calibration_064_extra",
+        "input_sha256": "ea52194a48d623532797c1c1fb270c269ac4eb306accbe6d4c800c524eb9aee4",
+        "result_sha256": "e214371457c50c6c425e8223807ede759d9e0ac74ea3077fa20ab79d89a1b33d"
+      },
+      {
+        "tag": "dec04_calibration_065_fine",
+        "input_sha256": "8410b8523a2dd1a0e787befa2e7340e5415ade278d10e74fb2ac120c8b561a0e",
+        "result_sha256": "b99e59f771eeb7451214574d5dcd6606912599cf0156f85fdd341b2a94736255"
+      },
+      {
+        "tag": "dec04_calibration_066_mid",
+        "input_sha256": "82d15500e5c9969f6965883102433881d2338322bb3bdb1ffdbaf769e10201dd",
+        "result_sha256": "736f6a16f64aa2d3f42f28feb930c2cabff8da7f5f080e4d275200332af797df"
+      },
+      {
+        "tag": "dec04_calibration_067_coarse",
+        "input_sha256": "a703642d6c3d39f2f710d349a84738d2c7694c51b94047c6e2c0c3725f74d5c8",
+        "result_sha256": "4cc327f3b34cd964b098e44e47b78c9a1811b3266d62060d8ae0a983214a366a"
+      },
+      {
+        "tag": "dec04_calibration_067_refined_reference",
+        "input_sha256": "a41b056d498e1deb1be34ab00c6a66f6eba7f0a836d9a13252abbb9ac7865f1c",
+        "result_sha256": "64d915e7bb59f9bc72e5f51613bb99b9cdae71182b1e7531a957715c32ae8e09"
+      },
+      {
+        "tag": "dec04_calibration_068_extra",
+        "input_sha256": "e113a8ef7af18da350a1e35eaaa8159a0aa116f3edba8347ee3de3e5bbae7834",
+        "result_sha256": "4460fa513a8cedac71a4fd2ddac71e52da8fd01dd0f1ad6b529f2dc397cbb533"
+      },
+      {
+        "tag": "dec04_calibration_069_fine",
+        "input_sha256": "5dbc6287f8dae65506a8827b40212e4836c26481a1e5ff7feef33d731cf6749a",
+        "result_sha256": "a423741fb680c489fb2a1bcc0373e054905ff9ef66fc4ec40f6130c5eaa1bb90"
+      },
+      {
+        "tag": "dec04_calibration_070_mid",
+        "input_sha256": "e92c9eb0052ad73eb1a289e454a9b0e1eab8374e74189425a49ef4fc2bed9d8d",
+        "result_sha256": "0fc4e011b00abf0066bd2a120b917934f37492ca894f70186c6c08eac25ea986"
+      },
+      {
+        "tag": "dec04_calibration_071_coarse",
+        "input_sha256": "5f0e17729f53b0cf4ea3c8fef0f0ff533303d9eba454fd6f53e4718aa6b6196a",
+        "result_sha256": "41ced2f4c7694169200b241c71a7211fb53042c4cc2e52268ee65cf4f663f582"
+      },
+      {
+        "tag": "dec04_calibration_071_refined_reference",
+        "input_sha256": "6164da123cd3f59be527bb898a709c4d3eacb1bc18ae31af0a655b647155aade",
+        "result_sha256": "886f41c3542ce8c1202094b9b0e2648715744ccb633deb910419dbdeee531d83"
+      },
+      {
+        "tag": "dec04_calibration_072_extra",
+        "input_sha256": "e669dbb0e632bf93cd71f3191adf4f7ce871c757eae338f56f2a4d52402958ea",
+        "result_sha256": "cd8d98795cb39f02958db852eeed3870b68001ab3aebf9bd40c766d36d40025c"
+      },
+      {
+        "tag": "dec04_calibration_073_fine",
+        "input_sha256": "7374787311d3845fbc36026bd844b028cfba5b8fd1e932da4a2c332ea576726b",
+        "result_sha256": "cd0b0e2e9bd34233ad2e20b75523801efbf1208c3b000e8132a3130b1f0e4889"
+      },
+      {
+        "tag": "dec04_calibration_074_mid",
+        "input_sha256": "9b1c8575c4ac5f127733da53e52ea3ec1a547d2f85a9b8ac3d999c7ee0ab984a",
+        "result_sha256": "3f7e9ce003fba3c8822ff64f935d8efebb0ca2a3356674b324af87ce308a79e2"
+      },
+      {
+        "tag": "dec04_calibration_075_coarse",
+        "input_sha256": "305a0fb79ee338cff19068c67b16efa1802fe76cb40d5b1c601765c43a4326f7",
+        "result_sha256": "fc533050cd31664f02e35cc37acaef0c438726f978ddd05b4a4783219c7527f9"
+      },
+      {
+        "tag": "dec04_calibration_075_refined_reference",
+        "input_sha256": "b311dfdb87efcee4c4a4ee516547585c5b540a10be3c97681a7db0d510deeece",
+        "result_sha256": "e0af52d9621981a7f8955dfd79f9b451351be850c575d9ff7b0b001668ce3a00"
+      },
+      {
+        "tag": "dec04_calibration_076_extra",
+        "input_sha256": "cc7d70063ff74dbd1913b5381350d54eaf4967d89390a83c4050b98b25e61977",
+        "result_sha256": "5537f5b47735387d731714ed75b2111a095d26201e919e16c42a8853329c150d"
+      },
+      {
+        "tag": "dec04_calibration_077_fine",
+        "input_sha256": "6967a14b0ca53b8d0c9f7e90916a879c31e35985b85a06f0d1cfc2f5b09f33a2",
+        "result_sha256": "59167ed647715914d9e041065e86e80ca9405ee0c6bc82b30cbe24039abdabe1"
+      },
+      {
+        "tag": "dec04_calibration_078_mid",
+        "input_sha256": "f2c4df1c3a345a4333687e5582b970de34b6b3cd3acd0f317c19ea6703cfe953",
+        "result_sha256": "4e336b3cd51cb32d221a76a80db0708cae6e172ee541a7e98e358de161b63f1b"
+      },
+      {
+        "tag": "dec04_calibration_079_coarse",
+        "input_sha256": "cb2f94cf624e392f14db727539d2e4cb4c8884ce23f61e2cdfe70837840a48e6",
+        "result_sha256": "038a3bc0da02d811141f52f146de88dfc8488e3caef69a51fd34985f773bf002"
+      },
+      {
+        "tag": "dec04_calibration_079_refined_reference",
+        "input_sha256": "3a57a867ee3b6172e623f6d3ea7c4932a202d096f48290205cbb8556de6a9fe6",
+        "result_sha256": "304b9e18edcf8f6d4c40826e7288fc8168efc7267eb14b89d8cb1e08bdbacc81"
+      },
+      {
+        "tag": "dec04_calibration_080_extra",
+        "input_sha256": "20465fee1e5578821f105870ad8f6789f9c83237708f44f361650c4938170d9d",
+        "result_sha256": "f450b7576aa5cd3a2d3c9de247c2703b66074b26f5fd2c9e91d40aaabbf33658"
+      },
+      {
+        "tag": "dec04_calibration_081_fine",
+        "input_sha256": "cf89e45e27d1a5868863969695b393e84b8fbec4a47059be5c1f20a1a73cfce7",
+        "result_sha256": "e62c5f8b3c20a40299ece637d42a967706e0dc0e242567aaae62ad349e70e43d"
+      },
+      {
+        "tag": "dec04_calibration_082_mid",
+        "input_sha256": "3154b51c69ff007bf6a066416ffcd9380c3e50f3465d7276885e3df27f3356d6",
+        "result_sha256": "4f49f27175760169850e17136ac9525f3153be8260ae6da0c37d39bf6dabdf9a"
+      },
+      {
+        "tag": "dec04_calibration_083_coarse",
+        "input_sha256": "4d72c3e354b487054d0290026af407549ce7b141f7e4c9070e781d7419420068",
+        "result_sha256": "3a5ed4f8fe42261ada03f3575ee53ef2e034fac1e5640e17b937aac5c508d9c8"
+      },
+      {
+        "tag": "dec04_calibration_083_refined_reference",
+        "input_sha256": "ec8d7f5b056c968585e78392f0dc83b35f7a9e156c0f63b8eb8817d8c45adf7a",
+        "result_sha256": "6aabd87737560857a2941f1fb847c7e2c99fec488b6a4147c5180a554c340934"
+      },
+      {
+        "tag": "dec04_calibration_084_extra",
+        "input_sha256": "f6a0ac23014eb7eac0c6a118804be51f1509933b3b564320882ffd6d469f20aa",
+        "result_sha256": "5a34a884b0ff4509cc55de9d2c43aaf818ab5e161573a808e8b8dc81f496558f"
+      },
+      {
+        "tag": "dec04_calibration_085_fine",
+        "input_sha256": "d3cb12db48174f2586004b1c69b4c4f67a4fe5f85fdde94017df7480c4696c9b",
+        "result_sha256": "f751ec7626b469f1ae2257e88a57304db2010dffc99f80f5a57e64bc2fbd01f6"
+      },
+      {
+        "tag": "dec04_calibration_086_mid",
+        "input_sha256": "4fd12257d923aa464ed171d2306298479eadeb9ce38003ac8abff7b7a0b901bc",
+        "result_sha256": "1f16a6df6cd248aa5a2aacb6be1e45e92aaef3ade5d6e535de2ab8f33e9e3759"
+      },
+      {
+        "tag": "dec04_calibration_087_coarse",
+        "input_sha256": "1326dbffb41b678cf424b9f559dd924ecd93210d6b5513aff67c2b16dcc36d86",
+        "result_sha256": "82ab2bb6fe9f0818e4a433875dcc481ea01e18c624ad5a228f95be5ee5172573"
+      },
+      {
+        "tag": "dec04_calibration_087_refined_reference",
+        "input_sha256": "72fd641a38e91757efe837144edd172a3cc13d729d396b27cabd97db746cc841",
+        "result_sha256": "f4ead4d5cb94955c4e7218632a77e28aac4f59568cf1aac2c72c7ca3892390d8"
+      },
+      {
+        "tag": "dec04_calibration_088_extra",
+        "input_sha256": "2d6e3c73fe1b5d020e56135a5e59b3d0985f2a9eb947e9d2de2f38e1f8cdba6b",
+        "result_sha256": "5770fcdb855e1fc6eb7d9f83389535fb1044bbf50841929eb076f870be1a6882"
+      },
+      {
+        "tag": "dec04_calibration_089_fine",
+        "input_sha256": "63bf2f77a443a12913f3f33c2e7a411963d27a4023fd685946aa4050be653cd2",
+        "result_sha256": "13321b887abc22e75b121f29343cb85def61c091d66bebdd7273f09bed7fcc58"
+      },
+      {
+        "tag": "dec04_calibration_090_mid",
+        "input_sha256": "a5590ccd3eeb41565cee7b4bb5b9076b6c8a6b1cf4dd48c7aa91430a8c913a32",
+        "result_sha256": "3163acae11cc1929a7685e9501b46b9039c4cef021a075bd04ec14bb339cf7ea"
+      },
+      {
+        "tag": "dec04_calibration_091_coarse",
+        "input_sha256": "9ea1b4567c4be6d375c4352020e6671084240b19927f304daa7bdb65be8481b1",
+        "result_sha256": "3823aefdd1f1ebce90796d2e398770da6a2f7bf2c9e10b68915dffe9598deb0a"
+      },
+      {
+        "tag": "dec04_calibration_091_refined_reference",
+        "input_sha256": "a07fc4d7dc9b54192251b04d798036415f844f2980f53d1c06f868ec76c53beb",
+        "result_sha256": "862991616bb59f9bd8dc8e8d1f8cccdf578d4f2b49da30d0c05f5b2fba08fc17"
+      },
+      {
+        "tag": "dec04_calibration_092_extra",
+        "input_sha256": "554285040e3df4f6e58fc856a1db1556013983a2135564c48bfd16d7727645b8",
+        "result_sha256": "3f069f03c695c23000da46be95b0ca8da7ce1514a55a8fbaf3b1d2fafc28aea1"
+      },
+      {
+        "tag": "dec04_calibration_093_fine",
+        "input_sha256": "1627824218fe63c764eddf8feb3da11392413c848da0f0859be0a822ebf5e560",
+        "result_sha256": "97c1394d8be2330def2b3b46c1b4f58f28b06a6c561f0ae6ad2537d9bc13e5bb"
+      },
+      {
+        "tag": "dec04_calibration_094_mid",
+        "input_sha256": "1b732cc1482d7326ec0a7270fb4edbd1413c99bcddd741509a63eaaf68024544",
+        "result_sha256": "229d52f8cc0b1212ff22d9f1d94691137b6af01926d45c50cadd818441c55668"
+      },
+      {
+        "tag": "dec04_calibration_095_coarse",
+        "input_sha256": "9430d4fefecd5ba0a759a3bd3b1ec294f443326b2009b5cca99cfa5e82dfeb51",
+        "result_sha256": "ec8a34e04b6197cf1be422a07d78ab5438be7b938aeef8103643e06855f720b7"
+      },
+      {
+        "tag": "dec04_calibration_095_refined_reference",
+        "input_sha256": "455a399e57f2d527f40fbee228ad9cd73fe6e204182fd982dd5aaad3bf799e5b",
+        "result_sha256": "0b14d5340d0212f76541f6bd9cdcef1c0513ca2a6ae80218925823e6aa8111f2"
+      },
+      {
+        "tag": "dec04_calibration_096_extra",
+        "input_sha256": "98acb83ddfbfabc37108da504e9345151ddcfbc82f63cd79a92e188d53eaa95d",
+        "result_sha256": "7a31e449b785320d3acc306b86ec03d2bbae9e69eb060d9bbe2eceb61b122524"
+      },
+      {
+        "tag": "dec04_calibration_097_fine",
+        "input_sha256": "54827ca9c5e6eb1b7cc3bcc8e6f0eea91e07490897c6712caad7ee887c1db9db",
+        "result_sha256": "a86f6390a5aa71af763db582415ceeb9c6fb85fa2225ab8db369d1a3540fdcb4"
+      },
+      {
+        "tag": "dec04_calibration_098_mid",
+        "input_sha256": "1f431594ba5c4b9c963dabc973e948e16f53449f5e8417fb1c3c4be25bfe85d3",
+        "result_sha256": "d1eda6fe1beab9da0ca01247933efdd8ce3bb48f75f3a1f43c1e0b93c24ccfbf"
+      },
+      {
+        "tag": "dec04_calibration_099_coarse",
+        "input_sha256": "3a5e8e8782a9a476fd19db12be5d77d588f7decd291d5e3dcccd0ec5c80398f4",
+        "result_sha256": "c96e784f79baeef5a1f0db584c9d63c57cc5c655d7cfe5266ac0407cc45e8559"
+      },
+      {
+        "tag": "dec04_calibration_099_refined_reference",
+        "input_sha256": "89d5026d8dc29a8aaa1afb934ae32dc739b6696551e8815c88f97e7997a46ffc",
+        "result_sha256": "cf82d8b2d1c1f29c2e7cbb5820033bce418f31f5c053c912887a52359aca2ea6"
+      }
+    ]
+  },
+  "aggregate_operators": 500,
+  "aggregate_geometries": 100,
+  "aggregate_records_sha256": "ab0a52bdda48045e12523013406c45708aaa498f4b500ad2b4ad074a5def0e06",
+  "retry_records_sha256": "c907b75940d9ea47ef2e70139cea0afc33bfce6153f16de1fb782c8f0ffb33d2",
+  "original_vs_retry_comparison": {
+    "metric": "Frobenius norm difference divided by retry Frobenius norm",
+    "maximum_relative_difference": 2.0584193999271335e-12,
+    "mean_relative_difference": 1.6282577558426606e-13,
+    "count": 125,
+    "meaning": "repeatability diagnostic only; not prediction or reference error"
+  },
+  "retry_elapsed_seconds": 254.94615969998995,
+  "accepted_sources": [
+    "calibration/worker_00",
+    "calibration/worker_01",
+    "calibration/worker_02",
+    "calibration_retry_worker03/worker_03"
+  ],
+  "failed_attempt_preserved": "calibration/worker_03"
+}

@@ -1,0 +1,39 @@
+{
+  "local_only": true,
+  "windows_commands_executed": 0,
+  "actual_solver_runs": 0,
+  "actual_model_fits": 0,
+  "tests_passed": 21,
+  "new_v3_tests": 9,
+  "inherited_v2_tests": 12,
+  "py_compile_passed": true,
+  "fixed_selection_count": 16,
+  "fixed_single_query_count": 4,
+  "repetitions": 3,
+  "plan_only_jobs": 195,
+  "adopted_plan_jobs_tested": 165,
+  "new_q8_pair_rhs_per_geometry": 12,
+  "q8_mid_graph_rhs_per_geometry": 6,
+  "reference_rhs_variants": [
+    3,
+    6
+  ],
+  "source_sha256": {
+    "benchmark_complete_workflows_v3.py": "c7ec5cc3ee1f1a4c5e578c82aa45e30080c47417d4e9371ffd02f9c25edebfef",
+    "timing_locked_model_adapter_v3.py": "1cd464b79815406a1d2f544e0f34125dc8d0f907b7cadcf8f36ee1d08fecea51",
+    "timing_frozen_policy_adapter_v3.py": "16b1ccdba1a2f53c279d33a2afcd1c530b4a6cc71d8e212c0ca2c607c6abdf5f",
+    "benchmark_policy_fallbacks_v3.py": "01e111d919b4dcfbbca056802e579b268725b513b332a6fe87e6029ccf99a169",
+    "test_benchmark_complete_workflows_v3.py": "cb5a9e7905cffbf22a1f83f7e9b01fd9dc6831ad3f867a74caafb630138d7841",
+    "benchmark_workflow_v3_protocol.md": "7d5c92ebec1240e95f52601005bcd2a85c85e8858062647926f4d800f0cec07b"
+  },
+  "unchanged_previous_files": {
+    "benchmark_complete_workflows_v2.py": "352ce232423c7cf50155bb4ce76d52829a9bfaa4c3144b544782b6240ff39b0e",
+    "timing_locked_model_adapter.py": "c7f801fde711b3322a97b99ca2442e634998c79333eae13a6a681a31a9aac7b8",
+    "timing_frozen_policy_adapter.py": "02ac357ba30c9826ee5d0966fec208cc862c66d724254c110641a35a6543215d",
+    "benchmark_policy_fallbacks.py": "af2c91c04bf5d575d089f3aaf12d7e3bc2492ab3f21e152489bbaec281c9d098"
+  },
+  "plan_sha256": "ef74fa2e79574a3d62eacfca8b29168124a047cf90ee443e915ab22f16cfb8a3",
+  "plan_sources_verified": true,
+  "actual_production_artifact_inference_executed": false,
+  "remaining": "Attach final production model/policy locks and matching runtime, then perform matched idle-workstation acquisition and inference; no timing results are claimed."
+}

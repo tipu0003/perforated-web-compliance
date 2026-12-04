@@ -1,0 +1,157 @@
+{
+  "C": [
+    [
+      [
+        45.00143993210684,
+        18.638363498378048,
+        7.454993554376337,
+        -13.084143747847428,
+        -16.4657236335389,
+        -10.633050637677707
+      ],
+      [
+        18.638363498378048,
+        52.29490737619049,
+        18.039443632491803,
+        -16.464107619175365,
+        -23.731967059478514,
+        -16.50029682259438
+      ],
+      [
+        7.454993554376337,
+        18.039443632491803,
+        43.84131823608765,
+        -10.669719736738543,
+        -16.56074843687656,
+        -13.18328812955771
+      ],
+      [
+        -13.084143747847428,
+        -16.464107619175365,
+        -10.669719736738543,
+        181.04425544673268,
+        219.43027951199736,
+        138.95611931481795
+      ],
+      [
+        -16.4657236335389,
+        -23.731967059478514,
+        -16.56074843687656,
+        219.43027951199736,
+        320.00810136388924,
+        219.42643544845518
+      ],
+      [
+        -10.633050637677707,
+        -16.50029682259438,
+        -13.18328812955771,
+        138.95611931481795,
+        219.42643544845518,
+        181.03476358340086
+      ]
+    ]
+  ],
+  "adapter_call_seconds": 0.2545378999784589,
+  "ids": [
+    "shell_selection_0026"
+  ],
+  "minimum_eigenvalues": [
+    9.672226558475415
+  ],
+  "model_metadata": {
+    "calibration_label_archives_read": false,
+    "decision_sha256": "c9bb3cd5969e937454fdcfae112bf20d5246a9420c5b3f4abfdc0b5dfbd39664",
+    "development_label_archives_read": false,
+    "inference_scope": "Primary prediction, fixed risk features, scorer and all four calibrated threshold decisions",
+    "numerical_risk_scope": "Numerical-reference risk only; timing cohorts do not establish acceptance or OOD guarantees",
+    "phase_timings": {
+      "adapter_complete_seconds": 0.25267430001986213,
+      "fixed_risk_features_seconds": 0.000319099985063076,
+      "lock_verification_seconds": 0.188085100002354,
+      "model_load_and_input_features_seconds": 0.01807279998320155,
+      "primary_prediction_seconds": 0.022659200010821223,
+      "scorer_load_and_score_seconds": 0.023462400014977902,
+      "threshold_decisions_seconds": 5.540001438930631e-05
+    },
+    "policy_decisions": {
+      "accepted": [
+        [
+          true
+        ],
+        [
+          true
+        ],
+        [
+          true
+        ],
+        [
+          true
+        ]
+      ],
+      "calibrated_policies_sha256": "56a3b74aba22d143f38c203096a5144527bd63d76ce2ecf4427440d089e0fd1c",
+      "correction_sha256": "284d53d07ae786f3b44c6df7f6ec93e53ab966ee6d318a927d452db40ba27d23",
+      "geometry_sha256": "532c4f88c951e4f9aef8629d7400d995a31a1ca23e7676150a3b42bb90c840d6",
+      "ids": [
+        "shell_selection_0026"
+      ],
+      "input_records_sha256": "239f61271f857bedb7351d5e769e117dcf4300f449761a07dff2871f82dec39d",
+      "needs_refinement": [
+        [
+          false
+        ],
+        [
+          false
+        ],
+        [
+          false
+        ],
+        [
+          false
+        ]
+      ],
+      "nonfinite_scores": [
+        false
+      ],
+      "primary_lock_sha256": "b0835fe1d5dca29afed95cb979572d8ee520c265fc01151edcea79be52d27597",
+      "risk_freeze_sha256": "dc35f6e622963a03b2652358f210194561cd27f59235ff7188768f55885226d0",
+      "scores": [
+        2.2995438340743232e-05
+      ],
+      "tolerances": [
+        0.0025,
+        0.005,
+        0.01,
+        0.02
+      ]
+    },
+    "policy_ranking_savings_inferred": false,
+    "query_reference_labels_read": false,
+    "target": {
+      "case_family": "shell3d",
+      "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+      "development_hash_source": "Frozen primary lock; raw response archives deliberately not reopened",
+      "element": "SHELL281",
+      "mesh_level": "fine",
+      "model_data_input_hashes": {
+        "audit_records": "cda7efb80664aa57cfeebfd837313a00c9a791abedde50680ff664c03b481ef1",
+        "generator_sources": {
+          "continuum2d\\continuum_fem.py": "58c00dddae14a006c6790ac9d43adccf01fb774c4552ce2b90aa49ebeed05343",
+          "quadratic_baseline\\quadratic_baseline.py": "3697b6dfa03e5ff29c01e00487caa50c8f3e2d7addd9d6bff3cfb5ddde05df17",
+          "quadratic_baseline\\quadratic_baseline_report.py": "460d692d3e009f238369c87ae8ec492fb4114738607055701347f804c08896cd",
+          "quadratic_baseline\\quadratic_campaign.py": "3a321de0f6ad604d4bf2d996b9d7f776cffb36eb685b8adf3105909020cdf4da",
+          "quadratic_baseline\\quadratic_campaign_v2.py": "e31f5a28a5ac4cf5f8cbcbb12e7bb5c46a6aa967e96e05f83a5bbfc94c07fe7d",
+          "shell3d\\run_shell.py": "efdd84d941975a75de6fc46e9b97f68eeb488d0ee2602f7a2d4dc8018a97cfba"
+        },
+        "geometry_ledger": "493811214fe56e996a85146dd348b73c488010570ebb2746f470382736992f79"
+      },
+      "nominal_h": 0.04,
+      "raw_response_archives_opened": false,
+      "reference_decision_path": "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\target_decision.json",
+      "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+      "reference_level": "quadratic_reference"
+    },
+    "timing_unit": "seconds"
+  },
+  "nonpositive_operator_count": 0,
+  "nonsymmetric_operator_count": 0
+}

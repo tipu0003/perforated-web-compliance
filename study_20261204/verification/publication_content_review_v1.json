@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "reviewed_files": 14138,
+  "total_bytes": 227930692,
+  "publisher_pdfs": 0,
+  "full_solver_logs": 0,
+  "credential_scan_passed": true,
+  "private_path_or_license_candidates": [],
+  "scope": "Explicit research-file allowlist; authored code/data/native plots and bounded failure records. Text patterns are a check in addition to scientific provenance; no external upload performed."
+}

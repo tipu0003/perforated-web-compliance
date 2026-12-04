@@ -1,0 +1,19 @@
+{
+  "requested": 18,
+  "successful": 18,
+  "returncode": 0,
+  "errors": [
+    "0"
+  ],
+  "warnings": [
+    "0"
+  ],
+  "run_completed": true,
+  "solver_ok": true,
+  "failed": [],
+  "wall_seconds": 104.6383557000081,
+  "cores": 2,
+  "processes": 1,
+  "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark.",
+  "literal_error_markers": 0
+}

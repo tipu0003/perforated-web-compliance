@@ -1,0 +1,69 @@
+{
+  "ready": true,
+  "gate_exists": true,
+  "other_solver_cores": 12,
+  "other_reserved_cores": 4,
+  "campaign_reserved_cores": 4,
+  "total_core_limit": 20,
+  "observed": {
+    "groups": [
+      {
+        "root_pid": 2488,
+        "pids": [
+          2488,
+          23232
+        ],
+        "cores": 2,
+        "cwd": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\development\\worker_00"
+      },
+      {
+        "root_pid": 4460,
+        "pids": [
+          4460,
+          16340
+        ],
+        "cores": 2,
+        "cwd": "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\audit_reference\\worker_00"
+      },
+      {
+        "root_pid": 35064,
+        "pids": [
+          8324,
+          35064
+        ],
+        "cores": 2,
+        "cwd": "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\audit_reference\\worker_01"
+      },
+      {
+        "root_pid": 10180,
+        "pids": [
+          10180,
+          40896
+        ],
+        "cores": 2,
+        "cwd": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\development\\worker_03"
+      },
+      {
+        "root_pid": 21832,
+        "pids": [
+          21832,
+          33292
+        ],
+        "cores": 2,
+        "cwd": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\development\\worker_01"
+      },
+      {
+        "root_pid": 35560,
+        "pids": [
+          35560,
+          40368
+        ],
+        "cores": 2,
+        "cwd": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\development\\worker_02"
+      }
+    ],
+    "group_count": 6,
+    "total_cores": 12,
+    "issues": []
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "kind": "plane",
+  "case": "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\plane_smoke_v2\\cases\\dec04_test_ID_000_fine",
+  "verifier": "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\verify_plane_mixed_and_native.py",
+  "verifier_sha256": "cada868755e46cf82476b038db8ab10112b1e9659a45810beb8afe98ff9eb6bf",
+  "renderer_sha256": "b64afefa6bfb391545446fc6be067529d04e53faeabdd64997f294866898ce54",
+  "source_db": "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\plane_smoke_v2\\cases\\dec04_test_ID_000_fine\\model.db",
+  "source_rst": "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\plane_smoke_v2\\cases\\dec04_test_ID_000_fine\\batch.rst",
+  "source_db_sha256": "73588e8295800467ee340316d22ccdbe30ef7edb1a3a4269d9b04efb569859da",
+  "source_rst_sha256": "b8356558a0db967421458ff507a56dcdeb64863dd2fe12f7fd52dc3ad7f69c89",
+  "source_input_sha256": "6ba17cd77ace9293fb64dfa54b1cf28025a8b6a8ede51e28cd5446513d706a2e",
+  "source_log_sha256": "788d5f8e23213293814b8028c9284959bf1e4916589c54fe692bbcc6336ad1ac",
+  "source_case_manifest_sha256": "61b2f15cbdc127f2da9d948f43b8da255c3de3b921e1aeb3873f81e039ad54a5",
+  "source_solve_status_sha256": "24bc75fd3744e5b70c330c5fcf17a4a9242842ce1a26aee9cc934023b070f6d2",
+  "source_validation_sha256": "dd8e5e9f10cd535e534c8ee73d8cda6507b6e6ca82c11df4e45d50f1674238d9",
+  "limits": {
+    "UY": 0.00027,
+    "VM": 4800000.0
+  },
+  "limits_sha256": "6f27f01f571b86ed76e1743a441eb5ae681a660677959202e0cb94a44cd6c41b",
+  "minimum_case_limits": {
+    "UY": 0.00027,
+    "VM": 4800000.0
+  },
+  "plots": [
+    {
+      "slug": "mesh",
+      "title": "Perforated plate mesh",
+      "native_command": "EPLOT",
+      "field_origin": "ANSYS PLANE182 finite-element result",
+      "deformation_scale": 0
+    },
+    {
+      "slug": "opening_mesh",
+      "title": "Mesh near the opening",
+      "native_command": "EPLOT",
+      "field_origin": "ANSYS PLANE182 finite-element result",
+      "deformation_scale": 0
+    },
+    {
+      "slug": "load1_UY",
+      "title": "Vertical displacement (m): load 1",
+      "native_command": "PLNSOL,U,Y",
+      "field_origin": "ANSYS PLANE182 finite-element result",
+      "load": 1,
+      "units": "m",
+      "contour_limits": [
+        -0.00027,
+        0.00027
+      ],
+      "deformation_scale": 0
+    },
+    {
+      "slug": "load1_VM",
+      "title": "von Mises stress (Pa): load 1",
+      "native_command": "PLNSOL,S,EQV",
+      "field_origin": "ANSYS PLANE182 finite-element result",
+      "load": 1,
+      "units": "Pa",
+      "stress_definition": "native nodal-averaged equivalent stress",
+      "contour_limits": [
+        0,
+        4800000.0
+      ],
+      "deformation_scale": 0
+    },
+    {
+      "slug": "load1_opening_VM",
+      "title": "Opening stress (Pa): load 1",
+      "native_command": "PLNSOL,S,EQV",
+      "field_origin": "ANSYS PLANE182 finite-element result",
+      "load": 1,
+      "units": "Pa",
+      "contour_limits": [
+        0,
+        4800000.0
+      ],
+      "deformation_scale": 0
+    },
+    {
+      "slug": "load1_deformation",
+      "title": "Deformed shape, 30x magnification",
+      "native_command": "PLDISP,2",
+      "field_origin": "ANSYS PLANE182 finite-element result",
+      "load": 1,
+      "deformation_scale": 30.0,
+      "includes_undeformed_outline": true
+    }
+  ],
+  "plot_loads": [
+    1
+  ],
+  "gfile": 2400,
+  "deformation_scale": 30.0,
+  "native_layout_input_sha256": "1e66e4159bdf5654e5f3a14cbb0c0364d040a3e7dd19aa0a437aa18028050ef6",
+  "layout_changes": [
+    "E9.2 number format",
+    "120 percent native text",
+    "native title hidden; caption carries field/units",
+    "compact isotropic viewport",
+    "2D triad hidden; x/y orientation in geometry figure/caption"
+  ],
+  "field_values_modified": false,
+  "solver_load_steps": 0
+}

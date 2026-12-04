@@ -1,0 +1,87 @@
+{
+  "acquisition": {
+    "actual_rhs_per_geometry": 6,
+    "formulation": "q8",
+    "levels": [
+      "mid"
+    ],
+    "model_input_levels": [
+      "quadratic_mid"
+    ],
+    "purpose": "classical_control_and_one_anchor_graph_input",
+    "rhs": "basis"
+  },
+  "actual_rhs_requested": 6,
+  "amortized_wall_seconds_per_geometry": 5.633307900017826,
+  "directory": "145_single_r3_q8_midonly",
+  "failures": [],
+  "fem_workflow_wall_seconds": 5.633307900017826,
+  "geometry_ids": [
+    "shell_selection_0001"
+  ],
+  "index": 145,
+  "inference": {
+    "quadratic_coarse_mid__pinti_published": {
+      "adapter_call_seconds": 0.1538998000032734,
+      "complete_inference_wall_seconds": 2.0217870000051335,
+      "model_metadata": {
+        "accuracy_cohort_equivalence_assumed": false,
+        "actual_input_rhs_per_geometry": 6,
+        "anchor_level": "quadratic_mid",
+        "batch_dependent": true,
+        "formulation_identity_preserved": true,
+        "graph_rebuilt_for_this_cohort": true,
+        "labeled_training_nodes": 320,
+        "query_cohort_ids": [
+          "shell_selection_0001"
+        ],
+        "query_nodes": 1,
+        "raw_label_archives_opened": false,
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_mid"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 7.655094900022959,
+      "worker_seconds": 0.18724500000826083
+    },
+    "quadratic_coarse_mid__pinti_tuned": {
+      "adapter_call_seconds": 0.12696920000598766,
+      "complete_inference_wall_seconds": 1.9871220999921206,
+      "model_metadata": {
+        "accuracy_cohort_equivalence_assumed": false,
+        "actual_input_rhs_per_geometry": 6,
+        "anchor_level": "quadratic_mid",
+        "batch_dependent": true,
+        "formulation_identity_preserved": true,
+        "graph_rebuilt_for_this_cohort": true,
+        "labeled_training_nodes": 320,
+        "query_cohort_ids": [
+          "shell_selection_0001"
+        ],
+        "query_nodes": 1,
+        "raw_label_archives_opened": false,
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_mid"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 7.6204300000099465,
+      "worker_seconds": 0.14875799999572337
+    }
+  },
+  "levels": [
+    "mid"
+  ],
+  "mode": "single",
+  "repetition": 3,
+  "requested_records": 1,
+  "status": "complete",
+  "successful_records": 1,
+  "workers": 1,
+  "workflow": "q8_midonly"
+}

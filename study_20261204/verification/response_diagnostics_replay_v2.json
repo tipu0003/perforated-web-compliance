@@ -1,0 +1,423 @@
+{
+  "status": "passed",
+  "diagnostic_rows": 4992,
+  "all_exact": true,
+  "all_within_declared_tolerance": true,
+  "all_remainder_bounds_satisfied": true,
+  "tangent_cap_active_count": 0,
+  "independent_expm_maximum_difference": 1.3168855112280498e-15,
+  "models": [
+    {
+      "name": "response__random_three__coarse_mid__coordinate",
+      "n": 192,
+      "ranks": [
+        15
+      ],
+      "nullities": [
+        6
+      ],
+      "median_condition": 6.643305207117429,
+      "maximum_condition": 14.412624325328853,
+      "maximum_spectral_tangent": 0.0227025997263122,
+      "maximum_relative_remainder": 9.216868902975951e-05,
+      "maximum_relative_bound": 0.0002628742013234869
+    },
+    {
+      "name": "response__random_three__coarse_mid__gram",
+      "n": 192,
+      "ranks": [
+        6
+      ],
+      "nullities": [
+        0
+      ],
+      "median_condition": 319.2611285550524,
+      "maximum_condition": 1039.5315005703958,
+      "maximum_spectral_tangent": 0.030896325125763423,
+      "maximum_relative_remainder": 9.801831290788636e-05,
+      "maximum_relative_bound": 0.0004908727514890807
+    },
+    {
+      "name": "response__random_three__coarse_mid__learned_scalar",
+      "n": 192,
+      "ranks": [
+        1
+      ],
+      "nullities": [
+        0
+      ],
+      "median_condition": 1.0,
+      "maximum_condition": 1.0,
+      "maximum_spectral_tangent": 0.029372470732244797,
+      "maximum_relative_remainder": 8.940662210832219e-05,
+      "maximum_relative_bound": 0.00044297011718325214
+    },
+    {
+      "name": "response__random_three__coarse_mid__spectral",
+      "n": 192,
+      "ranks": [
+        3
+      ],
+      "nullities": [
+        0
+      ],
+      "median_condition": 28.963309720104085,
+      "maximum_condition": 46.183774260931536,
+      "maximum_spectral_tangent": 0.026880693544071552,
+      "maximum_relative_remainder": 9.219855646906438e-05,
+      "maximum_relative_bound": 0.000370075612469139
+    },
+    {
+      "name": "response__random_three__mid_fine__coordinate",
+      "n": 192,
+      "ranks": [
+        15
+      ],
+      "nullities": [
+        6
+      ],
+      "median_condition": 6.616924263773347,
+      "maximum_condition": 14.38586389890908,
+      "maximum_spectral_tangent": 0.013244912255630327,
+      "maximum_relative_remainder": 2.387773994710471e-05,
+      "maximum_relative_bound": 8.879359627255474e-05
+    },
+    {
+      "name": "response__random_three__mid_fine__gram",
+      "n": 192,
+      "ranks": [
+        6
+      ],
+      "nullities": [
+        0
+      ],
+      "median_condition": 268.6570714887875,
+      "maximum_condition": 664.5977370263297,
+      "maximum_spectral_tangent": 0.011783632137384882,
+      "maximum_relative_remainder": 2.395141998715791e-05,
+      "maximum_relative_bound": 7.001862867862823e-05
+    },
+    {
+      "name": "response__random_three__mid_fine__learned_scalar",
+      "n": 192,
+      "ranks": [
+        1
+      ],
+      "nullities": [
+        0
+      ],
+      "median_condition": 1.0,
+      "maximum_condition": 1.0,
+      "maximum_spectral_tangent": 0.012043414227928139,
+      "maximum_relative_remainder": 2.0993838942328846e-05,
+      "maximum_relative_bound": 7.32681960470679e-05
+    },
+    {
+      "name": "response__random_three__mid_fine__spectral",
+      "n": 192,
+      "ranks": [
+        3
+      ],
+      "nullities": [
+        0
+      ],
+      "median_condition": 21.469116824060258,
+      "maximum_condition": 32.779854464030144,
+      "maximum_spectral_tangent": 0.011688380040850732,
+      "maximum_relative_remainder": 2.098952437207403e-05,
+      "maximum_relative_bound": 6.898754803061578e-05
+    },
+    {
+      "name": "response__random_three__quadratic_coarse_mid__coordinate",
+      "n": 192,
+      "ranks": [
+        15
+      ],
+      "nullities": [
+        6
+      ],
+      "median_condition": 6.595388629094433,
+      "maximum_condition": 14.370106789399905,
+      "maximum_spectral_tangent": 0.00039511347403242746,
+      "maximum_relative_remainder": 1.0790808506588842e-08,
+      "maximum_relative_bound": 7.808194203088792e-08
+    },
+    {
+      "name": "response__random_three__quadratic_coarse_mid__gram",
+      "n": 192,
+      "ranks": [
+        6
+      ],
+      "nullities": [
+        0
+      ],
+      "median_condition": 120.99905463278698,
+      "maximum_condition": 535.3525022540409,
+      "maximum_spectral_tangent": 0.00027461152911066063,
+      "maximum_relative_remainder": 9.283043366348455e-09,
+      "maximum_relative_bound": 3.771309071266789e-08
+    },
+    {
+      "name": "response__random_three__quadratic_coarse_mid__learned_scalar",
+      "n": 192,
+      "ranks": [
+        1
+      ],
+      "nullities": [
+        0
+      ],
+      "median_condition": 1.0,
+      "maximum_condition": 1.0,
+      "maximum_spectral_tangent": 0.00028880683121177623,
+      "maximum_relative_remainder": 1.2690932111619817e-08,
+      "maximum_relative_bound": 4.171393764156013e-08
+    },
+    {
+      "name": "response__random_three__quadratic_coarse_mid__spectral",
+      "n": 192,
+      "ranks": [
+        3
+      ],
+      "nullities": [
+        0
+      ],
+      "median_condition": 22.12060395335274,
+      "maximum_condition": 89.27187565367556,
+      "maximum_spectral_tangent": 0.00019649437770774577,
+      "maximum_relative_remainder": 8.995023764025091e-09,
+      "maximum_relative_bound": 1.9307272397920772e-08
+    },
+    {
+      "name": "response__random_three__three_mesh__three_mesh",
+      "n": 192,
+      "ranks": [
+        6
+      ],
+      "nullities": [
+        0
+      ],
+      "median_condition": 843.2113000051877,
+      "maximum_condition": 1675.7500536288767,
+      "maximum_spectral_tangent": 0.011211248721184619,
+      "maximum_relative_remainder": 2.2323767741436905e-05,
+      "maximum_relative_bound": 6.334533546527165e-05
+    },
+    {
+      "name": "response__vertical_three__coarse_mid__coordinate",
+      "n": 192,
+      "ranks": [
+        15
+      ],
+      "nullities": [
+        6
+      ],
+      "median_condition": 2.4187057083880124,
+      "maximum_condition": 3.1472423152108644,
+      "maximum_spectral_tangent": 0.025809177558541264,
+      "maximum_relative_remainder": 0.00018845897572120657,
+      "maximum_relative_bound": 0.0003367204540489742
+    },
+    {
+      "name": "response__vertical_three__coarse_mid__gram",
+      "n": 192,
+      "ranks": [
+        6
+      ],
+      "nullities": [
+        0
+      ],
+      "median_condition": 341.55721437906783,
+      "maximum_condition": 1515.707864439142,
+      "maximum_spectral_tangent": 0.028252655893952094,
+      "maximum_relative_remainder": 0.00021758740779309873,
+      "maximum_relative_bound": 0.0004044835990656286
+    },
+    {
+      "name": "response__vertical_three__coarse_mid__learned_scalar",
+      "n": 192,
+      "ranks": [
+        1
+      ],
+      "nullities": [
+        0
+      ],
+      "median_condition": 1.0,
+      "maximum_condition": 1.0,
+      "maximum_spectral_tangent": 0.027199612442752832,
+      "maximum_relative_remainder": 0.0001876752905493778,
+      "maximum_relative_bound": 0.0003740090817704058
+    },
+    {
+      "name": "response__vertical_three__coarse_mid__spectral",
+      "n": 192,
+      "ranks": [
+        3
+      ],
+      "nullities": [
+        0
+      ],
+      "median_condition": 30.27495431088698,
+      "maximum_condition": 41.79259844147638,
+      "maximum_spectral_tangent": 0.025968175760080005,
+      "maximum_relative_remainder": 0.00017711396616713928,
+      "maximum_relative_bound": 0.00034049033888434413
+    },
+    {
+      "name": "response__vertical_three__mid_fine__coordinate",
+      "n": 192,
+      "ranks": [
+        15
+      ],
+      "nullities": [
+        6
+      ],
+      "median_condition": 2.411578560732017,
+      "maximum_condition": 3.135902079844968,
+      "maximum_spectral_tangent": 0.011233489145997188,
+      "maximum_relative_remainder": 3.7377924213492255e-05,
+      "maximum_relative_bound": 6.329748202076976e-05
+    },
+    {
+      "name": "response__vertical_three__mid_fine__gram",
+      "n": 192,
+      "ranks": [
+        6
+      ],
+      "nullities": [
+        0
+      ],
+      "median_condition": 414.2354338406719,
+      "maximum_condition": 2922.9452674741187,
+      "maximum_spectral_tangent": 0.011561973359194693,
+      "maximum_relative_remainder": 3.881862756365385e-05,
+      "maximum_relative_bound": 6.707546338381666e-05
+    },
+    {
+      "name": "response__vertical_three__mid_fine__learned_scalar",
+      "n": 192,
+      "ranks": [
+        1
+      ],
+      "nullities": [
+        0
+      ],
+      "median_condition": 1.0,
+      "maximum_condition": 1.0,
+      "maximum_spectral_tangent": 0.011204326424781755,
+      "maximum_relative_remainder": 3.467755914913083e-05,
+      "maximum_relative_bound": 6.296742518384956e-05
+    },
+    {
+      "name": "response__vertical_three__mid_fine__spectral",
+      "n": 192,
+      "ranks": [
+        3
+      ],
+      "nullities": [
+        0
+      ],
+      "median_condition": 35.70599765771041,
+      "maximum_condition": 68.73598104680153,
+      "maximum_spectral_tangent": 0.011091607913346175,
+      "maximum_relative_remainder": 3.4697567851553e-05,
+      "maximum_relative_bound": 6.169990476350926e-05
+    },
+    {
+      "name": "response__vertical_three__quadratic_coarse_mid__coordinate",
+      "n": 192,
+      "ranks": [
+        15
+      ],
+      "nullities": [
+        6
+      ],
+      "median_condition": 2.405719766573432,
+      "maximum_condition": 3.1285368674748133,
+      "maximum_spectral_tangent": 0.0002449003281255093,
+      "maximum_relative_remainder": 1.975205692426733e-08,
+      "maximum_relative_bound": 2.998817535298161e-08
+    },
+    {
+      "name": "response__vertical_three__quadratic_coarse_mid__gram",
+      "n": 192,
+      "ranks": [
+        6
+      ],
+      "nullities": [
+        0
+      ],
+      "median_condition": 280.4794773438799,
+      "maximum_condition": 982.4219580833867,
+      "maximum_spectral_tangent": 0.0002518061242000003,
+      "maximum_relative_remainder": 2.166386433287476e-08,
+      "maximum_relative_bound": 3.1704951939518515e-08
+    },
+    {
+      "name": "response__vertical_three__quadratic_coarse_mid__learned_scalar",
+      "n": 192,
+      "ranks": [
+        1
+      ],
+      "nullities": [
+        0
+      ],
+      "median_condition": 1.0,
+      "maximum_condition": 1.0,
+      "maximum_spectral_tangent": 0.00026097159326643986,
+      "maximum_relative_remainder": 2.1016664673442224e-08,
+      "maximum_relative_bound": 3.4055320893095015e-08
+    },
+    {
+      "name": "response__vertical_three__quadratic_coarse_mid__spectral",
+      "n": 192,
+      "ranks": [
+        3
+      ],
+      "nullities": [
+        0
+      ],
+      "median_condition": 38.89256689938384,
+      "maximum_condition": 125.589160686818,
+      "maximum_spectral_tangent": 0.00025140749994772063,
+      "maximum_relative_remainder": 2.040988677867293e-08,
+      "maximum_relative_bound": 3.1604637101423504e-08
+    },
+    {
+      "name": "response__vertical_three__three_mesh__three_mesh",
+      "n": 192,
+      "ranks": [
+        6
+      ],
+      "nullities": [
+        0
+      ],
+      "median_condition": 3513.742664675122,
+      "maximum_condition": 11464.03964771459,
+      "maximum_spectral_tangent": 0.011310848173231917,
+      "maximum_relative_remainder": 3.750536553159183e-05,
+      "maximum_relative_bound": 6.417724005900522e-05
+    }
+  ],
+  "evidence_sha256": {
+    "shell3d/locked_partial_studies.json": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+    "shell3d/locked_partial_studies.json.sha256": "aa190843f167e0167bf5f11f94a86a583d3f54c003fceec5a95ac83c81c1a06d",
+    "shell3d/freeze_partial_studies.py": "800066bd26efa22bb906ece0cc0a17d61226655eb92981189f2c6491a61aac1a",
+    "shell3d/port_transfer_experiment.py": "3f4e7e7dacd17e3e0e92aa84a75a3db2a5b5ab33776488df51279fac1f3f5eeb",
+    "shell3d/partial_response_experiment.py": "f699c8f30e56392d3cb97b539a1c485af4d116f06d3eaa674bd73b04eca869f7",
+    "shell3d/partial_response_models.py": "69a4e2013074a1b2959de36a89c4c793ff7bf4158151a52a62514a8f4fdc00cd",
+    "shell3d/equivariant_models.py": "f01f8082ee24d062c99c61b2cfb30fd1414ad1d4665abe02e36cd3628d1654ae",
+    "shell3d/gram_equivariant.py": "248ca30b1eea778455705fa4a542b2a1e561f2c81b6e15cb6f9a5a498dccb382",
+    "shell3d/select_2d_models.py": "89933202743b40162ece96a2c3be4b1edfde7835624d573f8bda439eccf1ec0f",
+    "shell3d/merge_q8_records.py": "be963dea1760c43702bf925de68a78d06ac1449f43cda6c061c79766a0c3a9de",
+    "shell3d/q8_study_protocol.py": "a00d8c38ea7e5423c578f46d44d2d912abe7c70d502d1338e62720287c4eb1c4",
+    "shell3d/q8_pair_decision.json": "a21aff3f0c61a6c53d9fb361dfd40d3316ac963dcb9123a77467968bf28d2d0a",
+    "shell3d/q8_pair_decision.json.sha256": "1db98e1afd39b679226d935f505dc4743c3ffc0d4ab74cb1fa2d7daf1016e520",
+    "shell3d/partial_complement_diagnostics.py": "ae5f64dcd3f889d5c43cc807a32138d9e3ce72f843f599fe59815e6d7a4e9961",
+    "shell3d/locked_partial_models.joblib": "d5c69d3ea3de3cfa8992777a1e3bda4d71a8a259efcef23442c0acd2d8c2ee4e",
+    "shell3d/test/records.json": "79ad8a21c2088a4c3e8b8be0c77573694348a0762f4e64d5f9c7e2734c3dccee",
+    "shell3d/partial_test_evaluation/response_diagnostics.csv": "6346e4462b7925b0cf8a890946186f03003dcf9f6796eb777b5fa6fc843b04a5",
+    "shell3d/graph_multifidelity.py": "62cc26dc2d1057b80f42d862fca63ff7cce8f92630bdd9414e93fad6f7e0f473",
+    "shell3d/richardson_baselines.py": "a09f5a91013b63f788d937c25e7ba5b5c9b47c07305b2547ea1e633090045e81"
+  },
+  "scope": "Frozen-model diagnostic replay plus independent matrix-exponential evaluation; no fitting, selection or FE solves. Rank refers to each finite-dimensional observed generator family."
+}

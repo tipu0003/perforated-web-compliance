@@ -1,0 +1,217 @@
+{
+  "full": {
+    "source_sha256": {
+      "equivariant_models.py": "f01f8082ee24d062c99c61b2cfb30fd1414ad1d4665abe02e36cd3628d1654ae",
+      "select_2d_models.py": "89933202743b40162ece96a2c3be4b1edfde7835624d573f8bda439eccf1ec0f",
+      "graph_multifidelity.py": "62cc26dc2d1057b80f42d862fca63ff7cce8f92630bdd9414e93fad6f7e0f473",
+      "gram_equivariant.py": "248ca30b1eea778455705fa4a542b2a1e561f2c81b6e15cb6f9a5a498dccb382",
+      "freeze_and_evaluate.py": "f1a4a00d9728ac8d0d628487e5dd91c21c4b66df6fd37425c9243fca2182572f",
+      "beam_anchor_baseline.py": "05d07f8fdac3dc826f3a7bc71821fb8fa355d310358876b86e24db6d4f92869c",
+      "richardson_baselines.py": "a09f5a91013b63f788d937c25e7ba5b5c9b47c07305b2547ea1e633090045e81",
+      "pinti_transductive.py": "cac0ea368087570c3acab77ef57556ee43f3cb2b15f79c7f092f69352a644b1f",
+      "merge_q8_records.py": "be963dea1760c43702bf925de68a78d06ac1449f43cda6c061c79766a0c3a9de",
+      "add_pinti_baselines.py": "79f0b476db6b45f5a4ee315d0fce9cfd196af93a94080994a76ed7b84d2b2d6b",
+      "development/merge_manifest.json": "34d52d1d5f2efb4cf8272441c06d3abdfaa5b4c864759f43e7ac1d122e0adc9d",
+      "../quadratic_baseline/target_decision.json": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+      "q8_study_protocol.py": "a00d8c38ea7e5423c578f46d44d2d912abe7c70d502d1338e62720287c4eb1c4",
+      "q8_pair_decision.json": "a21aff3f0c61a6c53d9fb361dfd40d3316ac963dcb9123a77467968bf28d2d0a",
+      "q8_pair_decision.json.sha256": "1db98e1afd39b679226d935f505dc4743c3ffc0d4ab74cb1fa2d7daf1016e520"
+    },
+    "environment": {
+      "python": "3.12.10",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "sklearn": "1.9.1",
+      "joblib": "1.6.0",
+      "blas_threads": 1
+    },
+    "model_acquisition": {
+      "coarse_mid__global_scalar": [
+        "coarse",
+        "mid"
+      ],
+      "coarse_mid__global_spectral": [
+        "coarse",
+        "mid"
+      ],
+      "mid_fine__global_scalar": [
+        "mid",
+        "fine"
+      ],
+      "mid_fine__global_spectral": [
+        "mid",
+        "fine"
+      ],
+      "quadratic_coarse_mid__global_scalar": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "quadratic_coarse_mid__global_spectral": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "three_mesh__global_tensor": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "quadratic_coarse_mid__packed_full_log_krr": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "coarse_mid__equivariant_quadratic": [
+        "coarse",
+        "mid"
+      ],
+      "quadratic_coarse_mid__learned_scalar": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "quadratic_coarse_mid__packed_log_krr": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "mid_fine__learned_scalar": [
+        "mid",
+        "fine"
+      ],
+      "three_mesh__three_mesh_equivariant": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "quadratic_coarse_mid__additive_full_krr": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "mid_fine__additive_krr": [
+        "mid",
+        "fine"
+      ],
+      "coarse_mid__gram_equivariant": [
+        "coarse",
+        "mid"
+      ],
+      "quadratic_coarse_mid__graph_mf": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "coarse_mid__graph_mf": [
+        "coarse",
+        "mid"
+      ],
+      "geometry__geometry_only_spd": [],
+      "coarse_mid__learned_scalar": [
+        "coarse",
+        "mid"
+      ],
+      "quadratic_coarse_mid__additive_krr": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "mid_fine__graph_mf": [
+        "mid",
+        "fine"
+      ],
+      "mid_fine__packed_full_log_krr": [
+        "mid",
+        "fine"
+      ],
+      "coarse_mid__packed_log_krr": [
+        "coarse",
+        "mid"
+      ],
+      "coarse_mid__additive_krr": [
+        "coarse",
+        "mid"
+      ],
+      "coarse_mid__packed_full_log_krr": [
+        "coarse",
+        "mid"
+      ],
+      "mid_fine__packed_log_krr": [
+        "mid",
+        "fine"
+      ],
+      "quadratic_coarse_mid__equivariant_quadratic": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "mid_fine__additive_full_krr": [
+        "mid",
+        "fine"
+      ],
+      "quadratic_coarse_mid__gram_equivariant": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "mid_fine__equivariant_quadratic": [
+        "mid",
+        "fine"
+      ],
+      "coarse_mid__additive_full_krr": [
+        "coarse",
+        "mid"
+      ],
+      "mid_fine__gram_equivariant": [
+        "mid",
+        "fine"
+      ],
+      "coarse_mid__pinti_published": [
+        "mid"
+      ],
+      "mid_fine__pinti_published": [
+        "fine"
+      ],
+      "quadratic_coarse_mid__pinti_published": [
+        "quadratic_mid"
+      ],
+      "coarse_mid__pinti_tuned": [
+        "mid"
+      ],
+      "mid_fine__pinti_tuned": [
+        "fine"
+      ],
+      "quadratic_coarse_mid__pinti_tuned": [
+        "quadratic_mid"
+      ]
+    },
+    "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766"
+  },
+  "partial": {
+    "source_sha256": {
+      "freeze_partial_studies.py": "800066bd26efa22bb906ece0cc0a17d61226655eb92981189f2c6491a61aac1a",
+      "port_transfer_experiment.py": "3f4e7e7dacd17e3e0e92aa84a75a3db2a5b5ab33776488df51279fac1f3f5eeb",
+      "partial_response_experiment.py": "f699c8f30e56392d3cb97b539a1c485af4d116f06d3eaa674bd73b04eca869f7",
+      "partial_response_models.py": "69a4e2013074a1b2959de36a89c4c793ff7bf4158151a52a62514a8f4fdc00cd",
+      "equivariant_models.py": "f01f8082ee24d062c99c61b2cfb30fd1414ad1d4665abe02e36cd3628d1654ae",
+      "gram_equivariant.py": "248ca30b1eea778455705fa4a542b2a1e561f2c81b6e15cb6f9a5a498dccb382",
+      "select_2d_models.py": "89933202743b40162ece96a2c3be4b1edfde7835624d573f8bda439eccf1ec0f",
+      "merge_q8_records.py": "be963dea1760c43702bf925de68a78d06ac1449f43cda6c061c79766a0c3a9de",
+      "q8_study_protocol.py": "a00d8c38ea7e5423c578f46d44d2d912abe7c70d502d1338e62720287c4eb1c4",
+      "q8_pair_decision.json": "a21aff3f0c61a6c53d9fb361dfd40d3316ac963dcb9123a77467968bf28d2d0a",
+      "q8_pair_decision.json.sha256": "1db98e1afd39b679226d935f505dc4743c3ffc0d4ab74cb1fa2d7daf1016e520",
+      "partial_complement_diagnostics.py": "ae5f64dcd3f889d5c43cc807a32138d9e3ce72f843f599fe59815e6d7a4e9961"
+    },
+    "versions": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "sklearn": "1.9.1",
+      "joblib": "1.6.0"
+    }
+  },
+  "files": {
+    "port_transfer_experiment.py": {
+      "sha256": "3f4e7e7dacd17e3e0e92aa84a75a3db2a5b5ab33776488df51279fac1f3f5eeb"
+    },
+    "partial_response_experiment.py": {
+      "sha256": "f699c8f30e56392d3cb97b539a1c485af4d116f06d3eaa674bd73b04eca869f7"
+    }
+  },
+  "read_only_windows_calls": true,
+  "solver_runs": 0,
+  "windows_file_changes": 0,
+  "shell_generator_sha256": "efdd84d941975a75de6fc46e9b97f68eeb488d0ee2602f7a2d4dc8018a97cfba",
+  "input_text_signature": "g, level, folder, tag, keep=False, directions=('Y', 'Z'), combinations=None"
+}

@@ -1,0 +1,12 @@
+{
+  "amendment": "Late-started sibling solver ancestry guard",
+  "old_engine_sha256": "352ce232423c7cf50155bb4ce76d52829a9bfaa4c3144b544782b6240ff39b0e",
+  "new_engine_sha256": "e238f383a19fce2c76ebd81f3dc602660a88d3c056e3e1ad48efc8cc269ea9e3",
+  "scope": "Timing orchestration only; no model/FE source/geometry/workflow/RHS/repetition change",
+  "preserved_failed_run": "complete_timing_20261204_v4",
+  "new_run": "complete_timing_20261204_v5",
+  "cause": "Initial recursive descendants snapshot can miss sibling solver launched during process scan; live ancestry now checks the same owner PID and creation time before existing allocation/cwd guards.",
+  "new_guard_regressions": 8,
+  "existing_raw_cost_audit_tests": 7,
+  "all_15_tests_pass": true
+}

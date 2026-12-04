@@ -1,0 +1,1106 @@
+{
+  "acquisition": {
+    "actual_rhs_per_geometry": 12,
+    "formulation": "q8",
+    "levels": [
+      "coarse",
+      "mid"
+    ],
+    "model_input_levels": [
+      "quadratic_coarse",
+      "quadratic_mid"
+    ],
+    "nominal_h_m": [
+      0.16,
+      0.08
+    ],
+    "purpose": "two_Q8_input_correction_acquisition",
+    "rhs": "basis"
+  },
+  "actual_rhs_requested": 12,
+  "amortized_wall_seconds_per_geometry": 7.203882800007705,
+  "directory": "103_single_r2_quadratic_coarse_mid",
+  "failures": [],
+  "fem_workflow_wall_seconds": 7.203882800007705,
+  "geometry_ids": [
+    "shell_selection_0049"
+  ],
+  "index": 103,
+  "inference": {
+    "frozen_primary_policy": {
+      "adapter_call_seconds": 0.24803829999291338,
+      "complete_inference_wall_seconds": 1.7346017999807373,
+      "model_metadata": {
+        "calibration_label_archives_read": false,
+        "decision_sha256": "e6f0335d4b37d123066e8b61fed9313d8b59853371c1956afe0a4daff9c6ba3a",
+        "development_label_archives_read": false,
+        "inference_scope": "Primary prediction, fixed risk features, scorer and all four calibrated threshold decisions",
+        "numerical_risk_scope": "Numerical-reference risk only; timing cohorts do not establish acceptance or OOD guarantees",
+        "phase_timings": {
+          "adapter_complete_seconds": 0.24658010000712238,
+          "fixed_risk_features_seconds": 0.00032130000181496143,
+          "lock_verification_seconds": 0.18152799998642877,
+          "model_load_and_input_features_seconds": 0.01907130001927726,
+          "primary_prediction_seconds": 0.023798699985491112,
+          "scorer_load_and_score_seconds": 0.021787699981359765,
+          "threshold_decisions_seconds": 5.1700015319511294e-05
+        },
+        "policy_decisions": {
+          "accepted": [
+            [
+              true
+            ],
+            [
+              true
+            ],
+            [
+              true
+            ],
+            [
+              true
+            ]
+          ],
+          "calibrated_policies_sha256": "56a3b74aba22d143f38c203096a5144527bd63d76ce2ecf4427440d089e0fd1c",
+          "correction_sha256": "d89729a0c60061707c4cdf0c31b3f07e5d95b89a032ff8d0431ec717a9d05c71",
+          "geometry_sha256": "bcb22ec9022297102cfcb055af71b7344d14e1ff71ffb62d510a07844106bde4",
+          "ids": [
+            "shell_selection_0049"
+          ],
+          "input_records_sha256": "bd736a5a732fcb28aa2a25f9f71b8382923c881e5ca7717cc9e76ba73d9f9ab1",
+          "needs_refinement": [
+            [
+              false
+            ],
+            [
+              false
+            ],
+            [
+              false
+            ],
+            [
+              false
+            ]
+          ],
+          "nonfinite_scores": [
+            false
+          ],
+          "primary_lock_sha256": "b0835fe1d5dca29afed95cb979572d8ee520c265fc01151edcea79be52d27597",
+          "risk_freeze_sha256": "dc35f6e622963a03b2652358f210194561cd27f59235ff7188768f55885226d0",
+          "scores": [
+            1.8843836260024826e-05
+          ],
+          "tolerances": [
+            0.0025,
+            0.005,
+            0.01,
+            0.02
+          ]
+        },
+        "policy_ranking_savings_inferred": false,
+        "query_reference_labels_read": false,
+        "target": {
+          "case_family": "shell3d",
+          "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+          "development_hash_source": "Frozen primary lock; raw response archives deliberately not reopened",
+          "element": "SHELL281",
+          "mesh_level": "fine",
+          "model_data_input_hashes": {
+            "audit_records": "cda7efb80664aa57cfeebfd837313a00c9a791abedde50680ff664c03b481ef1",
+            "generator_sources": {
+              "continuum2d\\continuum_fem.py": "58c00dddae14a006c6790ac9d43adccf01fb774c4552ce2b90aa49ebeed05343",
+              "quadratic_baseline\\quadratic_baseline.py": "3697b6dfa03e5ff29c01e00487caa50c8f3e2d7addd9d6bff3cfb5ddde05df17",
+              "quadratic_baseline\\quadratic_baseline_report.py": "460d692d3e009f238369c87ae8ec492fb4114738607055701347f804c08896cd",
+              "quadratic_baseline\\quadratic_campaign.py": "3a321de0f6ad604d4bf2d996b9d7f776cffb36eb685b8adf3105909020cdf4da",
+              "quadratic_baseline\\quadratic_campaign_v2.py": "e31f5a28a5ac4cf5f8cbcbb12e7bb5c46a6aa967e96e05f83a5bbfc94c07fe7d",
+              "shell3d\\run_shell.py": "efdd84d941975a75de6fc46e9b97f68eeb488d0ee2602f7a2d4dc8018a97cfba"
+            },
+            "geometry_ledger": "493811214fe56e996a85146dd348b73c488010570ebb2746f470382736992f79"
+          },
+          "nominal_h": 0.04,
+          "raw_response_archives_opened": false,
+          "reference_decision_path": "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\target_decision.json",
+          "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+          "reference_level": "quadratic_reference"
+        },
+        "timing_unit": "seconds"
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.938484599988442,
+      "worker_seconds": 0.2815543000178877
+    },
+    "projected__random_three__quadratic_coarse_mid__global_scalar": {
+      "adapter_call_seconds": 0.09721019997959957,
+      "complete_inference_wall_seconds": 1.5685116000240669,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "archived_benchmark_reference_loads": 6,
+        "campaign_three_rhs_budget_claim": false,
+        "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+        "formulation_identity_preserved": true,
+        "partial_lock_sha256": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+        "partial_route": {
+          "centers": 128,
+          "family": "global_scalar",
+          "pair": "quadratic_coarse_mid",
+          "required_FE_levels": [
+            "quadratic_coarse",
+            "quadratic_mid"
+          ],
+          "selection_key": "random_three__quadratic_coarse_mid__global_scalar",
+          "strategy": "random_three",
+          "study": "projected"
+        },
+        "production_training_reference_loads": 3,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ],
+        "risk_policy": "none"
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.772394400031772,
+      "worker_seconds": 0.1103612000006251
+    },
+    "projected__random_three__quadratic_coarse_mid__gram": {
+      "adapter_call_seconds": 0.11717479999060743,
+      "complete_inference_wall_seconds": 1.5828767999773845,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "archived_benchmark_reference_loads": 6,
+        "campaign_three_rhs_budget_claim": false,
+        "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+        "formulation_identity_preserved": true,
+        "partial_lock_sha256": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+        "partial_route": {
+          "centers": 128,
+          "family": "gram",
+          "gamma_multiplier": 0.1,
+          "maximum": 6.151313225954814e-05,
+          "median": 1.8688956962086893e-05,
+          "n": 64,
+          "p90": 3.4565703296812686e-05,
+          "pair": "quadratic_coarse_mid",
+          "required_FE_levels": [
+            "quadratic_coarse",
+            "quadratic_mid"
+          ],
+          "ridge": 0.0001,
+          "score": 2.7330382786290062e-05,
+          "selection_key": "random_three__quadratic_coarse_mid__gram",
+          "status": "valid",
+          "strategy": "random_three",
+          "study": "projected"
+        },
+        "production_training_reference_loads": 3,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ],
+        "risk_policy": "none"
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.78675959998509,
+      "worker_seconds": 0.13113540000631474
+    },
+    "projected__random_three__quadratic_coarse_mid__learned_scalar": {
+      "adapter_call_seconds": 0.11787650000769645,
+      "complete_inference_wall_seconds": 1.62405569999828,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "archived_benchmark_reference_loads": 6,
+        "campaign_three_rhs_budget_claim": false,
+        "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+        "formulation_identity_preserved": true,
+        "partial_lock_sha256": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+        "partial_route": {
+          "centers": 128,
+          "family": "learned_scalar",
+          "gamma_multiplier": 0.4,
+          "maximum": 0.00010243156354414198,
+          "median": 3.819658245805145e-05,
+          "n": 64,
+          "p90": 6.280530084132312e-05,
+          "pair": "quadratic_coarse_mid",
+          "required_FE_levels": [
+            "quadratic_coarse",
+            "quadratic_mid"
+          ],
+          "ridge": 0.01,
+          "score": 5.389790766838223e-05,
+          "selection_key": "random_three__quadratic_coarse_mid__learned_scalar",
+          "status": "valid",
+          "strategy": "random_three",
+          "study": "projected"
+        },
+        "production_training_reference_loads": 3,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ],
+        "risk_policy": "none"
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.827938500005985,
+      "worker_seconds": 0.1355156000063289
+    },
+    "projected__random_three__quadratic_coarse_mid__spectral": {
+      "adapter_call_seconds": 0.11753429999225773,
+      "complete_inference_wall_seconds": 1.5651492000033613,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "archived_benchmark_reference_loads": 6,
+        "campaign_three_rhs_budget_claim": false,
+        "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+        "formulation_identity_preserved": true,
+        "partial_lock_sha256": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+        "partial_route": {
+          "centers": 128,
+          "family": "spectral",
+          "gamma_multiplier": 0.1,
+          "maximum": 6.797630464855736e-05,
+          "median": 1.6539844184716602e-05,
+          "n": 64,
+          "p90": 3.561449143318646e-05,
+          "pair": "quadratic_coarse_mid",
+          "required_FE_levels": [
+            "quadratic_coarse",
+            "quadratic_mid"
+          ],
+          "ridge": 0.0001,
+          "score": 2.544346704301322e-05,
+          "selection_key": "random_three__quadratic_coarse_mid__spectral",
+          "status": "valid",
+          "strategy": "random_three",
+          "study": "projected"
+        },
+        "production_training_reference_loads": 3,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ],
+        "risk_policy": "none"
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.769032000011066,
+      "worker_seconds": 0.13273290000506677
+    },
+    "projected__vertical_three__quadratic_coarse_mid__global_scalar": {
+      "adapter_call_seconds": 0.09755849998327903,
+      "complete_inference_wall_seconds": 1.553556300001219,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "archived_benchmark_reference_loads": 6,
+        "campaign_three_rhs_budget_claim": false,
+        "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+        "formulation_identity_preserved": true,
+        "partial_lock_sha256": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+        "partial_route": {
+          "centers": 128,
+          "family": "global_scalar",
+          "pair": "quadratic_coarse_mid",
+          "required_FE_levels": [
+            "quadratic_coarse",
+            "quadratic_mid"
+          ],
+          "selection_key": "vertical_three__quadratic_coarse_mid__global_scalar",
+          "strategy": "vertical_three",
+          "study": "projected"
+        },
+        "production_training_reference_loads": 3,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ],
+        "risk_policy": "none"
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.757439100008924,
+      "worker_seconds": 0.11067339999135584
+    },
+    "projected__vertical_three__quadratic_coarse_mid__gram": {
+      "adapter_call_seconds": 0.11524280000594445,
+      "complete_inference_wall_seconds": 1.5887079999956768,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "archived_benchmark_reference_loads": 6,
+        "campaign_three_rhs_budget_claim": false,
+        "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+        "formulation_identity_preserved": true,
+        "partial_lock_sha256": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+        "partial_route": {
+          "centers": 128,
+          "family": "gram",
+          "gamma_multiplier": 0.1,
+          "maximum": 7.897589787776943e-05,
+          "median": 1.914140296195069e-05,
+          "n": 64,
+          "p90": 4.6736672926804395e-05,
+          "pair": "quadratic_coarse_mid",
+          "required_FE_levels": [
+            "quadratic_coarse",
+            "quadratic_mid"
+          ],
+          "ridge": 0.0001,
+          "score": 3.082557119365179e-05,
+          "selection_key": "vertical_three__quadratic_coarse_mid__gram",
+          "status": "valid",
+          "strategy": "vertical_three",
+          "study": "projected"
+        },
+        "production_training_reference_loads": 3,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ],
+        "risk_policy": "none"
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.792590800003381,
+      "worker_seconds": 0.13079609998385422
+    },
+    "projected__vertical_three__quadratic_coarse_mid__learned_scalar": {
+      "adapter_call_seconds": 0.126270700013265,
+      "complete_inference_wall_seconds": 1.611474300007103,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "archived_benchmark_reference_loads": 6,
+        "campaign_three_rhs_budget_claim": false,
+        "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+        "formulation_identity_preserved": true,
+        "partial_lock_sha256": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+        "partial_route": {
+          "centers": 128,
+          "family": "learned_scalar",
+          "gamma_multiplier": 0.4,
+          "maximum": 8.795439973810916e-05,
+          "median": 1.9355808802060035e-05,
+          "n": 64,
+          "p90": 4.8302329563981044e-05,
+          "pair": "quadratic_coarse_mid",
+          "required_FE_levels": [
+            "quadratic_coarse",
+            "quadratic_mid"
+          ],
+          "ridge": 1e-06,
+          "score": 3.1431391193055296e-05,
+          "selection_key": "vertical_three__quadratic_coarse_mid__learned_scalar",
+          "status": "valid",
+          "strategy": "vertical_three",
+          "study": "projected"
+        },
+        "production_training_reference_loads": 3,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ],
+        "risk_policy": "none"
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.815357100014808,
+      "worker_seconds": 0.1381845999858342
+    },
+    "projected__vertical_three__quadratic_coarse_mid__spectral": {
+      "adapter_call_seconds": 0.12264740001410246,
+      "complete_inference_wall_seconds": 1.6550673999881838,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "archived_benchmark_reference_loads": 6,
+        "campaign_three_rhs_budget_claim": false,
+        "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+        "formulation_identity_preserved": true,
+        "partial_lock_sha256": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+        "partial_route": {
+          "centers": 128,
+          "family": "spectral",
+          "gamma_multiplier": 0.1,
+          "maximum": 8.56499926979863e-05,
+          "median": 1.7699332283328688e-05,
+          "n": 64,
+          "p90": 4.876523923016658e-05,
+          "pair": "quadratic_coarse_mid",
+          "required_FE_levels": [
+            "quadratic_coarse",
+            "quadratic_mid"
+          ],
+          "ridge": 0.0001,
+          "score": 2.9890642090870335e-05,
+          "selection_key": "vertical_three__quadratic_coarse_mid__spectral",
+          "status": "valid",
+          "strategy": "vertical_three",
+          "study": "projected"
+        },
+        "production_training_reference_loads": 3,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ],
+        "risk_policy": "none"
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.858950199995888,
+      "worker_seconds": 0.13734929999918677
+    },
+    "quadratic_coarse_mid__additive_full_krr": {
+      "adapter_call_seconds": 0.12977020000107586,
+      "complete_inference_wall_seconds": 1.6979624000086915,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "formulation_identity_preserved": true,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.901845200016396,
+      "worker_seconds": 0.15392569999676198
+    },
+    "quadratic_coarse_mid__additive_krr": {
+      "adapter_call_seconds": 0.11686690000351518,
+      "complete_inference_wall_seconds": 1.6048819000134245,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "formulation_identity_preserved": true,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.808764700021129,
+      "worker_seconds": 0.14101710001705214
+    },
+    "quadratic_coarse_mid__equivariant_quadratic": {
+      "adapter_call_seconds": 0.1148506999888923,
+      "complete_inference_wall_seconds": 1.591711099987151,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "formulation_identity_preserved": true,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.795593899994856,
+      "worker_seconds": 0.13411429998814128
+    },
+    "quadratic_coarse_mid__global_scalar": {
+      "adapter_call_seconds": 0.10717719999956898,
+      "complete_inference_wall_seconds": 1.5546274000080302,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "formulation_identity_preserved": true,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.758510200015735,
+      "worker_seconds": 0.12653730000602081
+    },
+    "quadratic_coarse_mid__global_spectral": {
+      "adapter_call_seconds": 0.09840360001544468,
+      "complete_inference_wall_seconds": 1.5660500000230968,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "formulation_identity_preserved": true,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.769932800030801,
+      "worker_seconds": 0.11888239998370409
+    },
+    "quadratic_coarse_mid__gram_equivariant": {
+      "adapter_call_seconds": 0.11678609999944456,
+      "complete_inference_wall_seconds": 1.5976000000082422,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "formulation_identity_preserved": true,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.801482800015947,
+      "worker_seconds": 0.13588020001770929
+    },
+    "quadratic_coarse_mid__graph_mf": {
+      "adapter_call_seconds": 0.10312390001490712,
+      "complete_inference_wall_seconds": 1.5692431000061333,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "formulation_identity_preserved": true,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.773125900013838,
+      "worker_seconds": 0.1265418000111822
+    },
+    "quadratic_coarse_mid__learned_scalar": {
+      "adapter_call_seconds": 0.1200758000195492,
+      "complete_inference_wall_seconds": 1.6143587999977171,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "formulation_identity_preserved": true,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.818241600005422,
+      "worker_seconds": 0.1405326999956742
+    },
+    "quadratic_coarse_mid__packed_full_log_krr": {
+      "adapter_call_seconds": 0.11946909999824129,
+      "complete_inference_wall_seconds": 1.5749281999887899,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "formulation_identity_preserved": true,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.778810999996495,
+      "worker_seconds": 0.13879110000561923
+    },
+    "quadratic_coarse_mid__packed_log_krr": {
+      "adapter_call_seconds": 0.1190078999788966,
+      "complete_inference_wall_seconds": 1.5992107999918517,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "formulation_identity_preserved": true,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.803093599999556,
+      "worker_seconds": 0.14573019999079406
+    },
+    "response__random_three__quadratic_coarse_mid__coordinate": {
+      "adapter_call_seconds": 0.11885240001720376,
+      "complete_inference_wall_seconds": 1.5934984000050463,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "archived_benchmark_reference_loads": 6,
+        "campaign_three_rhs_budget_claim": false,
+        "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+        "formulation_identity_preserved": true,
+        "partial_lock_sha256": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+        "partial_route": {
+          "centers": 128,
+          "family": "coordinate",
+          "gamma_multiplier": 0.4,
+          "maximum": 6.0602572063924206e-05,
+          "median": 1.5577855022017994e-05,
+          "n": 64,
+          "p90": 3.207805559248075e-05,
+          "pair": "quadratic_coarse_mid",
+          "required_FE_levels": [
+            "quadratic_coarse",
+            "quadratic_mid"
+          ],
+          "ridge": 1e-06,
+          "score": 2.3597368920138184e-05,
+          "selection_key": "random_three__quadratic_coarse_mid__coordinate",
+          "status": "valid",
+          "strategy": "random_three",
+          "study": "response"
+        },
+        "production_training_reference_loads": 3,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ],
+        "risk_policy": "none"
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.797381200012751,
+      "worker_seconds": 0.13215700001455843
+    },
+    "response__random_three__quadratic_coarse_mid__gram": {
+      "adapter_call_seconds": 0.11369279999053106,
+      "complete_inference_wall_seconds": 1.585503800015431,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "archived_benchmark_reference_loads": 6,
+        "campaign_three_rhs_budget_claim": false,
+        "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+        "formulation_identity_preserved": true,
+        "partial_lock_sha256": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+        "partial_route": {
+          "centers": 128,
+          "family": "gram",
+          "gamma_multiplier": 0.4,
+          "maximum": 5.266100240494197e-05,
+          "median": 1.8415030527925242e-05,
+          "n": 64,
+          "p90": 3.1901698128565914e-05,
+          "pair": "quadratic_coarse_mid",
+          "required_FE_levels": [
+            "quadratic_coarse",
+            "quadratic_mid"
+          ],
+          "ridge": 1e-06,
+          "score": 2.639045506006672e-05,
+          "selection_key": "random_three__quadratic_coarse_mid__gram",
+          "status": "valid",
+          "strategy": "random_three",
+          "study": "response"
+        },
+        "production_training_reference_loads": 3,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ],
+        "risk_policy": "none"
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.789386600023136,
+      "worker_seconds": 0.12946809999994002
+    },
+    "response__random_three__quadratic_coarse_mid__learned_scalar": {
+      "adapter_call_seconds": 0.12055490000057034,
+      "complete_inference_wall_seconds": 1.6070541999943089,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "archived_benchmark_reference_loads": 6,
+        "campaign_three_rhs_budget_claim": false,
+        "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+        "formulation_identity_preserved": true,
+        "partial_lock_sha256": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+        "partial_route": {
+          "centers": 128,
+          "family": "learned_scalar",
+          "gamma_multiplier": 0.4,
+          "maximum": 9.349161933525795e-05,
+          "median": 3.7788367708757396e-05,
+          "n": 64,
+          "p90": 7.249782090200086e-05,
+          "pair": "quadratic_coarse_mid",
+          "required_FE_levels": [
+            "quadratic_coarse",
+            "quadratic_mid"
+          ],
+          "ridge": 0.01,
+          "score": 5.5912822934257606e-05,
+          "selection_key": "random_three__quadratic_coarse_mid__learned_scalar",
+          "status": "valid",
+          "strategy": "random_three",
+          "study": "response"
+        },
+        "production_training_reference_loads": 3,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ],
+        "risk_policy": "none"
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.810937000002014,
+      "worker_seconds": 0.13608140000724234
+    },
+    "response__random_three__quadratic_coarse_mid__spectral": {
+      "adapter_call_seconds": 0.11677370002144016,
+      "complete_inference_wall_seconds": 1.663014399993699,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "archived_benchmark_reference_loads": 6,
+        "campaign_three_rhs_budget_claim": false,
+        "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+        "formulation_identity_preserved": true,
+        "partial_lock_sha256": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+        "partial_route": {
+          "centers": 128,
+          "family": "spectral",
+          "gamma_multiplier": 0.4,
+          "maximum": 6.227813194928241e-05,
+          "median": 1.928650335094458e-05,
+          "n": 64,
+          "p90": 4.12297934837348e-05,
+          "pair": "quadratic_coarse_mid",
+          "required_FE_levels": [
+            "quadratic_coarse",
+            "quadratic_mid"
+          ],
+          "ridge": 1e-06,
+          "score": 2.959395172187828e-05,
+          "selection_key": "random_three__quadratic_coarse_mid__spectral",
+          "status": "valid",
+          "strategy": "random_three",
+          "study": "response"
+        },
+        "production_training_reference_loads": 3,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ],
+        "risk_policy": "none"
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.866897200001404,
+      "worker_seconds": 0.1308046999911312
+    },
+    "response__vertical_three__quadratic_coarse_mid__coordinate": {
+      "adapter_call_seconds": 0.12244050001027063,
+      "complete_inference_wall_seconds": 1.584503499994753,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "archived_benchmark_reference_loads": 6,
+        "campaign_three_rhs_budget_claim": false,
+        "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+        "formulation_identity_preserved": true,
+        "partial_lock_sha256": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+        "partial_route": {
+          "centers": 128,
+          "family": "coordinate",
+          "gamma_multiplier": 0.4,
+          "maximum": 6.297916814040182e-05,
+          "median": 1.9998590505245383e-05,
+          "n": 64,
+          "p90": 3.7483678542664046e-05,
+          "pair": "quadratic_coarse_mid",
+          "required_FE_levels": [
+            "quadratic_coarse",
+            "quadratic_mid"
+          ],
+          "ridge": 1e-06,
+          "score": 2.9369510140911396e-05,
+          "selection_key": "vertical_three__quadratic_coarse_mid__coordinate",
+          "status": "valid",
+          "strategy": "vertical_three",
+          "study": "response"
+        },
+        "production_training_reference_loads": 3,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ],
+        "risk_policy": "none"
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.788386300002458,
+      "worker_seconds": 0.1362399999925401
+    },
+    "response__vertical_three__quadratic_coarse_mid__gram": {
+      "adapter_call_seconds": 0.11429590001353063,
+      "complete_inference_wall_seconds": 1.5854003999847919,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "archived_benchmark_reference_loads": 6,
+        "campaign_three_rhs_budget_claim": false,
+        "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+        "formulation_identity_preserved": true,
+        "partial_lock_sha256": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+        "partial_route": {
+          "centers": 128,
+          "family": "gram",
+          "gamma_multiplier": 1.6,
+          "maximum": 6.530023709926668e-05,
+          "median": 2.0063557277825968e-05,
+          "n": 64,
+          "p90": 3.9386643233468414e-05,
+          "pair": "quadratic_coarse_mid",
+          "required_FE_levels": [
+            "quadratic_coarse",
+            "quadratic_mid"
+          ],
+          "ridge": 1e-06,
+          "score": 2.991021808619307e-05,
+          "selection_key": "vertical_three__quadratic_coarse_mid__gram",
+          "status": "valid",
+          "strategy": "vertical_three",
+          "study": "response"
+        },
+        "production_training_reference_loads": 3,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ],
+        "risk_policy": "none"
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.789283199992497,
+      "worker_seconds": 0.1280278000049293
+    },
+    "response__vertical_three__quadratic_coarse_mid__learned_scalar": {
+      "adapter_call_seconds": 0.11833569998270832,
+      "complete_inference_wall_seconds": 1.6079610000015236,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "archived_benchmark_reference_loads": 6,
+        "campaign_three_rhs_budget_claim": false,
+        "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+        "formulation_identity_preserved": true,
+        "partial_lock_sha256": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+        "partial_route": {
+          "centers": 128,
+          "family": "learned_scalar",
+          "gamma_multiplier": 1.6,
+          "maximum": 7.86216236122035e-05,
+          "median": 2.3178522655539054e-05,
+          "n": 64,
+          "p90": 4.15333612289729e-05,
+          "pair": "quadratic_coarse_mid",
+          "required_FE_levels": [
+            "quadratic_coarse",
+            "quadratic_mid"
+          ],
+          "ridge": 1e-06,
+          "score": 3.356186296278228e-05,
+          "selection_key": "vertical_three__quadratic_coarse_mid__learned_scalar",
+          "status": "valid",
+          "strategy": "vertical_three",
+          "study": "response"
+        },
+        "production_training_reference_loads": 3,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ],
+        "risk_policy": "none"
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.811843800009228,
+      "worker_seconds": 0.13080949999857694
+    },
+    "response__vertical_three__quadratic_coarse_mid__spectral": {
+      "adapter_call_seconds": 0.1283527000050526,
+      "complete_inference_wall_seconds": 1.6053937000106089,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 12,
+        "archived_benchmark_reference_loads": 6,
+        "campaign_three_rhs_budget_claim": false,
+        "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+        "formulation_identity_preserved": true,
+        "partial_lock_sha256": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+        "partial_route": {
+          "centers": 128,
+          "family": "spectral",
+          "gamma_multiplier": 1.6,
+          "maximum": 7.302730647547185e-05,
+          "median": 1.9730119398101983e-05,
+          "n": 64,
+          "p90": 4.066997250577396e-05,
+          "pair": "quadratic_coarse_mid",
+          "required_FE_levels": [
+            "quadratic_coarse",
+            "quadratic_mid"
+          ],
+          "ridge": 1e-06,
+          "score": 2.9897612524545474e-05,
+          "selection_key": "vertical_three__quadratic_coarse_mid__spectral",
+          "status": "valid",
+          "strategy": "vertical_three",
+          "study": "response"
+        },
+        "production_training_reference_loads": 3,
+        "query_cohort_ids": [
+          "shell_selection_0049"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_coarse",
+          "quadratic_mid"
+        ],
+        "risk_policy": "none"
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.809276500018314,
+      "worker_seconds": 0.14125799998873845
+    }
+  },
+  "levels": [
+    "coarse",
+    "mid"
+  ],
+  "mode": "single",
+  "repetition": 2,
+  "requested_records": 2,
+  "status": "complete",
+  "successful_records": 2,
+  "workers": 1,
+  "workflow": "quadratic_coarse_mid"
+}

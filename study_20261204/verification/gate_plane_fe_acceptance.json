@@ -1,0 +1,14 @@
+{
+  "gate_id": "plane_fe_acceptance",
+  "status": "passed",
+  "completed": true,
+  "raw_response_parity": true,
+  "known_shape_warnings_retained": true,
+  "no_unreviewed_fatal_accepted": true,
+  "evidence_sha256": {
+    "native_validation/plane_test_reviewed_v1/reviewed_acceptance.json": "58601309fce29b74e4034a663188531327b6cb10e48ea6fd70c1ddcbf41280af",
+    "quadratic_baseline/q8_2d_classical_test_reviewed/reviewed_acceptance.json": "d0729d8d52645ac2142c7658bd4c1b555f25ee59df9922b14aeffc28b2dd2eec",
+    "verification/compact_evidence_index.json": "f71113ea15170ace27d1930a4888bf2a848edce2f0ccfc0a048f117861511434",
+    "verification/raw_operator_verification_v1.json": "532175fbfa1c5a41c268c286128db7da19004ffd239aeda8e410d1ba439de99d"
+  }
+}

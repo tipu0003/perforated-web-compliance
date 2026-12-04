@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "reviewed_files": 14149,
+  "total_bytes": 243963792,
+  "publisher_pdfs": 0,
+  "full_solver_logs": 0,
+  "credential_scan_passed": true,
+  "private_path_or_license_candidates": [],
+  "scope": "Explicit research-file allowlist; authored code/data/native plots and bounded failure records. Text patterns are a check in addition to scientific provenance; no external upload performed.",
+  "additional_reviewed_selection_files": [
+    "shell3d/development_models/development_best_models.joblib",
+    "shell3d/development_models/development_selection_predictions.npz",
+    "shell3d/development_models/fine_target_ablation.csv",
+    "shell3d/development_models/fixed_comparators.csv",
+    "shell3d/development_models/observed_order_Richardson.csv",
+    "shell3d/development_models/oracle_expressivity.csv",
+    "shell3d/development_models/oracle_summary.json",
+    "shell3d/development_models/pinti_full_grid.csv",
+    "shell3d/development_models/selection_geometry_errors.csv",
+    "shell3d/development_models/selection_search.csv",
+    "shell3d/development_models/selection_summary.json"
+  ],
+  "prior_review_sha256": "79537f6e8ca622a15bfdee957e0dd8b5c2fde55d2a9679838795dd52e916ab41"
+}

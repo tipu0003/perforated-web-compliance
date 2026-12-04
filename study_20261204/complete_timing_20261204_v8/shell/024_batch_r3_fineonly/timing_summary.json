@@ -1,0 +1,49 @@
+{
+  "acquisition": {
+    "actual_rhs_per_geometry": 6,
+    "formulation": "p1",
+    "levels": [
+      "fine"
+    ],
+    "model_input_levels": [
+      "fine"
+    ],
+    "purpose": "online_operator_acquisition",
+    "rhs": "basis"
+  },
+  "actual_rhs_requested": 96,
+  "amortized_wall_seconds_per_geometry": 3.40833505000046,
+  "directory": "024_batch_r3_fineonly",
+  "failures": [],
+  "fem_workflow_wall_seconds": 54.53336080000736,
+  "geometry_ids": [
+    "shell_selection_0001",
+    "shell_selection_0013",
+    "shell_selection_0017",
+    "shell_selection_0020",
+    "shell_selection_0025",
+    "shell_selection_0026",
+    "shell_selection_0028",
+    "shell_selection_0039",
+    "shell_selection_0040",
+    "shell_selection_0048",
+    "shell_selection_0049",
+    "shell_selection_0053",
+    "shell_selection_0054",
+    "shell_selection_0057",
+    "shell_selection_0058",
+    "shell_selection_0059"
+  ],
+  "index": 24,
+  "inference": {},
+  "levels": [
+    "fine"
+  ],
+  "mode": "batch",
+  "repetition": 3,
+  "requested_records": 16,
+  "status": "complete",
+  "successful_records": 16,
+  "workers": 4,
+  "workflow": "fineonly"
+}

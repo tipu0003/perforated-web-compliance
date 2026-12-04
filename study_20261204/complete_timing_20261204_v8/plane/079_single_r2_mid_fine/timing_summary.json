@@ -1,0 +1,114 @@
+{
+  "acquisition": {
+    "actual_rhs_per_geometry": 6,
+    "formulation": "p1",
+    "levels": [
+      "mid",
+      "fine"
+    ],
+    "purpose": "online_operator_acquisition",
+    "rhs": "basis"
+  },
+  "actual_rhs_requested": 6,
+  "amortized_wall_seconds_per_geometry": 3.2856747999903746,
+  "directory": "079_single_r2_mid_fine",
+  "failures": [],
+  "fem_workflow_wall_seconds": 3.2856747999903746,
+  "geometry_ids": [
+    "dec04_selection_059"
+  ],
+  "index": 79,
+  "inference": {
+    "full_additive": {
+      "adapter_call_seconds": 0.10044860001653433,
+      "complete_inference_wall_seconds": 1.3065369999967515,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 6,
+        "field_reconstruction_claim": false,
+        "model_key": "mid_fine__additive_full_krr",
+        "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "model_refit": false,
+        "raw_label_archives_opened": false,
+        "required_FE_levels": [
+          "mid",
+          "fine"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 4.592211799987126,
+      "worker_seconds": 0.11345799997798167
+    },
+    "full_packed": {
+      "adapter_call_seconds": 0.09866379998857155,
+      "complete_inference_wall_seconds": 1.2741462000121828,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 6,
+        "field_reconstruction_claim": false,
+        "model_key": "mid_fine__packed_full_log_krr",
+        "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "model_refit": false,
+        "raw_label_archives_opened": false,
+        "required_FE_levels": [
+          "mid",
+          "fine"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 4.559821000002557,
+      "worker_seconds": 0.11166740002227016
+    },
+    "global_scalar": {
+      "adapter_call_seconds": 0.08233879998442717,
+      "complete_inference_wall_seconds": 1.2742607000109274,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 6,
+        "field_reconstruction_claim": false,
+        "model_key": "mid_fine__global_scalar",
+        "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "model_refit": false,
+        "raw_label_archives_opened": false,
+        "required_FE_levels": [
+          "mid",
+          "fine"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 4.559935500001302,
+      "worker_seconds": 0.09662500000558794
+    },
+    "gram": {
+      "adapter_call_seconds": 0.11652079998748377,
+      "complete_inference_wall_seconds": 1.3562996000109706,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 6,
+        "field_reconstruction_claim": false,
+        "model_key": "mid_fine__gram_equivariant",
+        "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "model_refit": false,
+        "raw_label_archives_opened": false,
+        "required_FE_levels": [
+          "mid",
+          "fine"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 4.641974400001345,
+      "worker_seconds": 0.13464639999438077
+    }
+  },
+  "levels": [
+    "mid",
+    "fine"
+  ],
+  "mode": "single",
+  "repetition": 2,
+  "requested_records": 2,
+  "status": "complete",
+  "successful_records": 2,
+  "workers": 1,
+  "workflow": "mid_fine"
+}

@@ -1,0 +1,16 @@
+{
+  "gate_id": "independent_numerical_reproduction",
+  "status": "passed",
+  "completed": true,
+  "full_cohort_replay_count": 3,
+  "all_predictions_exact": true,
+  "restricted_diagnostic_rows": 4992,
+  "evidence_sha256": {
+    "verification/compact_evidence_index.json": "f71113ea15170ace27d1930a4888bf2a848edce2f0ccfc0a048f117861511434",
+    "verification/plane_full_replay_v1.json": "ad8f3d26f12aff342ece23f9e8896f8addc71e0d64d1c382f808ebcc1e831ce3",
+    "verification/raw_operator_verification_v1.json": "532175fbfa1c5a41c268c286128db7da19004ffd239aeda8e410d1ba439de99d",
+    "verification/response_diagnostics_replay_v2.json": "1da6d6976d74b72f1f38f964308a53f5b280391d01ccd3ebd889aa3826275d1d",
+    "verification/shell_full_replay_v1.json": "628702c7c74478cbd2164889ff618777c51bac8ea2a90d921ac063e4d9626dbd",
+    "verification/shell_partial_replay_v1.json": "d0818e464c6e9a46a44f8dfb931ddeed4a51df19e3bb6186cc4fe0065f3d7bb5"
+  }
+}

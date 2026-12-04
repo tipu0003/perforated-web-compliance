@@ -1,0 +1,20 @@
+[
+  {
+    "L": 6.357553490922636,
+    "cx": 4.718921931697611,
+    "cy": 0.0717284606497767,
+    "formulation": "p1",
+    "id": "dec04_selection_049",
+    "input_sha256": "dfe2e825343f0c563a17d3ae840d9417c86668e2b14b6529926300f569f89e68",
+    "level": "fine",
+    "minjac": 0.000285125125895311,
+    "nelems": 928,
+    "nnodes": 1026,
+    "nports": 3,
+    "rhs": "basis",
+    "rx": 0.3541900089172375,
+    "ry": 0.26892795580949064,
+    "split": "selection",
+    "tag": "dec04_selection_049_p1_fine"
+  }
+]

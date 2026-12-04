@@ -1,0 +1,16 @@
+{
+  "returncode": 0,
+  "errors": [
+    0
+  ],
+  "warnings": [
+    19
+  ],
+  "literal_error_markers": 0,
+  "fatal_markers": [],
+  "complete": true,
+  "passed": false,
+  "wall_seconds": 6.477944800019031,
+  "processors": 2,
+  "input_sha256": "ad6ab3b249a8f8afadd4bf35cd559bab0ebaeb06e5debb80ae73a67feff501d4"
+}

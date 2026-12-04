@@ -1,0 +1,172 @@
+{
+  "status": "passed",
+  "source_copies": [
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\publication_figures\\original_scripts\\build_original_method_schematics.py",
+      "target": "build_original_method_schematics.py",
+      "sha256": "8d0adc8639e3bd7744770f66ba045ec8e196ab0a0b63a31b90ff80e13ed043e1"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\publication_figures\\original_scripts\\build_development_convergence.py",
+      "target": "build_development_convergence.py",
+      "sha256": "a5255e4eee47f68e2f5d95b2ce2dfa75beaa5ae1867bbbde07295dc092c1a926"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\publication_figures\\original_scripts\\build_confirmed_shell_figures.py",
+      "target": "build_confirmed_shell_figures.py",
+      "sha256": "e893cfb82a69f623f3388180d8132fede435bccfee2eff2d94091b63c1d22e29"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\publication_figures\\original_scripts\\build_2d_q8_comparison.py",
+      "target": "build_2d_q8_comparison.py",
+      "sha256": "16c65311d2fc1a174ba206aa7bdd34343047c7a398d695d3d1155415b5595a26"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\publication_figures\\original_scripts\\build_final_cost_section.py",
+      "target": "build_final_cost_section.py",
+      "sha256": "57e3913d781add0d91f0f3809e11f31b52f9ca7f80ec35e0da7e96708b1b63ce"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\publication_figures\\original_scripts\\prepare_shell_figure_inputs.py",
+      "target": "prepare_shell_figure_inputs.py",
+      "sha256": "bba65aee753fd8eed236fbf46ff10bdaec13eb3944b260de0b2a82af1f79af9a"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\campaign_designs_v2.json",
+      "target": "continuum2d\\confirmed\\campaign_designs_v2.json",
+      "sha256": "459c299d9ffb3f820daff7cbee3d9f052b6795e179ec02bdb613d2ab29f20b85"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\test_evaluation\\predictions.npz",
+      "target": "continuum2d\\confirmed\\test_evaluation\\predictions.npz",
+      "sha256": "c50c85cc29bbb23757c658a8f8c11c032a2c33e41b5190375cc015dcb1c3a2ed"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\test_evaluation\\metrics.csv",
+      "target": "continuum2d\\confirmed\\test_evaluation\\metrics.csv",
+      "sha256": "670a4a4e5e320985e73134f4ffb73b683427773b98f2d2f8fff05f8519d52a89"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\test_evaluation\\evaluation_report.json",
+      "target": "continuum2d\\confirmed\\test_evaluation\\evaluation_report.json",
+      "sha256": "57bdd7595a1b90ef02b7d180d8738a028fea0a2a1a95c966282a2837a8e94c15"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\test\\records.json",
+      "target": "continuum2d\\confirmed\\test\\records.json",
+      "sha256": "3c59c60b5b530cf3e7371c298466d25f6b11061c8fc761ae1f2a76f637b40d0f"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\reference_audit\\records.json",
+      "target": "continuum2d\\confirmed\\reference_audit\\records.json",
+      "sha256": "2847b6b30da84ce48d4ecebf7a07c5e91f1b6ac8230f808d624306026ba00b3b"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\designs_locked_v2.json",
+      "target": "shell3d\\designs_locked_v2.json",
+      "sha256": "493811214fe56e996a85146dd348b73c488010570ebb2746f470382736992f79"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\q8_2d_classical_test_reviewed\\records.json",
+      "target": "q8_2d_reviewed\\records.json",
+      "sha256": "a9860ada1e0d4b278ec4cedd720275d5fd7042668132dcca6f0013c288617220"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\q8_2d_classical_test_reviewed\\reviewed_acceptance.json",
+      "target": "q8_2d_reviewed\\reviewed_acceptance.json",
+      "sha256": "d0729d8d52645ac2142c7658bd4c1b555f25ee59df9922b14aeffc28b2dd2eec"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\publication_figures\\all_models_confirmed_summary.csv",
+      "target": "figures_2d_draft\\all_models_confirmed_summary.csv",
+      "sha256": "d63a32e7aa2b3697ec72e4a759080d9b6e737948ac0b270ce29ae83065db4e9c"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\continuum_fem.py",
+      "target": "continuum_fem.py",
+      "sha256": "58c00dddae14a006c6790ac9d43adccf01fb774c4552ce2b90aa49ebeed05343"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\continuum_campaign.py",
+      "target": "continuum_campaign.py",
+      "sha256": "d84af2b11093746cfb35ca8e4498c20f20c8be646f64724265bb268c8e9ac656"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\equivariant_models.py",
+      "target": "equivariant_models.py",
+      "sha256": "f01f8082ee24d062c99c61b2cfb30fd1414ad1d4665abe02e36cd3628d1654ae"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\gram_equivariant.py",
+      "target": "gram_equivariant.py",
+      "sha256": "248ca30b1eea778455705fa4a542b2a1e561f2c81b6e15cb6f9a5a498dccb382"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\run_shell.py",
+      "target": "shell3d\\run_shell.py",
+      "sha256": "efdd84d941975a75de6fc46e9b97f68eeb488d0ee2602f7a2d4dc8018a97cfba"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\quadratic_baseline.py",
+      "target": "quadratic_baseline.py",
+      "sha256": "3697b6dfa03e5ff29c01e00487caa50c8f3e2d7addd9d6bff3cfb5ddde05df17"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\complete_timing_20261204_v8\\plane\\benchmark_plan.json",
+      "target": "completed_timing_received\\complete_timing_20261204_v8\\plane\\benchmark_plan.json",
+      "sha256": "fe9e1668ef9f21d4a731278c9480445e184ca68af6524d70c85a87cf1a9bed88"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\complete_timing_20261204_v8\\plane\\summary.json",
+      "target": "completed_timing_received\\complete_timing_20261204_v8\\plane\\summary.json",
+      "sha256": "d5b2e91ab44a0558dfca80c39ce5e40afa1a9b94e9f88054d79ae7725ec9b50c"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\complete_timing_20261204_v8\\shell\\benchmark_plan.json",
+      "target": "completed_timing_received\\complete_timing_20261204_v8\\shell\\benchmark_plan.json",
+      "sha256": "c8f0cdd45cb3299fc74239d4ece99db649faacccc5eb963cbdcbd65ebd7feed4"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\complete_timing_20261204_v8\\shell\\summary.json",
+      "target": "completed_timing_received\\complete_timing_20261204_v8\\shell\\summary.json",
+      "sha256": "c5ee8fb6ca932364d44eac355b30f116055d939c7d4b19d0b718c408bc5ef388"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\complete_timing_20261204_v8\\shell_policy_completion\\benchmark_plan.json",
+      "target": "completed_timing_received\\complete_timing_20261204_v8\\shell_policy_completion\\benchmark_plan.json",
+      "sha256": "25e9e51a327bfd0354d85ac31bfa70ffc42fc9b0c77d100051013dc0fa17dec8"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\complete_timing_20261204_v8\\shell_policy_completion\\summary.json",
+      "target": "completed_timing_received\\complete_timing_20261204_v8\\shell_policy_completion\\summary.json",
+      "sha256": "a61cce073910c2d7b0b6d2c18326174ce2bc33ab22bde2598e26fa6e7404d190"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\complete_timing_20261204_v8\\shell_timing_performance_warning_review_v1.json",
+      "target": "completed_timing_received\\complete_timing_20261204_v8\\shell_timing_performance_warning_review_v1.json",
+      "sha256": "1860af51c813798b944356f578f74351e799970ff015edc2f519a8ea20794548"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\complete_timing_20261204_v8\\final_timing_analysis_v1\\timing_summary_all_methods.csv",
+      "target": "completed_timing_received\\complete_timing_20261204_v8\\final_timing_analysis_v1\\timing_summary_all_methods.csv",
+      "sha256": "4471673606c777b439fd7ca22b9ac2d7c6fa5003dad753b4cec10eda575af869"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\publication_figures\\development_operators.json",
+      "target": "mesh\\development_operators.json",
+      "sha256": "952728fdb28545c69864922313d760cf071103793ed27920b532917f9a8a953c"
+    },
+    {
+      "source": "E:\\FEM_ML_Q1_Extension_20261204\\publication_figures\\original_scripts\\build_development_convergence.py",
+      "target": "mesh\\build_development_convergence.py",
+      "sha256": "a5255e4eee47f68e2f5d95b2ce2dfa75beaa5ae1867bbbde07295dc092c1a926"
+    }
+  ],
+  "models_fitted": 0,
+  "solver_launches": 0,
+  "manifest_sha256": "ea55d5aa199b0bf5ab2ee5fd55c045f4427adeb2ddfef574e585563c77cbfec2",
+  "packages": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]"
+  },
+  "notes": "Original figure programs run unchanged. PDF metadata and renderer versions can change byte hashes; the analytical tables and underlying data remain authoritative."
+}

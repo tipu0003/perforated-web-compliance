@@ -1,0 +1,43 @@
+{
+  "C": [
+    [
+      [
+        16.922979219340174,
+        20.170164881392186,
+        12.491443324252732
+      ],
+      [
+        20.170164881392186,
+        30.535155412759185,
+        19.962257814564634
+      ],
+      [
+        12.491443324252732,
+        19.962257814564634,
+        17.966456557822415
+      ]
+    ]
+  ],
+  "adapter_call_seconds": 0.09949610001058318,
+  "ids": [
+    "dec04_selection_049"
+  ],
+  "minimum_eigenvalues": [
+    1.7851441430611459
+  ],
+  "model_metadata": {
+    "actual_input_rhs_per_geometry": 9,
+    "field_reconstruction_claim": false,
+    "model_key": "three_mesh__three_mesh_equivariant",
+    "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+    "model_refit": false,
+    "raw_label_archives_opened": false,
+    "required_FE_levels": [
+      "coarse",
+      "mid",
+      "fine"
+    ]
+  },
+  "nonpositive_operator_count": 0,
+  "nonsymmetric_operator_count": 0
+}

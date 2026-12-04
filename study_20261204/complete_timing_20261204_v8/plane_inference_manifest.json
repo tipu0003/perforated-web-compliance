@@ -1,0 +1,158 @@
+{
+  "model_preparation": "No refit or deserialization; exact existing frozen model archive.",
+  "models": [
+    {
+      "adapter": "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_plane_model_adapter.py",
+      "adapter_sha256": "b70dec2dd14f351b30c309f2c70a9ef7f50161ce98ac6501cc22c2da040dd348",
+      "config": {
+        "api": "full_two_mesh",
+        "explicit_gram": true,
+        "family": "2d",
+        "model_key": "mid_fine__gram_equivariant",
+        "model_lock": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json",
+        "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "pair": "mid_fine"
+      },
+      "model_file": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_models.joblib",
+      "model_file_sha256": "e63b622130c150b67bb51ab0517fc42b12404ebdaff54355d7e99d12f0609db5",
+      "name": "gram",
+      "offline_evidence": {},
+      "source_hashes": {
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\beam_anchor_baseline.py": "05d07f8fdac3dc826f3a7bc71821fb8fa355d310358876b86e24db6d4f92869c",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\equivariant_models.py": "f01f8082ee24d062c99c61b2cfb30fd1414ad1d4665abe02e36cd3628d1654ae",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\freeze_and_evaluate.py": "b3d89542758af17fce14b5a8f2b458a952b3f70f078bb575e0fca86a7907b0f0",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\gram_equivariant.py": "248ca30b1eea778455705fa4a542b2a1e561f2c81b6e15cb6f9a5a498dccb382",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\graph_multifidelity.py": "62cc26dc2d1057b80f42d862fca63ff7cce8f92630bdd9414e93fad6f7e0f473",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.sha256": "a04d1adb388b42b4849c05154e4e2cde557719674e902c8a73f1154c14395792",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\richardson_baselines.py": "a09f5a91013b63f788d937c25e7ba5b5c9b47c07305b2547ea1e633090045e81",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\select_2d_models.py": "bd54ee916ef3fab3db2f834515d01309bd6bf290a275b255ff807e84fb94d6c9",
+        "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_model_adapter.py": "c7f801fde711b3322a97b99ca2442e634998c79333eae13a6a681a31a9aac7b8"
+      },
+      "workflow": "mid_fine"
+    },
+    {
+      "adapter": "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_plane_model_adapter.py",
+      "adapter_sha256": "b70dec2dd14f351b30c309f2c70a9ef7f50161ce98ac6501cc22c2da040dd348",
+      "config": {
+        "api": "full_two_mesh",
+        "explicit_gram": false,
+        "family": "2d",
+        "model_key": "mid_fine__packed_full_log_krr",
+        "model_lock": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json",
+        "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "pair": "mid_fine"
+      },
+      "model_file": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_models.joblib",
+      "model_file_sha256": "e63b622130c150b67bb51ab0517fc42b12404ebdaff54355d7e99d12f0609db5",
+      "name": "full_packed",
+      "offline_evidence": {},
+      "source_hashes": {
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\beam_anchor_baseline.py": "05d07f8fdac3dc826f3a7bc71821fb8fa355d310358876b86e24db6d4f92869c",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\equivariant_models.py": "f01f8082ee24d062c99c61b2cfb30fd1414ad1d4665abe02e36cd3628d1654ae",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\freeze_and_evaluate.py": "b3d89542758af17fce14b5a8f2b458a952b3f70f078bb575e0fca86a7907b0f0",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\gram_equivariant.py": "248ca30b1eea778455705fa4a542b2a1e561f2c81b6e15cb6f9a5a498dccb382",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\graph_multifidelity.py": "62cc26dc2d1057b80f42d862fca63ff7cce8f92630bdd9414e93fad6f7e0f473",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.sha256": "a04d1adb388b42b4849c05154e4e2cde557719674e902c8a73f1154c14395792",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\richardson_baselines.py": "a09f5a91013b63f788d937c25e7ba5b5c9b47c07305b2547ea1e633090045e81",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\select_2d_models.py": "bd54ee916ef3fab3db2f834515d01309bd6bf290a275b255ff807e84fb94d6c9",
+        "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_model_adapter.py": "c7f801fde711b3322a97b99ca2442e634998c79333eae13a6a681a31a9aac7b8"
+      },
+      "workflow": "mid_fine"
+    },
+    {
+      "adapter": "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_plane_model_adapter.py",
+      "adapter_sha256": "b70dec2dd14f351b30c309f2c70a9ef7f50161ce98ac6501cc22c2da040dd348",
+      "config": {
+        "api": "full_two_mesh",
+        "explicit_gram": false,
+        "family": "2d",
+        "model_key": "mid_fine__global_scalar",
+        "model_lock": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json",
+        "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "pair": "mid_fine"
+      },
+      "model_file": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_models.joblib",
+      "model_file_sha256": "e63b622130c150b67bb51ab0517fc42b12404ebdaff54355d7e99d12f0609db5",
+      "name": "global_scalar",
+      "offline_evidence": {},
+      "source_hashes": {
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\beam_anchor_baseline.py": "05d07f8fdac3dc826f3a7bc71821fb8fa355d310358876b86e24db6d4f92869c",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\equivariant_models.py": "f01f8082ee24d062c99c61b2cfb30fd1414ad1d4665abe02e36cd3628d1654ae",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\freeze_and_evaluate.py": "b3d89542758af17fce14b5a8f2b458a952b3f70f078bb575e0fca86a7907b0f0",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\gram_equivariant.py": "248ca30b1eea778455705fa4a542b2a1e561f2c81b6e15cb6f9a5a498dccb382",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\graph_multifidelity.py": "62cc26dc2d1057b80f42d862fca63ff7cce8f92630bdd9414e93fad6f7e0f473",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.sha256": "a04d1adb388b42b4849c05154e4e2cde557719674e902c8a73f1154c14395792",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\richardson_baselines.py": "a09f5a91013b63f788d937c25e7ba5b5c9b47c07305b2547ea1e633090045e81",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\select_2d_models.py": "bd54ee916ef3fab3db2f834515d01309bd6bf290a275b255ff807e84fb94d6c9",
+        "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_model_adapter.py": "c7f801fde711b3322a97b99ca2442e634998c79333eae13a6a681a31a9aac7b8"
+      },
+      "workflow": "mid_fine"
+    },
+    {
+      "adapter": "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_plane_model_adapter.py",
+      "adapter_sha256": "b70dec2dd14f351b30c309f2c70a9ef7f50161ce98ac6501cc22c2da040dd348",
+      "config": {
+        "api": "full_three_mesh",
+        "explicit_gram": false,
+        "family": "2d",
+        "model_key": "three_mesh__three_mesh_equivariant",
+        "model_lock": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json",
+        "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "pair": "three_mesh"
+      },
+      "model_file": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_models.joblib",
+      "model_file_sha256": "e63b622130c150b67bb51ab0517fc42b12404ebdaff54355d7e99d12f0609db5",
+      "name": "three_mesh",
+      "offline_evidence": {},
+      "source_hashes": {
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\beam_anchor_baseline.py": "05d07f8fdac3dc826f3a7bc71821fb8fa355d310358876b86e24db6d4f92869c",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\equivariant_models.py": "f01f8082ee24d062c99c61b2cfb30fd1414ad1d4665abe02e36cd3628d1654ae",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\freeze_and_evaluate.py": "b3d89542758af17fce14b5a8f2b458a952b3f70f078bb575e0fca86a7907b0f0",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\gram_equivariant.py": "248ca30b1eea778455705fa4a542b2a1e561f2c81b6e15cb6f9a5a498dccb382",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\graph_multifidelity.py": "62cc26dc2d1057b80f42d862fca63ff7cce8f92630bdd9414e93fad6f7e0f473",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.sha256": "a04d1adb388b42b4849c05154e4e2cde557719674e902c8a73f1154c14395792",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\richardson_baselines.py": "a09f5a91013b63f788d937c25e7ba5b5c9b47c07305b2547ea1e633090045e81",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\select_2d_models.py": "bd54ee916ef3fab3db2f834515d01309bd6bf290a275b255ff807e84fb94d6c9",
+        "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_model_adapter.py": "c7f801fde711b3322a97b99ca2442e634998c79333eae13a6a681a31a9aac7b8"
+      },
+      "workflow": "three_mesh"
+    },
+    {
+      "adapter": "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_plane_model_adapter.py",
+      "adapter_sha256": "b70dec2dd14f351b30c309f2c70a9ef7f50161ce98ac6501cc22c2da040dd348",
+      "config": {
+        "api": "full_two_mesh",
+        "explicit_gram": false,
+        "family": "2d",
+        "model_key": "mid_fine__additive_full_krr",
+        "model_lock": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json",
+        "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "pair": "mid_fine"
+      },
+      "model_file": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_models.joblib",
+      "model_file_sha256": "e63b622130c150b67bb51ab0517fc42b12404ebdaff54355d7e99d12f0609db5",
+      "name": "full_additive",
+      "offline_evidence": {},
+      "source_hashes": {
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\beam_anchor_baseline.py": "05d07f8fdac3dc826f3a7bc71821fb8fa355d310358876b86e24db6d4f92869c",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\equivariant_models.py": "f01f8082ee24d062c99c61b2cfb30fd1414ad1d4665abe02e36cd3628d1654ae",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\freeze_and_evaluate.py": "b3d89542758af17fce14b5a8f2b458a952b3f70f078bb575e0fca86a7907b0f0",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\gram_equivariant.py": "248ca30b1eea778455705fa4a542b2a1e561f2c81b6e15cb6f9a5a498dccb382",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\graph_multifidelity.py": "62cc26dc2d1057b80f42d862fca63ff7cce8f92630bdd9414e93fad6f7e0f473",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.sha256": "a04d1adb388b42b4849c05154e4e2cde557719674e902c8a73f1154c14395792",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\richardson_baselines.py": "a09f5a91013b63f788d937c25e7ba5b5c9b47c07305b2547ea1e633090045e81",
+        "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\select_2d_models.py": "bd54ee916ef3fab3db2f834515d01309bd6bf290a275b255ff807e84fb94d6c9",
+        "E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v6\\timing_locked_model_adapter.py": "c7f801fde711b3322a97b99ca2442e634998c79333eae13a6a681a31a9aac7b8"
+      },
+      "workflow": "mid_fine"
+    }
+  ],
+  "offline_costs": "Unknown until measured immutable generation and training evidence is supplied; no zero-cost substitution.",
+  "packaging_scope": "Every method receives a cold process and loads the original shared archive. Costs describe this reproducible implementation, not minimal standalone deployment.",
+  "schema": "complete-fem-inference-manifest-v1"
+}

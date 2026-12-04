@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "paired_rows_recomputed": 915,
+  "summary_rows_recomputed": 122,
+  "all_reported_summary_values_match": true,
+  "warning_affected_jobs": [
+    "005_batch_r1_extraonly",
+    "012_batch_r2_referenceonly",
+    "020_batch_r2_extraonly",
+    "027_batch_r3_extraonly",
+    "029_batch_r3_referenceonly"
+  ],
+  "evidence_sha256": {
+    "plane/summary.json": "d5b2e91ab44a0558dfca80c39ce5e40afa1a9b94e9f88054d79ae7725ec9b50c",
+    "plane/benchmark_plan.json": "fe9e1668ef9f21d4a731278c9480445e184ca68af6524d70c85a87cf1a9bed88",
+    "shell/summary.json": "c5ee8fb6ca932364d44eac355b30f116055d939c7d4b19d0b718c408bc5ef388",
+    "shell/benchmark_plan.json": "c8f0cdd45cb3299fc74239d4ece99db649faacccc5eb963cbdcbd65ebd7feed4",
+    "shell_policy_completion/summary.json": "a61cce073910c2d7b0b6d2c18326174ce2bc33ab22bde2598e26fa6e7404d190",
+    "shell_policy_completion/benchmark_plan.json": "25e9e51a327bfd0354d85ac31bfa70ffc42fc9b0c77d100051013dc0fa17dec8",
+    "final_timing_analysis_v1/timing_summary_all_methods.csv": "4471673606c777b439fd7ca22b9ac2d7c6fa5003dad753b4cec10eda575af869"
+  }
+}

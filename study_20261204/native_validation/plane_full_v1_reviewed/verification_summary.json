@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "geometry_count": 4,
+  "independent_mixed_solves": 24,
+  "reused_mixed_solves": 18,
+  "new_mixed_solves": 6,
+  "preserved_original_statuses": true,
+  "reviewed_warning_cases": 2,
+  "reviewed_warning_headers": 374,
+  "receipts": [
+    {
+      "case": "dec04_test_ID_000_fine",
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\plane_full_v1_reviewed\\cases\\dec04_test_ID_000_fine.json",
+      "sha256": "6b9d0dcbdc5aa54a78b4a3480b55a0c37bd00ea13d9a4410e684bfed593bb806"
+    },
+    {
+      "case": "dec04_test_ID_000_refined_reference",
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\plane_full_v1_reviewed\\cases\\dec04_test_ID_000_refined_reference.json",
+      "sha256": "1263a1d03aade839183a41c4ab4c49fcabae9a7c774ea281ce64ff642d01cd84"
+    },
+    {
+      "case": "dec04_test_ID_064_fine",
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\plane_full_v1_reviewed\\cases\\dec04_test_ID_064_fine.json",
+      "sha256": "25e040e40ddce0e997c43e8012f41cf9f302ba40c8338ec7c79280c08e86c7e1"
+    },
+    {
+      "case": "dec04_test_ID_064_refined_reference",
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\plane_full_v1_reviewed\\cases\\dec04_test_ID_064_refined_reference.json",
+      "sha256": "5bac487b994bade13095999038c85943619493708870b34baf36b848584d78ff"
+    },
+    {
+      "case": "dec04_test_shift_000_fine",
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\plane_full_v1_reviewed\\cases\\dec04_test_shift_000_fine.json",
+      "sha256": "ada730913d293bd7249c83d15b40fc71f83837c83fe51aacb3d51773894b9a3c"
+    },
+    {
+      "case": "dec04_test_shift_000_refined_reference",
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\plane_full_v1_reviewed\\cases\\dec04_test_shift_000_refined_reference.json",
+      "sha256": "7006f48aba58e9f1b7d823037d65cb8f3a2cc053c6451d3b8b1e1fec92e2fb9d"
+    },
+    {
+      "case": "dec04_test_shift_032_fine",
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\plane_full_v1_reviewed\\cases\\dec04_test_shift_032_fine.json",
+      "sha256": "10cdeb9b06745ccb7ca8c884d1f81e56dbd103bea4c684c0433bf267a694c0c9"
+    },
+    {
+      "case": "dec04_test_shift_032_refined_reference",
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\plane_full_v1_reviewed\\cases\\dec04_test_shift_032_refined_reference.json",
+      "sha256": "64d9760f13105d3821ef4231dddd16a41a3b3fc29147ee3569bd7ac72e9115c2"
+    }
+  ],
+  "field_origin": "Independent PLANE182 solutions; learned outputs are port operators only",
+  "max_superposition_relative_error": 1.5607775445709002e-11,
+  "max_force_equilibrium_relative_error": 1.3454346678419222e-10,
+  "max_moment_equilibrium_relative_error": 1.105851923419696e-11,
+  "max_energy_work_relative_error": 3.1737288951922352e-09
+}

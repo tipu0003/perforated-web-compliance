@@ -1,0 +1,80 @@
+{
+  "status": "READY_FOR_REVIEW_NOT_RUN",
+  "new_tests_passed": 10,
+  "inherited_v2_v3_tests_passed": 21,
+  "tests_total": 31,
+  "parity_operators": 32,
+  "parity_geometries": 16,
+  "Q8_levels": [
+    "coarse",
+    "mid"
+  ],
+  "APDL_direct_bridge_commands_and_metadata_identical": true,
+  "actual_RHS_each": 3,
+  "plan_jobs": 120,
+  "workflow_count": 8,
+  "fixed_selection_ids": [
+    "dec04_selection_001",
+    "dec04_selection_013",
+    "dec04_selection_017",
+    "dec04_selection_020",
+    "dec04_selection_025",
+    "dec04_selection_026",
+    "dec04_selection_028",
+    "dec04_selection_039",
+    "dec04_selection_040",
+    "dec04_selection_048",
+    "dec04_selection_049",
+    "dec04_selection_053",
+    "dec04_selection_054",
+    "dec04_selection_057",
+    "dec04_selection_058",
+    "dec04_selection_059"
+  ],
+  "single_query_ids": [
+    "dec04_selection_001",
+    "dec04_selection_026",
+    "dec04_selection_049",
+    "dec04_selection_059"
+  ],
+  "joint_order_seed": 2026120807,
+  "plan_sha256": "eb327615b715e35d20db12626aa49135b04bd9a4ab2bc1b9efad8af82e744837",
+  "source_files": {
+    "benchmark_plane_q8_workflows.py": {
+      "bytes": 6064,
+      "sha256": "c18ad7dedc4ee2e5b0eaa852dd5254d4b4475e6c6f3a97d9063ef5bb757c787d"
+    },
+    "quadratic_plane_timing_adapter.py": {
+      "bytes": 1392,
+      "sha256": "b95cebc4dc0b1184bbc6ec4aac817a800f165640523ec076a74475202df8e81a"
+    },
+    "timing_locked_plane_model_adapter.py": {
+      "bytes": 4567,
+      "sha256": "b70dec2dd14f351b30c309f2c70a9ef7f50161ce98ac6501cc22c2da040dd348"
+    },
+    "prepare_plane_timing_manifest.py": {
+      "bytes": 3244,
+      "sha256": "4141eb18c7b1db276e824fc7362fcc7b0e7f24754516e243be82eaa86ae05cd0"
+    },
+    "test_benchmark_plane_q8_workflows.py": {
+      "bytes": 8534,
+      "sha256": "26f304ca6cfcc8e469d8420a5cfb1d89197a6ce6dfd03814d66b7e889c6a42df"
+    }
+  },
+  "unchanged_prior_sources": {
+    "benchmark_complete_workflows.py": "30b127a55f4af1dbcfed304de473805d01ee0da608bf0aedf4efe7c5a474334a",
+    "benchmark_complete_workflows_v2.py": "352ce232423c7cf50155bb4ce76d52829a9bfaa4c3144b544782b6240ff39b0e",
+    "benchmark_complete_workflows_v3.py": "c7ec5cc3ee1f1a4c5e578c82aa45e30080c47417d4e9371ffd02f9c25edebfef",
+    "timing_locked_model_adapter.py": "c7f801fde711b3322a97b99ca2442e634998c79333eae13a6a681a31a9aac7b8",
+    "timing_locked_model_adapter_v3.py": "1cd464b79815406a1d2f544e0f34125dc8d0f907b7cadcf8f36ee1d08fecea51",
+    "continuum_fem.py": "58c00dddae14a006c6790ac9d43adccf01fb774c4552ce2b90aa49ebeed05343",
+    "quadratic_baseline.py": "3697b6dfa03e5ff29c01e00487caa50c8f3e2d7addd9d6bff3cfb5ddde05df17",
+    "freeze_and_evaluate.py": "b3d89542758af17fce14b5a8f2b458a952b3f70f078bb575e0fca86a7907b0f0",
+    "select_2d_models.py": "bd54ee916ef3fab3db2f834515d01309bd6bf290a275b255ff807e84fb94d6c9"
+  },
+  "Windows_calls": 0,
+  "ANSYS_runs": 0,
+  "model_fits": 0,
+  "production_model_deserialization": false,
+  "remaining": "Controller prepares manifest from exact original plane lock; run only when all other research/native tasks are idle."
+}

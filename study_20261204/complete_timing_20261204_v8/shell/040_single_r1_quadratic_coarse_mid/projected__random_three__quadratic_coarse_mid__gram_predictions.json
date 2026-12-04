@@ -1,0 +1,103 @@
+{
+  "C": [
+    [
+      [
+        43.031629455587826,
+        17.14343335091855,
+        6.351126611314364,
+        -6.231678765522572,
+        -7.865439080385475,
+        -5.097162740514422
+      ],
+      [
+        17.14343335091855,
+        50.864127561778034,
+        17.25349814474491,
+        -7.8236835188563845,
+        -11.245024390963303,
+        -7.8201507615484065
+      ],
+      [
+        6.351126611314364,
+        17.25349814474491,
+        43.219963362475944,
+        -5.094611773355706,
+        -7.855609856546417,
+        -6.223560593272376
+      ],
+      [
+        -6.231678765522572,
+        -7.8236835188563845,
+        -5.094611773355706,
+        72.66809245762326,
+        87.87860388611972,
+        55.669536491603125
+      ],
+      [
+        -7.865439080385475,
+        -11.245024390963303,
+        -7.855609856546417,
+        87.87860388611972,
+        128.3414699979784,
+        87.87832977849803
+      ],
+      [
+        -5.097162740514422,
+        -7.8201507615484065,
+        -6.223560593272376,
+        55.669536491603125,
+        87.87832977849803,
+        72.66804443740511
+      ]
+    ]
+  ],
+  "adapter_call_seconds": 0.11173279999638908,
+  "ids": [
+    "shell_selection_0001"
+  ],
+  "minimum_eigenvalues": [
+    4.058865841952732
+  ],
+  "model_metadata": {
+    "actual_input_rhs_per_geometry": 12,
+    "archived_benchmark_reference_loads": 6,
+    "campaign_three_rhs_budget_claim": false,
+    "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+    "formulation_identity_preserved": true,
+    "partial_lock_sha256": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+    "partial_route": {
+      "centers": 128,
+      "family": "gram",
+      "gamma_multiplier": 0.1,
+      "maximum": 6.151313225954814e-05,
+      "median": 1.8688956962086893e-05,
+      "n": 64,
+      "p90": 3.4565703296812686e-05,
+      "pair": "quadratic_coarse_mid",
+      "required_FE_levels": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "ridge": 0.0001,
+      "score": 2.7330382786290062e-05,
+      "selection_key": "random_three__quadratic_coarse_mid__gram",
+      "status": "valid",
+      "strategy": "random_three",
+      "study": "projected"
+    },
+    "production_training_reference_loads": 3,
+    "query_cohort_ids": [
+      "shell_selection_0001"
+    ],
+    "raw_label_archives_opened": false,
+    "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+    "reference_operator_read": false,
+    "required_FE_levels": [
+      "quadratic_coarse",
+      "quadratic_mid"
+    ],
+    "risk_policy": "none"
+  },
+  "nonpositive_operator_count": 0,
+  "nonsymmetric_operator_count": 0
+}

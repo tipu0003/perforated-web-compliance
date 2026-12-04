@@ -1,0 +1,1229 @@
+{
+  "stage": "calibration",
+  "case_family": "shell3d",
+  "reference_level": "quadratic_reference",
+  "lock_sha256": "b0835fe1d5dca29afed95cb979572d8ee520c265fc01151edcea79be52d27597",
+  "data_sha256": "f45ac7d19706988da9b1c94f20d273ff51d57538be5ccebd8e66bc071000217b",
+  "count": 100,
+  "split_counts": {
+    "calibration": 100
+  },
+  "primary_model": "quadratic_coarse_mid__gram_equivariant",
+  "primary_baseline": "quadratic_coarse_mid__packed_full_log_krr",
+  "paired_primary_gain": {
+    "calibration": {
+      "median_paired_improvement": -5.962479788970277e-06,
+      "ci95_low": -8.091649073031704e-06,
+      "ci95_high": -1.688676457180867e-06,
+      "improved_fraction": 0.31
+    }
+  },
+  "inference_timing": {
+    "coarse_mid__global_scalar": {
+      "batch_seconds": 0.0023882999958004802,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "coarse",
+        "mid"
+      ],
+      "batch_dependent": false
+    },
+    "coarse_mid__global_spectral": {
+      "batch_seconds": 0.002214499982073903,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "coarse",
+        "mid"
+      ],
+      "batch_dependent": false
+    },
+    "mid_fine__global_scalar": {
+      "batch_seconds": 0.0018683999951463193,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "mid",
+        "fine"
+      ],
+      "batch_dependent": false
+    },
+    "mid_fine__global_spectral": {
+      "batch_seconds": 0.002091399976052344,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "mid",
+        "fine"
+      ],
+      "batch_dependent": false
+    },
+    "quadratic_coarse_mid__global_scalar": {
+      "batch_seconds": 0.001905899989651516,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "batch_dependent": false
+    },
+    "quadratic_coarse_mid__global_spectral": {
+      "batch_seconds": 0.0020861999946646392,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "batch_dependent": false
+    },
+    "three_mesh__global_tensor": {
+      "batch_seconds": 0.003837000025669113,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "batch_dependent": false
+    },
+    "quadratic_coarse_mid__packed_full_log_krr": {
+      "batch_seconds": 0.020832299982430413,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "batch_dependent": false
+    },
+    "coarse_mid__equivariant_quadratic": {
+      "batch_seconds": 0.0029966000001877546,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "coarse",
+        "mid"
+      ],
+      "batch_dependent": false
+    },
+    "quadratic_coarse_mid__learned_scalar": {
+      "batch_seconds": 0.0027332999743521214,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "batch_dependent": false
+    },
+    "quadratic_coarse_mid__packed_log_krr": {
+      "batch_seconds": 0.0038564999995287508,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "batch_dependent": false
+    },
+    "mid_fine__learned_scalar": {
+      "batch_seconds": 0.0026073000044561923,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "mid",
+        "fine"
+      ],
+      "batch_dependent": false
+    },
+    "three_mesh__three_mesh_equivariant": {
+      "batch_seconds": 0.004869099997449666,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "batch_dependent": false
+    },
+    "quadratic_coarse_mid__additive_full_krr": {
+      "batch_seconds": 0.002577400009613484,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "batch_dependent": false
+    },
+    "mid_fine__additive_krr": {
+      "batch_seconds": 0.003087199991568923,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "mid",
+        "fine"
+      ],
+      "batch_dependent": false
+    },
+    "coarse_mid__gram_equivariant": {
+      "batch_seconds": 0.004277100000763312,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "coarse",
+        "mid"
+      ],
+      "batch_dependent": false
+    },
+    "quadratic_coarse_mid__graph_mf": {
+      "batch_seconds": 0.0044510000152513385,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "batch_dependent": false
+    },
+    "coarse_mid__graph_mf": {
+      "batch_seconds": 0.003907799982698634,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "coarse",
+        "mid"
+      ],
+      "batch_dependent": false
+    },
+    "geometry__geometry_only_spd": {
+      "batch_seconds": 0.0009766999864950776,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [],
+      "batch_dependent": false
+    },
+    "coarse_mid__learned_scalar": {
+      "batch_seconds": 0.002782900002785027,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "coarse",
+        "mid"
+      ],
+      "batch_dependent": false
+    },
+    "quadratic_coarse_mid__additive_krr": {
+      "batch_seconds": 0.0021784999989904463,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "batch_dependent": false
+    },
+    "mid_fine__graph_mf": {
+      "batch_seconds": 0.0038825999945402145,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "mid",
+        "fine"
+      ],
+      "batch_dependent": false
+    },
+    "mid_fine__packed_full_log_krr": {
+      "batch_seconds": 0.0030690999992657453,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "mid",
+        "fine"
+      ],
+      "batch_dependent": false
+    },
+    "coarse_mid__packed_log_krr": {
+      "batch_seconds": 0.002763599972240627,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "coarse",
+        "mid"
+      ],
+      "batch_dependent": false
+    },
+    "coarse_mid__additive_krr": {
+      "batch_seconds": 0.0024661000061314553,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "coarse",
+        "mid"
+      ],
+      "batch_dependent": false
+    },
+    "coarse_mid__packed_full_log_krr": {
+      "batch_seconds": 0.003069999977014959,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "coarse",
+        "mid"
+      ],
+      "batch_dependent": false
+    },
+    "mid_fine__packed_log_krr": {
+      "batch_seconds": 0.0027221000054851174,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "mid",
+        "fine"
+      ],
+      "batch_dependent": false
+    },
+    "quadratic_coarse_mid__equivariant_quadratic": {
+      "batch_seconds": 0.0028725000156555325,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "batch_dependent": false
+    },
+    "mid_fine__additive_full_krr": {
+      "batch_seconds": 0.0026514999917708337,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "mid",
+        "fine"
+      ],
+      "batch_dependent": false
+    },
+    "quadratic_coarse_mid__gram_equivariant": {
+      "batch_seconds": 0.004320499981986359,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "batch_dependent": false
+    },
+    "mid_fine__equivariant_quadratic": {
+      "batch_seconds": 0.0026402999937999994,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "mid",
+        "fine"
+      ],
+      "batch_dependent": false
+    },
+    "coarse_mid__additive_full_krr": {
+      "batch_seconds": 0.002676400006748736,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "coarse",
+        "mid"
+      ],
+      "batch_dependent": false
+    },
+    "mid_fine__gram_equivariant": {
+      "batch_seconds": 0.004060599982040003,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "mid",
+        "fine"
+      ],
+      "batch_dependent": false
+    },
+    "coarse_mid__pinti_published": {
+      "batch_seconds": 0.04837730000144802,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "mid"
+      ],
+      "batch_dependent": true
+    },
+    "mid_fine__pinti_published": {
+      "batch_seconds": 0.04910050000762567,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "fine"
+      ],
+      "batch_dependent": true
+    },
+    "quadratic_coarse_mid__pinti_published": {
+      "batch_seconds": 0.047634300019126385,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "quadratic_mid"
+      ],
+      "batch_dependent": true
+    },
+    "coarse_mid__pinti_tuned": {
+      "batch_seconds": 0.032880299986572936,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "mid"
+      ],
+      "batch_dependent": true
+    },
+    "mid_fine__pinti_tuned": {
+      "batch_seconds": 0.03210439998656511,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "fine"
+      ],
+      "batch_dependent": true
+    },
+    "quadratic_coarse_mid__pinti_tuned": {
+      "batch_seconds": 0.03235400002449751,
+      "case_count": 100,
+      "caveat": "inference only, excludes FE inputs; not complete-workflow speedup",
+      "required_FE_levels": [
+        "quadratic_mid"
+      ],
+      "batch_dependent": true
+    },
+    "coarse_FEM": {
+      "required_FE_levels": [
+        "coarse"
+      ],
+      "deterministic": true,
+      "inference_runtime_not_measured": true
+    },
+    "mid_FEM": {
+      "required_FE_levels": [
+        "mid"
+      ],
+      "deterministic": true,
+      "inference_runtime_not_measured": true
+    },
+    "fine_FEM": {
+      "required_FE_levels": [
+        "fine"
+      ],
+      "deterministic": true,
+      "inference_runtime_not_measured": true
+    },
+    "extra_FEM": {
+      "required_FE_levels": [
+        "extra"
+      ],
+      "deterministic": true,
+      "inference_runtime_not_measured": true
+    },
+    "quadratic_coarse_FEM": {
+      "required_FE_levels": [
+        "quadratic_coarse"
+      ],
+      "deterministic": true,
+      "inference_runtime_not_measured": true
+    },
+    "quadratic_mid_FEM": {
+      "required_FE_levels": [
+        "quadratic_mid"
+      ],
+      "deterministic": true,
+      "inference_runtime_not_measured": true
+    },
+    "coarse_mid__Richardson_linear_p2": {
+      "required_FE_levels": [
+        "coarse",
+        "mid"
+      ],
+      "deterministic": true,
+      "nominal_order": 2,
+      "inference_runtime_not_measured": true
+    },
+    "coarse_mid__Richardson_log_p2": {
+      "required_FE_levels": [
+        "coarse",
+        "mid"
+      ],
+      "deterministic": true,
+      "nominal_order": 2,
+      "inference_runtime_not_measured": true
+    },
+    "mid_fine__Richardson_linear_p2": {
+      "required_FE_levels": [
+        "mid",
+        "fine"
+      ],
+      "deterministic": true,
+      "nominal_order": 2,
+      "inference_runtime_not_measured": true
+    },
+    "mid_fine__Richardson_log_p2": {
+      "required_FE_levels": [
+        "mid",
+        "fine"
+      ],
+      "deterministic": true,
+      "nominal_order": 2,
+      "inference_runtime_not_measured": true
+    },
+    "quadratic_coarse_mid__Richardson_linear_p2": {
+      "required_FE_levels": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "deterministic": true,
+      "nominal_order": 2,
+      "inference_runtime_not_measured": true
+    },
+    "quadratic_coarse_mid__Richardson_log_p2": {
+      "required_FE_levels": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "deterministic": true,
+      "nominal_order": 2,
+      "inference_runtime_not_measured": true
+    },
+    "quadratic_coarse_mid__Richardson_linear_p4": {
+      "required_FE_levels": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "deterministic": true,
+      "nominal_order": 4,
+      "inference_runtime_not_measured": true
+    },
+    "quadratic_coarse_mid__Richardson_log_p4": {
+      "required_FE_levels": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "deterministic": true,
+      "nominal_order": 4,
+      "inference_runtime_not_measured": true
+    },
+    "three_mesh__Richardson_log_observed_continuum": {
+      "required_FE_levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "deterministic": true,
+      "inference_runtime_not_measured": true
+    }
+  },
+  "transductive_graph_metadata": {
+    "coarse_mid__pinti_published": {
+      "ridge": 5.521169803401768e-06,
+      "mean_sd_over_sigma": 3.0000000000017155,
+      "transformed_normal_residual": 4.565468232411773e-16,
+      "graph_nodes": 420,
+      "labeled_nodes": 320,
+      "retained_modes": 420,
+      "tau": 0.02285291344948084,
+      "normalization": "all training and query LF nodes",
+      "duplicate_scale_replacements": 0,
+      "query_labels_used": false,
+      "query_count": 100,
+      "published_preset": true,
+      "graph_input": "anchor QoI only",
+      "batch_dependent": true
+    },
+    "mid_fine__pinti_published": {
+      "ridge": 5.5255743693703675e-06,
+      "mean_sd_over_sigma": 3.0000000000017795,
+      "transformed_normal_residual": 2.3304482685676366e-16,
+      "graph_nodes": 420,
+      "labeled_nodes": 320,
+      "retained_modes": 420,
+      "tau": 0.022862002354084303,
+      "normalization": "all training and query LF nodes",
+      "duplicate_scale_replacements": 0,
+      "query_labels_used": false,
+      "query_count": 100,
+      "published_preset": true,
+      "graph_input": "anchor QoI only",
+      "batch_dependent": true
+    },
+    "quadratic_coarse_mid__pinti_published": {
+      "ridge": 5.5317001823908624e-06,
+      "mean_sd_over_sigma": 3.00000000000182,
+      "transformed_normal_residual": 5.0648139418136145e-18,
+      "graph_nodes": 420,
+      "labeled_nodes": 320,
+      "retained_modes": 420,
+      "tau": 0.022874663531611744,
+      "normalization": "all training and query LF nodes",
+      "duplicate_scale_replacements": 0,
+      "query_labels_used": false,
+      "query_count": 100,
+      "published_preset": true,
+      "graph_input": "anchor QoI only",
+      "batch_dependent": true
+    },
+    "coarse_mid__pinti_tuned": {
+      "ridge": 1e-06,
+      "mean_sd_over_sigma": 2.748358735659934,
+      "transformed_normal_residual": 6.134279829290839e-16,
+      "graph_nodes": 420,
+      "labeled_nodes": 320,
+      "retained_modes": 420,
+      "tau": 0.008588760888908774,
+      "normalization": "all training and query LF nodes",
+      "duplicate_scale_replacements": 0,
+      "query_labels_used": false,
+      "query_count": 100,
+      "published_preset": false,
+      "graph_input": "anchor QoI only",
+      "batch_dependent": true
+    },
+    "mid_fine__pinti_tuned": {
+      "ridge": 1e-06,
+      "mean_sd_over_sigma": 2.749913894314167,
+      "transformed_normal_residual": 3.0374866533109567e-16,
+      "graph_nodes": 420,
+      "labeled_nodes": 320,
+      "retained_modes": 420,
+      "tau": 0.008595406180787813,
+      "normalization": "all training and query LF nodes",
+      "duplicate_scale_replacements": 0,
+      "query_labels_used": false,
+      "query_count": 100,
+      "published_preset": false,
+      "graph_input": "anchor QoI only",
+      "batch_dependent": true
+    },
+    "quadratic_coarse_mid__pinti_tuned": {
+      "ridge": 1e-06,
+      "mean_sd_over_sigma": 2.751109698928127,
+      "transformed_normal_residual": 7.431349419208563e-18,
+      "graph_nodes": 420,
+      "labeled_nodes": 320,
+      "retained_modes": 420,
+      "tau": 0.00860027554774227,
+      "normalization": "all training and query LF nodes",
+      "duplicate_scale_replacements": 0,
+      "query_labels_used": false,
+      "query_count": 100,
+      "published_preset": false,
+      "graph_input": "anchor QoI only",
+      "batch_dependent": true
+    }
+  },
+  "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+  "actual_operator_basis_change": {
+    "coarse_mid__global_scalar": {
+      "median": 5.9560652699489645e-15,
+      "maximum": 1.9480725156093108e-14,
+      "canonicalized_known_A_maximum": 2.3118716340057064e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "coarse_mid__global_spectral": {
+      "median": 7.163872372414905e-15,
+      "maximum": 2.2896810842035402e-14,
+      "canonicalized_known_A_maximum": 2.6007697345148298e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "mid_fine__global_scalar": {
+      "median": 5.988431752243294e-15,
+      "maximum": 2.815899446222482e-14,
+      "canonicalized_known_A_maximum": 2.6463435747423037e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "mid_fine__global_spectral": {
+      "median": 6.041400518671542e-15,
+      "maximum": 2.5419403755531346e-14,
+      "canonicalized_known_A_maximum": 2.0895951780197172e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "quadratic_coarse_mid__global_scalar": {
+      "median": 4.056915156619176e-15,
+      "maximum": 1.3190789823810157e-14,
+      "canonicalized_known_A_maximum": 1.2973567206320775e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "quadratic_coarse_mid__global_spectral": {
+      "median": 4.10090182155258e-15,
+      "maximum": 1.1488080358993728e-14,
+      "canonicalized_known_A_maximum": 1.5649550492266724e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "three_mesh__global_tensor": {
+      "median": 8.163467841025357e-15,
+      "maximum": 3.115499907011658e-14,
+      "canonicalized_known_A_maximum": 4.096167506925066e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "quadratic_coarse_mid__packed_full_log_krr": {
+      "median": 0.00010061535299203438,
+      "maximum": 0.00030072031144142287,
+      "canonicalized_known_A_maximum": 1.704774650627308e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "coarse_mid__equivariant_quadratic": {
+      "median": 8.510035753094267e-15,
+      "maximum": 3.573501034620681e-14,
+      "canonicalized_known_A_maximum": 2.424476310870013e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "quadratic_coarse_mid__learned_scalar": {
+      "median": 3.9682019901613076e-15,
+      "maximum": 1.1369950390763891e-14,
+      "canonicalized_known_A_maximum": 1.7576268760366437e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "quadratic_coarse_mid__packed_log_krr": {
+      "median": 5.3799582662580596e-05,
+      "maximum": 0.00019818129617422026,
+      "canonicalized_known_A_maximum": 1.4264861305682272e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "mid_fine__learned_scalar": {
+      "median": 5.779487768459533e-15,
+      "maximum": 2.9098574716962426e-14,
+      "canonicalized_known_A_maximum": 2.7835045550033948e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "three_mesh__three_mesh_equivariant": {
+      "median": 8.074015910556559e-15,
+      "maximum": 2.4555297458368474e-14,
+      "canonicalized_known_A_maximum": 2.4167483067052733e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "quadratic_coarse_mid__additive_full_krr": {
+      "median": 0.00010062427412671004,
+      "maximum": 0.0003007100242951097,
+      "canonicalized_known_A_maximum": 1.2439674297570337e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "mid_fine__additive_krr": {
+      "median": 0.007092597187170618,
+      "maximum": 0.00979372249627723,
+      "canonicalized_known_A_maximum": 1.3012972280836099e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "coarse_mid__gram_equivariant": {
+      "median": 8.250567204022315e-15,
+      "maximum": 2.6839849497476353e-14,
+      "canonicalized_known_A_maximum": 2.77696155094817e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": true,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "quadratic_coarse_mid__graph_mf": {
+      "median": 0.00010788332751877886,
+      "maximum": 0.00021960733677829495,
+      "canonicalized_known_A_maximum": 1.6354196938817488e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "coarse_mid__graph_mf": {
+      "median": 0.01818371012824676,
+      "maximum": 0.0240891949508032,
+      "canonicalized_known_A_maximum": 1.4110820203558766e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "geometry__geometry_only_spd": {
+      "median": 16.45447022646955,
+      "maximum": 75.91765391421762,
+      "canonicalized_known_A_maximum": 0.0,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "coarse_mid__learned_scalar": {
+      "median": 6.0895913197862126e-15,
+      "maximum": 3.081759250739085e-14,
+      "canonicalized_known_A_maximum": 2.4425894353291165e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "quadratic_coarse_mid__additive_krr": {
+      "median": 5.37994463565817e-05,
+      "maximum": 0.00019818121113135184,
+      "canonicalized_known_A_maximum": 1.264589530540091e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "mid_fine__graph_mf": {
+      "median": 0.00822276957479355,
+      "maximum": 0.011084173524315394,
+      "canonicalized_known_A_maximum": 1.2383753142143259e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "mid_fine__packed_full_log_krr": {
+      "median": 0.007043312934591902,
+      "maximum": 0.009250670068823361,
+      "canonicalized_known_A_maximum": 1.8001348250259075e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "coarse_mid__packed_log_krr": {
+      "median": 0.01450373472754718,
+      "maximum": 0.020525476736335327,
+      "canonicalized_known_A_maximum": 2.035350831439059e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "coarse_mid__additive_krr": {
+      "median": 0.01450394180917083,
+      "maximum": 0.02052485669543023,
+      "canonicalized_known_A_maximum": 1.9689996512962796e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "coarse_mid__packed_full_log_krr": {
+      "median": 0.015521678966836521,
+      "maximum": 0.024233588219896608,
+      "canonicalized_known_A_maximum": 1.9769901871909467e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "mid_fine__packed_log_krr": {
+      "median": 0.007092573078046903,
+      "maximum": 0.00979362968103491,
+      "canonicalized_known_A_maximum": 1.8365155827086747e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "quadratic_coarse_mid__equivariant_quadratic": {
+      "median": 4.394545971167282e-15,
+      "maximum": 1.3040026378305794e-14,
+      "canonicalized_known_A_maximum": 1.3234160714507497e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "mid_fine__additive_full_krr": {
+      "median": 0.007043177737184441,
+      "maximum": 0.009234585997037085,
+      "canonicalized_known_A_maximum": 1.7019503167962662e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "quadratic_coarse_mid__gram_equivariant": {
+      "median": 3.830009422626719e-15,
+      "maximum": 1.4860414251727207e-14,
+      "canonicalized_known_A_maximum": 1.7829926312308106e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": true,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "mid_fine__equivariant_quadratic": {
+      "median": 6.37721634096162e-15,
+      "maximum": 2.3271980212808092e-14,
+      "canonicalized_known_A_maximum": 2.3728181917758953e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "coarse_mid__additive_full_krr": {
+      "median": 0.015508451711511202,
+      "maximum": 0.024109306243138354,
+      "canonicalized_known_A_maximum": 2.2977271459801803e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": false,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "mid_fine__gram_equivariant": {
+      "median": 5.801910661242181e-15,
+      "maximum": 2.4614570704444855e-14,
+      "canonicalized_known_A_maximum": 3.370805167492787e-14,
+      "basis_condition": 4.0,
+      "transformed_gram": true,
+      "interpretation": "Raw changes measure intrinsic representation sensitivity, not universal model failure; a known-coordinate canonicalization control is included"
+    },
+    "coarse_mid__pinti_published": {
+      "excluded": "Transductive raw-QoI comparator; no intrinsic congruence claim or post-selection canonicalization experiment"
+    },
+    "mid_fine__pinti_published": {
+      "excluded": "Transductive raw-QoI comparator; no intrinsic congruence claim or post-selection canonicalization experiment"
+    },
+    "quadratic_coarse_mid__pinti_published": {
+      "excluded": "Transductive raw-QoI comparator; no intrinsic congruence claim or post-selection canonicalization experiment"
+    },
+    "coarse_mid__pinti_tuned": {
+      "excluded": "Transductive raw-QoI comparator; no intrinsic congruence claim or post-selection canonicalization experiment"
+    },
+    "mid_fine__pinti_tuned": {
+      "excluded": "Transductive raw-QoI comparator; no intrinsic congruence claim or post-selection canonicalization experiment"
+    },
+    "quadratic_coarse_mid__pinti_tuned": {
+      "excluded": "Transductive raw-QoI comparator; no intrinsic congruence claim or post-selection canonicalization experiment"
+    }
+  },
+  "observed_order_Richardson": {
+    "continuum": {
+      "order": [
+        1.02029982892047,
+        1.2964436417772875,
+        1.2551635312069365,
+        1.0920853405278361,
+        1.4248134093395115,
+        1.0898967045104226,
+        1.030200981957279,
+        1.3300296290449503,
+        1.1675728587301966,
+        1.0798432856997033,
+        1.1552298338064302,
+        0.9535423771371794,
+        1.1039615278915067,
+        1.1157271887068545,
+        0.8909324069826042,
+        1.1073393595677283,
+        0.9357357203865653,
+        1.0960938887427316,
+        1.033041769896483,
+        1.3147050801393125,
+        0.9449894662035107,
+        0.7219666062135418,
+        0.9669613807481072,
+        1.1979842279253228,
+        1.0684469448085872,
+        1.286045438742854,
+        1.3073097778739844,
+        1.21347899993649,
+        1.0259925018728109,
+        1.2057347207883462,
+        1.1282273106156437,
+        1.0579119154194274,
+        1.1322890085521966,
+        0.9736276846324119,
+        0.9867136110337106,
+        0.7172158207266398,
+        1.0911856547911105,
+        0.9294463668605013,
+        1.1723226920984762,
+        1.1052212286026877,
+        1.1143873063109684,
+        0.9302840185175693,
+        1.0687084328151641,
+        0.8174046205951213,
+        0.8157651571646874,
+        0.7858843708691535,
+        1.0595736172938304,
+        1.0846921755140515,
+        0.9296258792570239,
+        0.7840963542644511,
+        1.050250667317736,
+        0.9077621296908606,
+        1.1145698800783679,
+        1.234745735919606,
+        0.842186955773424,
+        1.056273011174842,
+        1.0492038096355103,
+        1.092798202652206,
+        1.135897905868144,
+        0.9576671769434489,
+        1.1957651803202596,
+        0.893256053543837,
+        1.2345640723896394,
+        1.224550595977982,
+        0.7272719663312874,
+        0.9351778245804253,
+        1.2760745052173492,
+        1.1717257286416327,
+        1.2422842648383632,
+        1.036903281645518,
+        1.3104882779717084,
+        1.2698861931137888,
+        1.0457290946762845,
+        1.1937262528369048,
+        0.8957454970949462,
+        1.1790087356282861,
+        1.1694684087627905,
+        1.2200431770643458,
+        1.214207004586342,
+        1.1550877826120785,
+        1.2721292551674481,
+        0.9420390904282345,
+        1.163438996139472,
+        0.971184747893724,
+        1.0709646335042504,
+        1.0900742662248732,
+        1.0958473490151572,
+        1.1917828230103207,
+        1.1151681875849306,
+        1.2104679651058388,
+        0.9980879888625197,
+        1.0717397087858467,
+        0.8481803039560502,
+        0.9634781491891219,
+        1.105751704705496,
+        0.9072297975624362,
+        1.1001507032836046,
+        1.0673266630200378,
+        1.2750603668845848,
+        0.8352655488333893
+      ],
+      "fallback": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "ratio": [
+        0.49301388070773833,
+        0.40712856656617236,
+        0.418946076604027,
+        0.4690828495155884,
+        0.3724675356761837,
+        0.46979501024515774,
+        0.48964193198666667,
+        0.3977600728800177,
+        0.4451696492813406,
+        0.47308020941831497,
+        0.44899465201001093,
+        0.516363032119521,
+        0.46523723508999065,
+        0.4614584991309657,
+        0.5392654808728343,
+        0.4641492332846014,
+        0.522775805844742,
+        0.4677813053177636,
+        0.48867873443863813,
+        0.4020076665333824,
+        0.5194333442626611,
+        0.6062704425945588,
+        0.5115824291447332,
+        0.4358838849859944,
+        0.47683203052541606,
+        0.4100735398268134,
+        0.40407366171974224,
+        0.4312274734519238,
+        0.4910723498781966,
+        0.4335484942580098,
+        0.4574774983621658,
+        0.4803267577096244,
+        0.4561913483744376,
+        0.5092239980314769,
+        0.5046259801345401,
+        0.6082701780119596,
+        0.46937546767507304,
+        0.5250597944575854,
+        0.4437064123378452,
+        0.4648311867759571,
+        0.4618872711926218,
+        0.5247550248862588,
+        0.476745612706925,
+        0.5674618774729182,
+        0.5681071017098465,
+        0.5799963109377336,
+        0.47977383393462164,
+        0.4714928585621415,
+        0.5249944661133381,
+        0.5807155800174021,
+        0.482884256350111,
+        0.5330112432216378,
+        0.46182882282956206,
+        0.4249173814424924,
+        0.5577973727068496,
+        0.4808727198463199,
+        0.48323477709741613,
+        0.46885112431637754,
+        0.4550516132016711,
+        0.5148888104779494,
+        0.43655484545886103,
+        0.5383976233028411,
+        0.4249708902225631,
+        0.42793079386354715,
+        0.6040450408023296,
+        0.5229780043833018,
+        0.4129175075847913,
+        0.44389004873677484,
+        0.4227028472249352,
+        0.4873724878288349,
+        0.40318439936164496,
+        0.4146924846014027,
+        0.484400045387715,
+        0.43717225449196695,
+        0.5374693919502327,
+        0.4416548514788921,
+        0.4445851271179683,
+        0.42926987081200046,
+        0.43100992476558736,
+        0.44903886327077475,
+        0.4140482332421874,
+        0.5204966955743532,
+        0.44644705660563255,
+        0.5100870049843835,
+        0.476000622873935,
+        0.46973719312377266,
+        0.46786125050843846,
+        0.43776155859412236,
+        0.46163733512398974,
+        0.43212842398586043,
+        0.5006630918670416,
+        0.4757449643874202,
+        0.5554849370489373,
+        0.5128190820194838,
+        0.46466030069042447,
+        0.5332079524052312,
+        0.46646776620750613,
+        0.47720244400971906,
+        0.41320786880238053,
+        0.5604798651150347
+      ],
+      "fallback_count": 0,
+      "bracket": [
+        0.5,
+        6.0
+      ],
+      "fallback_order": 2.0
+    }
+  },
+  "caveat": "Paired bootstrap intervals are descriptive unadjusted95% intervals; no claim of simultaneous comparison coverage or OOD risk guarantee."
+}

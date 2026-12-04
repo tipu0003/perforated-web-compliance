@@ -1,0 +1,8 @@
+{
+  "stage": "test",
+  "geometries": 192,
+  "operators": 960,
+  "basis_solves": 2880,
+  "elapsed_seconds": 2236.039587300009,
+  "design_sha256": "f8df47136c6ee40c3bf335ed72ef4ae4a30fa1bb139227f1d6bd3b18bb350d34"
+}

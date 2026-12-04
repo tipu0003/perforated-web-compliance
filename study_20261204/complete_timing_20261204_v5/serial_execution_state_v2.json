@@ -1,0 +1,20 @@
+﻿{
+    "status":  "failed_preserved",
+    "started_utc":  "2026-12-04T15:30:09.4484808Z",
+    "controller_pid":  33728,
+    "steps":  [
+                  {
+                      "stage":  "plane",
+                      "started_utc":  "2026-12-04T15:30:09.7812664Z",
+                      "status":  "running"
+                  }
+              ],
+    "monitor_closed":  true,
+    "monitor_restored":  true,
+    "monitor_original_pid":  5356,
+    "monitor_original_created":  "12/04/2026 20:50:50",
+    "current_stage":  "plane",
+    "error":  "Traceback (most recent call last):",
+    "monitor_new_pid":  42088,
+    "finished_utc":  "2026-12-04T15:32:23.7534057Z"
+}

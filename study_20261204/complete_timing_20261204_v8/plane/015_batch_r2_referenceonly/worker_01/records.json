@@ -1,0 +1,158 @@
+[
+  {
+    "C": [
+      [
+        27.9147308996018,
+        33.3421631278371,
+        20.3312867315268
+      ],
+      [
+        33.3421631278371,
+        50.0249468490283,
+        32.4300166310834
+      ],
+      [
+        20.3312867315268,
+        32.4300166310834,
+        28.0983655260694
+      ]
+    ],
+    "L": 7.514508891181799,
+    "checked_condition": 36.62574655811128,
+    "checked_space": "full",
+    "cx": 3.9121868899684658,
+    "cy": 0.015545231507977129,
+    "formulation": "p1",
+    "id": "dec04_selection_013",
+    "input_sha256": "547a42bfa5323dfe472052be9262c59cdb0d3f8da89fdbba350b448a7e277889",
+    "level": "refined_reference",
+    "minimum_checked_eigenvalue": 2.612882576787644,
+    "minjac": 2.0111157513103974e-05,
+    "nelems": 16080,
+    "nnodes": 16508,
+    "nports": 3,
+    "reciprocity": 0.0,
+    "rhs": "basis",
+    "rx": 0.3831596578850941,
+    "ry": 0.3123869337616757,
+    "split": "selection",
+    "tag": "dec04_selection_013_p1_refined_reference"
+  },
+  {
+    "C": [
+      [
+        55.8923144252947,
+        67.8308317660492,
+        42.7103194993043
+      ],
+      [
+        67.8308317660492,
+        100.121285405852,
+        67.5782090765216
+      ],
+      [
+        42.7103194993043,
+        67.5782090765216,
+        56.6748402395503
+      ]
+    ],
+    "L": 9.701609113558401,
+    "checked_condition": 51.52369889899069,
+    "checked_space": "full",
+    "cx": 5.990793206122793,
+    "cy": -0.06390183173815588,
+    "formulation": "p1",
+    "id": "dec04_selection_026",
+    "input_sha256": "ac87c0dc870e103de9cc14878a36fa3c03f0b836e98f52cdfbae2a7cb0d42b6d",
+    "level": "refined_reference",
+    "minimum_checked_eigenvalue": 3.7906444612045083,
+    "minjac": 1.7111708609096537e-05,
+    "nelems": 19356,
+    "nnodes": 19868,
+    "nports": 3,
+    "reciprocity": 0.0,
+    "rhs": "basis",
+    "rx": 0.3175541242781121,
+    "ry": 0.23149842449536578,
+    "split": "selection",
+    "tag": "dec04_selection_026_p1_refined_reference"
+  },
+  {
+    "C": [
+      [
+        11.9694940635516,
+        13.7983176116753,
+        8.61603924522566
+      ],
+      [
+        13.7983176116753,
+        20.7795152760771,
+        13.687968960107
+      ],
+      [
+        8.61603924522566,
+        13.687968960107,
+        12.0565777777572
+      ]
+    ],
+    "L": 5.660225297306763,
+    "checked_condition": 31.73268916730936,
+    "checked_space": "full",
+    "cx": 3.970120998509332,
+    "cy": -0.031583467368224184,
+    "formulation": "p1",
+    "id": "dec04_selection_048",
+    "input_sha256": "4eb4e49f1a33c439876ea6238b915ac971074ad911dcf4149e86de01d1bc4f51",
+    "level": "refined_reference",
+    "minimum_checked_eigenvalue": 1.2649478459608055,
+    "minjac": 1.1825814287114683e-05,
+    "nelems": 13389,
+    "nnodes": 13748,
+    "nports": 3,
+    "reciprocity": 0.0,
+    "rhs": "basis",
+    "rx": 0.145524802935758,
+    "ry": 0.1816455288549876,
+    "split": "selection",
+    "tag": "dec04_selection_048_p1_refined_reference"
+  },
+  {
+    "C": [
+      [
+        59.9811768798877,
+        73.6678921832139,
+        45.789034377579654
+      ],
+      [
+        73.6678921832139,
+        109.809989069455,
+        72.7570495096948
+      ],
+      [
+        45.789034377579654,
+        72.7570495096948,
+        61.4686265853428
+      ]
+    ],
+    "L": 9.879661307739584,
+    "checked_condition": 46.85743139855052,
+    "checked_space": "full",
+    "cx": 5.898083439986338,
+    "cy": 0.03154386340195458,
+    "formulation": "p1",
+    "id": "dec04_selection_057",
+    "input_sha256": "da73d38de4cb65120c4ee00cdc8cffd89477f631f5bcb8fdb1c8ff3444107523",
+    "level": "refined_reference",
+    "minimum_checked_eigenvalue": 4.518240981337168,
+    "minjac": 1.9326558531385256e-05,
+    "nelems": 19629,
+    "nnodes": 20148,
+    "nports": 3,
+    "reciprocity": 7.100007241149245e-16,
+    "rhs": "basis",
+    "rx": 0.39045159375358396,
+    "ry": 0.3043166485113268,
+    "split": "selection",
+    "tag": "dec04_selection_057_p1_refined_reference"
+  }
+]

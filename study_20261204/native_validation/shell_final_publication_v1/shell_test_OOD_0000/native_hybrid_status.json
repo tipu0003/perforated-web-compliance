@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "plots": 9,
+  "new_FE_solves": 0,
+  "source_files_unchanged": true,
+  "field_values_modified": false,
+  "requires_visual_review": true,
+  "native_scales_not_common_across_cases": true,
+  "processors": 2,
+  "plan_sha256": "f6b367f872a34dddace5ad681bbd530d206e276d868ac4a358a1c3d2d62ee1da"
+}

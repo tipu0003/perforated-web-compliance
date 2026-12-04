@@ -1,0 +1,12 @@
+{
+  "gate_id": "shell_mixed_load_validation",
+  "status": "passed",
+  "completed": true,
+  "independent_mixed_solves": 24,
+  "all_equilibrium_work_gates_passed": true,
+  "evidence_sha256": {
+    "native_validation/shell_final_v3/mixed_load_verification.csv": "791837bec684d8c5c3bb51b2069f4f20acaba6b0cb434df067a95db566c4c35f",
+    "native_validation/shell_final_v3/mixed_load_verification.json": "29101b5509a176def135aaccc790edc87b689e0ac922ce57e0b535d2013d1fa9",
+    "native_validation/shell_final_v3/verification_summary.json": "313c08d3f043330968c3f509ed77e183164116ae47fe86854c039ac62a486ce7"
+  }
+}

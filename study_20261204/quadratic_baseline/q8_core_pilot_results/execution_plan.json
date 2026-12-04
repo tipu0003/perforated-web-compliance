@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "prepared_utc": "2026-12-04T07:04:50.723324+00:00",
+  "case_family": "shell3d",
+  "element": "SHELL281",
+  "mesh_level": "fine",
+  "nominal_h": 0.04,
+  "geometry_ids": [
+    "shell_selection_0000",
+    "shell_selection_0008",
+    "shell_selection_0016",
+    "shell_selection_0024",
+    "shell_selection_0032",
+    "shell_selection_0040",
+    "shell_selection_0048",
+    "shell_selection_0056"
+  ],
+  "geometries": [
+    {
+      "id": "shell_selection_0000",
+      "split": "selection",
+      "L": 6.689397901213844,
+      "cx": 3.3050783199042817,
+      "ry": 0.30472840371333854,
+      "rx": 0.32450243150313357,
+      "cy": -0.05742687481934501,
+      "B": 0.34841197076511976,
+      "tw": 0.011193437599518673,
+      "tf": 0.021025390192222184,
+      "hole": true,
+      "eccentric": true
+    },
+    {
+      "id": "shell_selection_0008",
+      "split": "selection",
+      "L": 8.820258054924254,
+      "cx": 5.066336204491747,
+      "ry": 0.22907802552352924,
+      "rx": 0.19755979131298798,
+      "cy": -0.04381193305862217,
+      "B": 0.3374552448308203,
+      "tw": 0.009260544767456585,
+      "tf": 0.016014054052118643,
+      "hole": true,
+      "eccentric": true
+    },
+    {
+      "id": "shell_selection_0016",
+      "split": "selection",
+      "L": 7.842760474377204,
+      "cx": 4.309821029316918,
+      "ry": 0.12513885795110113,
+      "rx": 0.11291964585436651,
+      "cy": -0.03960560933904998,
+      "B": 0.2653587292542125,
+      "tw": 0.00978153893269065,
+      "tf": 0.02239560600828048,
+      "hole": true,
+      "eccentric": true
+    },
+    {
+      "id": "shell_selection_0024",
+      "split": "selection",
+      "L": 5.664252086706295,
+      "cx": 1.8129945064429724,
+      "ry": 0.16975481256294248,
+      "rx": 0.1775937070391428,
+      "cy": -0.06179961027745985,
+      "B": 0.2734327621498134,
+      "tw": 0.013703018072824834,
+      "tf": 0.021578931107740954,
+      "hole": true,
+      "eccentric": true
+    },
+    {
+      "id": "shell_selection_0032",
+      "split": "selection",
+      "L": 5.538374996918838,
+      "cx": 1.9370292231161954,
+      "ry": 0.12869701059320313,
+      "rx": 0.12256252616570042,
+      "cy": -0.028341988959801112,
+      "B": 0.36065305311699364,
+      "tw": 0.013338462554949476,
+      "tf": 0.018648352729893788,
+      "hole": true,
+      "eccentric": true
+    },
+    {
+      "id": "shell_selection_0040",
+      "split": "selection",
+      "L": 6.763358412351867,
+      "cx": 4.074950761614163,
+      "ry": 0.23810000319875912,
+      "rx": 0.21948534988813476,
+      "cy": -0.010677041320448525,
+      "B": 0.30255533290551057,
+      "tw": 0.012030834768428682,
+      "tf": 0.020057232994309438,
+      "hole": true,
+      "eccentric": true
+    },
+    {
+      "id": "shell_selection_0048",
+      "split": "selection",
+      "L": 8.573799851576421,
+      "cx": 3.551122846549865,
+      "ry": 0.14388991492486222,
+      "rx": 0.15732694787045393,
+      "cy": 0.04826408582304508,
+      "B": 0.36565143819488843,
+      "tw": 0.008596560011094089,
+      "tf": 0.017704303182667174,
+      "hole": true,
+      "eccentric": true
+    },
+    {
+      "id": "shell_selection_0056",
+      "split": "selection",
+      "L": 7.129376468292008,
+      "cx": 4.23067119780542,
+      "ry": 0.2038153735408213,
+      "rx": 0.2545021872196133,
+      "cy": -0.03764190326905191,
+      "B": 0.4004782752000725,
+      "tw": 0.014680764843220586,
+      "tf": 0.01718089983617221,
+      "hole": true,
+      "eccentric": true
+    }
+  ],
+  "geometry_selection": "Every eighth selection index; no model errors or test labels used.",
+  "ledger_path": "shell3d\\designs_locked_v2.json",
+  "ledger_sha256": "493811214fe56e996a85146dd348b73c488010570ebb2746f470382736992f79",
+  "source_seal": {
+    "generator_sources": {
+      "quadratic_baseline\\quadratic_campaign_v2.py": "e31f5a28a5ac4cf5f8cbcbb12e7bb5c46a6aa967e96e05f83a5bbfc94c07fe7d",
+      "quadratic_baseline\\quadratic_campaign.py": "3a321de0f6ad604d4bf2d996b9d7f776cffb36eb685b8adf3105909020cdf4da",
+      "quadratic_baseline\\quadratic_baseline.py": "3697b6dfa03e5ff29c01e00487caa50c8f3e2d7addd9d6bff3cfb5ddde05df17",
+      "quadratic_baseline\\quadratic_baseline_report.py": "460d692d3e009f238369c87ae8ec492fb4114738607055701347f804c08896cd",
+      "continuum2d\\continuum_fem.py": "58c00dddae14a006c6790ac9d43adccf01fb774c4552ce2b90aa49ebeed05343",
+      "shell3d\\run_shell.py": "efdd84d941975a75de6fc46e9b97f68eeb488d0ee2602f7a2d4dc8018a97cfba"
+    },
+    "pilot_source_sha256": "9b87afb29392981026dbed37e6e466809019c1fdee99e57fab05acb25cf189f6"
+  },
+  "audit_path": "quadratic_baseline\\audit_reference",
+  "repeatability_geometry": "shell_selection_0000",
+  "repeatability_cores": [
+    1,
+    2
+  ],
+  "rhs_per_operator": 6,
+  "phases": [
+    {
+      "name": "A1",
+      "workers": 4,
+      "cores_per_worker": 2,
+      "operators": 8
+    },
+    {
+      "name": "B1",
+      "workers": 8,
+      "cores_per_worker": 1,
+      "operators": 8
+    },
+    {
+      "name": "B2",
+      "workers": 8,
+      "cores_per_worker": 1,
+      "operators": 8
+    },
+    {
+      "name": "A2",
+      "workers": 4,
+      "cores_per_worker": 2,
+      "operators": 8
+    }
+  ],
+  "total_operators": 34,
+  "total_basis_solves": 204,
+  "frobenius_relative_tolerance": 1e-09,
+  "energy_relative_tolerance": 1e-07,
+  "minimum_B_median_gain": 0.05,
+  "maximum_within_config_repeat_spread": 0.15,
+  "minimum_available_GiB_before_B": 24,
+  "maximum_workstation_memory_fraction": 0.9,
+  "maximum_solver_cores": 20,
+  "campaign_core_reservation": 8,
+  "recommendation": "Suggest eight by one only after all numerical, log, memory, background and timing gates pass; never launch another campaign."
+}

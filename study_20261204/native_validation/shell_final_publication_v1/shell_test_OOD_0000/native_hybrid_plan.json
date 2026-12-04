@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "config": {
+    "case": "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\shell_final_v3\\cases\\shell_test_OOD_0000_quadratic_reference",
+    "verifier": "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\shell_final_tools_20261204_v3\\verify_shell_mixed_and_native_v3.py",
+    "fe_root": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d",
+    "quadratic_module": "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\quadratic_baseline.py",
+    "adapter": "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\shell_final_tools_20261204_v3\\quadratic_shell_native_adapter.py",
+    "records": "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\shell_final_basis_v3\\records.json",
+    "selection": "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\shell_final_v3\\selection_manifest.json",
+    "fixed_selection": "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\shell_final_tools_20261204_v3\\native_validation_selection_locked.json",
+    "mesh_level_map": {
+      "quadratic_reference": "fine",
+      "quadratic_audit_reference": "extra"
+    }
+  },
+  "renderer_sha256": "53830f3fbc355ed3d8319d5ffffd9375a16b20e2e2a9c9cbfb2195a606a7617a",
+  "source_case_sha256": {
+    "batch.DSP": "e21a7b03892f82ffaea4447ec74ab5e5d5a185179c067273296a3e7c1022a860",
+    "batch.err": "3c7eed4b19b80ace3afe017633914df475db379b4892a5f39f1609293f3b73f2",
+    "batch.esav": "7302c1eefe49fe95d40d85dd9af102ef09cc3bd2dd6a72a240ab7e525790663f",
+    "batch.full": "07926ae334aecf0622c8f11b340b7150ca340226bd92ec215522814f9b190b5e",
+    "batch.log": "04a7bcb6a03f8f25372c9e83926dbc6a3527c9818a44e9377c64a112b528e10f",
+    "batch.mntr": "96b6908bdd9929fef02d2269b99e0a38c8fe93b90b9e3409e8f4b7c0e6354b22",
+    "batch.out": "479f9d18dc202083fa01d8a6a3b07a59f1716b66b430867666ffa2abb7e29cbb",
+    "batch.rst": "1efba3fe9b96a47311ba0ae27a3aaf0bd1b7c7fb12919623f88dc09efdbce291",
+    "batch.stat": "a3739872e66f3a7dfb6d3626e39ae88c5bc14630acaeee8bf746199856465cf9",
+    "batch_launch.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "case_manifest.json": "8272afe5dbdd7396cc620897baf8cb9ee7af1c90e4db15b0780d0baf5888fd71",
+    "extrema_1.txt": "e7c3778be908e7f5183d3ed8f6017c69e802283888da389b58cf5f844dc5d309",
+    "extrema_2.txt": "56d833e2d43eae03d4a63f7899af67f30b5e9b8d0a661e415ca78e2dd817b233",
+    "extrema_3.txt": "db7ed6182cbcb8985a2bbf6a5d92cdb95009a4340aa6f5e22670fbe74099e6fa",
+    "mixed.db": "3b03ee3de3f4ac7c1eee86125c5051de59e24afa105c67ef1fb1667f8085ea6c",
+    "mixed.inp": "419af3debdba68241d4eb78295bc82e762796e9bd3cef7ceccdeffe07e8a532e",
+    "mixed.rst": "1efba3fe9b96a47311ba0ae27a3aaf0bd1b7c7fb12919623f88dc09efdbce291",
+    "mixed.txt": "653cef34287a30b837e02c0c14fee885371e691b71ab9db215305c15453570a4",
+    "mixed_mesh.npz": "bde919ca1e51ec0b51cf6b25e03d9b5690e937d7d15742eb6ab1d03fab04b40e",
+    "mixed_validation.json": "a9844af0eb34ce1472893208fabb18fe98286aea1b0be270342356ee3ad47591",
+    "reaction_total_1.txt": "fbd8346943fe05f4fa7ce15e40e53f07abe82b4411fa710b1c34f9ee544bb032",
+    "reaction_total_2.txt": "dea8850c218856515692fc7d0f5d09636cab8cc951f7826a5f560d1020fa6b47",
+    "reaction_total_3.txt": "b3e359cf8a3b069db61a82eac695ea3d0deb302e46447e2e45fc15ee20c3b55d",
+    "reactions_1.txt": "0a5768cadc1450c0e3936f53d3558cff5a2e0a0635f7043482902630353d7b3d",
+    "reactions_2.txt": "3f90b28489ef4fbb1b2fbc5131b195c0145d475c37ec915dcf57cea360104008",
+    "reactions_3.txt": "37bd470d3bb90037c9a1ec3face3800c806a07e504a69da014b9abca757b695b",
+    "solve_status.json": "bd11e505e21ff79814b9afe893dd51a4c437960e617ddb6a96da81024a0f6192"
+  },
+  "external_source_sha256": {
+    "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\shell_final_tools_20261204_v3\\verify_shell_mixed_and_native_v3.py": "f45321e91b3ec5a2b08c34ca494f45e4bb9bdd3da6fa5713303f817cf8943cdc",
+    "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\quadratic_baseline.py": "3697b6dfa03e5ff29c01e00487caa50c8f3e2d7addd9d6bff3cfb5ddde05df17",
+    "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\shell_final_tools_20261204_v3\\quadratic_shell_native_adapter.py": "ad3140ce1ec6f41a219839cdf2567d48d88c1bab337c6021fd4c24c43e997adc",
+    "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\shell_final_tools_20261204_v3\\native_validation_selection_locked.json": "590dfc67a2513426e1bf645fbf9dd431247d87e8ac697245b0988d1398ce0f08",
+    "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\run_shell.py": "efdd84d941975a75de6fc46e9b97f68eeb488d0ee2602f7a2d4dc8018a97cfba",
+    "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\shell_final_basis_v3\\records.json": "d6dbc769890b5b042f8b07f97372d95dbafd6a9b70e8fd35943566c1dd5f2338",
+    "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\shell_final_v3\\selection_manifest.json": "e1e727b1c952022510c67577c8de3e3e5f11f212ad027344b8bfd46bc29523d4"
+  },
+  "input_sha256": "fd6092058171a5026b7e6383a429a5eae080097b829110a590d4ac845de01447",
+  "recomputed_validation_sha256": "1b77e6a189ff6009b187fbb03ce8afbe801b0cfca4d6c2c959bad5f2bac06d81",
+  "plots": [
+    {
+      "slug": "mesh",
+      "title": "Perforated I-beam mesh",
+      "native_command": "EPLOT",
+      "field_origin": "ANSYS SHELL281 finite-element result",
+      "deformation_scale": 0,
+      "gfile": 2400,
+      "native_bitmap_text_mode": 1,
+      "native_text_percent": 120,
+      "native_number_format": "E9.2",
+      "caption_scale_rule": "Native automatic limits per displayed field; no common scale across cases",
+      "load_coefficients": [
+        0.604122093330177,
+        -0.36247325599810615,
+        0.4832976746641416,
+        0.2416488373320708,
+        -0.4228854653311238,
+        0.18123662799905307
+      ],
+      "force_scale_N": 10000.0,
+      "port_order": [
+        "Y1",
+        "Y2",
+        "Y3",
+        "Z1",
+        "Z2",
+        "Z3"
+      ]
+    },
+    {
+      "slug": "opening_mesh",
+      "title": "Web mesh near the opening",
+      "native_command": "EPLOT",
+      "field_origin": "ANSYS SHELL281 finite-element result",
+      "deformation_scale": 0,
+      "gfile": 2400,
+      "native_bitmap_text_mode": 1,
+      "native_text_percent": 120,
+      "native_number_format": "E9.2",
+      "caption_scale_rule": "Native automatic limits per displayed field; no common scale across cases",
+      "load_coefficients": [
+        0.604122093330177,
+        -0.36247325599810615,
+        0.4832976746641416,
+        0.2416488373320708,
+        -0.4228854653311238,
+        0.18123662799905307
+      ],
+      "force_scale_N": 10000.0,
+      "port_order": [
+        "Y1",
+        "Y2",
+        "Y3",
+        "Z1",
+        "Z2",
+        "Z3"
+      ]
+    },
+    {
+      "slug": "load1_UY",
+      "title": "Vertical displacement (m): load 1",
+      "native_command": "PLNSOL,U,Y",
+      "field_origin": "ANSYS SHELL281 finite-element result",
+      "load": 1,
+      "units": "m",
+      "contour_limits": "native automatic scale",
+      "deformation_scale": 0,
+      "gfile": 1000,
+      "native_bitmap_text_mode": 1,
+      "native_text_percent": 120,
+      "native_number_format": "E9.2",
+      "caption_scale_rule": "Native automatic limits per displayed field; no common scale across cases",
+      "load_coefficients": [
+        0.604122093330177,
+        -0.36247325599810615,
+        0.4832976746641416,
+        0.2416488373320708,
+        -0.4228854653311238,
+        0.18123662799905307
+      ],
+      "force_scale_N": 10000.0,
+      "port_order": [
+        "Y1",
+        "Y2",
+        "Y3",
+        "Z1",
+        "Z2",
+        "Z3"
+      ]
+    },
+    {
+      "slug": "load1_UZ",
+      "title": "Lateral displacement (m): load 1",
+      "native_command": "PLNSOL,U,Z",
+      "field_origin": "ANSYS SHELL281 finite-element result",
+      "load": 1,
+      "units": "m",
+      "contour_limits": "native automatic scale",
+      "deformation_scale": 0,
+      "gfile": 1000,
+      "native_bitmap_text_mode": 1,
+      "native_text_percent": 120,
+      "native_number_format": "E9.2",
+      "caption_scale_rule": "Native automatic limits per displayed field; no common scale across cases",
+      "load_coefficients": [
+        0.604122093330177,
+        -0.36247325599810615,
+        0.4832976746641416,
+        0.2416488373320708,
+        -0.4228854653311238,
+        0.18123662799905307
+      ],
+      "force_scale_N": 10000.0,
+      "port_order": [
+        "Y1",
+        "Y2",
+        "Y3",
+        "Z1",
+        "Z2",
+        "Z3"
+      ]
+    },
+    {
+      "slug": "load1_VM_top",
+      "title": "von Mises stress (Pa), shell top: load 1",
+      "native_command": "PLNSOL,S,EQV",
+      "field_origin": "ANSYS SHELL281 finite-element result",
+      "load": 1,
+      "units": "Pa",
+      "shell_surface": "TOP",
+      "contour_limits": "native automatic scale",
+      "stress_definition": "Native nodal-averaged shell-surface equivalent stress display; tabulated extrema use corner nodes only",
+      "deformation_scale": 0,
+      "gfile": 1000,
+      "native_bitmap_text_mode": 1,
+      "native_text_percent": 120,
+      "native_number_format": "E9.2",
+      "caption_scale_rule": "Native automatic limits per displayed field; no common scale across cases",
+      "load_coefficients": [
+        0.604122093330177,
+        -0.36247325599810615,
+        0.4832976746641416,
+        0.2416488373320708,
+        -0.4228854653311238,
+        0.18123662799905307
+      ],
+      "force_scale_N": 10000.0,
+      "port_order": [
+        "Y1",
+        "Y2",
+        "Y3",
+        "Z1",
+        "Z2",
+        "Z3"
+      ]
+    },
+    {
+      "slug": "load1_VM_bottom",
+      "title": "von Mises stress (Pa), shell bottom: load 1",
+      "native_command": "PLNSOL,S,EQV",
+      "field_origin": "ANSYS SHELL281 finite-element result",
+      "load": 1,
+      "units": "Pa",
+      "shell_surface": "BOT",
+      "contour_limits": "native automatic scale",
+      "stress_definition": "Native nodal-averaged shell-surface equivalent stress display; tabulated extrema use corner nodes only",
+      "deformation_scale": 0,
+      "gfile": 1000,
+      "native_bitmap_text_mode": 1,
+      "native_text_percent": 120,
+      "native_number_format": "E9.2",
+      "caption_scale_rule": "Native automatic limits per displayed field; no common scale across cases",
+      "load_coefficients": [
+        0.604122093330177,
+        -0.36247325599810615,
+        0.4832976746641416,
+        0.2416488373320708,
+        -0.4228854653311238,
+        0.18123662799905307
+      ],
+      "force_scale_N": 10000.0,
+      "port_order": [
+        "Y1",
+        "Y2",
+        "Y3",
+        "Z1",
+        "Z2",
+        "Z3"
+      ]
+    },
+    {
+      "slug": "load1_element_energy",
+      "title": "Element strain energy (J): load 1",
+      "native_command": "PLETAB,ese,NOAV",
+      "field_origin": "ANSYS SHELL281 finite-element result",
+      "load": 1,
+      "units": "J",
+      "contour_limits": "native automatic scale",
+      "field_definition": "element-integrated elastic strain energy; no nodal averaging",
+      "comparison_limit": "Element energy depends on cell size; not a mesh-independent energy density",
+      "gfile": 1000,
+      "native_bitmap_text_mode": 1,
+      "native_text_percent": 120,
+      "native_number_format": "E9.2",
+      "caption_scale_rule": "Native automatic limits per displayed field; no common scale across cases",
+      "load_coefficients": [
+        0.604122093330177,
+        -0.36247325599810615,
+        0.4832976746641416,
+        0.2416488373320708,
+        -0.4228854653311238,
+        0.18123662799905307
+      ],
+      "force_scale_N": 10000.0,
+      "port_order": [
+        "Y1",
+        "Y2",
+        "Y3",
+        "Z1",
+        "Z2",
+        "Z3"
+      ]
+    },
+    {
+      "slug": "load1_opening_VM_top",
+      "title": "Opening stress (Pa), shell top: load 1",
+      "native_command": "PLNSOL,S,EQV",
+      "field_origin": "ANSYS SHELL281 finite-element result",
+      "load": 1,
+      "units": "Pa",
+      "shell_surface": "TOP",
+      "contour_limits": "native automatic scale",
+      "stress_definition": "Native nodal-averaged shell-surface stress display; tabulated extrema use corner nodes only",
+      "deformation_scale": 0,
+      "gfile": 1000,
+      "native_bitmap_text_mode": 1,
+      "native_text_percent": 120,
+      "native_number_format": "E9.2",
+      "caption_scale_rule": "Native automatic limits per displayed field; no common scale across cases",
+      "load_coefficients": [
+        0.604122093330177,
+        -0.36247325599810615,
+        0.4832976746641416,
+        0.2416488373320708,
+        -0.4228854653311238,
+        0.18123662799905307
+      ],
+      "force_scale_N": 10000.0,
+      "port_order": [
+        "Y1",
+        "Y2",
+        "Y3",
+        "Z1",
+        "Z2",
+        "Z3"
+      ]
+    },
+    {
+      "slug": "load1_deformation",
+      "title": "Deformed shape, 300x magnification",
+      "native_command": "PLDISP,2",
+      "field_origin": "ANSYS SHELL281 finite-element result",
+      "load": 1,
+      "deformation_scale": 300.0,
+      "includes_undeformed_outline": true,
+      "gfile": 2400,
+      "native_bitmap_text_mode": 1,
+      "native_text_percent": 120,
+      "native_number_format": "E9.2",
+      "caption_scale_rule": "Native automatic limits per displayed field; no common scale across cases",
+      "load_coefficients": [
+        0.604122093330177,
+        -0.36247325599810615,
+        0.4832976746641416,
+        0.2416488373320708,
+        -0.4228854653311238,
+        0.18123662799905307
+      ],
+      "force_scale_N": 10000.0,
+      "port_order": [
+        "Y1",
+        "Y2",
+        "Y3",
+        "Z1",
+        "Z2",
+        "Z3"
+      ]
+    }
+  ],
+  "plot_loads": [
+    1
+  ],
+  "deformation_scale": 300,
+  "solver_load_steps": 0,
+  "full_frozen_ids": [
+    "shell_test_ID_0000",
+    "shell_test_ID_0064",
+    "shell_test_OOD_0000",
+    "shell_test_OOD_0032"
+  ],
+  "full_frozen_levels": {
+    "quadratic_reference": "fine",
+    "quadratic_audit_reference": "extra"
+  },
+  "source_files_readonly": true,
+  "field_values_modified": false,
+  "requires_first_actual_case_visual_review_before_batch": true,
+  "concurrency": "One explicit case, one process, at most two cores; no job queue"
+}

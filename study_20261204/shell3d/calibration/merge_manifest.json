@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "merged_utc": "2026-12-04T10:20:47.831725+00:00",
+  "stage": "calibration",
+  "reference_level": "quadratic_reference",
+  "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+  "geometry_count": 100,
+  "operator_count": 700,
+  "original_p1_preserved": "records_p1.json",
+  "input_sha256": {
+    "shell3d\\calibration\\records_p1.json": "b1ffe5ba0bbf43066ddd9bd6aec4f7d25fb4f549a61f0f923439f4e9bdc7604b",
+    "quadratic_baseline\\q8_calibration\\records.json": "49b789fcb1490632c6c820856404d44326ceac6d0f4a620d4230a48d42196b3c",
+    "quadratic_baseline\\q8_calibration\\execution_plan.json": "2ba438cd9a6c2bdd141b8c34ad444839eb5e43dbed5f2b65f4b99b4748a1aa31",
+    "quadratic_baseline\\q8_calibration\\summary.json": "858d9d20041da9eedfdc6cc951b3257823771fb775deaf6acef28e06acfc3dc5",
+    "quadratic_baseline\\target_decision.json": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+    "shell3d\\designs_locked_v2.json": "493811214fe56e996a85146dd348b73c488010570ebb2746f470382736992f79",
+    "shell3d\\calibration\\worker_00\\status.json": "d6e2679c6dcf72558cc744fb1fe710fe5c266e2e2f41ae5f85863469c2ab09b4",
+    "shell3d\\calibration\\worker_01\\status.json": "10807e5485eb0f28b466d3c4ec0b2b0e7ce1edb7945e4e00192de0b621367e55",
+    "shell3d\\calibration\\worker_02\\status.json": "b7592b3d0d67d46380a98ab981e429bb4c1020d60c9183d7ee86fe9298ca9dda",
+    "shell3d\\calibration\\worker_03\\status.json": "ab0731dd9ce6a6bf6b157728a7c65c2ccd13b87e9c5c17c5568f04a2ad0804fd",
+    "quadratic_baseline\\q8_calibration\\worker_00\\status.json": "99191de0ccc51d22d8f921e7a6998a771636490ffc3809c6b5195217fe89b3b2",
+    "quadratic_baseline\\q8_calibration\\worker_01\\status.json": "8f977192996c7d811c0aa9ce2d4a95bfe81e071de2ec41e8782f9fb4b8e51439",
+    "quadratic_baseline\\q8_calibration\\worker_02\\status.json": "4ba096f7024b493bf5519e26a310aa7d8266edcb1e0b0a3949f1589cee958678",
+    "quadratic_baseline\\q8_calibration\\worker_03\\status.json": "e58f00c69ab3a51a8de3f7c85001487cb2b9cd9a21d06d225e93fb9c7ae9fe61"
+  },
+  "intended_label_role": "risk calibration only",
+  "scope": "Data assembly and integrity checks only; no prediction or model selection",
+  "merged_records_sha256": "f45ac7d19706988da9b1c94f20d273ff51d57538be5ccebd8e66bc071000217b"
+}

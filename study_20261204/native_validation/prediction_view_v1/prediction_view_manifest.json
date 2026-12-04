@@ -1,0 +1,57 @@
+{
+  "status": "STORED_ARRAY_VIEW_ONLY",
+  "primary_model": "mid_fine__gram_equivariant",
+  "ids": [
+    "dec04_test_ID_000",
+    "dec04_test_ID_064",
+    "dec04_test_shift_000",
+    "dec04_test_shift_032"
+  ],
+  "source_indices": [
+    0,
+    64,
+    128,
+    160
+  ],
+  "splits": [
+    "test_ID",
+    "test_ID",
+    "test_shift",
+    "test_shift"
+  ],
+  "reference_level": "refined_reference",
+  "prediction_shape": [
+    4,
+    3,
+    3
+  ],
+  "units": "nm/N",
+  "load_force_scale_N": 10000.0,
+  "physical_convention": "Positive port coefficients apply negative global FY; positive observed port displacement is downward.",
+  "port_displacement_formula": "downward_port_displacement_m = 1e4 * 1e-9 * prediction @ load_coefficients",
+  "scope": "Learned port displacement and energy only. Every native contour is an independently solved FE field.",
+  "selection_rule": "First and midpoint index in each fixed IID and shifted test group; no response or prediction-error selection",
+  "results_inspected_for_selection": false,
+  "fit_performed": false,
+  "inference_performed": false,
+  "full_field_reconstruction": false,
+  "byte_exact_primary_array_subset": true,
+  "source_files_unchanged": true,
+  "source_paths": {
+    "predictions": "/workspace/scratch/f5a26e916221/work_dec04/continuum2d/confirmed/test_evaluation/predictions.npz",
+    "records": "/workspace/scratch/f5a26e916221/work_dec04/continuum2d/confirmed/test/records.json",
+    "evaluation_report": "/workspace/scratch/f5a26e916221/work_dec04/continuum2d/confirmed/test_evaluation/evaluation_report.json",
+    "selection": "/workspace/scratch/f5a26e916221/work_dec04/native_validation_selection_locked.json",
+    "confirmed_export_manifest": "/workspace/scratch/f5a26e916221/work_dec04/continuum2d/review_export_manifest.json"
+  },
+  "source_sha256": {
+    "predictions": "c50c85cc29bbb23757c658a8f8c11c032a2c33e41b5190375cc015dcb1c3a2ed",
+    "records": "3c59c60b5b530cf3e7371c298466d25f6b11061c8fc761ae1f2a76f637b40d0f",
+    "evaluation_report": "57bdd7595a1b90ef02b7d180d8738a028fea0a2a1a95c966282a2837a8e94c15",
+    "selection": "590dfc67a2513426e1bf645fbf9dd431247d87e8ac697245b0988d1398ce0f08",
+    "confirmed_export_manifest": "744fb986c97d94c57eede75f8eb5250b8892d9848ed959392598b36de94b74bf"
+  },
+  "confirmed_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+  "view_file": "primary_port_predictions.npz",
+  "view_sha256": "2433f8faef6b29384080d6b3add1be7ce113b4a4243dd494dcc2dcaffec0033c"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "geometry_count": 4,
+  "independent_mixed_solves": 24,
+  "max_superposition_relative_error": 6.767774598246864e-11,
+  "max_force_equilibrium_relative_error": 6.002506817979596e-07,
+  "max_moment_equilibrium_relative_error": 5.36500325402491e-07,
+  "max_energy_work_relative_error": 5.894022338253337e-07,
+  "max_artificial_energy_fraction": 0.000152975320339502,
+  "energy_balance": "SENE+AENE against half external work; unchanged 1e-5 relative gate",
+  "stress_scope": "Reported maxima use corner nodes; plot colors use native automatic displayed-field scales",
+  "field_origin": "independently solved finite-element fields; no ML full-field predictions"
+}

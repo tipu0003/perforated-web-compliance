@@ -1,0 +1,49 @@
+{
+  "acquisition": {
+    "actual_rhs_per_geometry": 6,
+    "formulation": "p1",
+    "levels": [
+      "mid"
+    ],
+    "model_input_levels": [
+      "mid"
+    ],
+    "purpose": "one_anchor_graph_comparator_input",
+    "rhs": "basis"
+  },
+  "actual_rhs_requested": 96,
+  "amortized_wall_seconds_per_geometry": 0.9021006812490668,
+  "directory": "031_batch_r3_midonly",
+  "failures": [],
+  "fem_workflow_wall_seconds": 14.43361089998507,
+  "geometry_ids": [
+    "shell_selection_0001",
+    "shell_selection_0013",
+    "shell_selection_0017",
+    "shell_selection_0020",
+    "shell_selection_0025",
+    "shell_selection_0026",
+    "shell_selection_0028",
+    "shell_selection_0039",
+    "shell_selection_0040",
+    "shell_selection_0048",
+    "shell_selection_0049",
+    "shell_selection_0053",
+    "shell_selection_0054",
+    "shell_selection_0057",
+    "shell_selection_0058",
+    "shell_selection_0059"
+  ],
+  "index": 31,
+  "inference": {},
+  "levels": [
+    "mid"
+  ],
+  "mode": "batch",
+  "repetition": 3,
+  "requested_records": 16,
+  "status": "complete",
+  "successful_records": 16,
+  "workers": 4,
+  "workflow": "midonly"
+}

@@ -1,0 +1,139 @@
+{
+  "status": "passed_with_retained_performance_warnings",
+  "warnings": [
+    {
+      "path": "complete_timing_20261204_v8/shell/005_batch_r1_extraonly/worker_00/batch.out",
+      "original_sha256": "b2e346dd2285e87c6efa5975ba8049e99e362833c8c6206b2aa4eccea69bc342",
+      "job": "005_batch_r1_extraonly",
+      "classification": "post-summary elapsed/CPU performance diagnostic",
+      "excluded": false
+    },
+    {
+      "path": "complete_timing_20261204_v8/shell/005_batch_r1_extraonly/worker_01/batch.out",
+      "original_sha256": "e11b3b39e562bc1924b5f6c78e6e3948b8e9ba5eb26f0cb3f83975b197ea1d7b",
+      "job": "005_batch_r1_extraonly",
+      "classification": "post-summary elapsed/CPU performance diagnostic",
+      "excluded": false
+    },
+    {
+      "path": "complete_timing_20261204_v8/shell/005_batch_r1_extraonly/worker_02/batch.out",
+      "original_sha256": "4d46f1e9e790aa67dc130d2f1d3443264f233cb041074f1448d165acb3ef6953",
+      "job": "005_batch_r1_extraonly",
+      "classification": "post-summary elapsed/CPU performance diagnostic",
+      "excluded": false
+    },
+    {
+      "path": "complete_timing_20261204_v8/shell/005_batch_r1_extraonly/worker_03/batch.out",
+      "original_sha256": "97776f35dd41285e8b1d4996112302aab0b33e5eeae977e751442fa15f4b3063",
+      "job": "005_batch_r1_extraonly",
+      "classification": "post-summary elapsed/CPU performance diagnostic",
+      "excluded": false
+    },
+    {
+      "path": "complete_timing_20261204_v8/shell/012_batch_r2_referenceonly/worker_01/batch.out",
+      "original_sha256": "7217fa9dbfefbc30cddeb327f628fcb5b1ede5be1354f6b8513ba38168fefbb7",
+      "job": "012_batch_r2_referenceonly",
+      "classification": "post-summary elapsed/CPU performance diagnostic",
+      "excluded": false
+    },
+    {
+      "path": "complete_timing_20261204_v8/shell/012_batch_r2_referenceonly/worker_03/batch.out",
+      "original_sha256": "ab1c2954f91034b878168e32c6ef818c61f2e7861c5c3c82595be429bace6287",
+      "job": "012_batch_r2_referenceonly",
+      "classification": "post-summary elapsed/CPU performance diagnostic",
+      "excluded": false
+    },
+    {
+      "path": "complete_timing_20261204_v8/shell/020_batch_r2_extraonly/worker_00/batch.out",
+      "original_sha256": "698c0e76d0b559dc7198a6605954631d21200bd7b57e66dd7f77bf5291583bd9",
+      "job": "020_batch_r2_extraonly",
+      "classification": "post-summary elapsed/CPU performance diagnostic",
+      "excluded": false
+    },
+    {
+      "path": "complete_timing_20261204_v8/shell/020_batch_r2_extraonly/worker_01/batch.out",
+      "original_sha256": "bde77e92aa4f2125c190aa5916d73e27de9fbf3b3c120f8694d275c8f422f31a",
+      "job": "020_batch_r2_extraonly",
+      "classification": "post-summary elapsed/CPU performance diagnostic",
+      "excluded": false
+    },
+    {
+      "path": "complete_timing_20261204_v8/shell/020_batch_r2_extraonly/worker_02/batch.out",
+      "original_sha256": "a6b7fa1acc346582b033221a5a57accd7fc74d7756d556757779b11b34fb6277",
+      "job": "020_batch_r2_extraonly",
+      "classification": "post-summary elapsed/CPU performance diagnostic",
+      "excluded": false
+    },
+    {
+      "path": "complete_timing_20261204_v8/shell/020_batch_r2_extraonly/worker_03/batch.out",
+      "original_sha256": "584338795e02f454f35c6dd0d755e9c7ebb62e7a3af0cde910ac586bd62fce48",
+      "job": "020_batch_r2_extraonly",
+      "classification": "post-summary elapsed/CPU performance diagnostic",
+      "excluded": false
+    },
+    {
+      "path": "complete_timing_20261204_v8/shell/027_batch_r3_extraonly/worker_00/batch.out",
+      "original_sha256": "025aae7b803370a8cd09ad1be95bdf5f6e0a5cae391481fdc1afde1c569ad6eb",
+      "job": "027_batch_r3_extraonly",
+      "classification": "post-summary elapsed/CPU performance diagnostic",
+      "excluded": false
+    },
+    {
+      "path": "complete_timing_20261204_v8/shell/027_batch_r3_extraonly/worker_01/batch.out",
+      "original_sha256": "2e25a0b6f662970a4ea9e5a91cf259e825974a6f3f398d103ed9b311c9ff0dca",
+      "job": "027_batch_r3_extraonly",
+      "classification": "post-summary elapsed/CPU performance diagnostic",
+      "excluded": false
+    },
+    {
+      "path": "complete_timing_20261204_v8/shell/027_batch_r3_extraonly/worker_02/batch.out",
+      "original_sha256": "f437e318d015c403964118858b51209e7a991c49a0f038c7c73c90d45134decf",
+      "job": "027_batch_r3_extraonly",
+      "classification": "post-summary elapsed/CPU performance diagnostic",
+      "excluded": false
+    },
+    {
+      "path": "complete_timing_20261204_v8/shell/027_batch_r3_extraonly/worker_03/batch.out",
+      "original_sha256": "3dd5086eba00dfa149a0d3e25041ae1bdf2339cab4a15295edad664990a175fe",
+      "job": "027_batch_r3_extraonly",
+      "classification": "post-summary elapsed/CPU performance diagnostic",
+      "excluded": false
+    },
+    {
+      "path": "complete_timing_20261204_v8/shell/029_batch_r3_referenceonly/worker_00/batch.out",
+      "original_sha256": "e32f65503aed3fa9e2c01d5c2b7075d6237500b5e08521509696d780695f347c",
+      "job": "029_batch_r3_referenceonly",
+      "classification": "post-summary elapsed/CPU performance diagnostic",
+      "excluded": false
+    },
+    {
+      "path": "complete_timing_20261204_v8/shell/029_batch_r3_referenceonly/worker_01/batch.out",
+      "original_sha256": "5c3d1f2de6db006281381f1e5b484a8c91d2b55a610dd6ac3589e1c866742a18",
+      "job": "029_batch_r3_referenceonly",
+      "classification": "post-summary elapsed/CPU performance diagnostic",
+      "excluded": false
+    },
+    {
+      "path": "complete_timing_20261204_v8/shell/029_batch_r3_referenceonly/worker_02/batch.out",
+      "original_sha256": "f6d47c87d5f6e493c6e5e0d84f2d7b04c55f4ff3ae9366ff84cc129ca2a7e6d1",
+      "job": "029_batch_r3_referenceonly",
+      "classification": "post-summary elapsed/CPU performance diagnostic",
+      "excluded": false
+    },
+    {
+      "path": "complete_timing_20261204_v8/shell/029_batch_r3_referenceonly/worker_03/batch.out",
+      "original_sha256": "e8f04eb50a76be65ec32d9b410d9b194b1448de56b914c6699e90b8fe3dcaeeb",
+      "job": "029_batch_r3_referenceonly",
+      "classification": "post-summary elapsed/CPU performance diagnostic",
+      "excluded": false
+    }
+  ],
+  "all_original_timings_retained": true,
+  "original_audit_unchanged": true,
+  "evidence_sha256": {
+    "complete_timing_20261204_v8/shell/summary.json": "c5ee8fb6ca932364d44eac355b30f116055d939c7d4b19d0b718c408bc5ef388",
+    "complete_timing_20261204_v8/shell_evidence_audit.json": "2d435f96c62260e179f4b4f6005a636b36e18047d850cc46b21a3e44af8ff9e9",
+    "complete_timing_20261204_v8/shell_timing_performance_warning_review_v1.json": "1860af51c813798b944356f578f74351e799970ff015edc2f519a8ea20794548"
+  },
+  "scope": "Numerical completion is valid; I/O and resource effects may influence workstation timing ratios. No accuracy-matched or hardware-independent superiority claim."
+}

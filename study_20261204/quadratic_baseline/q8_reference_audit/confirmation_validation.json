@@ -1,0 +1,45 @@
+{
+  "stage": "q8_reference_audit",
+  "completed_utc": "2026-12-04T11:57:37.190134+00:00",
+  "records_sha256": "406e2e31cf65ca0f8c635eee0112d5e84e7c5c5e6b14bd8e25f0ec756c6add0b",
+  "plan_sha256": "0dc5922931e474653b4f66ae1c6b34e6a6384e0a24cd86a9a20141f3cb410833",
+  "guard": {
+    "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+    "primary_lock_sha256": "b0835fe1d5dca29afed95cb979572d8ee520c265fc01151edcea79be52d27597",
+    "primary_model_sha256": "1efa07ed137db4bd38047d06ef667fb1280b37bdd0828d554e42190aefbb6e06",
+    "partial_lock_sha256": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+    "partial_model_sha256": "d5c69d3ea3de3cfa8992777a1e3bda4d71a8a259efcef23442c0acd2d8c2ee4e",
+    "risk_freeze_sha256": "dc35f6e622963a03b2652358f210194561cd27f59235ff7188768f55885226d0",
+    "calibration_sha256": "56a3b74aba22d143f38c203096a5144527bd63d76ce2ecf4427440d089e0fd1c",
+    "archived_p1_sha256": {
+      "development": "3899336c50dbb8744e604bf1d79adc6c9c995f7406277eaf3e4c5d3703367008",
+      "calibration": "b1ffe5ba0bbf43066ddd9bd6aec4f7d25fb4f549a61f0f923439f4e9bdc7604b"
+    },
+    "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507"
+  },
+  "operator_count": 24,
+  "wall_seconds": 1043.9031021999836,
+  "workers": 2,
+  "cores_per_worker": 2,
+  "admission": {
+    "ready": true,
+    "gate_exists": true,
+    "other_solver_cores": 0,
+    "other_reserved_cores": 2,
+    "campaign_reserved_cores": 4,
+    "total_core_limit": 20,
+    "observed": {
+      "groups": [],
+      "group_count": 0,
+      "total_cores": 0,
+      "issues": []
+    }
+  },
+  "status": "accepted",
+  "evidence_sha256": {
+    "worker_00\\status.json": "5550dfd8399b4419cd59b82ed8023bd49c9b051cf1f4d877000414fadfd19f20",
+    "worker_00\\batch.out": "df4f056530ffc80da8059f29ee2787a46beee14f8b0a1a2b393ca03b24d7315f",
+    "worker_01\\status.json": "deeb2252d585d091f4ed150cce383f205d6470994cbea49b43b357b7bed2998b",
+    "worker_01\\batch.out": "c22e7f5d01ad311b5ef2996812467c46c26898c2d500c4a81c4290045991c3e5"
+  }
+}

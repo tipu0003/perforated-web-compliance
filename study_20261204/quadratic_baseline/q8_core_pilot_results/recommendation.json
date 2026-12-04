@@ -1,0 +1,1002 @@
+{
+  "median_A_seconds": 67.3753165499802,
+  "median_B_seconds": 76.00616759998957,
+  "B_relative_time_reduction": -0.1281010834822105,
+  "A_repeat_spread": 0.08693766203911193,
+  "B_repeat_spread": 0.1415658352441715,
+  "background_stable": true,
+  "numerical_repeatability_passed": true,
+  "all_clean": true,
+  "eligible_for_configuration_comparison": true,
+  "suggested_workers": 4,
+  "suggested_cores_per_worker": 2,
+  "suggestion_validated": true,
+  "reason": [
+    "Eight by one did not improve the matched median by at least 5%"
+  ],
+  "full_campaign_started": false,
+  "interpretation": "Operational throughput pilot under recorded background load; not an idle, generalizable manuscript speedup benchmark.",
+  "completed_utc": "2026-12-04T07:22:07.194928+00:00",
+  "plan_sha256": "aacd4373eca8edb44fe4a29f0e22c363bd83a3889f5ec9486255163f1e2e6fc8",
+  "audit_hashes": {
+    "plan.json": "7554db5117264fd0177f36fc15fdc2df9e8ac07eaf15c5437861f920be5ce702",
+    "records.json": "cda7efb80664aa57cfeebfd837313a00c9a791abedde50680ff664c03b481ef1",
+    "summary.json": "390a2e45af52bcedb3ab38303400556ce9586233248c2102815170aa72a64cad",
+    "audit_report.json": "d70127fdcf38175aa4ee044e933b0c0f9aeecc0dfbab1b86767c560bfb85d2c4"
+  },
+  "repeatability": [
+    {
+      "comparison": "one_vs_two_cores",
+      "id": "shell_selection_0000",
+      "relative_frobenius": 3.565622989867708e-11,
+      "worst_relative_energy": 4.6872226009121664e-11,
+      "passed": true
+    },
+    {
+      "comparison": "B1_vs_A1",
+      "id": "shell_selection_0000",
+      "relative_frobenius": 3.4949778008387405e-11,
+      "worst_relative_energy": 4.6400604483850926e-11,
+      "passed": true
+    },
+    {
+      "comparison": "B1_vs_A1",
+      "id": "shell_selection_0008",
+      "relative_frobenius": 9.39624706990548e-11,
+      "worst_relative_energy": 2.2185244458087345e-10,
+      "passed": true
+    },
+    {
+      "comparison": "B1_vs_A1",
+      "id": "shell_selection_0016",
+      "relative_frobenius": 4.542589676337602e-10,
+      "worst_relative_energy": 5.332346683616392e-10,
+      "passed": true
+    },
+    {
+      "comparison": "B1_vs_A1",
+      "id": "shell_selection_0024",
+      "relative_frobenius": 1.2223378966191058e-10,
+      "worst_relative_energy": 1.4052827986425368e-10,
+      "passed": true
+    },
+    {
+      "comparison": "B1_vs_A1",
+      "id": "shell_selection_0032",
+      "relative_frobenius": 2.520517768930116e-11,
+      "worst_relative_energy": 4.635954000497118e-11,
+      "passed": true
+    },
+    {
+      "comparison": "B1_vs_A1",
+      "id": "shell_selection_0040",
+      "relative_frobenius": 2.698860593576772e-11,
+      "worst_relative_energy": 6.90315886389494e-11,
+      "passed": true
+    },
+    {
+      "comparison": "B1_vs_A1",
+      "id": "shell_selection_0048",
+      "relative_frobenius": 6.929683308124321e-10,
+      "worst_relative_energy": 7.12681959236061e-10,
+      "passed": true
+    },
+    {
+      "comparison": "B1_vs_A1",
+      "id": "shell_selection_0056",
+      "relative_frobenius": 2.7144064276309236e-10,
+      "worst_relative_energy": 2.7577862535641153e-10,
+      "passed": true
+    },
+    {
+      "comparison": "B2_vs_A1",
+      "id": "shell_selection_0000",
+      "relative_frobenius": 3.4949778008387405e-11,
+      "worst_relative_energy": 4.6400604483850926e-11,
+      "passed": true
+    },
+    {
+      "comparison": "B2_vs_A1",
+      "id": "shell_selection_0008",
+      "relative_frobenius": 9.39624706990548e-11,
+      "worst_relative_energy": 2.2185244458087345e-10,
+      "passed": true
+    },
+    {
+      "comparison": "B2_vs_A1",
+      "id": "shell_selection_0016",
+      "relative_frobenius": 4.542589676337602e-10,
+      "worst_relative_energy": 5.332346683616392e-10,
+      "passed": true
+    },
+    {
+      "comparison": "B2_vs_A1",
+      "id": "shell_selection_0024",
+      "relative_frobenius": 1.2223378966191058e-10,
+      "worst_relative_energy": 1.4052827986425368e-10,
+      "passed": true
+    },
+    {
+      "comparison": "B2_vs_A1",
+      "id": "shell_selection_0032",
+      "relative_frobenius": 2.520517768930116e-11,
+      "worst_relative_energy": 4.635954000497118e-11,
+      "passed": true
+    },
+    {
+      "comparison": "B2_vs_A1",
+      "id": "shell_selection_0040",
+      "relative_frobenius": 2.698860593576772e-11,
+      "worst_relative_energy": 6.90315886389494e-11,
+      "passed": true
+    },
+    {
+      "comparison": "B2_vs_A1",
+      "id": "shell_selection_0048",
+      "relative_frobenius": 6.929683308124321e-10,
+      "worst_relative_energy": 7.12681959236061e-10,
+      "passed": true
+    },
+    {
+      "comparison": "B2_vs_A1",
+      "id": "shell_selection_0056",
+      "relative_frobenius": 2.7144064276309236e-10,
+      "worst_relative_energy": 2.7577862535641153e-10,
+      "passed": true
+    },
+    {
+      "comparison": "A2_vs_A1",
+      "id": "shell_selection_0000",
+      "relative_frobenius": 8.113854582967437e-12,
+      "worst_relative_energy": 9.24985562590226e-12,
+      "passed": true
+    },
+    {
+      "comparison": "A2_vs_A1",
+      "id": "shell_selection_0032",
+      "relative_frobenius": 6.117076115859303e-13,
+      "worst_relative_energy": 1.3578265075303283e-12,
+      "passed": true
+    },
+    {
+      "comparison": "A2_vs_A1",
+      "id": "shell_selection_0008",
+      "relative_frobenius": 1.964714230470769e-11,
+      "worst_relative_energy": 1.9844396085242355e-11,
+      "passed": true
+    },
+    {
+      "comparison": "A2_vs_A1",
+      "id": "shell_selection_0040",
+      "relative_frobenius": 1.5266646680574496e-11,
+      "worst_relative_energy": 1.6593351163930146e-11,
+      "passed": true
+    },
+    {
+      "comparison": "A2_vs_A1",
+      "id": "shell_selection_0016",
+      "relative_frobenius": 8.231620951088378e-12,
+      "worst_relative_energy": 1.111560216073418e-11,
+      "passed": true
+    },
+    {
+      "comparison": "A2_vs_A1",
+      "id": "shell_selection_0048",
+      "relative_frobenius": 2.156962846260452e-11,
+      "worst_relative_energy": 2.232255084606906e-11,
+      "passed": true
+    },
+    {
+      "comparison": "A2_vs_A1",
+      "id": "shell_selection_0024",
+      "relative_frobenius": 5.720855745357424e-12,
+      "worst_relative_energy": 6.881440080106762e-12,
+      "passed": true
+    },
+    {
+      "comparison": "A2_vs_A1",
+      "id": "shell_selection_0056",
+      "relative_frobenius": 8.813661693010012e-12,
+      "worst_relative_energy": 9.023515601483906e-12,
+      "passed": true
+    }
+  ],
+  "phases": [
+    {
+      "name": "A1",
+      "workers": 4,
+      "cores_per_worker": 2,
+      "operators": 8,
+      "requested_operators": 8,
+      "rhs_per_operator": 6,
+      "elapsed_seconds": 64.44659029998002,
+      "timing_scope": "Complete Python process-pool startup, mesh and APDL preparation, ANSYS six-RHS solves, parsing and worker return; excludes pre-admission waiting.",
+      "worker_status": [
+        {
+          "requested": 2,
+          "successful": 2,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 45.96189439998125,
+          "cores": 2,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        },
+        {
+          "requested": 2,
+          "successful": 2,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 58.06151529998169,
+          "cores": 2,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        },
+        {
+          "requested": 2,
+          "successful": 2,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 58.38980309999897,
+          "cores": 2,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        },
+        {
+          "requested": 2,
+          "successful": 2,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 44.67076670000097,
+          "cores": 2,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        }
+      ],
+      "failure": null,
+      "monitor_failure": null,
+      "monitor_samples": 57,
+      "minimum_available_bytes": 44620767232,
+      "monitor_sha256": "10a6a612fa765a2f3d3984fe2be2f2f64339ed88459c5dd4c57839e58cd685c7",
+      "maximum_physical_used_fraction": 0.34756365792001553,
+      "peak_pilot_process_tree_rss_bytes": 7139807232,
+      "memory_scope": "Process-tree RSS sums can count shared pages more than once; physical-memory occupancy is recorded separately.",
+      "background_signatures": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "background_issues": false,
+      "known_learning_job_seen": false,
+      "allocated_cores_exceeded": false
+    },
+    {
+      "name": "B1",
+      "workers": 8,
+      "cores_per_worker": 1,
+      "operators": 8,
+      "requested_operators": 8,
+      "rhs_per_operator": 6,
+      "elapsed_seconds": 70.62622929998906,
+      "timing_scope": "Complete Python process-pool startup, mesh and APDL preparation, ANSYS six-RHS solves, parsing and worker return; excludes pre-admission waiting.",
+      "worker_status": [
+        {
+          "requested": 1,
+          "successful": 1,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 60.70049319998361,
+          "cores": 1,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        },
+        {
+          "requested": 1,
+          "successful": 1,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 64.04356580000604,
+          "cores": 1,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        },
+        {
+          "requested": 1,
+          "successful": 1,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 62.48841079999693,
+          "cores": 1,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        },
+        {
+          "requested": 1,
+          "successful": 1,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 56.30777090002084,
+          "cores": 1,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        },
+        {
+          "requested": 1,
+          "successful": 1,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 54.926781999995,
+          "cores": 1,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        },
+        {
+          "requested": 1,
+          "successful": 1,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 60.49625200001174,
+          "cores": 1,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        },
+        {
+          "requested": 1,
+          "successful": 1,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 64.05215709999902,
+          "cores": 1,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        },
+        {
+          "requested": 1,
+          "successful": 1,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 60.5760420000006,
+          "cores": 1,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        }
+      ],
+      "failure": null,
+      "monitor_failure": null,
+      "monitor_samples": 60,
+      "minimum_available_bytes": 38684811264,
+      "monitor_sha256": "ded5a98546afb328a99f2ce1c7406c5a351123f8d20d624682d6bbd794b03c70",
+      "maximum_physical_used_fraction": 0.43435807313868424,
+      "peak_pilot_process_tree_rss_bytes": 13372379136,
+      "memory_scope": "Process-tree RSS sums can count shared pages more than once; physical-memory occupancy is recorded separately.",
+      "background_signatures": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "background_issues": false,
+      "known_learning_job_seen": false,
+      "allocated_cores_exceeded": false
+    },
+    {
+      "name": "B2",
+      "workers": 8,
+      "cores_per_worker": 1,
+      "operators": 8,
+      "requested_operators": 8,
+      "rhs_per_operator": 6,
+      "elapsed_seconds": 81.38610589999007,
+      "timing_scope": "Complete Python process-pool startup, mesh and APDL preparation, ANSYS six-RHS solves, parsing and worker return; excludes pre-admission waiting.",
+      "worker_status": [
+        {
+          "requested": 1,
+          "successful": 1,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 63.25537769999937,
+          "cores": 1,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        },
+        {
+          "requested": 1,
+          "successful": 1,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 74.86758459999692,
+          "cores": 1,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        },
+        {
+          "requested": 1,
+          "successful": 1,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 72.40361420001136,
+          "cores": 1,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        },
+        {
+          "requested": 1,
+          "successful": 1,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 58.38589229999343,
+          "cores": 1,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        },
+        {
+          "requested": 1,
+          "successful": 1,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 57.214503199997125,
+          "cores": 1,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        },
+        {
+          "requested": 1,
+          "successful": 1,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 64.35870700000669,
+          "cores": 1,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        },
+        {
+          "requested": 1,
+          "successful": 1,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 74.74106010000105,
+          "cores": 1,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        },
+        {
+          "requested": 1,
+          "successful": 1,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 66.58167520002462,
+          "cores": 1,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        }
+      ],
+      "failure": null,
+      "monitor_failure": null,
+      "monitor_samples": 62,
+      "minimum_available_bytes": 38721388544,
+      "monitor_sha256": "cc1655f59a9f1528849742668899ee1f6cfe9e5c04b0e864baea531e1fea3c62",
+      "maximum_physical_used_fraction": 0.4338232471317185,
+      "peak_pilot_process_tree_rss_bytes": 13372608512,
+      "memory_scope": "Process-tree RSS sums can count shared pages more than once; physical-memory occupancy is recorded separately.",
+      "background_signatures": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "background_issues": false,
+      "known_learning_job_seen": false,
+      "allocated_cores_exceeded": false
+    },
+    {
+      "name": "A2",
+      "workers": 4,
+      "cores_per_worker": 2,
+      "operators": 8,
+      "requested_operators": 8,
+      "rhs_per_operator": 6,
+      "elapsed_seconds": 70.30404279998038,
+      "timing_scope": "Complete Python process-pool startup, mesh and APDL preparation, ANSYS six-RHS solves, parsing and worker return; excludes pre-admission waiting.",
+      "worker_status": [
+        {
+          "requested": 2,
+          "successful": 2,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 48.0255530999857,
+          "cores": 2,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        },
+        {
+          "requested": 2,
+          "successful": 2,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 62.92296470000292,
+          "cores": 2,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        },
+        {
+          "requested": 2,
+          "successful": 2,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 64.17746519998764,
+          "cores": 2,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        },
+        {
+          "requested": 2,
+          "successful": 2,
+          "returncode": 0,
+          "errors": [
+            "0"
+          ],
+          "warnings": [
+            "0"
+          ],
+          "run_completed": true,
+          "literal_error_markers": 0,
+          "solver_ok": true,
+          "failed": [],
+          "wall_seconds": 44.88934110000264,
+          "cores": 2,
+          "processes": 1,
+          "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+        }
+      ],
+      "failure": null,
+      "monitor_failure": null,
+      "monitor_samples": 61,
+      "minimum_available_bytes": 44423573504,
+      "monitor_sha256": "4b46e1a689f18f411bc8e990d752afd6b3cf0a050ed145ff7e67db70fbfc3d21",
+      "maximum_physical_used_fraction": 0.3504469869741419,
+      "peak_pilot_process_tree_rss_bytes": 7316406272,
+      "memory_scope": "Process-tree RSS sums can count shared pages more than once; physical-memory occupancy is recorded separately.",
+      "background_signatures": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "background_issues": false,
+      "known_learning_job_seen": false,
+      "allocated_cores_exceeded": false
+    }
+  ]
+}

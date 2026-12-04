@@ -1,0 +1,129 @@
+{
+  "acquisition": {
+    "actual_rhs_per_geometry": 6,
+    "formulation": "p1",
+    "levels": [
+      "mid",
+      "fine"
+    ],
+    "purpose": "online_operator_acquisition",
+    "rhs": "basis"
+  },
+  "actual_rhs_requested": 96,
+  "amortized_wall_seconds_per_geometry": 0.4769199562506401,
+  "directory": "016_batch_r3_mid_fine",
+  "failures": [],
+  "fem_workflow_wall_seconds": 7.630719300010242,
+  "geometry_ids": [
+    "dec04_selection_001",
+    "dec04_selection_013",
+    "dec04_selection_017",
+    "dec04_selection_020",
+    "dec04_selection_025",
+    "dec04_selection_026",
+    "dec04_selection_028",
+    "dec04_selection_039",
+    "dec04_selection_040",
+    "dec04_selection_048",
+    "dec04_selection_049",
+    "dec04_selection_053",
+    "dec04_selection_054",
+    "dec04_selection_057",
+    "dec04_selection_058",
+    "dec04_selection_059"
+  ],
+  "index": 16,
+  "inference": {
+    "full_additive": {
+      "adapter_call_seconds": 0.11542430002009496,
+      "complete_inference_wall_seconds": 1.3353238999843597,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 6,
+        "field_reconstruction_claim": false,
+        "model_key": "mid_fine__additive_full_krr",
+        "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "model_refit": false,
+        "raw_label_archives_opened": false,
+        "required_FE_levels": [
+          "mid",
+          "fine"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.966043199994601,
+      "worker_seconds": 0.12953410000773147
+    },
+    "full_packed": {
+      "adapter_call_seconds": 0.1037406999967061,
+      "complete_inference_wall_seconds": 1.4169706999964546,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 6,
+        "field_reconstruction_claim": false,
+        "model_key": "mid_fine__packed_full_log_krr",
+        "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "model_refit": false,
+        "raw_label_archives_opened": false,
+        "required_FE_levels": [
+          "mid",
+          "fine"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 9.047690000006696,
+      "worker_seconds": 0.11805119999917224
+    },
+    "global_scalar": {
+      "adapter_call_seconds": 0.07885890000034124,
+      "complete_inference_wall_seconds": 1.2912003000092227,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 6,
+        "field_reconstruction_claim": false,
+        "model_key": "mid_fine__global_scalar",
+        "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "model_refit": false,
+        "raw_label_archives_opened": false,
+        "required_FE_levels": [
+          "mid",
+          "fine"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 8.921919600019464,
+      "worker_seconds": 0.09465990000171587
+    },
+    "gram": {
+      "adapter_call_seconds": 0.10242790001211688,
+      "complete_inference_wall_seconds": 1.4104449000151362,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 6,
+        "field_reconstruction_claim": false,
+        "model_key": "mid_fine__gram_equivariant",
+        "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "model_refit": false,
+        "raw_label_archives_opened": false,
+        "required_FE_levels": [
+          "mid",
+          "fine"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 9.041164200025378,
+      "worker_seconds": 0.12111680000089109
+    }
+  },
+  "levels": [
+    "mid",
+    "fine"
+  ],
+  "mode": "batch",
+  "repetition": 3,
+  "requested_records": 32,
+  "status": "complete",
+  "successful_records": 32,
+  "workers": 4,
+  "workflow": "mid_fine"
+}

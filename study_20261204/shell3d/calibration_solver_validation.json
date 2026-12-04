@@ -1,0 +1,22 @@
+{
+  "records": 400,
+  "sha256": "b1ffe5ba0bbf43066ddd9bd6aec4f7d25fb4f549a61f0f923439f4e9bdc7604b",
+  "worker_count": 4,
+  "warnings": [
+    [
+      "0"
+    ],
+    [
+      "0"
+    ],
+    [
+      "0"
+    ],
+    [
+      "0"
+    ]
+  ],
+  "stage": "calibration",
+  "completed_utc": "2026-12-04T06:47:52.600724+00:00",
+  "generation_plan_sha256": "ddc419f96cb7a415a1754c5e3a821a6bab60563aab5b69e531849161d1536b47"
+}

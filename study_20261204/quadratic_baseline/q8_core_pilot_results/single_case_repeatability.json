@@ -1,0 +1,9 @@
+[
+  {
+    "comparison": "one_vs_two_cores",
+    "id": "shell_selection_0000",
+    "relative_frobenius": 3.565622989867708e-11,
+    "worst_relative_energy": 4.6872226009121664e-11,
+    "passed": true
+  }
+]

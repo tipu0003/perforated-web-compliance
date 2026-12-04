@@ -1,0 +1,122 @@
+[
+  {
+    "completion_marker": true,
+    "error_counts": [
+      0
+    ],
+    "fatal_marker": false,
+    "generation_and_input_write_seconds": 7.938922600005753,
+    "literal_error_markers": 0,
+    "parse_and_validation_seconds": 0.001177600002847612,
+    "passed": true,
+    "python_worker_cpu_seconds": 15.84375,
+    "solver_command_options": [
+      "-b",
+      "-smp",
+      "-np",
+      "2",
+      "-apip",
+      "off"
+    ],
+    "solver_invocation_wall_seconds": 123.99403579998761,
+    "solver_tree_observed_processes": 3,
+    "solver_tree_peak_sampled_rss_bytes": 1839370240,
+    "solver_tree_sampled_cpu_seconds": 59.265625,
+    "success": true,
+    "warning_counts": [
+      0
+    ],
+    "worker": 0,
+    "worker_wall_seconds": 132.21166980001726
+  },
+  {
+    "completion_marker": true,
+    "error_counts": [
+      0
+    ],
+    "fatal_marker": false,
+    "generation_and_input_write_seconds": 9.116536299989093,
+    "literal_error_markers": 0,
+    "parse_and_validation_seconds": 0.0009689000144135207,
+    "passed": true,
+    "python_worker_cpu_seconds": 17.546875,
+    "solver_command_options": [
+      "-b",
+      "-smp",
+      "-np",
+      "2",
+      "-apip",
+      "off"
+    ],
+    "solver_invocation_wall_seconds": 130.94263180001872,
+    "solver_tree_observed_processes": 3,
+    "solver_tree_peak_sampled_rss_bytes": 1835966464,
+    "solver_tree_sampled_cpu_seconds": 64.234375,
+    "success": true,
+    "warning_counts": [
+      0
+    ],
+    "worker": 1,
+    "worker_wall_seconds": 140.28034170001047
+  },
+  {
+    "completion_marker": true,
+    "error_counts": [
+      0
+    ],
+    "fatal_marker": false,
+    "generation_and_input_write_seconds": 7.918692799983546,
+    "literal_error_markers": 0,
+    "parse_and_validation_seconds": 0.001489899994339794,
+    "passed": true,
+    "python_worker_cpu_seconds": 16.703125,
+    "solver_command_options": [
+      "-b",
+      "-smp",
+      "-np",
+      "2",
+      "-apip",
+      "off"
+    ],
+    "solver_invocation_wall_seconds": 130.41021710002678,
+    "solver_tree_observed_processes": 3,
+    "solver_tree_peak_sampled_rss_bytes": 1886781440,
+    "solver_tree_sampled_cpu_seconds": 60.15625,
+    "success": true,
+    "warning_counts": [
+      0
+    ],
+    "worker": 2,
+    "worker_wall_seconds": 138.57065570002305
+  },
+  {
+    "completion_marker": true,
+    "error_counts": [
+      0
+    ],
+    "fatal_marker": false,
+    "generation_and_input_write_seconds": 8.560755899990909,
+    "literal_error_markers": 0,
+    "parse_and_validation_seconds": 0.0016500999918207526,
+    "passed": true,
+    "python_worker_cpu_seconds": 16.875,
+    "solver_command_options": [
+      "-b",
+      "-smp",
+      "-np",
+      "2",
+      "-apip",
+      "off"
+    ],
+    "solver_invocation_wall_seconds": 130.4414469000185,
+    "solver_tree_observed_processes": 3,
+    "solver_tree_peak_sampled_rss_bytes": 1740558336,
+    "solver_tree_sampled_cpu_seconds": 61.265625,
+    "success": true,
+    "warning_counts": [
+      0
+    ],
+    "worker": 3,
+    "worker_wall_seconds": 139.27810949998093
+  }
+]

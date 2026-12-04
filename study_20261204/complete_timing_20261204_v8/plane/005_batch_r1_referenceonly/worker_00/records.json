@@ -1,0 +1,158 @@
+[
+  {
+    "C": [
+      [
+        24.9647636593481,
+        29.6200220634194,
+        18.6366890554386
+      ],
+      [
+        29.6200220634194,
+        43.8285799301136,
+        29.4829831164563
+      ],
+      [
+        18.6366890554386,
+        29.4829831164563,
+        24.9819981803495
+      ]
+    ],
+    "L": 7.365518990034182,
+    "checked_condition": 44.403483764056624,
+    "checked_space": "full",
+    "cx": 4.002655046346262,
+    "cy": -0.029824112062014706,
+    "formulation": "p1",
+    "id": "dec04_selection_001",
+    "input_sha256": "e04db606d73bcea3fb815050919b7e01aeb432bb06dff1aee9446271472b86e9",
+    "level": "refined_reference",
+    "minimum_checked_eigenvalue": 1.925787024776568,
+    "minjac": 1.2426330543626728e-05,
+    "nelems": 15885,
+    "nnodes": 16308,
+    "nports": 3,
+    "reciprocity": 0.0,
+    "rhs": "basis",
+    "rx": 0.1686854069325188,
+    "ry": 0.14578231586528223,
+    "split": "selection",
+    "tag": "dec04_selection_001_p1_refined_reference"
+  },
+  {
+    "C": [
+      [
+        49.6987111843403,
+        60.0797213584279,
+        38.1398756663955
+      ],
+      [
+        60.0797213584279,
+        88.5720139617717,
+        60.4164763655478
+      ],
+      [
+        38.1398756663955,
+        60.4164763655478,
+        50.7811226232522
+      ]
+    ],
+    "L": 9.330131748496722,
+    "checked_condition": 53.16312403778652,
+    "checked_space": "full",
+    "cx": 6.986973222291206,
+    "cy": 0.037186696041088395,
+    "formulation": "p1",
+    "id": "dec04_selection_025",
+    "input_sha256": "1dd95fc04081b30be697a91dd32cc7cc60702c99c1b5f602fdee814c06d0af59",
+    "level": "refined_reference",
+    "minimum_checked_eigenvalue": 3.266954636487212,
+    "minjac": 1.8339128480013837e-05,
+    "nelems": 18810,
+    "nnodes": 19308,
+    "nports": 3,
+    "reciprocity": 0.0,
+    "rhs": "basis",
+    "rx": 0.32230884444185703,
+    "ry": 0.25263822345179265,
+    "split": "selection",
+    "tag": "dec04_selection_025_p1_refined_reference"
+  },
+  {
+    "C": [
+      [
+        18.6510200440546,
+        21.5945059894815,
+        13.62763356794285
+      ],
+      [
+        21.5945059894815,
+        32.4812824334201,
+        21.7852139323143
+      ],
+      [
+        13.62763356794285,
+        21.7852139323143,
+        18.490235694412
+      ]
+    ],
+    "L": 6.616535539914205,
+    "checked_condition": 37.99912133360262,
+    "checked_space": "full",
+    "cx": 2.2801362017571756,
+    "cy": -0.04785572628315999,
+    "formulation": "p1",
+    "id": "dec04_selection_040",
+    "input_sha256": "fdc5fb1b593887b59ad8194fbb05bbbe5f547a43a5eb460805d0305b3b0a93fb",
+    "level": "refined_reference",
+    "minimum_checked_eigenvalue": 1.65830725203748,
+    "minjac": 1.3535950425329845e-05,
+    "nelems": 14754,
+    "nnodes": 15148,
+    "nports": 3,
+    "reciprocity": 2.224894560919855e-15,
+    "rhs": "basis",
+    "rx": 0.18973115279990693,
+    "ry": 0.19174206749594097,
+    "split": "selection",
+    "tag": "dec04_selection_040_p1_refined_reference"
+  },
+  {
+    "C": [
+      [
+        16.6375592058602,
+        18.4669370082681,
+        11.616661760753
+      ],
+      [
+        18.4669370082681,
+        29.9662539111615,
+        19.5696886911744
+      ],
+      [
+        11.616661760753,
+        19.5696886911744,
+        16.2788197159316
+      ]
+    ],
+    "L": 6.215837537106296,
+    "checked_condition": 28.65433483920589,
+    "checked_space": "full",
+    "cx": 2.699610307266431,
+    "cy": 0.0503406854837166,
+    "formulation": "p1",
+    "id": "dec04_selection_054",
+    "input_sha256": "18ee859ae7d8ccef42b5c8e7b7bbb120d08a7fb9b894662eed7c827207305c66",
+    "level": "refined_reference",
+    "minimum_checked_eigenvalue": 1.9521254846929832,
+    "minjac": 1.8600986827174828e-05,
+    "nelems": 14169,
+    "nnodes": 14548,
+    "nports": 3,
+    "reciprocity": 0.0,
+    "rhs": "basis",
+    "rx": 0.34189082425275896,
+    "ry": 0.289446362547952,
+    "split": "selection",
+    "tag": "dec04_selection_054_p1_refined_reference"
+  }
+]

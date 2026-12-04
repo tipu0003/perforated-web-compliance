@@ -1,0 +1,21 @@
+{
+  "status": "READY_FOR_ROOT_DEPLOYMENT_NOT_RUN",
+  "inherited_tests_passed": 42,
+  "new_tests_passed": 7,
+  "total_tests_passed": 49,
+  "production_model_inference": false,
+  "production_ANSYS_runs": 0,
+  "Windows_file_mutations": 0,
+  "Windows_read_only_source_and_signature_review": true,
+  "powershell_syntax_review": "Separate read-only Windows parser call; no script execution",
+  "full_shell_models": 17,
+  "partial_shell_models": 16,
+  "shell_policy_models": 1,
+  "plane_models": 5,
+  "fixed_plane_jobs": 120,
+  "fixed_shell_jobs": 165,
+  "actual_plane_rhs": 2160,
+  "actual_shell_rhs": 5580,
+  "unknown_offline_costs": "null",
+  "late_literal_warnings": "Independent post-run review gate; no automatic acceptance"
+}

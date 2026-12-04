@@ -1,0 +1,17 @@
+{
+  "coarse_mid": {
+    "relative_noncommuting_log_floor": 0.07742436274909291,
+    "relative_polynomial_log_floor": 0.28080986682443754,
+    "oracle_projection_energy_error": 0.004679335708527316
+  },
+  "mid_fine": {
+    "relative_noncommuting_log_floor": 0.042689132077955175,
+    "relative_polynomial_log_floor": 0.12948489015377548,
+    "oracle_projection_energy_error": 0.0009742834893313728
+  },
+  "quadratic_coarse_mid": {
+    "relative_noncommuting_log_floor": 0.10325983592559902,
+    "relative_polynomial_log_floor": 0.1312928222436469,
+    "oracle_projection_energy_error": 1.7785292137735853e-05
+  }
+}

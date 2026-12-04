@@ -1,0 +1,105 @@
+{
+  "status": "PASS_WITH_LAYOUT_NOTES",
+  "cases": [
+    {
+      "case": "dec04_test_ID_000_fine",
+      "images": 6,
+      "sha256_all_match": true,
+      "visual_review": "PASS",
+      "notes": [
+        "Complete uncut mesh/model or declared selected opening view.",
+        "Displacement and stress legends are present and use common limits.",
+        "No native source pixels were edited."
+      ]
+    },
+    {
+      "case": "dec04_test_ID_000_refined_reference",
+      "images": 6,
+      "sha256_all_match": true,
+      "visual_review": "PASS",
+      "notes": [
+        "Complete uncut mesh/model or declared selected opening view.",
+        "Displacement and stress legends are present and use common limits.",
+        "No native source pixels were edited."
+      ]
+    },
+    {
+      "case": "dec04_test_ID_064_fine",
+      "images": 6,
+      "sha256_all_match": true,
+      "visual_review": "PASS",
+      "notes": [
+        "Complete uncut mesh/model or declared selected opening view.",
+        "Displacement and stress legends are present and use common limits.",
+        "No native source pixels were edited."
+      ]
+    },
+    {
+      "case": "dec04_test_ID_064_refined_reference",
+      "images": 6,
+      "sha256_all_match": true,
+      "visual_review": "PASS",
+      "notes": [
+        "Complete uncut mesh/model or declared selected opening view.",
+        "Displacement and stress legends are present and use common limits.",
+        "No native source pixels were edited."
+      ]
+    },
+    {
+      "case": "dec04_test_shift_000_fine",
+      "images": 6,
+      "sha256_all_match": true,
+      "visual_review": "PASS",
+      "notes": [
+        "Complete uncut mesh/model or declared selected opening view.",
+        "Displacement and stress legends are present and use common limits.",
+        "No native source pixels were edited."
+      ]
+    },
+    {
+      "case": "dec04_test_shift_000_refined_reference",
+      "images": 6,
+      "sha256_all_match": true,
+      "visual_review": "PASS",
+      "notes": [
+        "Complete uncut mesh/model or declared selected opening view.",
+        "Displacement and stress legends are present and use common limits.",
+        "No native source pixels were edited."
+      ]
+    },
+    {
+      "case": "dec04_test_shift_032_fine",
+      "images": 6,
+      "sha256_all_match": true,
+      "visual_review": "PASS",
+      "notes": [
+        "Complete uncut mesh/model or declared selected opening view.",
+        "Displacement and stress legends are present and use common limits.",
+        "No native source pixels were edited."
+      ]
+    },
+    {
+      "case": "dec04_test_shift_032_refined_reference",
+      "images": 6,
+      "sha256_all_match": true,
+      "visual_review": "PASS",
+      "notes": [
+        "Complete uncut mesh/model or declared selected opening view.",
+        "Displacement and stress legends are present and use common limits.",
+        "No native source pixels were edited."
+      ]
+    }
+  ],
+  "native_exports": 48,
+  "reviewed_all_images": true,
+  "new_FE_solves_for_rendering": 0,
+  "all_source_pngs_byte_identical_to_windows_export_manifest": true,
+  "notes": [
+    "The common stress range includes all selected cases and loads; low-stress cases use fewer visible color bands.",
+    "All six image types are shown for all eight fixed cases; no case is excluded by result.",
+    "LaTeX may trim blank margins with padding; keep entire color legend and model view.",
+    "Opening plots show elements selected by centroid within a declared neighborhood, so their exterior cut boundary can be jagged.",
+    "Deformation scale is 300 times; captions must state it.",
+    "Native FE contours support mechanical interpretation and are not learned full-field predictions."
+  ]
+}

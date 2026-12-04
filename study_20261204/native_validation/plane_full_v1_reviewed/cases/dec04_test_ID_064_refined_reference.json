@@ -1,0 +1,187 @@
+{
+  "status": "PASS",
+  "source_case": "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\plane_full_v1\\cases\\dec04_test_ID_064_refined_reference",
+  "case": "dec04_test_ID_064_refined_reference",
+  "review": {
+    "state": "accepted_for_numerical_review",
+    "warning_count": 0,
+    "original_strict_passed": true,
+    "review_basis": "Strict zero-warning solve"
+  },
+  "rows": [
+    {
+      "id": "dec04_test_ID_064",
+      "level": "refined_reference",
+      "load": 1,
+      "coefficients": [
+        0.7071067811865475,
+        -0.42426406871192845,
+        0.565685424949238
+      ],
+      "downward_port_displacement_m": [
+        8.396646350813861e-05,
+        9.688291797127302e-05,
+        7.777181257451871e-05
+      ],
+      "basis_downward_port_displacement_m": [
+        8.396646350814541e-05,
+        9.688291797127629e-05,
+        7.777181257452662e-05
+      ],
+      "superposition_relative_error": 7.296628592022847e-14,
+      "applied_resultants_N_N_Nm": [
+        0.0,
+        -8485.281374238766,
+        -22868.782845126523
+      ],
+      "reaction_resultants_N_N_Nm": [
+        4.26641577178088e-07,
+        8485.28137426997,
+        22868.7828452394
+      ],
+      "force_equilibrium_relative_error": 2.520724233903695e-11,
+      "moment_equilibrium_relative_error": 2.3605964464362606e-12,
+      "strain_energy_J": 0.311318478032481,
+      "half_external_work_J": 0.31131847808485197,
+      "energy_work_relative_error": 1.6822304040360477e-10,
+      "UY_min_m": -9.94059051379566e-05,
+      "UY_max_m": 0.0,
+      "VM_max_Pa": 4214378.95925105,
+      "predicted_downward_port_displacement_m": [
+        8.399517594009046e-05,
+        9.688621785057217e-05,
+        7.777373236875642e-05
+      ],
+      "prediction_port_displacement_relative_error": 0.00019316472108119924,
+      "prediction_energy_relative_error": 0.0003210335419526099,
+      "prediction_accuracy_reference": "adopted refined Q4 reference",
+      "numerical_checks_passed": true
+    },
+    {
+      "id": "dec04_test_ID_064",
+      "level": "refined_reference",
+      "load": 2,
+      "coefficients": [
+        -0.5793241220216575,
+        0.7448452997421311,
+        -0.3310423554409472
+      ],
+      "downward_port_displacement_m": [
+        4.478074304394881e-06,
+        3.26571793266167e-05,
+        1.4958871126626002e-05
+      ],
+      "basis_downward_port_displacement_m": [
+        4.4780743043252e-06,
+        3.2657179326530895e-05,
+        1.4958871126558346e-05
+      ],
+      "superposition_relative_error": 3.5802387651485057e-12,
+      "applied_resultants_N_N_Nm": [
+        0.0,
+        1655.2117771985695,
+        1216.6311723712224
+      ],
+      "reaction_resultants_N_N_Nm": [
+        1.17274844058102e-07,
+        -1655.21177719252,
+        -1216.63117234945
+      ],
+      "force_equilibrium_relative_error": 7.094606912916923e-12,
+      "moment_equilibrium_relative_error": 4.836659502249183e-13,
+      "strain_energy_J": 0.083891350616703,
+      "half_external_work_J": 0.08389135063514595,
+      "energy_work_relative_error": 2.1984334924281763e-10,
+      "UY_min_m": -3.3217089958696e-05,
+      "UY_max_m": 0.0,
+      "VM_max_Pa": 2873630.80053097,
+      "predicted_downward_port_displacement_m": [
+        4.456258018822117e-06,
+        3.263245337883716e-05,
+        1.4941413851959341e-05
+      ],
+      "prediction_port_displacement_relative_error": 0.0010307291651354578,
+      "prediction_energy_relative_error": 4.7193493726507345e-08,
+      "prediction_accuracy_reference": "adopted refined Q4 reference",
+      "numerical_checks_passed": true
+    },
+    {
+      "id": "dec04_test_ID_064",
+      "level": "refined_reference",
+      "load": 3,
+      "coefficients": [
+        0.42399915200254396,
+        0.3179993640019079,
+        -0.8479983040050879
+      ],
+      "downward_port_displacement_m": [
+        2.3541136699662004e-05,
+        7.5807932034557e-06,
+        -2.2927563973877303e-05
+      ],
+      "basis_downward_port_displacement_m": [
+        2.3541136699699236e-05,
+        7.580793203491197e-06,
+        -2.2927563973851417e-05
+      ],
+      "superposition_relative_error": 1.7075944905089472e-12,
+      "applied_resultants_N_N_Nm": [
+        0.0,
+        1059.9978800100453,
+        21815.662185168632
+      ],
+      "reaction_resultants_N_N_Nm": [
+        -6.16673787590116e-08,
+        -1059.99788001555,
+        -21815.6621851972
+      ],
+      "force_equilibrium_relative_error": 3.893880716541471e-12,
+      "moment_equilibrium_relative_error": 5.392330230929482e-13,
+      "strain_energy_J": 0.159173223913678,
+      "half_external_work_J": 0.1591732238998883,
+      "energy_work_relative_error": 8.663323687835494e-11,
+      "UY_min_m": -2.39874095630297e-05,
+      "UY_max_m": 2.35559236574845e-05,
+      "VM_max_Pa": 3331075.271152,
+      "predicted_downward_port_displacement_m": [
+        2.35576945676911e-05,
+        7.59532750385724e-06,
+        -2.2916862576102354e-05
+      ],
+      "prediction_port_displacement_relative_error": 0.0007262852605199961,
+      "prediction_energy_relative_error": 8.065593762123951e-05,
+      "prediction_accuracy_reference": "adopted refined Q4 reference",
+      "numerical_checks_passed": true
+    }
+  ],
+  "source_sha256": {
+    "mixed.inp": "3fe9e28d00fb1e5be75ddbd5d311c847ea30827f2599cd89bf5eef351cffd718",
+    "batch.out": "88623e59982bdc5fa9c9811415e013e76c582d4381b394aba6cc7f0da5657cd0",
+    "solve_status.json": "39d3599bcb5302f1e0856f3fe83c94366f0f2094ff04b3b91f90a5f06b6153e1",
+    "case_manifest.json": "9b1bb243b1b04e437749907405c7dedbcd8651c904647b4589e74b5dc0efa6ae",
+    "model.db": "3fdd9ba0c29c6c001ffe2e4c59462522982497aee8873a97b1c9f1b474c0e205",
+    "batch.rst": "c51c50619fd30549795ba84b09d149a240d9f3d25564482af86ea5df5f94c4d9",
+    "mixed.txt": "3adc124f795fe7de7416ad4584882f26dd2ab71cac8806cf3b610e46f90c0180",
+    "reactions_1.txt": "4bca7f85962b9143f7c35ddbb0b0bfd39cc3d733d3b440566571631387d892d1",
+    "reaction_total_1.txt": "c128c7f2ec0a8675024c1468c0c50c274c56c864047455e6d759eb1a4aee5e03",
+    "extrema_1.txt": "249f6b23f823010e9a8a950a3d45b99c205e733d88ad3735303cc0c68627432b",
+    "reactions_2.txt": "a810c8131d6043eb4527a4e1d1931bcf654f042ba847508875256996a97bf634",
+    "reaction_total_2.txt": "1505a72c0f14123c8bb724b1bd95c3b202f4d58869171d3e74a0a44a7d7c7c84",
+    "extrema_2.txt": "3d81d4915b449e10fc3bc68646435e7ecb9e80e81a16e49b8e9149da95a85769",
+    "reactions_3.txt": "2e4613b1d44baca49d2a2cfe82bb89539c66e25ea2825ca8e196d2f17881e294",
+    "reaction_total_3.txt": "7f1b73dde0f9110e912e75befd1ee4ac15c7ae56b620ec451d07aac73bd7c58f",
+    "extrema_3.txt": "da11f9b1de02cac8e3f6995b325a6abb47c597cce3cfee7e495791744479ea5a"
+  },
+  "allowlist_sha256": "e285d321c8e935ed37372dec789aa808de08c669127a9f3f54b4a1d45a7ec511",
+  "evidence_sha256": {
+    "plane_full_v1_warning_inventory.json": "d56a9fbc30fc17b01ce89f5c7ceae0f7a8702cb52cb6c0f4e316403c8b55b618",
+    "plane_full_v1_readonly_numerical_audit_v2.json": "60a0cc98d2d307056a93948eef3a99469e5032cdc491ecf36f0c7f04c21b60de",
+    "continuum2d_test_warning_shape_audit.json": "ed40b5ce8d50efb533dc27d58faaa1eb627a83c8b60d1fa83c84b5af6f2a4c94"
+  },
+  "verifier_sha256": "cada868755e46cf82476b038db8ab10112b1e9659a45810beb8afe98ff9eb6bf",
+  "generator_sha256": "58c00dddae14a006c6790ac9d43adccf01fb774c4552ce2b90aa49ebeed05343",
+  "recovery_code_sha256": "a6bf5bb4ce5229ab7c766aa11a30d8e1d0baf8d487e8f262987e788a316be5b7",
+  "completed_utc": "2026-12-04T10:24:44.093443+00:00",
+  "source_status_rewritten": false,
+  "caveat": "Accepted mapped-element aspect warnings do not establish uniformly good element shape or stress convergence."
+}

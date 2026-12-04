@@ -1,0 +1,23 @@
+{
+  "requested": 1,
+  "successful": 1,
+  "wall_seconds": 3.722661000007065,
+  "workers": 1,
+  "cores_per_worker": 2,
+  "worker_status": [
+    {
+      "worker": 0,
+      "requested": 1,
+      "successful": 1,
+      "returncode": 0,
+      "errors": [
+        "0"
+      ],
+      "warnings": [
+        "0"
+      ],
+      "elapsed": 3.6673291999904905,
+      "failed": []
+    }
+  ]
+}

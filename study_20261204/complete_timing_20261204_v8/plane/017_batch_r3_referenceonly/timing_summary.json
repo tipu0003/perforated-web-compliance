@@ -1,0 +1,46 @@
+{
+  "acquisition": {
+    "actual_rhs_per_geometry": 3,
+    "formulation": "p1",
+    "levels": [
+      "refined_reference"
+    ],
+    "purpose": "online_operator_acquisition",
+    "rhs": "basis"
+  },
+  "actual_rhs_requested": 48,
+  "amortized_wall_seconds_per_geometry": 2.015481712500332,
+  "directory": "017_batch_r3_referenceonly",
+  "failures": [],
+  "fem_workflow_wall_seconds": 32.24770740000531,
+  "geometry_ids": [
+    "dec04_selection_001",
+    "dec04_selection_013",
+    "dec04_selection_017",
+    "dec04_selection_020",
+    "dec04_selection_025",
+    "dec04_selection_026",
+    "dec04_selection_028",
+    "dec04_selection_039",
+    "dec04_selection_040",
+    "dec04_selection_048",
+    "dec04_selection_049",
+    "dec04_selection_053",
+    "dec04_selection_054",
+    "dec04_selection_057",
+    "dec04_selection_058",
+    "dec04_selection_059"
+  ],
+  "index": 17,
+  "inference": {},
+  "levels": [
+    "refined_reference"
+  ],
+  "mode": "batch",
+  "repetition": 3,
+  "requested_records": 16,
+  "status": "complete",
+  "successful_records": 16,
+  "workers": 4,
+  "workflow": "referenceonly"
+}

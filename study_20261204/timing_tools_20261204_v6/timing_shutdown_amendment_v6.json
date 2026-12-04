@@ -1,0 +1,22 @@
+{
+  "amendment": "Disable APIP on every timed MAPDL invocation",
+  "observed_failure": "SIG$SEGV in collectAPIPdata / ender at process shutdown after final CASE_END; strict raw-log audit rejected the entire V5 attempt",
+  "old_engine_sha256": "e238f383a19fce2c76ebd81f3dc602660a88d3c056e3e1ad48efc8cc269ea9e3",
+  "new_engine_sha256": "cab63cb6141bf99f4ea014a5780dca78f295196f56e366438361fc67257ee77e",
+  "preserved_failed_runs": [
+    "complete_timing_20261204_v4",
+    "complete_timing_20261204_v5"
+  ],
+  "new_run": "complete_timing_20261204_v6",
+  "scope": "Solver process option only; same cases, FE input files, repetitions, core allocation, models, order and strict acceptance guards; no failed timings reused",
+  "solver_options": [
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-apip",
+    "off"
+  ],
+  "documentation": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/ans_ope/ope_apip.html",
+  "documentation_observation": "ANSYS documents -apip off as a command-line opt-out. A local startup/shutdown smoke check precedes measured execution. Persistent settings are not edited by this script."
+}

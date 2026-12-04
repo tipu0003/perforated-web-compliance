@@ -1,0 +1,17 @@
+{
+  "worker": 1,
+  "requested": 192,
+  "successful": 192,
+  "returncode": 0,
+  "errors": [
+    "0"
+  ],
+  "warnings": [
+    "0"
+  ],
+  "completion_marker": true,
+  "literal_error_marker": false,
+  "solver_ok": true,
+  "elapsed": 3828.4346197000123,
+  "failed": []
+}

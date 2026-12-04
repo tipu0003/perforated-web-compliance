@@ -1,0 +1,20 @@
+{
+  "gate_id": "plane_mixed_load_validation",
+  "status": "passed",
+  "completed": true,
+  "independent_mixed_solves": 24,
+  "all_equilibrium_work_gates_passed": true,
+  "evidence_sha256": {
+    "native_validation/plane_full_v1_reviewed/cases/dec04_test_ID_000_fine.json": "6b9d0dcbdc5aa54a78b4a3480b55a0c37bd00ea13d9a4410e684bfed593bb806",
+    "native_validation/plane_full_v1_reviewed/cases/dec04_test_ID_000_refined_reference.json": "1263a1d03aade839183a41c4ab4c49fcabae9a7c774ea281ce64ff642d01cd84",
+    "native_validation/plane_full_v1_reviewed/cases/dec04_test_ID_064_fine.json": "25e040e40ddce0e997c43e8012f41cf9f302ba40c8338ec7c79280c08e86c7e1",
+    "native_validation/plane_full_v1_reviewed/cases/dec04_test_ID_064_refined_reference.json": "5bac487b994bade13095999038c85943619493708870b34baf36b848584d78ff",
+    "native_validation/plane_full_v1_reviewed/cases/dec04_test_shift_000_fine.json": "ada730913d293bd7249c83d15b40fc71f83837c83fe51aacb3d51773894b9a3c",
+    "native_validation/plane_full_v1_reviewed/cases/dec04_test_shift_000_refined_reference.json": "7006f48aba58e9f1b7d823037d65cb8f3a2cc053c6451d3b8b1e1fec92e2fb9d",
+    "native_validation/plane_full_v1_reviewed/cases/dec04_test_shift_032_fine.json": "10cdeb9b06745ccb7ca8c884d1f81e56dbd103bea4c684c0433bf267a694c0c9",
+    "native_validation/plane_full_v1_reviewed/cases/dec04_test_shift_032_refined_reference.json": "64d9760f13105d3821ef4231dddd16a41a3b3fc29147ee3569bd7ac72e9115c2",
+    "native_validation/plane_full_v1_reviewed/mixed_load_verification.csv": "5f8ccdf3fdc54b9df620aa180628eaac4af5c4c42406038da025efb70dafea1c",
+    "native_validation/plane_full_v1_reviewed/mixed_load_verification.json": "b26555d106c9e858ca27b4ada3272c57d325e4befecc108f523b09eb746e3e3d",
+    "native_validation/plane_full_v1_reviewed/verification_summary.json": "48a54ba6f9f08f93cb27cf202bcdb100fc8bf78dad7fb5f3b8045dedb592db54"
+  }
+}

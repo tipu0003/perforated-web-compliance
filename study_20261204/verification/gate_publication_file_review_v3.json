@@ -1,0 +1,15 @@
+{
+  "gate_id": "publication_file_review",
+  "status": "passed",
+  "completed": true,
+  "public_content_review_complete": true,
+  "publisher_pdfs": 0,
+  "credential_scan_passed": true,
+  "evidence_sha256": {
+    "verification/publication_content_review_v2.json": "c57bacc42d216591dbfe2e7fa21777cb87041ca5be03ee7e0bea0526ebf66bc9",
+    "verification/publication_content_review_v1.json": "79537f6e8ca622a15bfdee957e0dd8b5c2fde55d2a9679838795dd52e916ab41",
+    "verification/publication_content_review_v3.json": "1bfafe304062f1920bc0e76f70af11ad77ec9d93de1ecb4c9af22b2eecff25f7",
+    "verification/manuscript_figure_reproduction_v1.json": "9d94666a2037f3f820c4a2c7166e0f82e09fdcac8f3bea3b724b84487c2d747a"
+  },
+  "manuscript_figures_reproduced": true
+}

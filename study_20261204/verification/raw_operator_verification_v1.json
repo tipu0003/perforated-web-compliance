@@ -1,0 +1,70 @@
+{
+  "schema": "compact-fe-replay-v1",
+  "verified_utc": "2026-12-04T18:15:41.829128+00:00",
+  "checked": true,
+  "datasets": [
+    {
+      "dataset_id": "plane_development",
+      "operators": 1600,
+      "raw_matches_aggregate": true
+    },
+    {
+      "dataset_id": "plane_calibration",
+      "operators": 500,
+      "raw_matches_aggregate": true
+    },
+    {
+      "dataset_id": "plane_test",
+      "operators": 960,
+      "raw_matches_aggregate": true
+    },
+    {
+      "dataset_id": "plane_reference_audit",
+      "operators": 24,
+      "raw_matches_aggregate": true
+    },
+    {
+      "dataset_id": "plane_quadratic_controls",
+      "operators": 384,
+      "raw_matches_aggregate": true
+    },
+    {
+      "dataset_id": "shell_p1_development",
+      "operators": 1280,
+      "raw_matches_aggregate": true
+    },
+    {
+      "dataset_id": "shell_p1_calibration",
+      "operators": 400,
+      "raw_matches_aggregate": true
+    },
+    {
+      "dataset_id": "shell_q8_development",
+      "operators": 960,
+      "raw_matches_aggregate": true
+    },
+    {
+      "dataset_id": "shell_q8_calibration",
+      "operators": 300,
+      "raw_matches_aggregate": true
+    },
+    {
+      "dataset_id": "shell_p1_test",
+      "operators": 768,
+      "raw_matches_aggregate": true
+    },
+    {
+      "dataset_id": "shell_q8_test",
+      "operators": 576,
+      "raw_matches_aggregate": true
+    },
+    {
+      "dataset_id": "shell_q8_reference_audit",
+      "operators": 24,
+      "raw_matches_aggregate": true
+    }
+  ],
+  "input_decks_regenerated": false,
+  "private_logs_rechecked": false,
+  "scope": "Exact public source/aggregate/raw/status bytes and reconstructed symmetric operators; no FE solve, model fit, input regeneration, or secret-log validation."
+}

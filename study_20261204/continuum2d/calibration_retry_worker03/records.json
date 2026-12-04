@@ -1,0 +1,4627 @@
+[
+  {
+    "L": 8.353642211043496,
+    "cx": 2.263673128027444,
+    "cy": -0.07470163532344433,
+    "id": "dec04_calibration_000",
+    "rx": 0.19990613796687512,
+    "ry": 0.24074283388657408,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_000_extra",
+    "nnodes": 4685,
+    "nelems": 4452,
+    "minjac": 5.4665225298263524e-05,
+    "worker": 3,
+    "C": [
+      [
+        37.0839222852118,
+        43.6318285198217,
+        27.50874851935735
+      ],
+      [
+        43.6318285198217,
+        63.8994188726409,
+        43.25277316408585
+      ],
+      [
+        27.50874851935735,
+        43.25277316408585,
+        36.0044264312398
+      ]
+    ],
+    "reciprocity": 1.5819154523517842e-15,
+    "min_eigen": 2.5337729325182767,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "2abf9fedc184f7dc8a9bc6a39d6dc7b4ff4ec9edfdced0845847e12d32ca6910",
+    "solver_result_sha256": "14553e5faa5c2294ccc908a7001e362a8712052fd3a4905233e2d5d3afe4f92d"
+  },
+  {
+    "L": 9.12374054717216,
+    "cx": 3.3301762116472133,
+    "cy": 0.010351752972942782,
+    "id": "dec04_calibration_001",
+    "rx": 0.20894977487572022,
+    "ry": 0.26595191773871873,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_001_fine",
+    "nnodes": 1312,
+    "nelems": 1188,
+    "minjac": 0.0002654401500166474,
+    "worker": 3,
+    "C": [
+      [
+        47.1564422107673,
+        56.1428152162085,
+        35.4878514361276
+      ],
+      [
+        56.1428152162085,
+        82.9552504645242,
+        56.2405610365514
+      ],
+      [
+        35.4878514361276,
+        56.2405610365514,
+        46.5423154084444
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 3.169933102142068,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "5e9181af9b5a69009c9c7b6ae468d6d3d0ce9e1eb5f578f600d6fe952ae00e3f",
+    "solver_result_sha256": "c83b4d439536f0641b479998dd1e46234db40b4f39c347cbe21773b97eb16091"
+  },
+  {
+    "L": 8.864409225963172,
+    "cx": 6.01322298760547,
+    "cy": -0.06739598276050812,
+    "id": "dec04_calibration_002",
+    "rx": 0.34266554222248163,
+    "ry": 0.2512883442498547,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_002_mid",
+    "nnodes": 644,
+    "nelems": 559,
+    "minjac": 0.0006256944367513174,
+    "worker": 3,
+    "C": [
+      [
+        43.0021760001754,
+        52.11108072433685,
+        32.7675741450973
+      ],
+      [
+        52.11108072433685,
+        77.1563798259115,
+        51.9293152721199
+      ],
+      [
+        32.7675741450973,
+        51.9293152721199,
+        44.3433574235574
+      ]
+    ],
+    "reciprocity": 9.328961614300486e-16,
+    "min_eigen": 3.188301755312849,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "8119e6defa318d39adf299748c94bca4dd52a1c12e2d1b3a7d3a630b2c3b92db",
+    "solver_result_sha256": "2d04f72a56802c718a582c6a7edc971ececad89d78c28c6f00f6a3dbe36d5a5c"
+  },
+  {
+    "L": 8.95645505876997,
+    "cx": 4.287080291292943,
+    "cy": -0.038496809073860966,
+    "id": "dec04_calibration_003",
+    "rx": 0.11342519548111084,
+    "ry": 0.13228503623433285,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_003_coarse",
+    "nnodes": 334,
+    "nelems": 274,
+    "minjac": 0.0008915722297126943,
+    "worker": 3,
+    "C": [
+      [
+        43.5711083784812,
+        52.3079402677454,
+        33.14435560312655
+      ],
+      [
+        52.3079402677454,
+        76.8591992340365,
+        52.36202921247695
+      ],
+      [
+        33.14435560312655,
+        52.36202921247695,
+        43.5748744190197
+      ]
+    ],
+    "reciprocity": 1.31593472876933e-15,
+    "min_eigen": 2.775307630958262,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "e3e873a99458dc845030d87b63c036fc11afc8c73e12f81b5d4f46e375d014b2",
+    "solver_result_sha256": "bc5ed09f332a24801ffeadd4bd703e636420691f9e70dc76dd7677e909f8ee14"
+  },
+  {
+    "L": 8.95645505876997,
+    "cx": 4.287080291292943,
+    "cy": -0.038496809073860966,
+    "id": "dec04_calibration_003",
+    "rx": 0.11342519548111084,
+    "ry": 0.13228503623433285,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_003_refined_reference",
+    "nnodes": 18748,
+    "nelems": 18264,
+    "minjac": 9.496172911941774e-06,
+    "worker": 3,
+    "C": [
+      [
+        43.8037870809009,
+        52.5145790891887,
+        33.261480822774146
+      ],
+      [
+        52.5145790891887,
+        77.2097039173539,
+        52.5620998817905
+      ],
+      [
+        33.261480822774146,
+        52.5620998817905,
+        43.7948486894596
+      ]
+    ],
+    "reciprocity": 9.927581397910906e-16,
+    "min_eigen": 2.8346877564951924,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "8880aa0c151242aa951ac5a50db5fc037bd040701a8f147a012e746fc3c5fd24",
+    "solver_result_sha256": "ed06066bd5242ee4a3e99077d256853ae6c2da313b9ceb7d452f43c004dd5fbf"
+  },
+  {
+    "L": 6.7405068504527526,
+    "cx": 1.6443577598348793,
+    "cy": -0.05834972049241785,
+    "id": "dec04_calibration_004",
+    "rx": 0.23628754007559719,
+    "ry": 0.17837817943162276,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_004_extra",
+    "nnodes": 4034,
+    "nelems": 3832,
+    "minjac": 5.8505554663259654e-05,
+    "worker": 3,
+    "C": [
+      [
+        19.9331354923621,
+        23.1385825858186,
+        14.5602528730942
+      ],
+      [
+        23.1385825858186,
+        34.1777683815886,
+        22.9607946043259
+      ],
+      [
+        14.5602528730942,
+        22.9607946043259,
+        19.4584847187404
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.6179457155487984,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "9e079b13a83cb4588e530d4541a455b5f4162f6745d75c32491f75197f428a4e",
+    "solver_result_sha256": "3b9acb89aff651a708fb3cdce0c99c18248eac01a415cb775779c05f59604e01"
+  },
+  {
+    "L": 5.852671481104075,
+    "cx": 4.147473191814308,
+    "cy": -0.05809903058258095,
+    "id": "dec04_calibration_005",
+    "rx": 0.1340409153283529,
+    "ry": 0.12370695675343124,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_005_fine",
+    "nnodes": 971,
+    "nelems": 878,
+    "minjac": 0.00017522251633312008,
+    "worker": 3,
+    "C": [
+      [
+        13.0470909939441,
+        15.1067344881682,
+        9.48802457138409
+      ],
+      [
+        15.1067344881682,
+        22.6292918634631,
+        15.0589035063819
+      ],
+      [
+        9.48802457138409,
+        15.0589035063819,
+        13.1111110426496
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.26692659024991,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "b5345dad8583c4ed2a302d147585e0ed8d849a0055bc53f7574b0f8b315a9e45",
+    "solver_result_sha256": "c0b0da40f5f4e9c845cb6af989bd97c18457b41d3edc9d6a293bc11c1bf96170"
+  },
+  {
+    "L": 8.246265103328703,
+    "cx": 6.201691953648531,
+    "cy": -0.07849344310482448,
+    "id": "dec04_calibration_006",
+    "rx": 0.17686644874371624,
+    "ry": 0.13047542970404385,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_006_mid",
+    "nnodes": 612,
+    "nelems": 531,
+    "minjac": 0.0004441803851213343,
+    "worker": 3,
+    "C": [
+      [
+        34.4036779578675,
+        41.1663284131992,
+        26.1159214637107
+      ],
+      [
+        41.1663284131992,
+        60.5879620650834,
+        41.2802406763039
+      ],
+      [
+        26.1159214637107,
+        41.2802406763039,
+        34.6978541430845
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 2.3284217024391043,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "21bdf66ed5757ca7dde764a812d44055c86951790237aaa90c17d0bb4baf297d",
+    "solver_result_sha256": "d30d302883c8ac49310cddaf59496a3f22aa44367629a13832959d5b1fb306fa"
+  },
+  {
+    "L": 6.153044221129379,
+    "cx": 2.8155628993586372,
+    "cy": 0.013028661852733655,
+    "id": "dec04_calibration_007",
+    "rx": 0.15105583948415824,
+    "ry": 0.19643898720298952,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_007_coarse",
+    "nnodes": 262,
+    "nelems": 214,
+    "minjac": 0.0010986750154648008,
+    "worker": 3,
+    "C": [
+      [
+        14.9585467678548,
+        17.33181380971605,
+        10.9306188133984
+      ],
+      [
+        17.33181380971605,
+        26.1228942819929,
+        17.4890995433397
+      ],
+      [
+        10.9306188133984,
+        17.4890995433397,
+        14.9428065316796
+      ]
+    ],
+    "reciprocity": 2.769141994396211e-15,
+    "min_eigen": 1.3770230142969941,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "5d7be43d0cf13a37fe2cbeb5469b57250145c79f873413c10ceb80a5eec18788",
+    "solver_result_sha256": "18fad0ae0b86fdec8d00e4d662a63c1ebdfd0d7f092d9d8d6fd29c00868bc3b2"
+  },
+  {
+    "L": 6.153044221129379,
+    "cx": 2.8155628993586372,
+    "cy": 0.013028661852733655,
+    "id": "dec04_calibration_007",
+    "rx": 0.15105583948415824,
+    "ry": 0.19643898720298952,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_007_refined_reference",
+    "nnodes": 14468,
+    "nelems": 14091,
+    "minjac": 1.2653134873310663e-05,
+    "worker": 3,
+    "C": [
+      [
+        15.1291462482363,
+        17.4471958509808,
+        10.9976871206255
+      ],
+      [
+        17.4471958509808,
+        26.3649480085326,
+        17.617666309554
+      ],
+      [
+        10.9976871206255,
+        17.617666309554,
+        15.1026665341858
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.4410213485527956,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "f951e9b7ca3d54234fa656d044894f018f81c96acd842d95eca35b3d9c69c62c",
+    "solver_result_sha256": "6047982b09a45a169084dba194eaef564079ae0a62ca7fa0c5a50473213c3171"
+  },
+  {
+    "L": 9.074775449579313,
+    "cx": 2.769247409754611,
+    "cy": 0.07729888549800296,
+    "id": "dec04_calibration_008",
+    "rx": 0.18914017273481318,
+    "ry": 0.2108086659714925,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_008_extra",
+    "nnodes": 4979,
+    "nelems": 4732,
+    "minjac": 5.1986288342200675e-05,
+    "worker": 3,
+    "C": [
+      [
+        46.4306271101727,
+        55.1595520014852,
+        34.8777710291706
+      ],
+      [
+        55.1595520014852,
+        81.0125599691422,
+        55.0299435715974
+      ],
+      [
+        34.8777710291706,
+        55.0299435715974,
+        45.6772703669105
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 3.0513854635445514,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "482e561e2732c6ac5fd4d2cedd0ce0d9ee2099b451a50d0d9a69fca2c46622ba",
+    "solver_result_sha256": "9f48f0652053574d5516c9cad9f7326e33bfb4bb58abb18fb0663bf25bb9ec2a"
+  },
+  {
+    "L": 7.805096537059656,
+    "cx": 3.2263274459009343,
+    "cy": 0.06581407674451356,
+    "id": "dec04_calibration_009",
+    "rx": 0.1572767130738406,
+    "ry": 0.1587463739634192,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_009_fine",
+    "nnodes": 1169,
+    "nelems": 1058,
+    "minjac": 0.00019480505912471973,
+    "worker": 3,
+    "C": [
+      [
+        29.5383042364293,
+        35.0596989647137,
+        22.1696522363578
+      ],
+      [
+        35.0596989647137,
+        51.9512389407689,
+        35.1662995302262
+      ],
+      [
+        22.1696522363578,
+        35.1662995302262,
+        29.4588453464731
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 2.150973304851233,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "7002a97eb425b7993a3052c10b0fe53a51da36a53d8b263427d140b10589c63f",
+    "solver_result_sha256": "252e3b30c99d5e16e853bef9a1c9c9def341ca4880609ea85f9c48c8228d5c2e"
+  },
+  {
+    "L": 9.118565646749401,
+    "cx": 2.936343746757814,
+    "cy": -0.0012873629346021097,
+    "id": "dec04_calibration_010",
+    "rx": 0.177080358716894,
+    "ry": 0.1702186504232805,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_010_mid",
+    "nnodes": 660,
+    "nelems": 573,
+    "minjac": 0.0005351238332495617,
+    "worker": 3,
+    "C": [
+      [
+        46.200913260963,
+        55.269550662737046,
+        35.0389625573619
+      ],
+      [
+        55.269550662737046,
+        81.3660138424697,
+        55.42269020493175
+      ],
+      [
+        35.0389625573619,
+        55.42269020493175,
+        46.0770945757638
+      ]
+    ],
+    "reciprocity": 1.2889689805154957e-15,
+    "min_eigen": 2.998912324196673,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "277844b5d1ee0d432033cb5b6908e75bc0eb1e708d51ef0427e3190bd874c789",
+    "solver_result_sha256": "80fdf50adcac1b85ab47a0af223444c908896d028e6645d39972843e2852610d"
+  },
+  {
+    "L": 7.0739872433024775,
+    "cx": 4.600954784534682,
+    "cy": 0.0819286001550529,
+    "id": "dec04_calibration_011",
+    "rx": 0.16882735335744092,
+    "ry": 0.12194491795944362,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_011_coarse",
+    "nnodes": 286,
+    "nelems": 234,
+    "minjac": 0.0009451028624726104,
+    "worker": 3,
+    "C": [
+      [
+        22.1027252410964,
+        26.2022409468599,
+        16.507058018186
+      ],
+      [
+        26.2022409468599,
+        38.7588641774648,
+        26.1019480101
+      ],
+      [
+        16.507058018186,
+        26.1019480101,
+        22.1782853892328
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.7170174624330785,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "819b7bbfe83385e606ffde3ef942818076ecd718c194b1b58f9529f0541123f1",
+    "solver_result_sha256": "369c88c6ecb4073ffde33e7a112ee4566140682e04d0ed322182b78c83a0fc8b"
+  },
+  {
+    "L": 7.0739872433024775,
+    "cx": 4.600954784534682,
+    "cy": 0.0819286001550529,
+    "id": "dec04_calibration_011",
+    "rx": 0.16882735335744092,
+    "ry": 0.12194491795944362,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_011_refined_reference",
+    "nnodes": 15868,
+    "nelems": 15456,
+    "minjac": 1.0891602861981218e-05,
+    "worker": 3,
+    "C": [
+      [
+        22.2475471795716,
+        26.3129747571,
+        16.57542745682515
+      ],
+      [
+        26.3129747571,
+        39.007853058675,
+        26.2394064991005
+      ],
+      [
+        16.57542745682515,
+        26.2394064991005,
+        22.3474526238979
+      ]
+    ],
+    "reciprocity": 1.8429028493878967e-15,
+    "min_eigen": 1.7788653252877766,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "bce1eca681d75a93d20b31f291cf64c125e11bd4c06cff8814c78d3d5d829b34",
+    "solver_result_sha256": "176e8b9471a3f1848cecbc5066277d3d4f380a77e2a7e9c5da7d249bae5bbcd1"
+  },
+  {
+    "L": 9.856413411741109,
+    "cx": 4.9013201474652375,
+    "cy": 0.07009000748273629,
+    "id": "dec04_calibration_012",
+    "rx": 0.1183422119794927,
+    "ry": 0.15221113258817637,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_012_extra",
+    "nnodes": 5273,
+    "nelems": 5012,
+    "minjac": 3.828312203829326e-05,
+    "worker": 3,
+    "C": [
+      [
+        57.9981456256359,
+        69.87925721880714,
+        44.296753578216354
+      ],
+      [
+        69.87925721880714,
+        102.435085692575,
+        69.88745438261876
+      ],
+      [
+        44.296753578216354,
+        69.88745438261876,
+        57.9945290398576
+      ]
+    ],
+    "reciprocity": 1.2375461175663247e-15,
+    "min_eigen": 3.534070399423022,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "f0e42b5546371c0155df1f96ebe6077da0ad2e95da0afb25f644815247523d61",
+    "solver_result_sha256": "a697261ca54a6d0d5b08f4a048c166a49a19e6b3e099d9a5865b5b589a977ed8"
+  },
+  {
+    "L": 6.666878821050366,
+    "cx": 2.9089267693712304,
+    "cy": 0.08444621397106103,
+    "id": "dec04_calibration_013",
+    "rx": 0.15529091343558024,
+    "ry": 0.12506148462253552,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_013_fine",
+    "nnodes": 1048,
+    "nelems": 948,
+    "minjac": 0.00017940889783708255,
+    "worker": 3,
+    "C": [
+      [
+        18.8306334118159,
+        22.0406365733594,
+        13.9151037469102
+      ],
+      [
+        22.0406365733594,
+        32.9404027247173,
+        22.1428445167022
+      ],
+      [
+        13.9151037469102,
+        22.1428445167022,
+        18.7980781949997
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.5911314174733204,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "e1919e6e150499924e762fd709a7bea2204b57ac4aa491718994d80b67326862",
+    "solver_result_sha256": "a7facd8c12af9fea31cee91ac41da515afecca980b84b0731735a0b9c0c03569"
+  },
+  {
+    "L": 5.694326400966039,
+    "cx": 3.023659959961363,
+    "cy": 0.018584102461919254,
+    "id": "dec04_calibration_014",
+    "rx": 0.12913493525866504,
+    "ry": 0.12093294604452964,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_014_mid",
+    "nnodes": 476,
+    "nelems": 412,
+    "minjac": 0.0004276332970318086,
+    "worker": 3,
+    "C": [
+      [
+        12.0613432331563,
+        13.9058520284226,
+        8.71503986254977
+      ],
+      [
+        13.9058520284226,
+        20.8755534799446,
+        13.8418222231971
+      ],
+      [
+        8.71503986254977,
+        13.8418222231971,
+        12.0652766938265
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.2058031454651164,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "ceaaa5935efb19f15446c3d3e0ea4b6a3a846e4097bc4cdf4c0b0d14160f5574",
+    "solver_result_sha256": "c1acf66d186727394cd920bb8595dead90709994d9c903bfde64bbd8032b33bf"
+  },
+  {
+    "L": 9.02652393738128,
+    "cx": 5.66878710861399,
+    "cy": 0.05991839166702238,
+    "id": "dec04_calibration_015",
+    "rx": 0.29253355559669236,
+    "ry": 0.23023543196377655,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_015_coarse",
+    "nnodes": 340,
+    "nelems": 279,
+    "minjac": 0.001281328712769111,
+    "worker": 3,
+    "C": [
+      [
+        45.0365953716675,
+        54.4908545389043,
+        34.293628084496
+      ],
+      [
+        54.4908545389043,
+        80.3863317691067,
+        54.2278930137832
+      ],
+      [
+        34.293628084496,
+        54.2278930137832,
+        45.5823901042767
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 3.104646436359424,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "80cfad9e8af07920a14b1e3c7cfed196c36aede5e323886e0edf18a13a4012f6",
+    "solver_result_sha256": "20d8657111306b6e9162fa10de7afa5c7872c8b146380623ffe5ad303df86fcc"
+  },
+  {
+    "L": 9.02652393738128,
+    "cx": 5.66878710861399,
+    "cy": 0.05991839166702238,
+    "id": "dec04_calibration_015",
+    "rx": 0.29253355559669236,
+    "ry": 0.23023543196377655,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_015_refined_reference",
+    "nnodes": 18828,
+    "nelems": 18342,
+    "minjac": 1.6724372533217647e-05,
+    "worker": 3,
+    "C": [
+      [
+        45.2613706714092,
+        54.7346543471758,
+        34.43660737785945
+      ],
+      [
+        54.7346543471758,
+        80.8912798990923,
+        54.5154686723468
+      ],
+      [
+        34.43660737785945,
+        54.5154686723468,
+        45.929975236356
+      ]
+    ],
+    "reciprocity": 8.895810065822372e-16,
+    "min_eigen": 3.194024157288422,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "4833073e0439acb38d0751064a27a092391d57d77eddfe1514032e1028a48d7e",
+    "solver_result_sha256": "e75cb0a3f248c01894ef426e8c638648d15fe0e7b31c57fb6c8ca78f540f5dae"
+  },
+  {
+    "L": 9.437901838102517,
+    "cx": 2.5660922470724827,
+    "cy": -0.016104792512564917,
+    "id": "dec04_calibration_016",
+    "rx": 0.33384902538020933,
+    "ry": 0.28518494153171353,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_016_extra",
+    "nnodes": 5126,
+    "nelems": 4872,
+    "minjac": 7.785538987442739e-05,
+    "worker": 3,
+    "C": [
+      [
+        53.1547928422003,
+        62.70166816351875,
+        39.5605154227622
+      ],
+      [
+        62.70166816351875,
+        92.4170165900422,
+        62.5602673288784
+      ],
+      [
+        39.5605154227622,
+        62.5602673288784,
+        51.5877612353707
+      ]
+    ],
+    "reciprocity": 7.762059211318477e-16,
+    "min_eigen": 3.575118565803217,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "ad4df85da770a3076be37144d97baf646307d8950065e71d5a9c2c4aeb923d05",
+    "solver_result_sha256": "0214df081419834701629d14af83cef1642f121b17f9cf01e96f07850c71e035"
+  },
+  {
+    "L": 5.437139380376941,
+    "cx": 2.293705884819943,
+    "cy": -0.06971418411794904,
+    "id": "dec04_calibration_017",
+    "rx": 0.17550419704977557,
+    "ry": 0.1751742339864463,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_017_fine",
+    "nnodes": 938,
+    "nelems": 848,
+    "minjac": 0.0002070937232464795,
+    "worker": 3,
+    "C": [
+      [
+        10.8034702236902,
+        12.1968873964262,
+        7.66449513216126
+      ],
+      [
+        12.1968873964262,
+        18.7460287186188,
+        12.3747250805498
+      ],
+      [
+        7.66449513216126,
+        12.3747250805498,
+        10.7506069336469
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.2123010550352011,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "783773974927e7a3541b5ba1a9ff51a7d148d2c222aec634489c74a76c023329",
+    "solver_result_sha256": "6eb7de39ce47ac4a32809c8bfc7125d4892995f3e7ef67fc29ec6d502f0c0107"
+  },
+  {
+    "L": 7.163073342721217,
+    "cx": 3.0318645544771607,
+    "cy": 0.047785510339726535,
+    "id": "dec04_calibration_018",
+    "rx": 0.18280456099036368,
+    "ry": 0.1322880629690333,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_018_mid",
+    "nnodes": 556,
+    "nelems": 482,
+    "minjac": 0.0004770664573454352,
+    "worker": 3,
+    "C": [
+      [
+        23.003463005542,
+        27.097069875524,
+        17.1346676257805
+      ],
+      [
+        27.097069875524,
+        40.3697129571041,
+        27.254982742972
+      ],
+      [
+        17.1346676257805,
+        27.254982742972,
+        22.9801802344287
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.8133286668536022,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "25bb37e2f9f1bf23545e2d1e18491e6570c556ddda9dd383d3a490fcda236ef6",
+    "solver_result_sha256": "21462d8b05daa3b013071f48927b4214df65546ae85dc1a87c845426c7080f87"
+  },
+  {
+    "L": 5.327720808962503,
+    "cx": 2.350758762388396,
+    "cy": 0.06518634885824431,
+    "id": "dec04_calibration_019",
+    "rx": 0.23209232709668814,
+    "ry": 0.25151525930756835,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_019_coarse",
+    "nnodes": 232,
+    "nelems": 189,
+    "minjac": 0.0011916106384021658,
+    "worker": 3,
+    "C": [
+      [
+        10.3799015367382,
+        11.56537742507605,
+        7.27408060743761
+      ],
+      [
+        11.56537742507605,
+        18.311467880929,
+        11.9682125971422
+      ],
+      [
+        7.27408060743761,
+        11.9682125971422,
+        10.2726889472781
+      ]
+    ],
+    "reciprocity": 4.046955427418267e-15,
+    "min_eigen": 1.2795118638014629,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "b34576099654bb49e481ab064de7f24a487e4a073013939fb3999a5d30186777",
+    "solver_result_sha256": "f86f6c4c9fbd4a5d8183bc2a1774d3bf314ea731f4458ff1e2f5e3e0b71cbc77"
+  },
+  {
+    "L": 5.327720808962503,
+    "cx": 2.350758762388396,
+    "cy": 0.06518634885824431,
+    "id": "dec04_calibration_019",
+    "rx": 0.23209232709668814,
+    "ry": 0.25151525930756835,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_019_refined_reference",
+    "nnodes": 13228,
+    "nelems": 12882,
+    "minjac": 1.5135151574696821e-05,
+    "worker": 3,
+    "C": [
+      [
+        10.5966313433548,
+        11.6883526835471,
+        7.347715314366245
+      ],
+      [
+        11.6883526835471,
+        18.6190979380411,
+        12.1268309622848
+      ],
+      [
+        7.347715314366245,
+        12.1268309622848,
+        10.4594537341529
+      ]
+    ],
+    "reciprocity": 4.274053227660523e-16,
+    "min_eigen": 1.3645106099475344,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "b0bbec3b76cc858250d066cc111e52aa07cb836e3aad1f36f5fb231ca5e3712a",
+    "solver_result_sha256": "3815465a147c3736943f0ec0e55972f97aab29f75958694bbb9fa745eb1b8f8a"
+  },
+  {
+    "L": 9.00289299736892,
+    "cx": 4.520612646969628,
+    "cy": -0.07961919287959471,
+    "id": "dec04_calibration_020",
+    "rx": 0.25864784313596784,
+    "ry": 0.20102246463445775,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_020_extra",
+    "nnodes": 4937,
+    "nelems": 4692,
+    "minjac": 5.973411189352006e-05,
+    "worker": 3,
+    "C": [
+      [
+        45.0002245588766,
+        54.2419025828175,
+        34.13530621633835
+      ],
+      [
+        54.2419025828175,
+        80.2246130547147,
+        54.2242861689879
+      ],
+      [
+        34.13530621633835,
+        54.2242861689879,
+        45.0088330045747
+      ]
+    ],
+    "reciprocity": 8.972702075603045e-16,
+    "min_eigen": 2.9831108641886077,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "230776bd6cdfba09c6bc016912bff610e5e44e0de8b776cc4adda95208def949",
+    "solver_result_sha256": "c9ab69324f991d32e7c620688c22dedec700a2e98beca2516c846367dd92721b"
+  },
+  {
+    "L": 7.371271122055695,
+    "cx": 5.250669870287059,
+    "cy": 0.0864925064357775,
+    "id": "dec04_calibration_021",
+    "rx": 0.1751876537625085,
+    "ry": 0.1430492426770544,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_021_fine",
+    "nnodes": 1136,
+    "nelems": 1028,
+    "minjac": 0.0001938327767279732,
+    "worker": 3,
+    "C": [
+      [
+        24.9843048463218,
+        29.6773813580933,
+        18.7125101398411
+      ],
+      [
+        29.6773813580933,
+        43.8999959308108,
+        29.6022143738295
+      ],
+      [
+        18.7125101398411,
+        29.6022143738295,
+        25.1421947016353
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.9188585792984947,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "23928a898b3b0bacd467edfa6bb4acfa56a8bb0ae5fda5f5de50bdd2126d35e5",
+    "solver_result_sha256": "469c83771a1d63150b5d1e33c8a62327534a1b21da7d83d027afec49ac47c708"
+  },
+  {
+    "L": 6.330110467624138,
+    "cx": 3.428845698604602,
+    "cy": 0.005425308858086175,
+    "id": "dec04_calibration_022",
+    "rx": 0.2204078242910159,
+    "ry": 0.1600988969001738,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_022_mid",
+    "nnodes": 508,
+    "nelems": 440,
+    "minjac": 0.0005703330960025591,
+    "worker": 3,
+    "C": [
+      [
+        16.252642382609,
+        19.03951163506065,
+        11.8774275356329
+      ],
+      [
+        19.03951163506065,
+        28.4174639321181,
+        18.8254888469288
+      ],
+      [
+        11.8774275356329,
+        18.8254888469288,
+        16.2576130598949
+      ]
+    ],
+    "reciprocity": 2.546500284238465e-15,
+    "min_eigen": 1.495947499517872,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "9acb41784ff9de50d59d6b5ffcf0605ee1916b9f6f901841b0e51c974432cda5",
+    "solver_result_sha256": "2a02a3d3a0dbfa38757d1104aa046ebd5cd357f5267c8096b440065602b50f58"
+  },
+  {
+    "L": 7.572109558626887,
+    "cx": 5.400396960708636,
+    "cy": 0.06476992780436373,
+    "id": "dec04_calibration_023",
+    "rx": 0.12707190957775322,
+    "ry": 0.13036659326283434,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_023_coarse",
+    "nnodes": 298,
+    "nelems": 244,
+    "minjac": 0.0008860575510064661,
+    "worker": 3,
+    "C": [
+      [
+        26.8192193017114,
+        31.93936030292775,
+        20.1725843777024
+      ],
+      [
+        31.93936030292775,
+        47.0912965948092,
+        31.8655844613662
+      ],
+      [
+        20.1725843777024,
+        31.8655844613662,
+        26.8853366979778
+      ]
+    ],
+    "reciprocity": 1.5219021775346402e-15,
+    "min_eigen": 1.9403919648563648,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "90cf4f2efb0aeea2666bef8b428093d25bbec62d07ccb27f931af9066b719031",
+    "solver_result_sha256": "89eab91617979d58b3f6b466fe6366547c824e8ab9c52ddb78ceda76e461c788"
+  },
+  {
+    "L": 7.572109558626887,
+    "cx": 5.400396960708636,
+    "cy": 0.06476992780436373,
+    "id": "dec04_calibration_023",
+    "rx": 0.12707190957775322,
+    "ry": 0.13036659326283434,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_023_refined_reference",
+    "nnodes": 16628,
+    "nelems": 16197,
+    "minjac": 9.701158028817263e-06,
+    "worker": 3,
+    "C": [
+      [
+        26.9741662817954,
+        32.0523356584961,
+        20.2393240737438
+      ],
+      [
+        32.0523356584961,
+        47.3364525445978,
+        31.9989164649842
+      ],
+      [
+        20.2393240737438,
+        31.9989164649842,
+        27.0492984235016
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 2.0020647161067533,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "4bded4776a43e0f7c61f1b9cb6813b9f425ad7f6cf0f8e8c2cb6b92b67200946",
+    "solver_result_sha256": "e515ba9288693ac1324cea1f27450e5fccbd19a0c490fe8bc8e39f4f02888b6b"
+  },
+  {
+    "L": 8.988399925795369,
+    "cx": 3.1970698555543877,
+    "cy": -0.06499532829411449,
+    "id": "dec04_calibration_024",
+    "rx": 0.2276407948826095,
+    "ry": 0.2773341977873551,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_024_extra",
+    "nnodes": 4937,
+    "nelems": 4692,
+    "minjac": 6.0546264464960496e-05,
+    "worker": 3,
+    "C": [
+      [
+        46.1577293597515,
+        54.6545662440288,
+        34.4206523700588
+      ],
+      [
+        54.6545662440288,
+        80.6487103791186,
+        54.4344414471933
+      ],
+      [
+        34.4206523700588,
+        54.4344414471933,
+        44.8935772324274
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 3.1447632412536968,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "b0ff02461e38ff1ca25a5693c1e970a46f953713c0e4cd739fc3f48fc8857666",
+    "solver_result_sha256": "8f35ddaf2d3fd9772379aedf0208db80be79b87945bdbe303c8ec5615d03d675"
+  },
+  {
+    "L": 6.434071035474963,
+    "cx": 4.2525494535683785,
+    "cy": -0.016915903225673636,
+    "id": "dec04_calibration_025",
+    "rx": 0.3287341407843354,
+    "ry": 0.2708286458958731,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_025_fine",
+    "nnodes": 1026,
+    "nelems": 928,
+    "minjac": 0.00031178378597275475,
+    "worker": 3,
+    "C": [
+      [
+        17.4214257916503,
+        20.7795582546931,
+        12.5842095855166
+      ],
+      [
+        20.7795582546931,
+        31.3808287257997,
+        19.9621357289847
+      ],
+      [
+        12.5842095855166,
+        19.9621357289847,
+        17.9627613778454
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.9029390534140669,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "e6f70aa4a886d8e38b4985c2b0ed778a3f9eb1b75db6ac8f2a68c22b8ac0e6b2",
+    "solver_result_sha256": "eed29b236265ad6e623e7520bf6f842806e5829515d9b2164c4361eb4daecb06"
+  },
+  {
+    "L": 6.891487555526981,
+    "cx": 4.371587707566119,
+    "cy": -0.001382642303050028,
+    "id": "dec04_calibration_026",
+    "rx": 0.2739783899805715,
+    "ry": 0.24245568520288657,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_026_mid",
+    "nnodes": 540,
+    "nelems": 468,
+    "minjac": 0.0006650065390331216,
+    "worker": 3,
+    "C": [
+      [
+        20.8295462839203,
+        24.8175350062517,
+        15.3549313116963
+      ],
+      [
+        24.8175350062517,
+        37.0561650402885,
+        24.3173700374215
+      ],
+      [
+        15.3549313116963,
+        24.3173700374215,
+        21.1193485455725
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.9138520843808162,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "9be5ab30cb43bfdffc88d238a17fd8aa315a661756786f5068c08077b4d29d11",
+    "solver_result_sha256": "7453cdd393d1151d818e863d44f009293913f0dc9956baccfa045d9fe2835f02"
+  },
+  {
+    "L": 7.60077130773402,
+    "cx": 4.499466701156868,
+    "cy": -0.02477771907329026,
+    "id": "dec04_calibration_027",
+    "rx": 0.17493770160417285,
+    "ry": 0.14840401448129115,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_027_coarse",
+    "nnodes": 298,
+    "nelems": 244,
+    "minjac": 0.0011002288531818654,
+    "worker": 3,
+    "C": [
+      [
+        27.132066735883,
+        32.3469317221457,
+        20.3660766444701
+      ],
+      [
+        32.3469317221457,
+        47.735697125434,
+        32.1620861644683
+      ],
+      [
+        20.3660766444701,
+        32.1620861644683,
+        27.1432069952959
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 2.0028511804618665,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "9a3b774daa272d6a8c400120ff8ceb74ff1c8281b61bd54b69720c4c7155c943",
+    "solver_result_sha256": "09d7c6d2a7623e394e0d119be1f7093f9df25f976c722c5189e08998bfb98077"
+  },
+  {
+    "L": 7.60077130773402,
+    "cx": 4.499466701156868,
+    "cy": -0.02477771907329026,
+    "id": "dec04_calibration_027",
+    "rx": 0.17493770160417285,
+    "ry": 0.14840401448129115,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_027_refined_reference",
+    "nnodes": 16668,
+    "nelems": 16236,
+    "minjac": 1.2819915754412214e-05,
+    "worker": 3,
+    "C": [
+      [
+        27.3030516200763,
+        32.4817117034724,
+        20.4473872912933
+      ],
+      [
+        32.4817117034724,
+        48.002656328759,
+        32.3162481255363
+      ],
+      [
+        20.4473872912933,
+        32.3162481255363,
+        27.3418800233646
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 2.065099147745006,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "fda87b3b5157d82fa69d7d7b6742fb34d759233fb1277baa446431ed5ebb48e4",
+    "solver_result_sha256": "04dd3fca1dd6f6cae60ba49ea67b63838252dd73317361a95dd66b07683eefe8"
+  },
+  {
+    "L": 5.70682755142288,
+    "cx": 2.778004553104705,
+    "cy": 0.08037492805909184,
+    "id": "dec04_calibration_028",
+    "rx": 0.14713738204361923,
+    "ry": 0.13608478419757983,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_028_extra",
+    "nnodes": 3635,
+    "nelems": 3452,
+    "minjac": 4.2129046242608466e-05,
+    "worker": 3,
+    "C": [
+      [
+        12.2553265640515,
+        14.0210128044952,
+        8.83031753110251
+      ],
+      [
+        14.0210128044952,
+        21.1546355002249,
+        14.0642071472801
+      ],
+      [
+        8.83031753110251,
+        14.0642071472801,
+        12.2493504874458
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.2591041636247142,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "278911ac7cebc36c9c671620b6ec7ab935d2c69052f0d05ca632a26542f892fa",
+    "solver_result_sha256": "489bbb4e4c71b4844dc21e461e01c7394e6611d0351493e7f17b553466d685f0"
+  },
+  {
+    "L": 6.37556499821821,
+    "cx": 1.5987401072995353,
+    "cy": -0.0527674416312908,
+    "id": "dec04_calibration_029",
+    "rx": 0.2172868647590657,
+    "ry": 0.19121266054308844,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_029_fine",
+    "nnodes": 1026,
+    "nelems": 928,
+    "minjac": 0.00023925973802812922,
+    "worker": 3,
+    "C": [
+      [
+        17.0171093705017,
+        19.6434957241202,
+        12.352941757956149
+      ],
+      [
+        19.6434957241202,
+        29.1607860230797,
+        19.5286734877406
+      ],
+      [
+        12.352941757956149,
+        19.5286734877406,
+        16.6279791307494
+      ]
+    ],
+    "reciprocity": 2.5094131258130266e-15,
+    "min_eigen": 1.4670889828740732,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "68cd4c7151977fb0e98eb761d6a069e248c116ff5b6431a1ea6f48f261156b18",
+    "solver_result_sha256": "a8d3930f7677c168ed2a6033531a72f46ece57c61aba2f3e0b7640d2276e35c3"
+  },
+  {
+    "L": 9.800481461820056,
+    "cx": 5.490407138329525,
+    "cy": -0.024969628198423587,
+    "id": "dec04_calibration_030",
+    "rx": 0.34649248539475613,
+    "ry": 0.26966151866712496,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_030_mid",
+    "nnodes": 700,
+    "nelems": 608,
+    "minjac": 0.0006874463213170088,
+    "worker": 3,
+    "C": [
+      [
+        57.8396531258576,
+        70.52089252981156,
+        44.03798003082525
+      ],
+      [
+        70.52089252981156,
+        104.383196128671,
+        69.702743593826
+      ],
+      [
+        44.03798003082525,
+        69.702743593826,
+        58.3052815381108
+      ]
+    ],
+    "reciprocity": 9.803705539577602e-16,
+    "min_eigen": 4.054408248399036,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "c8d911435ea7553654314a3e42f4f158b2fdbdabb9d5bfbbe271c74ef33a8dae",
+    "solver_result_sha256": "a0d85f021eba92c1d88163f63b8c728b07b5d2c0ed03977b0044e9f59eeeb0b0"
+  },
+  {
+    "L": 7.746134512618378,
+    "cx": 4.41164941606248,
+    "cy": -0.02060183811662941,
+    "id": "dec04_calibration_031",
+    "rx": 0.13226982203110496,
+    "ry": 0.14892933125854063,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_031_coarse",
+    "nnodes": 304,
+    "nelems": 249,
+    "minjac": 0.000996413523339729,
+    "worker": 3,
+    "C": [
+      [
+        28.6308696945476,
+        34.1554156215508,
+        21.5434183493055
+      ],
+      [
+        34.1554156215508,
+        50.3560334843886,
+        34.0215143000888
+      ],
+      [
+        21.5434183493055,
+        34.0215143000888,
+        28.6277247287668
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 2.0550579671600175,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "ec5b9606cddbaa5c2cec0aa4c31042a5f6dec9ce2117162a70732d53e78c210c",
+    "solver_result_sha256": "732218b9cc11cff51a8fd3858e53b4592444d12a282c12f48681e39fb8bbcda6"
+  },
+  {
+    "L": 7.746134512618378,
+    "cx": 4.41164941606248,
+    "cy": -0.02060183811662941,
+    "id": "dec04_calibration_031",
+    "rx": 0.13226982203110496,
+    "ry": 0.14892933125854063,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_031_refined_reference",
+    "nnodes": 16868,
+    "nelems": 16431,
+    "minjac": 1.102395411483647e-05,
+    "worker": 3,
+    "C": [
+      [
+        28.8074734484548,
+        34.3026014349801,
+        21.63242164098495
+      ],
+      [
+        34.3026014349801,
+        50.6360380150642,
+        34.18634944140885
+      ],
+      [
+        21.63242164098495,
+        34.18634944140885,
+        28.8329960920367
+      ]
+    ],
+    "reciprocity": 2.0044183726608466e-15,
+    "min_eigen": 2.114371279668455,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "fe570b9c66bd9c7b47c55aab1c5cd740d3bee6c56c3a7ca71975791578666c38",
+    "solver_result_sha256": "32d6b171fb29790c7d04cb2878e0488760af073978fa0e1492c77b104ac00af9"
+  },
+  {
+    "L": 9.37011328934484,
+    "cx": 3.4552701599315205,
+    "cy": 0.016831289960785752,
+    "id": "dec04_calibration_032",
+    "rx": 0.1807103911687243,
+    "ry": 0.22516336067035575,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_032_extra",
+    "nnodes": 5105,
+    "nelems": 4852,
+    "minjac": 5.74664153541865e-05,
+    "worker": 3,
+    "C": [
+      [
+        50.4585728883862,
+        60.3523185673723,
+        38.2097480730865
+      ],
+      [
+        60.3523185673723,
+        88.9030792396875,
+        60.45063283775175
+      ],
+      [
+        38.2097480730865,
+        60.45063283775175,
+        50.1197858165516
+      ]
+    ],
+    "reciprocity": 8.05861315136722e-16,
+    "min_eigen": 3.2769327651578193,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "2a8c937f9b3b72650fe8e330b35b4d58f5d845ba5a04ffec3d21c4b488da665f",
+    "solver_result_sha256": "36abe3cb9e94641a9af0ba82dd8404368eb2a8b68671a8f556d281dcff871011"
+  },
+  {
+    "L": 9.342768567726988,
+    "cx": 6.030022485712445,
+    "cy": -0.02740684711366596,
+    "id": "dec04_calibration_033",
+    "rx": 0.17541785971628776,
+    "ry": 0.17106056309665535,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_033_fine",
+    "nnodes": 1334,
+    "nelems": 1208,
+    "minjac": 0.00022339806867042439,
+    "worker": 3,
+    "C": [
+      [
+        49.5215670641581,
+        59.6242926823878,
+        37.7105439022587
+      ],
+      [
+        59.6242926823878,
+        87.5270244312362,
+        59.4924688979395
+      ],
+      [
+        37.7105439022587,
+        59.4924688979395,
+        49.6579782631738
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 3.1838263992466693,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "2313490e18b607178973447d0b25945b68d7d4df552633ccbe87993f7825823a",
+    "solver_result_sha256": "5dd228b2123be4938ee7980442680aeae52dd58d0a411fe2f682f53f7b064dee"
+  },
+  {
+    "L": 8.263164451410457,
+    "cx": 3.9245825388531315,
+    "cy": 0.006035938646694998,
+    "id": "dec04_calibration_034",
+    "rx": 0.29244655936916575,
+    "ry": 0.2876981895336441,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_034_mid",
+    "nnodes": 612,
+    "nelems": 531,
+    "minjac": 0.0006856298414024281,
+    "worker": 3,
+    "C": [
+      [
+        35.6090443770692,
+        42.2437860459131,
+        26.6181446224159
+      ],
+      [
+        42.2437860459131,
+        63.438851692489,
+        42.7605603522294
+      ],
+      [
+        26.6181446224159,
+        42.7605603522294,
+        35.4640597412953
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 2.670956867532616,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "5613fd25ffb419716e80de5358d072b49d3c4dd1692bc811e3cca002f19b6127",
+    "solver_result_sha256": "a0f95a55ce8475b1103e2df88e9874569c73e1ae4e5a20870780a6eb51329dfe"
+  },
+  {
+    "L": 5.048333742521066,
+    "cx": 2.032189834941638,
+    "cy": 0.02354147249446258,
+    "id": "dec04_calibration_035",
+    "rx": 0.1888934495902858,
+    "ry": 0.212466211150267,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_035_coarse",
+    "nnodes": 226,
+    "nelems": 184,
+    "minjac": 0.0011872751928847934,
+    "worker": 3,
+    "C": [
+      [
+        8.79417336945302,
+        9.727571244725345,
+        6.11421646213206
+      ],
+      [
+        9.727571244725345,
+        15.2823955075662,
+        10.0012985796765
+      ],
+      [
+        6.11421646213206,
+        10.0012985796765,
+        8.72426881979032
+      ]
+    ],
+    "reciprocity": 5.166699301117665e-16,
+    "min_eigen": 1.1091697438317307,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "dce577f936621a0038d2874000b160058190e2ce9fb2a3bb880cba6ab4d54462",
+    "solver_result_sha256": "96d2c9c3f919699953caac7a71833345964e3ca8a5f58d8227665364dcca6c63"
+  },
+  {
+    "L": 5.048333742521066,
+    "cx": 2.032189834941638,
+    "cy": 0.02354147249446258,
+    "id": "dec04_calibration_035",
+    "rx": 0.1888934495902858,
+    "ry": 0.212466211150267,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_035_refined_reference",
+    "nnodes": 12788,
+    "nelems": 12453,
+    "minjac": 1.4341002632161164e-05,
+    "worker": 3,
+    "C": [
+      [
+        8.9522125423445,
+        9.809430065878654,
+        6.16174533845838
+      ],
+      [
+        9.809430065878654,
+        15.4758264633462,
+        10.0972087254207
+      ],
+      [
+        6.16174533845838,
+        10.0972087254207,
+        8.88060054924494
+      ]
+    ],
+    "reciprocity": 4.2565337890659255e-16,
+    "min_eigen": 1.1814411478499984,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "6a7795c974742b2b66585a008c6d478944b78ab2b37319f352bb063de025e356",
+    "solver_result_sha256": "8352839503a497bd0a7618e96af7d7e3194ad7f9c13e177c90fa14ca343c25d0"
+  },
+  {
+    "L": 7.730196835363014,
+    "cx": 4.242217864935258,
+    "cy": 0.03441805071359294,
+    "id": "dec04_calibration_036",
+    "rx": 0.23604456398750476,
+    "ry": 0.25240335964590926,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_036_extra",
+    "nnodes": 4433,
+    "nelems": 4212,
+    "minjac": 6.477743902653737e-05,
+    "worker": 3,
+    "C": [
+      [
+        29.0638954683018,
+        34.9029519992346,
+        21.7641217136082
+      ],
+      [
+        34.9029519992346,
+        51.8999334668018,
+        34.479478973949
+      ],
+      [
+        21.7641217136082,
+        34.479478973949,
+        29.2321717289799
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 2.3283014130150446,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "c25a33f0630a434b207712f5929efc884e45400ae57d2753583297c813569e66",
+    "solver_result_sha256": "51d9ef207e11fff6a8a6e70fee71a453d36561066e706ef3b6cd3fa3c010138d"
+  },
+  {
+    "L": 6.867340960401288,
+    "cx": 5.026870203397621,
+    "cy": -0.0159831930420483,
+    "id": "dec04_calibration_037",
+    "rx": 0.1098660744906143,
+    "ry": 0.13371868884821453,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_037_fine",
+    "nnodes": 1081,
+    "nelems": 978,
+    "minjac": 0.00017242677098111306,
+    "worker": 3,
+    "C": [
+      [
+        20.384227913933,
+        24.0306703096013,
+        15.1657040465702
+      ],
+      [
+        24.0306703096013,
+        35.6195289029214,
+        24.0056401579745
+      ],
+      [
+        15.1657040465702,
+        24.0056401579745,
+        20.4332993918302
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.6299430806910191,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "d9c9fdc7fd04d2098013c276de64d452b2e638d0ece6499c68f7833b809cbe2a",
+    "solver_result_sha256": "a554baaee4141a3773047218b9d1f8d3606bb11848323966bcd5e1d289aab347"
+  },
+  {
+    "L": 5.974347697137645,
+    "cx": 3.5058804465953206,
+    "cy": 0.051671303792948535,
+    "id": "dec04_calibration_038",
+    "rx": 0.2180371970304067,
+    "ry": 0.2641270811787999,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_038_mid",
+    "nnodes": 484,
+    "nelems": 419,
+    "minjac": 0.0005609190251390075,
+    "worker": 3,
+    "C": [
+      [
+        14.087352619359,
+        16.6497153655205,
+        10.2216887981384
+      ],
+      [
+        16.6497153655205,
+        25.2420486588497,
+        16.28619453174
+      ],
+      [
+        10.2216887981384,
+        16.28619453174,
+        14.3081305572271
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.510713032309376,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "893f28d7348d3e40af6e835b39b38b2e3eb07913145a788e5c0ae0a68cc9ce47",
+    "solver_result_sha256": "a0fee02b85344bc233452e03a2fc0303f5f64b73b6e532bf69f30e9d1fe58ce3"
+  },
+  {
+    "L": 9.3504175005489,
+    "cx": 6.399290897933068,
+    "cy": -0.030125390832898058,
+    "id": "dec04_calibration_039",
+    "rx": 0.24741967429360323,
+    "ry": 0.29387033652176014,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_039_coarse",
+    "nnodes": 346,
+    "nelems": 284,
+    "minjac": 0.0013204700232346024,
+    "worker": 3,
+    "C": [
+      [
+        49.9580775847933,
+        60.5603440523147,
+        38.2985253707409
+      ],
+      [
+        60.5603440523147,
+        89.3111883180088,
+        60.62928284884665
+      ],
+      [
+        38.2985253707409,
+        60.62928284884665,
+        51.3077379490495
+      ]
+    ],
+    "reciprocity": 8.025745963888696e-16,
+    "min_eigen": 3.4050843058879523,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "f208c7ac332cd6813523645e8f0520588c958bf0c8b7a3e1caa8a1fdabc564f8",
+    "solver_result_sha256": "01275bb1e3a403cbae2534f90b98bcd09ac134bb9faad4499b0f432fa0795d03"
+  },
+  {
+    "L": 9.3504175005489,
+    "cx": 6.399290897933068,
+    "cy": -0.030125390832898058,
+    "id": "dec04_calibration_039",
+    "rx": 0.24741967429360323,
+    "ry": 0.29387033652176014,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_039_refined_reference",
+    "nnodes": 19348,
+    "nelems": 18849,
+    "minjac": 1.7035591920009595e-05,
+    "worker": 3,
+    "C": [
+      [
+        50.2246435709395,
+        60.88764727915075,
+        38.51063432186365
+      ],
+      [
+        60.88764727915075,
+        89.9799538123567,
+        61.0540874016491
+      ],
+      [
+        38.51063432186365,
+        61.0540874016491,
+        51.8712115321799
+      ]
+    ],
+    "reciprocity": 1.1273290764415854e-15,
+    "min_eigen": 3.515483000913817,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "3d704a5f789a36bc8ca5f8622a596f6b6be1bcbb9006e07a4195ee506c3a6337",
+    "solver_result_sha256": "dbdd4ebcdbc13264ad707b9b4f6f766cd65ddd727dcefd4a55d4725658dc2329"
+  },
+  {
+    "L": 7.355981458175731,
+    "cx": 3.4097676402434614,
+    "cy": 0.08294606747274474,
+    "id": "dec04_calibration_040",
+    "rx": 0.2897980126970896,
+    "ry": 0.24945599817054764,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_040_extra",
+    "nnodes": 4286,
+    "nelems": 4072,
+    "minjac": 6.408970314814151e-05,
+    "worker": 3,
+    "C": [
+      [
+        25.8219317925566,
+        30.2266831557351,
+        19.0943127483832
+      ],
+      [
+        30.2266831557351,
+        45.9141647367634,
+        30.7201960734167
+      ],
+      [
+        19.0943127483832,
+        30.7201960734167,
+        25.6072785113865
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 2.238449350560562,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "fc57b4db86e4ed485e6b6072f81527ff37f496296fe602920eca581fc0c19be5",
+    "solver_result_sha256": "a79bb2c1cc17841fbe5bc107aca2855a4f50e885dedd672576abd2c2843c03ca"
+  },
+  {
+    "L": 9.717137507358903,
+    "cx": 3.9338823844463238,
+    "cy": -0.07088120767763754,
+    "id": "dec04_calibration_041",
+    "rx": 0.38241406529184374,
+    "ry": 0.27577467721522236,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_041_fine",
+    "nnodes": 1378,
+    "nelems": 1248,
+    "minjac": 0.00028268057120092667,
+    "worker": 3,
+    "C": [
+      [
+        58.3733975272956,
+        69.42916886171255,
+        43.6830767798464
+      ],
+      [
+        69.42916886171255,
+        104.056036988673,
+        69.8836728909612
+      ],
+      [
+        43.6830767798464,
+        69.8836728909612,
+        56.9933925254307
+      ]
+    ],
+    "reciprocity": 6.972572771445127e-16,
+    "min_eigen": 4.140888705576988,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "6f6d395c517d6f42ce1cbcbef7f34af9ab25ec66cb3cd3b4c693c1af9b449819",
+    "solver_result_sha256": "fef9208849f9f92dc7fee9d30a894b626aeb5eb8b68e95ae94a1277514b28679"
+  },
+  {
+    "L": 9.571232969280922,
+    "cx": 6.774989248106644,
+    "cy": 0.03901665425423158,
+    "id": "dec04_calibration_042",
+    "rx": 0.13219561747632855,
+    "ry": 0.15504351637731964,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_042_mid",
+    "nnodes": 684,
+    "nelems": 594,
+    "minjac": 0.00043198618467588356,
+    "worker": 3,
+    "C": [
+      [
+        53.0318975323088,
+        63.8888151751012,
+        40.4752409447802
+      ],
+      [
+        63.8888151751012,
+        93.6527819349942,
+        63.82548498651765
+      ],
+      [
+        40.4752409447802,
+        63.82548498651765,
+        53.1567371383278
+      ]
+    ],
+    "reciprocity": 7.629874655920781e-16,
+    "min_eigen": 3.302895995667719,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "2c5b0842ad062b5268b4ebc486f64a808056de42e865907cad66176451ecd728",
+    "solver_result_sha256": "b51c625b6cbf5a28760896867155da0c14752bbeaeda6d1feddc3bc974c53ae7"
+  },
+  {
+    "L": 7.520227640947805,
+    "cx": 4.160436474044873,
+    "cy": -0.032297818724242554,
+    "id": "dec04_calibration_043",
+    "rx": 0.22756262423099877,
+    "ry": 0.2563769642725142,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_043_coarse",
+    "nnodes": 298,
+    "nelems": 244,
+    "minjac": 0.0012686422173567211,
+    "worker": 3,
+    "C": [
+      [
+        26.6581889690207,
+        32.0072636349327,
+        19.95687250126
+      ],
+      [
+        32.0072636349327,
+        47.5879869522146,
+        31.636157268648148
+      ],
+      [
+        19.95687250126,
+        31.636157268648148,
+        26.7903292573699
+      ]
+    ],
+    "reciprocity": 1.5766665568156865e-15,
+    "min_eigen": 2.118046260351772,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "25405e6ffbcccf0a0b3ce4e998a5f474313999bd40d3d563b3f005c4b30d0fdb",
+    "solver_result_sha256": "8bb004838184d9ab9cbe950b50b00e1375f2757e31a07ba9706623d203066f32"
+  },
+  {
+    "L": 7.520227640947805,
+    "cx": 4.160436474044873,
+    "cy": -0.032297818724242554,
+    "id": "dec04_calibration_043",
+    "rx": 0.22756262423099877,
+    "ry": 0.2563769642725142,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_043_refined_reference",
+    "nnodes": 16548,
+    "nelems": 16119,
+    "minjac": 1.600975653895943e-05,
+    "worker": 3,
+    "C": [
+      [
+        26.8841946372542,
+        32.2522631000703,
+        20.0781737532719
+      ],
+      [
+        32.2522631000703,
+        48.0589694733834,
+        31.8611969740934
+      ],
+      [
+        20.0781737532719,
+        31.8611969740934,
+        27.0625906738535
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 2.2032348326626363,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "349edc08af1add3c8e40f09ffb30b3365de7ed29ac3c56da3c3c2cd935c70515",
+    "solver_result_sha256": "d5f6e4411174ca119f3fb492f51bdc59e4ecfac05381fb3753702cc7d1d37459"
+  },
+  {
+    "L": 9.453560829454114,
+    "cx": 5.656680720082485,
+    "cy": 0.02017181774754425,
+    "id": "dec04_calibration_044",
+    "rx": 0.23900706418461565,
+    "ry": 0.17491189500033566,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_044_extra",
+    "nnodes": 5126,
+    "nelems": 4872,
+    "minjac": 6.236653924493488e-05,
+    "worker": 3,
+    "C": [
+      [
+        51.3597370638981,
+        61.91414632411425,
+        39.0734019079359
+      ],
+      [
+        61.91414632411425,
+        90.9658557963344,
+        61.6479974908277
+      ],
+      [
+        39.0734019079359,
+        61.6479974908277,
+        51.4860166004214
+      ]
+    ],
+    "reciprocity": 7.878491240793703e-16,
+    "min_eigen": 3.3556148835968145,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "a7b9c989d1f5cd1624c74137e5bb72ab5856e533bb7836ccd348e0ecf4cd168c",
+    "solver_result_sha256": "eef31d81b604ebcb04ec4fa61be261cb3a3cbf7f2bd4429bac555a7f1159ce3d"
+  },
+  {
+    "L": 7.910141368791112,
+    "cx": 3.851272227312529,
+    "cy": 0.051291293393032976,
+    "id": "dec04_calibration_045",
+    "rx": 0.30423605183265057,
+    "ry": 0.22634189367230534,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_045_fine",
+    "nnodes": 1180,
+    "nelems": 1068,
+    "minjac": 0.00027904705482178306,
+    "worker": 3,
+    "C": [
+      [
+        31.1116464120966,
+        36.75879943666,
+        23.2204543355663
+      ],
+      [
+        36.75879943666,
+        54.7815044114339,
+        36.98897076099135
+      ],
+      [
+        23.2204543355663,
+        36.98897076099135,
+        31.0682846032377
+      ]
+    ],
+    "reciprocity": 1.314634003929621e-15,
+    "min_eigen": 2.3947857391948606,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "53274cc50890bd15e484360a43e80779286ea9498a001fab27f855d3acfc6870",
+    "solver_result_sha256": "4be09c8b855c1a144bc62c594dd790fcfb1de2516015e8face60e40ca210a087"
+  },
+  {
+    "L": 8.189097472727846,
+    "cx": 2.6074025312087237,
+    "cy": 0.02703110199062535,
+    "id": "dec04_calibration_046",
+    "rx": 0.15030030094082422,
+    "ry": 0.14771961958664054,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_046_mid",
+    "nnodes": 604,
+    "nelems": 524,
+    "minjac": 0.00046605368323694507,
+    "worker": 3,
+    "C": [
+      [
+        33.786797525364,
+        40.1964686993404,
+        25.460894535329
+      ],
+      [
+        40.1964686993404,
+        59.3333242208445,
+        40.3120603098023
+      ],
+      [
+        25.460894535329,
+        40.3120603098023,
+        33.7097968786568
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 2.341882052257406,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "3ae02eb3ae1402121d9fbd6f807c34dfbcce9c80aedd21f7608968b64e71eaef",
+    "solver_result_sha256": "6eda7ab5813a66ea445a3aef4bd85e6b35cac1363b01a2442be60e97e3524ed0"
+  },
+  {
+    "L": 9.118941100670744,
+    "cx": 3.4902347088767036,
+    "cy": -0.04235236395823311,
+    "id": "dec04_calibration_047",
+    "rx": 0.22334111733478543,
+    "ry": 0.2637119842067473,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_047_coarse",
+    "nnodes": 340,
+    "nelems": 279,
+    "minjac": 0.00123760928663143,
+    "worker": 3,
+    "C": [
+      [
+        46.9280865193975,
+        56.0063522276987,
+        35.4096541140403
+      ],
+      [
+        56.0063522276987,
+        82.7980607360388,
+        56.1412770921016
+      ],
+      [
+        35.4096541140403,
+        56.1412770921016,
+        46.3781453298096
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 3.1207507681088127,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "a06e6354b529f432d922f0255db6e3943f7093adc7e3378b049c58e0a72bd0c6",
+    "solver_result_sha256": "43920a202d1c97070a944a411d6059a3f7f4f5b3e2a472b96ed84d624179bee8"
+  },
+  {
+    "L": 9.118941100670744,
+    "cx": 3.4902347088767036,
+    "cy": -0.04235236395823311,
+    "id": "dec04_calibration_047",
+    "rx": 0.22334111733478543,
+    "ry": 0.2637119842067473,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_047_refined_reference",
+    "nnodes": 18988,
+    "nelems": 18498,
+    "minjac": 1.561034347770439e-05,
+    "worker": 3,
+    "C": [
+      [
+        47.3454689232653,
+        56.3879122513626,
+        35.6015226752433
+      ],
+      [
+        56.3879122513626,
+        83.4597586894736,
+        56.46812151165745
+      ],
+      [
+        35.6015226752433,
+        56.46812151165745,
+        46.6540103753944
+      ]
+    ],
+    "reciprocity": 8.61673386445242e-16,
+    "min_eigen": 3.2181509313043795,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "b5108241b0b20725f014ffe77d35ab980310a4cbe0bf48486f59fdfdba26bfb5",
+    "solver_result_sha256": "41a09a1310cd390dccb42c2bc9beac57891dd2a599d678c567883da5989e2e04"
+  },
+  {
+    "L": 5.810145474681827,
+    "cx": 1.4903084643267164,
+    "cy": 0.08305896671263742,
+    "id": "dec04_calibration_048",
+    "rx": 0.3059172342992719,
+    "ry": 0.2525336239075665,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_048_extra",
+    "nnodes": 3656,
+    "nelems": 3472,
+    "minjac": 6.544215301381951e-05,
+    "worker": 3,
+    "C": [
+      [
+        13.8959455956841,
+        15.2918794672878,
+        9.56284906074203
+      ],
+      [
+        15.2918794672878,
+        23.4569365781746,
+        15.4312851401051
+      ],
+      [
+        9.56284906074203,
+        15.4312851401051,
+        13.1272316867858
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.4925460950484843,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "c678c2f13df468a8479a412d71574904b6b4412759d192e59c31739c3bf8a773",
+    "solver_result_sha256": "1ff7583cf03ffb636cc5013b694b99affc7e4708ea2379f0b57fb9c01e3d8904"
+  },
+  {
+    "L": 5.438785338182023,
+    "cx": 2.297817578869222,
+    "cy": 0.07786848120267069,
+    "id": "dec04_calibration_049",
+    "rx": 0.24254605039438998,
+    "ry": 0.2850473676859714,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_049_fine",
+    "nnodes": 938,
+    "nelems": 848,
+    "minjac": 0.0002495205759461787,
+    "worker": 3,
+    "C": [
+      [
+        11.537609695738,
+        12.7915998413176,
+        7.980078048095875
+      ],
+      [
+        12.7915998413176,
+        20.5370377771108,
+        13.2625097020732
+      ],
+      [
+        7.980078048095875,
+        13.2625097020732,
+        11.2012362741826
+      ]
+    ],
+    "reciprocity": 3.5833405999089833e-16,
+    "min_eigen": 1.4467052869062678,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "461fefb386c02aac00a7235ff24ee51adfb6b34e63113541bd8abd632551d806",
+    "solver_result_sha256": "eece868166ffc8dbc8339bc116eac226032b8986bec69ce718ced2605a1f3277"
+  },
+  {
+    "L": 5.5572482090026485,
+    "cx": 2.2410793492120815,
+    "cy": -0.005209364729741981,
+    "id": "dec04_calibration_050",
+    "rx": 0.21341512788309205,
+    "ry": 0.19195608796853342,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_050_mid",
+    "nnodes": 468,
+    "nelems": 405,
+    "minjac": 0.0005842883761747393,
+    "worker": 3,
+    "C": [
+      [
+        11.4242219169959,
+        12.8634255932021,
+        8.1054627696076
+      ],
+      [
+        12.8634255932021,
+        19.90830068808,
+        13.1692517889653
+      ],
+      [
+        8.1054627696076,
+        13.1692517889653,
+        11.3765505154604
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.2838830254950622,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "1c85d1882fc959de0afc1ca4b123e8c38a1ff53158ce19475febd71559134b77",
+    "solver_result_sha256": "cf9a23b3716dc201af2f5f8738adaf7bf59b775a2abf09cf0443b3cf2ec8d11c"
+  },
+  {
+    "L": 5.6493156093553605,
+    "cx": 3.61305593231162,
+    "cy": -0.07089772262340734,
+    "id": "dec04_calibration_051",
+    "rx": 0.34101594174899913,
+    "ry": 0.2817110453855638,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_051_coarse",
+    "nnodes": 244,
+    "nelems": 199,
+    "minjac": 0.0012453276022424574,
+    "worker": 3,
+    "C": [
+      [
+        12.3098888198585,
+        14.7136142650308,
+        8.725742918395781
+      ],
+      [
+        14.7136142650308,
+        22.6294639828177,
+        13.9168989081004
+      ],
+      [
+        8.725742918395781,
+        13.9168989081004,
+        12.9498052856388
+      ]
+    ],
+    "reciprocity": 6.506188610895942e-16,
+    "min_eigen": 1.5718356347258322,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "48e5f667df4029b98fcc35ba6f790fd5294b1a4d7a5ff3c80b05c8e4fa184a45",
+    "solver_result_sha256": "d546a3fe97f65a328db44c5479a1b3015387c7efa9cabcff050a1d0fafefc136"
+  },
+  {
+    "L": 5.6493156093553605,
+    "cx": 3.61305593231162,
+    "cy": -0.07089772262340734,
+    "id": "dec04_calibration_051",
+    "rx": 0.34101594174899913,
+    "ry": 0.2817110453855638,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_051_refined_reference",
+    "nnodes": 13708,
+    "nelems": 13350,
+    "minjac": 1.753483958555012e-05,
+    "worker": 3,
+    "C": [
+      [
+        12.4987215884696,
+        14.90998720041015,
+        8.80278661610357
+      ],
+      [
+        14.90998720041015,
+        23.0547538893241,
+        14.0686166143089
+      ],
+      [
+        8.80278661610357,
+        14.0686166143089,
+        13.2069189946937
+      ]
+    ],
+    "reciprocity": 3.264045550566676e-15,
+    "min_eigen": 1.665074765027692,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "b042f5785ab98c1619d6a37c73a07e726bfc97b3c2e588070dbd4750cffbca0f",
+    "solver_result_sha256": "60d2639cb469fc51bcee3f12fe10c794fe81958c1811bb3bb67e571c5984f195"
+  },
+  {
+    "L": 9.302175133322573,
+    "cx": 3.378831829370539,
+    "cy": -0.027184508884400348,
+    "id": "dec04_calibration_052",
+    "rx": 0.3320101586744549,
+    "ry": 0.25313833777925904,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_052_extra",
+    "nnodes": 5063,
+    "nelems": 4812,
+    "minjac": 7.486692979940003e-05,
+    "worker": 3,
+    "C": [
+      [
+        50.2670424142808,
+        59.4557497360367,
+        37.5896953214073
+      ],
+      [
+        59.4557497360367,
+        88.6172322980535,
+        59.96013346592785
+      ],
+      [
+        37.5896953214073,
+        59.96013346592785,
+        49.4662543868155
+      ]
+    ],
+    "reciprocity": 1.8455262860772686e-15,
+    "min_eigen": 3.5621176597401503,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "b14bcfa34a7a34bb919878d0495b04166ed07740860acb87c1b7530db135d1c7",
+    "solver_result_sha256": "179a9a4505574a7768adfcaba54f43233ed400163d4649013d322e421b045e90"
+  },
+  {
+    "L": 7.495363311099941,
+    "cx": 5.450550365672461,
+    "cy": 0.0039447221118444785,
+    "id": "dec04_calibration_053",
+    "rx": 0.1714357536305699,
+    "ry": 0.1282714647851602,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_053_fine",
+    "nnodes": 1147,
+    "nelems": 1038,
+    "minjac": 0.00021607680136534233,
+    "worker": 3,
+    "C": [
+      [
+        26.1653151651628,
+        31.0867855379272,
+        19.6180654878997
+      ],
+      [
+        31.0867855379272,
+        45.9116239148927,
+        31.0113340934057
+      ],
+      [
+        19.6180654878997,
+        31.0113340934057,
+        26.2172722141914
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.9497799652096368,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "722ed32fb2a4682155c53f01cd73908947cb66b2c033ced887eebd92f1855a9a",
+    "solver_result_sha256": "721a92241dad0bbdf8a81710809004aaa551c012bc27a4c5701cd4f80c80119b"
+  },
+  {
+    "L": 9.000163480814576,
+    "cx": 5.150376916052447,
+    "cy": 0.08666797857080745,
+    "id": "dec04_calibration_054",
+    "rx": 0.15046920150655002,
+    "ry": 0.17841994291410662,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_054_mid",
+    "nnodes": 652,
+    "nelems": 566,
+    "minjac": 0.00042387640801645884,
+    "worker": 3,
+    "C": [
+      [
+        44.5050397145367,
+        53.6351072643882,
+        33.9053900357125
+      ],
+      [
+        53.6351072643882,
+        78.9588305890352,
+        53.585142062653446
+      ],
+      [
+        33.9053900357125,
+        53.585142062653446,
+        44.6621068468924
+      ]
+    ],
+    "reciprocity": 9.728446244423956e-16,
+    "min_eigen": 2.9065324702072344,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "ba44bae046c2d4af4db423bd3e7a8cfd3a219905d34b1baf50717b673156e7e4",
+    "solver_result_sha256": "4f6b58433ea34d9f6f62ed4978f0778c44bd8ea6ebfc7f9474a134f618b97930"
+  },
+  {
+    "L": 6.271058666418812,
+    "cx": 1.511250511428047,
+    "cy": 0.006588284367961072,
+    "id": "dec04_calibration_055",
+    "rx": 0.1732766921141,
+    "ry": 0.19383948179006164,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_055_coarse",
+    "nnodes": 262,
+    "nelems": 214,
+    "minjac": 0.0011739772504533851,
+    "worker": 3,
+    "C": [
+      [
+        15.9970008131269,
+        18.5529115227323,
+        11.6844878473052
+      ],
+      [
+        18.5529115227323,
+        27.5292850613681,
+        18.4755893930013
+      ],
+      [
+        11.6844878473052,
+        18.4755893930013,
+        15.7311994196429
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.3547483605423674,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "e49fcf4ef8a071180719faf69c6ce7d5bdb3305862a28fc64758b8883fd96eb6",
+    "solver_result_sha256": "cfb64ff77cf61ecd0f6336a2a1c148f64a568a4bd56690e02747bf8d334e2a95"
+  },
+  {
+    "L": 6.271058666418812,
+    "cx": 1.511250511428047,
+    "cy": 0.006588284367961072,
+    "id": "dec04_calibration_055",
+    "rx": 0.1732766921141,
+    "ry": 0.19383948179006164,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_055_refined_reference",
+    "nnodes": 14668,
+    "nelems": 14286,
+    "minjac": 1.3865735973687754e-05,
+    "worker": 3,
+    "C": [
+      [
+        16.1460703854157,
+        18.6607981240845,
+        11.7390846938049
+      ],
+      [
+        18.6607981240845,
+        27.7433184868685,
+        18.5685780746922
+      ],
+      [
+        11.7390846938049,
+        18.5685780746922,
+        15.8796207167051
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.4216689243361835,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "71d36f0a385df5837e8c1f536037b96a186b8135069b5280004696c29b9043d0",
+    "solver_result_sha256": "97df7b443a5a585ef6a03441784c169ab4147830eda234c61c8f924c103c723e"
+  },
+  {
+    "L": 7.819272379133544,
+    "cx": 5.8956515276450405,
+    "cy": 0.036705629472291605,
+    "id": "dec04_calibration_056",
+    "rx": 0.17442890734954808,
+    "ry": 0.16363361086484998,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_056_extra",
+    "nnodes": 4475,
+    "nelems": 4252,
+    "minjac": 5.1787197438064776e-05,
+    "worker": 3,
+    "C": [
+      [
+        29.5930429585354,
+        35.2701114101285,
+        22.3307510040164
+      ],
+      [
+        35.2701114101285,
+        52.0468316818088,
+        35.32398731843435
+      ],
+      [
+        22.3307510040164,
+        35.32398731843435,
+        29.7836933430597
+      ]
+    ],
+    "reciprocity": 1.3760120549917995e-15,
+    "min_eigen": 2.115094998325116,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "f210283fc856c37f16af0376681b0831e96b7978cf3fcbfddd70dd0e6b7356f7",
+    "solver_result_sha256": "0adfa4a0760efdf57b53681d54a4c1c2cc660ee243bdc767cb5a59c89828e4ad"
+  },
+  {
+    "L": 8.874984139597014,
+    "cx": 3.9188746654303084,
+    "cy": -0.03914318031255734,
+    "id": "dec04_calibration_057",
+    "rx": 0.17838858970960278,
+    "ry": 0.20955085669283108,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_057_fine",
+    "nnodes": 1290,
+    "nelems": 1168,
+    "minjac": 0.00022676459390831065,
+    "worker": 3,
+    "C": [
+      [
+        42.928104632791,
+        51.36713654320285,
+        32.508088165763
+      ],
+      [
+        51.36713654320285,
+        75.9611189327429,
+        51.5574953040897
+      ],
+      [
+        32.508088165763,
+        51.5574953040897,
+        42.8109810541462
+      ]
+    ],
+    "reciprocity": 1.0127039979964522e-15,
+    "min_eigen": 2.887592801367646,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "9e3a6183621a6b1589e6e643d2422eb915088d9ab7cdee53f3563f16fc3a3102",
+    "solver_result_sha256": "1b1451d845539d61940eb799346dcc6dde2a17ae9e45c671ce89037232cb5c13"
+  },
+  {
+    "L": 5.366527543856093,
+    "cx": 2.346330682314311,
+    "cy": -0.02803237973041694,
+    "id": "dec04_calibration_058",
+    "rx": 0.24462069948295537,
+    "ry": 0.2425618156750402,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_058_mid",
+    "nnodes": 460,
+    "nelems": 398,
+    "minjac": 0.0006097278575559536,
+    "worker": 3,
+    "C": [
+      [
+        10.5792640414563,
+        11.7273952640017,
+        7.35896733707338
+      ],
+      [
+        11.7273952640017,
+        18.5703060649242,
+        12.1701200690795
+      ],
+      [
+        7.35896733707338,
+        12.1701200690795,
+        10.4949393556928
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.2986549852560416,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "5184e8262293958a685d24f1fb651c570aabebb31af615bd9afe6b8a935d1245",
+    "solver_result_sha256": "4f668808cf95008c5a4301cfcf570e0e3ba1db086295e2c2ed2c0ee4ab2815e1"
+  },
+  {
+    "L": 5.57782493526161,
+    "cx": 3.570357326637381,
+    "cy": -0.04733666046571865,
+    "id": "dec04_calibration_059",
+    "rx": 0.2322934902782117,
+    "ry": 0.2584713171927493,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_059_coarse",
+    "nnodes": 244,
+    "nelems": 199,
+    "minjac": 0.0012398438140971016,
+    "worker": 3,
+    "C": [
+      [
+        11.5681894675129,
+        13.542025507634,
+        8.27399258586889
+      ],
+      [
+        13.542025507634,
+        20.5479776505527,
+        13.152328678281
+      ],
+      [
+        8.27399258586889,
+        13.152328678281,
+        11.8410513240268
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.3449043211046938,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "785600aa7549c22da008d439ccfd8fb627f65d923871a41800abc3b22a8bc3f0",
+    "solver_result_sha256": "d1061c14a4096112360332dfe4533c471aa7cb4264e8280c54f4e9f39a7eea0c"
+  },
+  {
+    "L": 5.57782493526161,
+    "cx": 3.570357326637381,
+    "cy": -0.04733666046571865,
+    "id": "dec04_calibration_059",
+    "rx": 0.2322934902782117,
+    "ry": 0.2584713171927493,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_059_refined_reference",
+    "nnodes": 13588,
+    "nelems": 13233,
+    "minjac": 1.5738505186351116e-05,
+    "worker": 3,
+    "C": [
+      [
+        11.7294878554424,
+        13.68561399379915,
+        8.337009871308
+      ],
+      [
+        13.68561399379915,
+        20.8672584250528,
+        13.2764924090774
+      ],
+      [
+        8.337009871308,
+        13.2764924090774,
+        12.0422801798478
+      ]
+    ],
+    "reciprocity": 3.5345311240837547e-15,
+    "min_eigen": 1.4306125288817026,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "18d1380e52d1f3a92f6831169c2880e82c22ed86702ef0463e86c637ef69c310",
+    "solver_result_sha256": "569cd24058f42353f152386f9c070e0e84633ab105992553feab58c6b14b5722"
+  },
+  {
+    "L": 5.501708300518508,
+    "cx": 3.0601153585180483,
+    "cy": -0.07217843123276878,
+    "id": "dec04_calibration_060",
+    "rx": 0.16272455788003495,
+    "ry": 0.20459009461315775,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_060_extra",
+    "nnodes": 3530,
+    "nelems": 3352,
+    "minjac": 4.802829391229446e-05,
+    "worker": 3,
+    "C": [
+      [
+        11.1822330439259,
+        12.9113249827178,
+        7.98796601469311
+      ],
+      [
+        12.9113249827178,
+        19.5841740322733,
+        12.7452939155952
+      ],
+      [
+        7.98796601469311,
+        12.7452939155952,
+        11.2438325013954
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.2440959618709904,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "057f4993dd1369da71b53a3ee8627acc1939630acf549037bbdc6f9089892b14",
+    "solver_result_sha256": "9946667cee911ea94d0c73dc1c911738ea121a0f0a190c0365a06650926cd016"
+  },
+  {
+    "L": 9.500082644822644,
+    "cx": 5.089920687280109,
+    "cy": -0.0017492272427420308,
+    "id": "dec04_calibration_061",
+    "rx": 0.2926856248335252,
+    "ry": 0.29205804451865847,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_061_fine",
+    "nnodes": 1356,
+    "nelems": 1228,
+    "minjac": 0.0003120633286675849,
+    "worker": 3,
+    "C": [
+      [
+        53.072763008354,
+        64.61143346570825,
+        40.3608016789827
+      ],
+      [
+        64.61143346570825,
+        95.6721034287002,
+        63.9643067539967
+      ],
+      [
+        40.3608016789827,
+        63.9643067539967,
+        53.3791074443768
+      ]
+    ],
+    "reciprocity": 7.561999773045697e-16,
+    "min_eigen": 3.6864592575260513,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "acc519fd7df76d0d2417802403c0cc99fbb266638aee184d32800da9e6fd7aa0",
+    "solver_result_sha256": "8ea3683ff2d0d887a8526f40866a9134688ec400b335628a3be560b48142dc5b"
+  },
+  {
+    "L": 5.78616549420954,
+    "cx": 2.466012797876443,
+    "cy": -0.04609112805289452,
+    "id": "dec04_calibration_062",
+    "rx": 0.40629956052702976,
+    "ry": 0.308593688420098,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_062_mid",
+    "nnodes": 476,
+    "nelems": 412,
+    "minjac": 0.0006184970298655642,
+    "worker": 3,
+    "C": [
+      [
+        14.1397854655242,
+        14.9617334512441,
+        9.32818172770373
+      ],
+      [
+        14.9617334512441,
+        25.8518127976189,
+        16.6219210762641
+      ],
+      [
+        9.32818172770373,
+        16.6219210762641,
+        13.6868586824622
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.8322251976915491,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "fd849ab566c9c7fb3efbfbf16aab72c20bd7380fcbb887b41c490a8dd77fc8af",
+    "solver_result_sha256": "332fcae99ac04001d616e127a3b71f2e319352f6f0ba4fd168296e01f5e0c3cd"
+  },
+  {
+    "L": 5.970774529843389,
+    "cx": 3.0611769731752423,
+    "cy": -0.08626496398531776,
+    "id": "dec04_calibration_063",
+    "rx": 0.1518866960624272,
+    "ry": 0.16617557940891559,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_063_coarse",
+    "nnodes": 256,
+    "nelems": 209,
+    "minjac": 0.0009352472482745348,
+    "worker": 3,
+    "C": [
+      [
+        13.7778825501681,
+        16.0694355351272,
+        10.0533935859902
+      ],
+      [
+        16.0694355351272,
+        24.1191888796878,
+        16.033229533475
+      ],
+      [
+        10.0533935859902,
+        16.033229533475,
+        13.7717522155694
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.27311865331418,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "d133ad2b748a46730ddf2a8eaa227709c6bd1c129f59decf40e94c04f7df4045",
+    "solver_result_sha256": "839f5d221952c24dabe67fea17fdbffa000c6924980da33bb90eca83b83e5f0d"
+  },
+  {
+    "L": 5.970774529843389,
+    "cx": 3.0611769731752423,
+    "cy": -0.08626496398531776,
+    "id": "dec04_calibration_063",
+    "rx": 0.1518866960624272,
+    "ry": 0.16617557940891559,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_063_refined_reference",
+    "nnodes": 14188,
+    "nelems": 13818,
+    "minjac": 1.0781051155557545e-05,
+    "worker": 3,
+    "C": [
+      [
+        13.9341446845015,
+        16.19260186145405,
+        10.1220196852739
+      ],
+      [
+        16.19260186145405,
+        24.354624028963,
+        16.1580537497389
+      ],
+      [
+        10.1220196852739,
+        16.1580537497389,
+        13.9454161631204
+      ]
+    ],
+    "reciprocity": 2.976895921918056e-15,
+    "min_eigen": 1.3321944646641068,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "beb9094d2998f79580e76daa3af25f2238516b32bef72133e9ca1839cdf30cd0",
+    "solver_result_sha256": "49a9b4315533a549fd0da5d766c0560a91054e7e1be643c0271d8d6e06364091"
+  },
+  {
+    "L": 7.693197687160239,
+    "cx": 5.199963145795196,
+    "cy": 0.0895887852823058,
+    "id": "dec04_calibration_064",
+    "rx": 0.3303424952484708,
+    "ry": 0.27273728373249095,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_064_extra",
+    "nnodes": 4412,
+    "nelems": 4192,
+    "minjac": 6.538651046056756e-05,
+    "worker": 3,
+    "C": [
+      [
+        29.000238274027,
+        35.13549976631305,
+        22.0171954663792
+      ],
+      [
+        35.13549976631305,
+        52.6707087165795,
+        35.1467279359918
+      ],
+      [
+        22.0171954663792,
+        35.1467279359918,
+        30.8181377849636
+      ]
+    ],
+    "reciprocity": 1.374596661479374e-15,
+    "min_eigen": 2.5238622635840833,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "ea52194a48d623532797c1c1fb270c269ac4eb306accbe6d4c800c524eb9aee4",
+    "solver_result_sha256": "e214371457c50c6c425e8223807ede759d9e0ac74ea3077fa20ab79d89a1b33d"
+  },
+  {
+    "L": 7.52755137511258,
+    "cx": 3.6427095010527837,
+    "cy": -0.05947603011748649,
+    "id": "dec04_calibration_065",
+    "rx": 0.17389125127694485,
+    "ry": 0.17314291913042418,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_065_fine",
+    "nnodes": 1147,
+    "nelems": 1038,
+    "minjac": 0.00021001930218317525,
+    "worker": 3,
+    "C": [
+      [
+        26.6342949791182,
+        31.6108042805639,
+        19.9329920279006
+      ],
+      [
+        31.6108042805639,
+        46.9154489346361,
+        31.6787612942906
+      ],
+      [
+        19.9329920279006,
+        31.6787612942906,
+        26.6184208289844
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.9842323483633153,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "8410b8523a2dd1a0e787befa2e7340e5415ade278d10e74fb2ac120c8b561a0e",
+    "solver_result_sha256": "b99e59f771eeb7451214574d5dcd6606912599cf0156f85fdd341b2a94736255"
+  },
+  {
+    "L": 9.420711284797298,
+    "cx": 6.895431972295008,
+    "cy": -0.04625677214956296,
+    "id": "dec04_calibration_066",
+    "rx": 0.13235014679056872,
+    "ry": 0.14825005956185391,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_066_mid",
+    "nnodes": 676,
+    "nelems": 587,
+    "minjac": 0.00042397529589612124,
+    "worker": 3,
+    "C": [
+      [
+        50.6285455454939,
+        60.95070192885135,
+        38.6476714533396
+      ],
+      [
+        60.95070192885135,
+        89.3714733826479,
+        60.9657986514974
+      ],
+      [
+        38.6476714533396,
+        60.9657986514974,
+        50.7936691085155
+      ]
+    ],
+    "reciprocity": 7.992498109035549e-16,
+    "min_eigen": 3.1568514142412307,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "82d15500e5c9969f6965883102433881d2338322bb3bdb1ffdbaf769e10201dd",
+    "solver_result_sha256": "736f6a16f64aa2d3f42f28feb930c2cabff8da7f5f080e4d275200332af797df"
+  },
+  {
+    "L": 6.007321040936061,
+    "cx": 1.9202715956748189,
+    "cy": -0.06679605935991015,
+    "id": "dec04_calibration_067",
+    "rx": 0.23813814862995428,
+    "ry": 0.22365375353971717,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_067_coarse",
+    "nnodes": 256,
+    "nelems": 209,
+    "minjac": 0.0011873238048657028,
+    "worker": 3,
+    "C": [
+      [
+        14.4129463618868,
+        16.3303973626766,
+        10.2850565806415
+      ],
+      [
+        16.3303973626766,
+        24.8762189817818,
+        16.563681328938
+      ],
+      [
+        10.2850565806415,
+        16.563681328938,
+        14.0775136113926
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.421188112548763,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "a703642d6c3d39f2f710d349a84738d2c7694c51b94047c6e2c0c3725f74d5c8",
+    "solver_result_sha256": "4cc327f3b34cd964b098e44e47b78c9a1811b3266d62060d8ae0a983214a366a"
+  },
+  {
+    "L": 6.007321040936061,
+    "cx": 1.9202715956748189,
+    "cy": -0.06679605935991015,
+    "id": "dec04_calibration_067",
+    "rx": 0.23813814862995428,
+    "ry": 0.22365375353971717,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_067_refined_reference",
+    "nnodes": 14228,
+    "nelems": 13857,
+    "minjac": 1.5038795740317208e-05,
+    "worker": 3,
+    "C": [
+      [
+        14.5990793012853,
+        16.4516797639463,
+        10.3459656601929
+      ],
+      [
+        16.4516797639463,
+        25.1589604764602,
+        16.68793347521
+      ],
+      [
+        10.3459656601929,
+        16.68793347521,
+        14.2433892062631
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.5058618585844528,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "a41b056d498e1deb1be34ab00c6a66f6eba7f0a836d9a13252abbb9ac7865f1c",
+    "solver_result_sha256": "64d915e7bb59f9bc72e5f51613bb99b9cdae71182b1e7531a957715c32ae8e09"
+  },
+  {
+    "L": 6.862248310014371,
+    "cx": 3.665574237044941,
+    "cy": 0.0691731507195098,
+    "id": "dec04_calibration_068",
+    "rx": 0.156318624987649,
+    "ry": 0.1865112493855784,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_068_extra",
+    "nnodes": 4097,
+    "nelems": 3892,
+    "minjac": 4.670179696395475e-05,
+    "worker": 3,
+    "C": [
+      [
+        20.5278458549297,
+        24.2496098312201,
+        15.2258338784274
+      ],
+      [
+        24.2496098312201,
+        36.0480277265933,
+        24.106752870243
+      ],
+      [
+        15.2258338784274,
+        24.106752870243,
+        20.5711460558444
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.7162147935638326,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "e113a8ef7af18da350a1e35eaaa8159a0aa116f3edba8347ee3de3e5bbae7834",
+    "solver_result_sha256": "4460fa513a8cedac71a4fd2ddac71e52da8fd01dd0f1ad6b529f2dc397cbb533"
+  },
+  {
+    "L": 9.970505053417476,
+    "cx": 3.7287235022638834,
+    "cy": -0.08442102028968002,
+    "id": "dec04_calibration_069",
+    "rx": 0.2354687378538025,
+    "ry": 0.21717177180930225,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_069_fine",
+    "nnodes": 1400,
+    "nelems": 1268,
+    "minjac": 0.00023659967522440025,
+    "worker": 3,
+    "C": [
+      [
+        61.0524691681455,
+        73.2114246115688,
+        46.28741530005735
+      ],
+      [
+        73.2114246115688,
+        107.590495705865,
+        73.09524512984416
+      ],
+      [
+        46.28741530005735,
+        73.09524512984416,
+        60.2883224257067
+      ]
+    ],
+    "reciprocity": 9.417639548739363e-16,
+    "min_eigen": 3.814955158253833,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "5dbc6287f8dae65506a8827b40212e4836c26481a1e5ff7feef33d731cf6749a",
+    "solver_result_sha256": "a423741fb680c489fb2a1bcc0373e054905ff9ef66fc4ec40f6130c5eaa1bb90"
+  },
+  {
+    "L": 7.281803696705535,
+    "cx": 2.634451961971179,
+    "cy": -0.07663527892068701,
+    "id": "dec04_calibration_070",
+    "rx": 0.21771855771849538,
+    "ry": 0.17376726003602927,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_070_mid",
+    "nnodes": 564,
+    "nelems": 489,
+    "minjac": 0.0005082939929393993,
+    "worker": 3,
+    "C": [
+      [
+        24.3714099214018,
+        28.604005368526,
+        18.0754441190288
+      ],
+      [
+        28.604005368526,
+        42.6604249082774,
+        28.7775150278032
+      ],
+      [
+        18.0754441190288,
+        28.7775150278032,
+        24.1750690331571
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.9236887520635169,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "e92c9eb0052ad73eb1a289e454a9b0e1eab8374e74189425a49ef4fc2bed9d8d",
+    "solver_result_sha256": "0fc4e011b00abf0066bd2a120b917934f37492ca894f70186c6c08eac25ea986"
+  },
+  {
+    "L": 9.677040114930971,
+    "cx": 3.6591906077915337,
+    "cy": -0.0627619033855002,
+    "id": "dec04_calibration_071",
+    "rx": 0.14856842690480807,
+    "ry": 0.1279414007239928,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_071_coarse",
+    "nnodes": 352,
+    "nelems": 289,
+    "minjac": 0.0009441115461775105,
+    "worker": 3,
+    "C": [
+      [
+        54.6951636370918,
+        65.8114312014427,
+        41.7569917522728
+      ],
+      [
+        65.8114312014427,
+        96.5692809470449,
+        65.9269661234353
+      ],
+      [
+        41.7569917522728,
+        65.9269661234353,
+        54.6742877660449
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 3.3519202779136865,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "5f0e17729f53b0cf4ea3c8fef0f0ff533303d9eba454fd6f53e4718aa6b6196a",
+    "solver_result_sha256": "41ced2f4c7694169200b241c71a7211fb53042c4cc2e52268ee65cf4f663f582"
+  },
+  {
+    "L": 9.677040114930971,
+    "cx": 3.6591906077915337,
+    "cy": -0.0627619033855002,
+    "id": "dec04_calibration_071",
+    "rx": 0.14856842690480807,
+    "ry": 0.1279414007239928,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_071_refined_reference",
+    "nnodes": 19868,
+    "nelems": 19356,
+    "minjac": 1.0647196431084064e-05,
+    "worker": 3,
+    "C": [
+      [
+        54.9740235277864,
+        66.05893376376815,
+        41.87993167041425
+      ],
+      [
+        66.05893376376815,
+        96.9641404773932,
+        66.11667989252936
+      ],
+      [
+        41.87993167041425,
+        66.11667989252936,
+        54.8762825588731
+      ]
+    ],
+    "reciprocity": 1.276910854677852e-15,
+    "min_eigen": 3.4218879238367075,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "6164da123cd3f59be527bb898a709c4d3eacb1bc18ae31af0a655b647155aade",
+    "solver_result_sha256": "886f41c3542ce8c1202094b9b0e2648715744ccb633deb910419dbdeee531d83"
+  },
+  {
+    "L": 8.01641884816911,
+    "cx": 4.483236695828412,
+    "cy": -0.017022207171866505,
+    "id": "dec04_calibration_072",
+    "rx": 0.26774270017093693,
+    "ry": 0.2762125387117534,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_072_extra",
+    "nnodes": 4538,
+    "nelems": 4312,
+    "minjac": 7.152686204682848e-05,
+    "worker": 3,
+    "C": [
+      [
+        32.412297598029,
+        39.1714093439814,
+        24.3228083364582
+      ],
+      [
+        39.1714093439814,
+        58.3741288397486,
+        38.5870495371329
+      ],
+      [
+        24.3228083364582,
+        38.5870495371329,
+        32.7070518086741
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 2.6119593045024128,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "e669dbb0e632bf93cd71f3191adf4f7ce871c757eae338f56f2a4d52402958ea",
+    "solver_result_sha256": "cd8d98795cb39f02958db852eeed3870b68001ab3aebf9bd40c766d36d40025c"
+  },
+  {
+    "L": 8.691814025091936,
+    "cx": 5.312874482846844,
+    "cy": 0.06476804281767072,
+    "id": "dec04_calibration_073",
+    "rx": 0.26387538659421694,
+    "ry": 0.2664700226597968,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_073_fine",
+    "nnodes": 1268,
+    "nelems": 1148,
+    "minjac": 0.000263915644593049,
+    "worker": 3,
+    "C": [
+      [
+        40.7941335256161,
+        49.4805956631746,
+        31.0982491950893
+      ],
+      [
+        49.4805956631746,
+        73.4740165237252,
+        49.3846135548479
+      ],
+      [
+        31.0982491950893,
+        49.3846135548479,
+        41.6318855414641
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 2.96529094880802,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "7374787311d3845fbc36026bd844b028cfba5b8fd1e932da4a2c332ea576726b",
+    "solver_result_sha256": "cd0b0e2e9bd34233ad2e20b75523801efbf1208c3b000e8132a3130b1f0e4889"
+  },
+  {
+    "L": 6.064779113181046,
+    "cx": 2.310717183572906,
+    "cy": 0.06495941780944454,
+    "id": "dec04_calibration_074",
+    "rx": 0.21367357112462318,
+    "ry": 0.21449647648667408,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_074_mid",
+    "nnodes": 492,
+    "nelems": 426,
+    "minjac": 0.0005309194503870346,
+    "worker": 3,
+    "C": [
+      [
+        14.7254892767918,
+        16.8373593825934,
+        10.5916120034148
+      ],
+      [
+        16.8373593825934,
+        25.6757630800952,
+        17.0696469905647
+      ],
+      [
+        10.5916120034148,
+        17.0696469905647,
+        14.5281631173351
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.4567638098072926,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "9b1c8575c4ac5f127733da53e52ea3ec1a547d2f85a9b8ac3d999c7ee0ab984a",
+    "solver_result_sha256": "3f7e9ce003fba3c8822ff64f935d8efebb0ca2a3356674b324af87ce308a79e2"
+  },
+  {
+    "L": 9.420907384267643,
+    "cx": 3.104065904424418,
+    "cy": -0.031052587273114208,
+    "id": "dec04_calibration_075",
+    "rx": 0.1644755967111581,
+    "ry": 0.12505552662657113,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_075_coarse",
+    "nnodes": 346,
+    "nelems": 284,
+    "minjac": 0.0010337066949200272,
+    "worker": 3,
+    "C": [
+      [
+        50.5415425733372,
+        60.7090428025356,
+        38.5206530779408
+      ],
+      [
+        60.7090428025356,
+        89.1797229321439,
+        60.86045233303955
+      ],
+      [
+        38.5206530779408,
+        60.86045233303955,
+        50.5277432557104
+      ]
+    ],
+    "reciprocity": 8.587547445173231e-16,
+    "min_eigen": 3.1541400807167164,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "305a0fb79ee338cff19068c67b16efa1802fe76cb40d5b1c601765c43a4326f7",
+    "solver_result_sha256": "fc533050cd31664f02e35cc37acaef0c438726f978ddd05b4a4783219c7527f9"
+  },
+  {
+    "L": 9.420907384267643,
+    "cx": 3.104065904424418,
+    "cy": -0.031052587273114208,
+    "id": "dec04_calibration_075",
+    "rx": 0.1644755967111581,
+    "ry": 0.12505552662657113,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_075_refined_reference",
+    "nnodes": 19468,
+    "nelems": 18966,
+    "minjac": 1.1774617172800688e-05,
+    "worker": 3,
+    "C": [
+      [
+        50.7863567510176,
+        60.9118101335228,
+        38.62136936534705
+      ],
+      [
+        60.9118101335228,
+        89.5097558622387,
+        61.01732929024975
+      ],
+      [
+        38.62136936534705,
+        61.01732929024975,
+        50.7174370714007
+      ]
+    ],
+    "reciprocity": 1.1297260865501821e-15,
+    "min_eigen": 3.223895073071707,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "b311dfdb87efcee4c4a4ee516547585c5b540a10be3c97681a7db0d510deeece",
+    "solver_result_sha256": "e0af52d9621981a7f8955dfd79f9b451351be850c575d9ff7b0b001668ce3a00"
+  },
+  {
+    "L": 7.578180485202051,
+    "cx": 2.307545682583869,
+    "cy": 0.058028461666385034,
+    "id": "dec04_calibration_076",
+    "rx": 0.2697610331868238,
+    "ry": 0.313320098235668,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_076_extra",
+    "nnodes": 4370,
+    "nelems": 4152,
+    "minjac": 6.507932237267862e-05,
+    "worker": 3,
+    "C": [
+      [
+        29.5928263681698,
+        33.5548770604928,
+        21.0268370673817
+      ],
+      [
+        33.5548770604928,
+        50.2672152875297,
+        33.5391738007459
+      ],
+      [
+        21.0268370673817,
+        33.5391738007459,
+        27.736780878589
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 2.4542262407447306,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "cc7d70063ff74dbd1913b5381350d54eaf4967d89390a83c4050b98b25e61977",
+    "solver_result_sha256": "5537f5b47735387d731714ed75b2111a095d26201e919e16c42a8853329c150d"
+  },
+  {
+    "L": 5.6296054703831295,
+    "cx": 3.374970733007299,
+    "cy": 0.06778180980601117,
+    "id": "dec04_calibration_077",
+    "rx": 0.18249105677638217,
+    "ry": 0.19788701410750364,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_077_fine",
+    "nnodes": 949,
+    "nelems": 858,
+    "minjac": 0.00021529298617384542,
+    "worker": 3,
+    "C": [
+      [
+        11.8441618025575,
+        13.7415118513352,
+        8.51436171759472
+      ],
+      [
+        13.7415118513352,
+        20.7937531896635,
+        13.550616832938
+      ],
+      [
+        8.51436171759472,
+        13.550616832938,
+        11.9562942928694
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.2960933299873998,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "6967a14b0ca53b8d0c9f7e90916a879c31e35985b85a06f0d1cfc2f5b09f33a2",
+    "solver_result_sha256": "59167ed647715914d9e041065e86e80ca9405ee0c6bc82b30cbe24039abdabe1"
+  },
+  {
+    "L": 8.3759641971905,
+    "cx": 2.4768530405918767,
+    "cy": -0.0073262452032262755,
+    "id": "dec04_calibration_078",
+    "rx": 0.16440831211134058,
+    "ry": 0.18059437704082093,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_078_mid",
+    "nnodes": 620,
+    "nelems": 538,
+    "minjac": 0.0005174143078771556,
+    "worker": 3,
+    "C": [
+      [
+        36.1531999282235,
+        43.0191439914182,
+        27.2481751387983
+      ],
+      [
+        43.0191439914182,
+        63.4801422250752,
+        43.1389653094139
+      ],
+      [
+        27.2481751387983,
+        43.1389653094139,
+        36.009706938998
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 2.479928933377886,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "f2c4df1c3a345a4333687e5582b970de34b6b3cd3acd0f317c19ea6703cfe953",
+    "solver_result_sha256": "4e336b3cd51cb32d221a76a80db0708cae6e172ee541a7e98e358de161b63f1b"
+  },
+  {
+    "L": 6.767660567118873,
+    "cx": 2.7640489126587977,
+    "cy": -0.0006035673354264714,
+    "id": "dec04_calibration_079",
+    "rx": 0.27733203683548446,
+    "ry": 0.21146018146263382,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_079_coarse",
+    "nnodes": 274,
+    "nelems": 224,
+    "minjac": 0.0014009364027267753,
+    "worker": 3,
+    "C": [
+      [
+        19.734879412109,
+        22.8694453196017,
+        14.4564374924006
+      ],
+      [
+        22.8694453196017,
+        34.8549364484543,
+        23.3680181423871
+      ],
+      [
+        14.4564374924006,
+        23.3680181423871,
+        19.6459233988376
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.7815058619483164,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "cb2f94cf624e392f14db727539d2e4cb4c8884ce23f61e2cdfe70837840a48e6",
+    "solver_result_sha256": "038a3bc0da02d811141f52f146de88dfc8488e3caef69a51fd34985f773bf002"
+  },
+  {
+    "L": 6.767660567118873,
+    "cx": 2.7640489126587977,
+    "cy": -0.0006035673354264714,
+    "id": "dec04_calibration_079",
+    "rx": 0.27733203683548446,
+    "ry": 0.21146018146263382,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_079_refined_reference",
+    "nnodes": 15428,
+    "nelems": 15027,
+    "minjac": 1.7812685981715054e-05,
+    "worker": 3,
+    "C": [
+      [
+        19.9435045790239,
+        22.99983969999675,
+        14.5273710565982
+      ],
+      [
+        22.99983969999675,
+        35.132589437112,
+        23.5064172566171
+      ],
+      [
+        14.5273710565982,
+        23.5064172566171,
+        19.8215621795782
+      ]
+    ],
+    "reciprocity": 2.1459389662445173e-15,
+    "min_eigen": 1.859431590239031,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "3a57a867ee3b6172e623f6d3ea7c4932a202d096f48290205cbb8556de6a9fe6",
+    "solver_result_sha256": "304b9e18edcf8f6d4c40826e7288fc8168efc7267eb14b89d8cb1e08bdbacc81"
+  },
+  {
+    "L": 6.130872443286114,
+    "cx": 2.385530708176443,
+    "cy": 0.026828202339782843,
+    "id": "dec04_calibration_080",
+    "rx": 0.2128620605231533,
+    "ry": 0.2573798995259151,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_080_extra",
+    "nnodes": 3782,
+    "nelems": 3592,
+    "minjac": 6.260426272079962e-05,
+    "worker": 3,
+    "C": [
+      [
+        15.3563428132547,
+        17.4577114110412,
+        10.9762975634991
+      ],
+      [
+        17.4577114110412,
+        26.8800131028136,
+        17.8119042787695
+      ],
+      [
+        10.9762975634991,
+        17.8119042787695,
+        15.1155328351078
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.5789715016720813,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "20465fee1e5578821f105870ad8f6789f9c83237708f44f361650c4938170d9d",
+    "solver_result_sha256": "f450b7576aa5cd3a2d3c9de247c2703b66074b26f5fd2c9e91d40aaabbf33658"
+  },
+  {
+    "L": 8.675240147184745,
+    "cx": 5.580114292181181,
+    "cy": -0.024466717012473882,
+    "id": "dec04_calibration_081",
+    "rx": 0.14186029997664568,
+    "ry": 0.15562107323859362,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_081_fine",
+    "nnodes": 1268,
+    "nelems": 1148,
+    "minjac": 0.00019906646075642696,
+    "worker": 3,
+    "C": [
+      [
+        39.8884634333253,
+        47.835042470148,
+        30.2401074310568
+      ],
+      [
+        47.835042470148,
+        70.3189144182658,
+        47.7277435228684
+      ],
+      [
+        30.2401074310568,
+        47.7277435228684,
+        39.95787381682
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 2.667085408111491,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "cf89e45e27d1a5868863969695b393e84b8fbec4a47059be5c1f20a1a73cfce7",
+    "solver_result_sha256": "e62c5f8b3c20a40299ece637d42a967706e0dc0e242567aaae62ad349e70e43d"
+  },
+  {
+    "L": 9.216847381403397,
+    "cx": 4.608382186050407,
+    "cy": 0.07049601874953515,
+    "id": "dec04_calibration_082",
+    "rx": 0.2164565942942672,
+    "ry": 0.16175047388725403,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_082_mid",
+    "nnodes": 668,
+    "nelems": 580,
+    "minjac": 0.0005073128886605239,
+    "worker": 3,
+    "C": [
+      [
+        47.7168936965641,
+        57.31432115661485,
+        36.2918443874422
+      ],
+      [
+        57.31432115661485,
+        84.2058324457421,
+        57.3143542580417
+      ],
+      [
+        36.2918443874422,
+        57.3143542580417,
+        47.7168891124299
+      ]
+    ],
+    "reciprocity": 8.495961604170022e-16,
+    "min_eigen": 3.052510505940672,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "3154b51c69ff007bf6a066416ffcd9380c3e50f3465d7276885e3df27f3356d6",
+    "solver_result_sha256": "4f49f27175760169850e17136ac9525f3153be8260ae6da0c37d39bf6dabdf9a"
+  },
+  {
+    "L": 5.637080581320847,
+    "cx": 2.7324039621518352,
+    "cy": 0.08087451605016378,
+    "id": "dec04_calibration_083",
+    "rx": 0.15250732826412652,
+    "ry": 0.14301356120487616,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_083_coarse",
+    "nnodes": 244,
+    "nelems": 199,
+    "minjac": 0.0009331108083157212,
+    "worker": 3,
+    "C": [
+      [
+        11.7214349718905,
+        13.4514772325321,
+        8.46849002902898
+      ],
+      [
+        13.4514772325321,
+        20.313517262717,
+        13.5031667307844
+      ],
+      [
+        8.46849002902898,
+        13.5031667307844,
+        11.7142084874672
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.1896063500083505,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "4d72c3e354b487054d0290026af407549ce7b141f7e4c9070e781d7419420068",
+    "solver_result_sha256": "3a5ed4f8fe42261ada03f3575ee53ef2e034fac1e5640e17b937aac5c508d9c8"
+  },
+  {
+    "L": 5.637080581320847,
+    "cx": 2.7324039621518352,
+    "cy": 0.08087451605016378,
+    "id": "dec04_calibration_083",
+    "rx": 0.15250732826412652,
+    "ry": 0.14301356120487616,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_083_refined_reference",
+    "nnodes": 13668,
+    "nelems": 13311,
+    "minjac": 1.0677201084297393e-05,
+    "worker": 3,
+    "C": [
+      [
+        11.8730131459466,
+        13.5379765917896,
+        8.52595184914946
+      ],
+      [
+        13.5379765917896,
+        20.4752801838423,
+        13.5924551104332
+      ],
+      [
+        8.52595184914946,
+        13.5924551104332,
+        11.864965004862
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.2505244596036091,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "ec8d7f5b056c968585e78392f0dc83b35f7a9e156c0f63b8eb8817d8c45adf7a",
+    "solver_result_sha256": "6aabd87737560857a2941f1fb847c7e2c99fec488b6a4147c5180a554c340934"
+  },
+  {
+    "L": 6.497415753947031,
+    "cx": 4.243993135677068,
+    "cy": -0.07123187858253806,
+    "id": "dec04_calibration_084",
+    "rx": 0.21189457538480794,
+    "ry": 0.20439457610517853,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_084_extra",
+    "nnodes": 3950,
+    "nelems": 3752,
+    "minjac": 5.563620407240017e-05,
+    "worker": 3,
+    "C": [
+      [
+        17.6319701220247,
+        20.7938478067347,
+        12.9834665387674
+      ],
+      [
+        20.7938478067347,
+        31.1014837908462,
+        20.6035317125074
+      ],
+      [
+        12.9834665387674,
+        20.6035317125074,
+        17.9012336173348
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.6413475669077244,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "f6a0ac23014eb7eac0c6a118804be51f1509933b3b564320882ffd6d469f20aa",
+    "solver_result_sha256": "5a34a884b0ff4509cc55de9d2c43aaf818ab5e161573a808e8b8dc81f496558f"
+  },
+  {
+    "L": 6.9211041580093005,
+    "cx": 2.407745896709384,
+    "cy": -0.005733474050254139,
+    "id": "dec04_calibration_085",
+    "rx": 0.30966770146863926,
+    "ry": 0.29222334653360316,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_085_fine",
+    "nnodes": 1092,
+    "nelems": 988,
+    "minjac": 0.000315449206046454,
+    "worker": 3,
+    "C": [
+      [
+        22.150929295412,
+        24.986295241298052,
+        15.7312390251947
+      ],
+      [
+        24.986295241298052,
+        38.6954069970125,
+        25.7180123894293
+      ],
+      [
+        15.7312390251947,
+        25.7180123894293,
+        21.4043244941944
+      ]
+    ],
+    "reciprocity": 1.9624425930758672e-15,
+    "min_eigen": 2.142531519089621,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "d3cb12db48174f2586004b1c69b4c4f67a4fe5f85fdde94017df7480c4696c9b",
+    "solver_result_sha256": "f751ec7626b469f1ae2257e88a57304db2010dffc99f80f5a57e64bc2fbd01f6"
+  },
+  {
+    "L": 6.319844839978506,
+    "cx": 4.105689882674406,
+    "cy": 0.0684368312931549,
+    "id": "dec04_calibration_086",
+    "rx": 0.15762461209792716,
+    "ry": 0.15118545331789665,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_086_mid",
+    "nnodes": 508,
+    "nelems": 440,
+    "minjac": 0.00044190239063565055,
+    "worker": 3,
+    "C": [
+      [
+        16.1423842609271,
+        18.9265862417844,
+        11.8753818583167
+      ],
+      [
+        18.9265862417844,
+        28.2183124578958,
+        18.82430027567025
+      ],
+      [
+        11.8753818583167,
+        18.82430027567025,
+        16.2465003442673
+      ]
+    ],
+    "reciprocity": 2.556561107996821e-15,
+    "min_eigen": 1.447364611424724,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "4fd12257d923aa464ed171d2306298479eadeb9ce38003ac8abff7b7a0b901bc",
+    "solver_result_sha256": "1f16a6df6cd248aa5a2aacb6be1e45e92aaef3ade5d6e535de2ab8f33e9e3759"
+  },
+  {
+    "L": 8.550174245625644,
+    "cx": 2.7468887094878687,
+    "cy": -0.024066748996906643,
+    "id": "dec04_calibration_087",
+    "rx": 0.1260697864265376,
+    "ry": 0.12731609394519833,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_087_coarse",
+    "nnodes": 322,
+    "nelems": 264,
+    "minjac": 0.0009522639896502865,
+    "worker": 3,
+    "C": [
+      [
+        38.0935443051896,
+        45.5427429061862,
+        28.87629353172425
+      ],
+      [
+        45.5427429061862,
+        67.0451468073718,
+        45.6603404186022
+      ],
+      [
+        28.87629353172425,
+        45.6603404186022,
+        38.0825229864758
+      ]
+    ],
+    "reciprocity": 1.0670420872509739e-15,
+    "min_eigen": 2.5138191125651956,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "1326dbffb41b678cf424b9f559dd924ecd93210d6b5513aff67c2b16dcc36d86",
+    "solver_result_sha256": "82ab2bb6fe9f0818e4a433875dcc481ea01e18c624ad5a228f95be5ee5172573"
+  },
+  {
+    "L": 8.550174245625644,
+    "cx": 2.7468887094878687,
+    "cy": -0.024066748996906643,
+    "id": "dec04_calibration_087",
+    "rx": 0.1260697864265376,
+    "ry": 0.12731609394519833,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_087_refined_reference",
+    "nnodes": 18108,
+    "nelems": 17640,
+    "minjac": 1.0339555506838665e-05,
+    "worker": 3,
+    "C": [
+      [
+        38.3012127930198,
+        45.7177648139625,
+        28.9630822856575
+      ],
+      [
+        45.7177648139625,
+        67.3365649252561,
+        45.79625095046215
+      ],
+      [
+        28.9630822856575,
+        45.79625095046215,
+        38.2520598584721
+      ]
+    ],
+    "reciprocity": 1.0629281271833803e-15,
+    "min_eigen": 2.5774667283213897,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "72fd641a38e91757efe837144edd172a3cc13d729d396b27cabd97db746cc841",
+    "solver_result_sha256": "f4ead4d5cb94955c4e7218632a77e28aac4f59568cf1aac2c72c7ca3892390d8"
+  },
+  {
+    "L": 5.566591406719254,
+    "cx": 2.3932993377282386,
+    "cy": -0.03104403113628193,
+    "id": "dec04_calibration_088",
+    "rx": 0.23192783918152343,
+    "ry": 0.21027602489063438,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_088_extra",
+    "nnodes": 3551,
+    "nelems": 3372,
+    "minjac": 6.288293152166616e-05,
+    "worker": 3,
+    "C": [
+      [
+        11.6214091105862,
+        13.01889328879755,
+        8.18818900168605
+      ],
+      [
+        13.01889328879755,
+        20.2988645972007,
+        13.3842843383919
+      ],
+      [
+        8.18818900168605,
+        13.3842843383919,
+        11.5579725834642
+      ]
+    ],
+    "reciprocity": 3.617856321779797e-15,
+    "min_eigen": 1.3464316501985119,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "2d6e3c73fe1b5d020e56135a5e59b3d0985f2a9eb947e9d2de2f38e1f8cdba6b",
+    "solver_result_sha256": "5770fcdb855e1fc6eb7d9f83389535fb1044bbf50841929eb076f870be1a6882"
+  },
+  {
+    "L": 5.2491791915785395,
+    "cx": 1.549843751478038,
+    "cy": -0.0012502814767313985,
+    "id": "dec04_calibration_089",
+    "rx": 0.18754385983404584,
+    "ry": 0.24826992374803158,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_089_fine",
+    "nnodes": 905,
+    "nelems": 818,
+    "minjac": 0.00025420709996565083,
+    "worker": 3,
+    "C": [
+      [
+        10.0041145969724,
+        11.0449534694225,
+        6.93646938380536
+      ],
+      [
+        11.0449534694225,
+        17.1726741148905,
+        11.2753391158586
+      ],
+      [
+        6.93646938380536,
+        11.2753391158586,
+        9.82146757261887
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.2090745609786402,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "63bf2f77a443a12913f3f33c2e7a411963d27a4023fd685946aa4050be653cd2",
+    "solver_result_sha256": "13321b887abc22e75b121f29343cb85def61c091d66bebdd7273f09bed7fcc58"
+  },
+  {
+    "L": 5.989918520225254,
+    "cx": 2.702408036948852,
+    "cy": 0.039642669306413164,
+    "id": "dec04_calibration_090",
+    "rx": 0.17629136344841978,
+    "ry": 0.22606460438661952,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_090_mid",
+    "nnodes": 492,
+    "nelems": 426,
+    "minjac": 0.0005158699108263469,
+    "worker": 3,
+    "C": [
+      [
+        14.0838931407382,
+        16.169094930883,
+        10.1876989674634
+      ],
+      [
+        16.169094930883,
+        24.6554948475162,
+        16.4090642164327
+      ],
+      [
+        10.1876989674634,
+        16.4090642164327,
+        14.0305492617272
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.4052826779735932,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "a5590ccd3eeb41565cee7b4bb5b9076b6c8a6b1cf4dd48c7aa91430a8c913a32",
+    "solver_result_sha256": "3163acae11cc1929a7685e9501b46b9039c4cef021a075bd04ec14bb339cf7ea"
+  },
+  {
+    "L": 6.2995540819857005,
+    "cx": 2.416242943498407,
+    "cy": 0.009383332697711199,
+    "id": "dec04_calibration_091",
+    "rx": 0.17437474319720248,
+    "ry": 0.19327363624867022,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_091_coarse",
+    "nnodes": 262,
+    "nelems": 214,
+    "minjac": 0.001170547010320947,
+    "worker": 3,
+    "C": [
+      [
+        16.0026932488178,
+        18.5369797486595,
+        11.706154545613
+      ],
+      [
+        18.5369797486595,
+        27.9842422274428,
+        18.75621745033785
+      ],
+      [
+        11.706154545613,
+        18.75621745033785,
+        15.9483383273764
+      ]
+    ],
+    "reciprocity": 2.5864313559047815e-15,
+    "min_eigen": 1.4563723816672567,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "9ea1b4567c4be6d375c4352020e6671084240b19927f304daa7bdb65be8481b1",
+    "solver_result_sha256": "3823aefdd1f1ebce90796d2e398770da6a2f7bf2c9e10b68915dffe9598deb0a"
+  },
+  {
+    "L": 6.2995540819857005,
+    "cx": 2.416242943498407,
+    "cy": 0.009383332697711199,
+    "id": "dec04_calibration_091",
+    "rx": 0.17437474319720248,
+    "ry": 0.19327363624867022,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_091_refined_reference",
+    "nnodes": 14668,
+    "nelems": 14286,
+    "minjac": 1.3843146426077532e-05,
+    "worker": 3,
+    "C": [
+      [
+        16.1891024643334,
+        18.6622323745436,
+        11.772004095641
+      ],
+      [
+        18.6622323745436,
+        28.2255856622448,
+        18.87371194221445
+      ],
+      [
+        11.772004095641,
+        18.87371194221445,
+        16.1098335327829
+      ]
+    ],
+    "reciprocity": 2.5665562433182617e-15,
+    "min_eigen": 1.524920486849748,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "a07fc4d7dc9b54192251b04d798036415f844f2980f53d1c06f868ec76c53beb",
+    "solver_result_sha256": "862991616bb59f9bd8dc8e8d1f8cccdf578d4f2b49da30d0c05f5b2fba08fc17"
+  },
+  {
+    "L": 7.110789867967489,
+    "cx": 4.004875288151489,
+    "cy": -0.07817124630949988,
+    "id": "dec04_calibration_092",
+    "rx": 0.15269695427267613,
+    "ry": 0.13761992163557923,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_092_extra",
+    "nnodes": 4181,
+    "nelems": 3972,
+    "minjac": 4.327820070772243e-05,
+    "worker": 3,
+    "C": [
+      [
+        22.5993694519502,
+        26.7673587910291,
+        16.8430201072699
+      ],
+      [
+        26.7673587910291,
+        39.6968702654719,
+        26.6681779227983
+      ],
+      [
+        16.8430201072699,
+        26.6681779227983,
+        22.6427769176864
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.7946152771238537,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "554285040e3df4f6e58fc856a1db1556013983a2135564c48bfd16d7727645b8",
+    "solver_result_sha256": "3f069f03c695c23000da46be95b0ca8da7ce1514a55a8fbaf3b1d2fafc28aea1"
+  },
+  {
+    "L": 8.893051755497869,
+    "cx": 5.267050572043398,
+    "cy": -0.04716882412540245,
+    "id": "dec04_calibration_093",
+    "rx": 0.24689353717887633,
+    "ry": 0.2552306598595441,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_093_fine",
+    "nnodes": 1290,
+    "nelems": 1168,
+    "minjac": 0.0002652088704624326,
+    "worker": 3,
+    "C": [
+      [
+        43.3926020595625,
+        52.5258992927298,
+        33.007350093844
+      ],
+      [
+        52.5258992927298,
+        77.729262196628,
+        52.2705270290418
+      ],
+      [
+        33.007350093844,
+        52.2705270290418,
+        43.8783634573265
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 3.069917883505895,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "1627824218fe63c764eddf8feb3da11392413c848da0f0859be0a822ebf5e560",
+    "solver_result_sha256": "97c1394d8be2330def2b3b46c1b4f58f28b06a6c561f0ae6ad2537d9bc13e5bb"
+  },
+  {
+    "L": 8.089946898554444,
+    "cx": 3.9396560232851945,
+    "cy": -0.07250112794943657,
+    "id": "dec04_calibration_094",
+    "rx": 0.3214466289684283,
+    "ry": 0.24703604602656015,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_094_mid",
+    "nnodes": 604,
+    "nelems": 524,
+    "minjac": 0.0006085792004256451,
+    "worker": 3,
+    "C": [
+      [
+        33.5070504005686,
+        40.1146670112865,
+        25.0859435295004
+      ],
+      [
+        40.1146670112865,
+        60.1495256244302,
+        40.3064981539368
+      ],
+      [
+        25.0859435295004,
+        40.3064981539368,
+        33.4308684721127
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 2.477738349407806,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "1b732cc1482d7326ec0a7270fb4edbd1413c99bcddd741509a63eaaf68024544",
+    "solver_result_sha256": "229d52f8cc0b1212ff22d9f1d94691137b6af01926d45c50cadd818441c55668"
+  },
+  {
+    "L": 5.1766187143716715,
+    "cx": 2.4494918351529256,
+    "cy": -0.008777421359926816,
+    "id": "dec04_calibration_095",
+    "rx": 0.3901212531032253,
+    "ry": 0.31447168330918884,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_095_coarse",
+    "nnodes": 232,
+    "nelems": 189,
+    "minjac": 0.0014655888225180464,
+    "worker": 3,
+    "C": [
+      [
+        10.2884957942231,
+        10.7407266441955,
+        6.54354318166065
+      ],
+      [
+        10.7407266441955,
+        18.1893289783864,
+        11.590403072611
+      ],
+      [
+        6.54354318166065,
+        11.590403072611,
+        10.1715553042435
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.5757152629797448,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "9430d4fefecd5ba0a759a3bd3b1ec294f443326b2009b5cca99cfa5e82dfeb51",
+    "solver_result_sha256": "ec8a34e04b6197cf1be422a07d78ab5438be7b938aeef8103643e06855f720b7"
+  },
+  {
+    "L": 5.1766187143716715,
+    "cx": 2.4494918351529256,
+    "cy": -0.008777421359926816,
+    "id": "dec04_calibration_095",
+    "rx": 0.3901212531032253,
+    "ry": 0.31447168330918884,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_095_refined_reference",
+    "nnodes": 12988,
+    "nelems": 12648,
+    "minjac": 2.051131841268687e-05,
+    "worker": 3,
+    "C": [
+      [
+        10.5264221806433,
+        10.8074542637683,
+        6.588931844826595
+      ],
+      [
+        10.8074542637683,
+        18.5946319986533,
+        11.7671195764124
+      ],
+      [
+        6.588931844826595,
+        11.7671195764124,
+        10.4081115862489
+      ]
+    ],
+    "reciprocity": 4.4212567378033016e-16,
+    "min_eigen": 1.7227791048179961,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "455a399e57f2d527f40fbee228ad9cd73fe6e204182fd982dd5aaad3bf799e5b",
+    "solver_result_sha256": "0b14d5340d0212f76541f6bd9cdcef1c0513ca2a6ae80218925823e6aa8111f2"
+  },
+  {
+    "L": 8.049683615407192,
+    "cx": 4.092419733064343,
+    "cy": 0.06906366520889486,
+    "id": "dec04_calibration_096",
+    "rx": 0.25323615431766466,
+    "ry": 0.2659873170937843,
+    "split": "calibration",
+    "level": "extra",
+    "tag": "dec04_calibration_096_extra",
+    "nnodes": 4559,
+    "nelems": 4332,
+    "minjac": 6.288182371385825e-05,
+    "worker": 3,
+    "C": [
+      [
+        33.0905563943098,
+        39.5577116597882,
+        24.8892235513545
+      ],
+      [
+        39.5577116597882,
+        58.5918516444551,
+        39.4162232138921
+      ],
+      [
+        24.8892235513545,
+        39.4162232138921,
+        33.1472746123115
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 2.454804379074919,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "98acb83ddfbfabc37108da504e9345151ddcfbc82f63cd79a92e188d53eaa95d",
+    "solver_result_sha256": "7a31e449b785320d3acc306b86ec03d2bbae9e69eb060d9bbe2eceb61b122524"
+  },
+  {
+    "L": 7.00246107919446,
+    "cx": 3.740541505366544,
+    "cy": -0.06330291741321661,
+    "id": "dec04_calibration_097",
+    "rx": 0.239628072273318,
+    "ry": 0.26266870847655566,
+    "split": "calibration",
+    "level": "fine",
+    "tag": "dec04_calibration_097_fine",
+    "nnodes": 1092,
+    "nelems": 988,
+    "minjac": 0.00025428626309832416,
+    "worker": 3,
+    "C": [
+      [
+        22.1345259063478,
+        26.5149178958193,
+        16.416453813722
+      ],
+      [
+        26.5149178958193,
+        39.7820650692975,
+        26.21449992862745
+      ],
+      [
+        16.416453813722,
+        26.21449992862745,
+        22.2810544612177
+      ]
+    ],
+    "reciprocity": 1.8332924336724246e-15,
+    "min_eigen": 1.9029159134277651,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "54827ca9c5e6eb1b7cc3bcc8e6f0eea91e07490897c6712caad7ee887c1db9db",
+    "solver_result_sha256": "a86f6390a5aa71af763db582415ceeb9c6fb85fa2225ab8db369d1a3540fdcb4"
+  },
+  {
+    "L": 5.14362393459251,
+    "cx": 3.8763503378787743,
+    "cy": -0.021862164244229352,
+    "id": "dec04_calibration_098",
+    "rx": 0.1137554271050805,
+    "ry": 0.13693623400040825,
+    "split": "calibration",
+    "level": "mid",
+    "tag": "dec04_calibration_098_mid",
+    "nnodes": 444,
+    "nelems": 384,
+    "minjac": 0.00040814036259143765,
+    "worker": 3,
+    "C": [
+      [
+        9.15101269754266,
+        10.3894152383828,
+        6.53255634507959
+      ],
+      [
+        10.3894152383828,
+        15.7311004289386,
+        10.4053426998701
+      ],
+      [
+        6.53255634507959,
+        10.4053426998701,
+        9.25013361242013
+      ]
+    ],
+    "reciprocity": 0.0,
+    "min_eigen": 1.0275535595305691,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "1f431594ba5c4b9c963dabc973e948e16f53449f5e8417fb1c3c4be25bfe85d3",
+    "solver_result_sha256": "d1eda6fe1beab9da0ca01247933efdd8ce3bb48f75f3a1f43c1e0b93c24ccfbf"
+  },
+  {
+    "L": 8.460905661565612,
+    "cx": 4.316532496038469,
+    "cy": -0.05899004778167674,
+    "id": "dec04_calibration_099",
+    "rx": 0.26969213748150667,
+    "ry": 0.2615945584920507,
+    "split": "calibration",
+    "level": "coarse",
+    "tag": "dec04_calibration_099_coarse",
+    "nnodes": 322,
+    "nelems": 264,
+    "minjac": 0.001267431621982005,
+    "worker": 3,
+    "C": [
+      [
+        37.7404690276487,
+        45.57347752605085,
+        28.522812429967
+      ],
+      [
+        45.57347752605085,
+        67.6773408155871,
+        45.4480872840983
+      ],
+      [
+        28.522812429967,
+        45.4480872840983,
+        37.8071516201516
+      ]
+    ],
+    "reciprocity": 1.0681535944424388e-15,
+    "min_eigen": 2.6201967585400063,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "3a5e8e8782a9a476fd19db12be5d77d588f7decd291d5e3dcccd0ec5c80398f4",
+    "solver_result_sha256": "c96e784f79baeef5a1f0db584c9d63c57cc5c655d7cfe5266ac0407cc45e8559"
+  },
+  {
+    "L": 8.460905661565612,
+    "cx": 4.316532496038469,
+    "cy": -0.05899004778167674,
+    "id": "dec04_calibration_099",
+    "rx": 0.26969213748150667,
+    "ry": 0.2615945584920507,
+    "split": "calibration",
+    "level": "refined_reference",
+    "tag": "dec04_calibration_099_refined_reference",
+    "nnodes": 17988,
+    "nelems": 17523,
+    "minjac": 1.6527345081494138e-05,
+    "worker": 3,
+    "C": [
+      [
+        38.0482918724602,
+        45.9182418848473,
+        28.69706150420525
+      ],
+      [
+        45.9182418848473,
+        68.317185325959,
+        45.7794902723682
+      ],
+      [
+        28.69706150420525,
+        45.7794902723682,
+        38.1149132666589
+      ]
+    ],
+    "reciprocity": 1.0597195324322395e-15,
+    "min_eigen": 2.701988663039989,
+    "solver_source_attempt": "calibration_retry_worker03",
+    "solver_input_sha256": "89d5026d8dc29a8aaa1afb934ae32dc739b6696551e8815c88f97e7997a46ffc",
+    "solver_result_sha256": "cf82d8b2d1c1f29c2e7cbb5820033bce418f31f5c053c912887a52359aca2ea6"
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "acquisition": {
+    "actual_rhs_per_geometry": 9,
+    "formulation": "p1",
+    "levels": [
+      "coarse",
+      "mid",
+      "fine"
+    ],
+    "purpose": "online_operator_acquisition",
+    "rhs": "basis"
+  },
+  "actual_rhs_requested": 9,
+  "amortized_wall_seconds_per_geometry": 3.5880621999967843,
+  "directory": "048_single_r1_three_mesh",
+  "failures": [],
+  "fem_workflow_wall_seconds": 3.5880621999967843,
+  "geometry_ids": [
+    "dec04_selection_059"
+  ],
+  "index": 48,
+  "inference": {
+    "three_mesh": {
+      "adapter_call_seconds": 0.10437700001057237,
+      "complete_inference_wall_seconds": 1.4155392000102438,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 9,
+        "field_reconstruction_claim": false,
+        "model_key": "three_mesh__three_mesh_equivariant",
+        "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+        "model_refit": false,
+        "raw_label_archives_opened": false,
+        "required_FE_levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 5.003601400007028,
+      "worker_seconds": 0.12192959999083541
+    }
+  },
+  "levels": [
+    "coarse",
+    "mid",
+    "fine"
+  ],
+  "mode": "single",
+  "repetition": 1,
+  "requested_records": 3,
+  "status": "complete",
+  "successful_records": 3,
+  "workers": 1,
+  "workflow": "three_mesh"
+}

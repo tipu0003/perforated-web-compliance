@@ -1,0 +1,90 @@
+{
+  "family": "shell3d",
+  "stage": "test",
+  "operators": 576,
+  "basis_solves": 3456,
+  "workers": 4,
+  "cores_per_worker": 2,
+  "elapsed_seconds": 3327.0035268999927,
+  "plan_sha256": "9a00188bca32eb4efe5b0d063e50912f64a3ce70cd30c9169bf2f88f86507a42",
+  "record_sha256": "4c805468e2931bd8b9b881e7d4e32eafc4459c10aec6c14feee7ecb6cc83f3f9",
+  "worker_status": [
+    {
+      "requested": 144,
+      "successful": 144,
+      "returncode": 0,
+      "errors": [
+        "0"
+      ],
+      "warnings": [
+        "0"
+      ],
+      "run_completed": true,
+      "literal_error_markers": 0,
+      "solver_ok": true,
+      "failed": [],
+      "wall_seconds": 3166.0668672000174,
+      "cores": 2,
+      "processes": 1,
+      "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+    },
+    {
+      "requested": 144,
+      "successful": 144,
+      "returncode": 0,
+      "errors": [
+        "0"
+      ],
+      "warnings": [
+        "0"
+      ],
+      "run_completed": true,
+      "literal_error_markers": 0,
+      "solver_ok": true,
+      "failed": [],
+      "wall_seconds": 3206.741079999978,
+      "cores": 2,
+      "processes": 1,
+      "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+    },
+    {
+      "requested": 144,
+      "successful": 144,
+      "returncode": 0,
+      "errors": [
+        "0"
+      ],
+      "warnings": [
+        "0"
+      ],
+      "run_completed": true,
+      "literal_error_markers": 0,
+      "solver_ok": true,
+      "failed": [],
+      "wall_seconds": 3237.5911983000115,
+      "cores": 2,
+      "processes": 1,
+      "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+    },
+    {
+      "requested": 144,
+      "successful": 144,
+      "returncode": 0,
+      "errors": [
+        "0"
+      ],
+      "warnings": [
+        "0"
+      ],
+      "run_completed": true,
+      "literal_error_markers": 0,
+      "solver_ok": true,
+      "failed": [],
+      "wall_seconds": 3154.8735727000167,
+      "cores": 2,
+      "processes": 1,
+      "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+    }
+  ],
+  "timing_scope": "Campaign elapsed time under the recorded workstation load, not an idle matched speedup benchmark."
+}

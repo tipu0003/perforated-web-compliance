@@ -1,0 +1,14 @@
+{
+  "gate_id": "reported_statistics_reproduction",
+  "status": "passed",
+  "completed": true,
+  "saved_metrics_match": true,
+  "timing_summary_rows_recomputed": 122,
+  "all_timing_repetitions_retained": true,
+  "evidence_sha256": {
+    "shell3d/independent_confirmation_review.json": "cb1a444d042ce6b59863f3ef7b6022bdf06e947793d17992ae03e6ae3fe87ad6",
+    "verification/independent_timing_statistics_review.json": "8f2ba344951387b9ca5e2c3fcb23cef1e6fe1aa1b09588a755bc5ff002ca5125",
+    "verification/saved_statistics_review_v1.json": "4f0a02e3736a8253164ec9f6e9b67415c4780c011c20e3d42079f2a254a3d928",
+    "verification/timing_performance_warning_review_v2.json": "20d33faba3f693f8dd959546967f69415c4df0e7a8af45003fbabde41874e5e2"
+  }
+}

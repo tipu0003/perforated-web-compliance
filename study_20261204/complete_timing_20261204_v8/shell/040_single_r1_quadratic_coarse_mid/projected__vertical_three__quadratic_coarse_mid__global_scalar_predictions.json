@@ -1,0 +1,95 @@
+{
+  "C": [
+    [
+      [
+        43.02879892701221,
+        17.14228700661667,
+        6.350698145741986,
+        -6.231201948218609,
+        -7.864861629040886,
+        -5.096789528813289
+      ],
+      [
+        17.14228700661667,
+        50.86083585796164,
+        17.252411950290707,
+        -7.823118879578707,
+        -11.244202676529572,
+        -7.819589871205121
+      ],
+      [
+        6.350698145741986,
+        17.252411950290707,
+        43.21694078580788,
+        -5.0942363922982885,
+        -7.855031437910862,
+        -6.2230754295514945
+      ],
+      [
+        -6.231201948218609,
+        -7.823118879578707,
+        -5.0942363922982885,
+        72.66190985950358,
+        87.87092396160318,
+        55.664830699537944
+      ],
+      [
+        -7.864861629040886,
+        -11.244202676529572,
+        -7.855031437910862,
+        87.87092396160318,
+        128.3305607846681,
+        87.87063630208752
+      ],
+      [
+        -5.096789528813289,
+        -7.819589871205121,
+        -6.2230754295514945,
+        55.664830699537944,
+        87.87063630208752,
+        72.66188373028727
+      ]
+    ]
+  ],
+  "adapter_call_seconds": 0.09678009999333881,
+  "ids": [
+    "shell_selection_0001"
+  ],
+  "minimum_eigenvalues": [
+    4.058843586307434
+  ],
+  "model_metadata": {
+    "actual_input_rhs_per_geometry": 12,
+    "archived_benchmark_reference_loads": 6,
+    "campaign_three_rhs_budget_claim": false,
+    "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+    "formulation_identity_preserved": true,
+    "partial_lock_sha256": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+    "partial_route": {
+      "centers": 128,
+      "family": "global_scalar",
+      "pair": "quadratic_coarse_mid",
+      "required_FE_levels": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "selection_key": "vertical_three__quadratic_coarse_mid__global_scalar",
+      "strategy": "vertical_three",
+      "study": "projected"
+    },
+    "production_training_reference_loads": 3,
+    "query_cohort_ids": [
+      "shell_selection_0001"
+    ],
+    "raw_label_archives_opened": false,
+    "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+    "reference_operator_read": false,
+    "required_FE_levels": [
+      "quadratic_coarse",
+      "quadratic_mid"
+    ],
+    "risk_policy": "none"
+  },
+  "nonpositive_operator_count": 0,
+  "nonsymmetric_operator_count": 0
+}

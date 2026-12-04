@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "merged_utc": "2026-12-04T10:13:57.128101+00:00",
+  "stage": "development",
+  "reference_level": "quadratic_reference",
+  "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+  "geometry_count": 320,
+  "operator_count": 2240,
+  "original_p1_preserved": "records_p1.json",
+  "input_sha256": {
+    "shell3d\\development\\records_p1.json": "3899336c50dbb8744e604bf1d79adc6c9c995f7406277eaf3e4c5d3703367008",
+    "quadratic_baseline\\q8_development\\records.json": "c23c486b00a82e72b15a8785565d63aebd22cd8342b66eb25eaa09ee47d739c9",
+    "quadratic_baseline\\q8_development\\execution_plan.json": "b93158b8d86c2e9684173abe7716fe9e28e41726050244a0bed12df9948d4556",
+    "quadratic_baseline\\q8_development\\summary.json": "4da3560f346f2a16571a4e7aa546e52343a1cf3a7570f286eb77fa67ce2c2811",
+    "quadratic_baseline\\target_decision.json": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+    "shell3d\\designs_locked_v2.json": "493811214fe56e996a85146dd348b73c488010570ebb2746f470382736992f79",
+    "shell3d\\calibration_generation_validation.json": "caf7ba7fc66b815782bc89d25fff89c3432505b219a87e45b6c85e136410a043",
+    "shell3d\\development\\worker_00\\status.json": "9dfe59a2bd9f29b0d51cba67e95631ac3eece1b2a423e90c90b2b7b042637e8d",
+    "shell3d\\development\\worker_01\\status.json": "e184be2749c5caa5bf03b530aef155b4439483900845f56bb58198810f32e7b4",
+    "shell3d\\development\\worker_02\\status.json": "c3ac23f3173dd5cdfab2e47bdb8ebac7f82fa8dd7f0ceaba588622b116c1ead9",
+    "shell3d\\development\\worker_03\\status.json": "20c8fc4cc9f99d73b1caf969607d9f107adfd378d49dc91b0eaa836cf92683f7",
+    "quadratic_baseline\\q8_development\\worker_00\\status.json": "804dd5876eb1a6b86e59d043e45867272f9e217e3daea2d7d27c0c101d782647",
+    "quadratic_baseline\\q8_development\\worker_01\\status.json": "882da99743ea90329709a9fb74c859bbb45bc0f66f01490143b99496e4f7111f",
+    "quadratic_baseline\\q8_development\\worker_02\\status.json": "7b3311c17de7b2618291a624012dee5086c23acbdb5bb082286bb88b26538aa4",
+    "quadratic_baseline\\q8_development\\worker_03\\status.json": "27d5e124f9da574893706e707d8f55b37b5358cf5d24140dea6ed70155e61e18"
+  },
+  "intended_label_role": "fit and selection",
+  "scope": "Data assembly and integrity checks only; no prediction or model selection",
+  "merged_records_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507"
+}

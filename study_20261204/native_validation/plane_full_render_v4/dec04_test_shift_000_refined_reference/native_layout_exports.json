@@ -1,0 +1,167 @@
+[
+  {
+    "slug": "mesh",
+    "title": "Perforated plate mesh",
+    "native_command": "EPLOT",
+    "field_origin": "ANSYS PLANE182 finite-element result",
+    "deformation_scale": 0,
+    "file": "native000.png",
+    "sha256": "9451ff6ea5a494ac888afa4960f93afe94fe0e1bed753aeb631f10d18f7de41f",
+    "width": 3210,
+    "height": 2410,
+    "content_bounds_with_padding_pixels": [
+      281,
+      961,
+      2727,
+      1448
+    ],
+    "suggested_trim_fraction": {
+      "left": 0.08753894080996885,
+      "bottom": 0.3991701244813278,
+      "right": 0.15046728971962617,
+      "top": 0.39875518672199173
+    },
+    "native_png_unchanged": true
+  },
+  {
+    "slug": "opening_mesh",
+    "title": "Mesh near the opening",
+    "native_command": "EPLOT",
+    "field_origin": "ANSYS PLANE182 finite-element result",
+    "deformation_scale": 0,
+    "file": "native001.png",
+    "sha256": "8148e8295532dd2b92b8684f6fe3cfd8b7c534b079cb27477caa243adb4ed117",
+    "width": 3210,
+    "height": 2410,
+    "content_bounds_with_padding_pixels": [
+      222,
+      330,
+      2666,
+      2079
+    ],
+    "suggested_trim_fraction": {
+      "left": 0.0691588785046729,
+      "bottom": 0.13734439834024897,
+      "right": 0.16947040498442367,
+      "top": 0.13692946058091288
+    },
+    "native_png_unchanged": true
+  },
+  {
+    "slug": "load1_UY",
+    "title": "Vertical displacement (m): load 1",
+    "native_command": "PLNSOL,U,Y",
+    "field_origin": "ANSYS PLANE182 finite-element result",
+    "load": 1,
+    "units": "m",
+    "contour_limits": [
+      -0.00055,
+      0.00055
+    ],
+    "deformation_scale": 0,
+    "file": "native002.png",
+    "sha256": "749a7f90e4749edfa67355eb885d1874c4d2bbd3036b3425e369604ad38e87ed",
+    "width": 3210,
+    "height": 2410,
+    "content_bounds_with_padding_pixels": [
+      400,
+      1034,
+      2719,
+      1608
+    ],
+    "suggested_trim_fraction": {
+      "left": 0.12461059190031153,
+      "bottom": 0.33278008298755185,
+      "right": 0.1529595015576324,
+      "top": 0.42904564315352695
+    },
+    "native_png_unchanged": true
+  },
+  {
+    "slug": "load1_VM",
+    "title": "von Mises stress (Pa): load 1",
+    "native_command": "PLNSOL,S,EQV",
+    "field_origin": "ANSYS PLANE182 finite-element result",
+    "load": 1,
+    "units": "Pa",
+    "stress_definition": "native nodal-averaged equivalent stress",
+    "contour_limits": [
+      0,
+      22000000.0
+    ],
+    "deformation_scale": 0,
+    "file": "native003.png",
+    "sha256": "4c21e60ad11179096cca215a9bbf4b5570fe876f47a9bfa241b1873c113d7625",
+    "width": 3210,
+    "height": 2410,
+    "content_bounds_with_padding_pixels": [
+      400,
+      1034,
+      2718,
+      1608
+    ],
+    "suggested_trim_fraction": {
+      "left": 0.12461059190031153,
+      "bottom": 0.33278008298755185,
+      "right": 0.15327102803738318,
+      "top": 0.42904564315352695
+    },
+    "native_png_unchanged": true
+  },
+  {
+    "slug": "load1_opening_VM",
+    "title": "Opening stress (Pa): load 1",
+    "native_command": "PLNSOL,S,EQV",
+    "field_origin": "ANSYS PLANE182 finite-element result",
+    "load": 1,
+    "units": "Pa",
+    "contour_limits": [
+      0,
+      22000000.0
+    ],
+    "deformation_scale": 0,
+    "file": "native004.png",
+    "sha256": "d7d3ed604dd2b04aadc57a76120254671e5d200a15a83b0c02ae2c41b43b9047",
+    "width": 3210,
+    "height": 2410,
+    "content_bounds_with_padding_pixels": [
+      340,
+      614,
+      2658,
+      2184
+    ],
+    "suggested_trim_fraction": {
+      "left": 0.1059190031152648,
+      "bottom": 0.0937759336099585,
+      "right": 0.17196261682242991,
+      "top": 0.25477178423236513
+    },
+    "native_png_unchanged": true
+  },
+  {
+    "slug": "load1_deformation",
+    "title": "Deformed shape, 300x magnification",
+    "native_command": "PLDISP,2",
+    "field_origin": "ANSYS PLANE182 finite-element result",
+    "load": 1,
+    "deformation_scale": 300.0,
+    "includes_undeformed_outline": true,
+    "file": "native005.png",
+    "sha256": "8e4d7566cc238cd34d333fc8472d1e93a09346e8b9a094690c8404cb496e74fc",
+    "width": 3210,
+    "height": 2410,
+    "content_bounds_with_padding_pixels": [
+      281,
+      953,
+      2727,
+      1456
+    ],
+    "suggested_trim_fraction": {
+      "left": 0.08753894080996885,
+      "bottom": 0.395850622406639,
+      "right": 0.15046728971962617,
+      "top": 0.3954356846473029
+    },
+    "native_png_unchanged": true
+  }
+]

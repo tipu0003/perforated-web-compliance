@@ -1,0 +1,14 @@
+{
+  "ready": true,
+  "gate_exists": true,
+  "other_solver_cores": 0,
+  "other_reserved_cores": 2,
+  "campaign_reserved_cores": 8,
+  "total_core_limit": 20,
+  "observed": {
+    "groups": [],
+    "group_count": 0,
+    "total_cores": 0,
+    "issues": []
+  }
+}

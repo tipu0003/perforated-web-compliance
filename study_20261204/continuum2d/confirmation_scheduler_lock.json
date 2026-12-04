@@ -1,0 +1,10 @@
+{
+  "started_utc": "2026-12-04T06:06:27.796108+00:00",
+  "workers": 2,
+  "cores_per_worker": 2,
+  "rule": "Immutable correction/scorer and successful fixed-grid calibration before confirmation labels",
+  "stages": [
+    "test",
+    "reference_audit"
+  ]
+}

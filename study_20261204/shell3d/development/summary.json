@@ -1,0 +1,73 @@
+{
+  "requested": 1280,
+  "successful": 1280,
+  "wall_seconds": 6364.6725823000015,
+  "workers": 4,
+  "cores_per_worker": 2,
+  "worker_status": [
+    {
+      "worker": 0,
+      "requested": 320,
+      "successful": 320,
+      "returncode": 0,
+      "errors": [
+        "0"
+      ],
+      "warnings": [
+        "0"
+      ],
+      "completion_marker": true,
+      "solver_ok": true,
+      "elapsed": 6146.0944101000205,
+      "failed": []
+    },
+    {
+      "worker": 1,
+      "requested": 320,
+      "successful": 320,
+      "returncode": 0,
+      "errors": [
+        "0"
+      ],
+      "warnings": [
+        "0"
+      ],
+      "completion_marker": true,
+      "solver_ok": true,
+      "elapsed": 6165.790055899997,
+      "failed": []
+    },
+    {
+      "worker": 2,
+      "requested": 320,
+      "successful": 320,
+      "returncode": 0,
+      "errors": [
+        "0"
+      ],
+      "warnings": [
+        "0"
+      ],
+      "completion_marker": true,
+      "solver_ok": true,
+      "elapsed": 6148.305572099984,
+      "failed": []
+    },
+    {
+      "worker": 3,
+      "requested": 320,
+      "successful": 320,
+      "returncode": 0,
+      "errors": [
+        "0"
+      ],
+      "warnings": [
+        "0"
+      ],
+      "completion_marker": true,
+      "solver_ok": true,
+      "elapsed": 6122.516367400007,
+      "failed": []
+    }
+  ]
+}

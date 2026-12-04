@@ -1,0 +1,85 @@
+{
+  "acquisition": {
+    "actual_rhs_per_geometry": 18,
+    "formulation": "p1",
+    "levels": [
+      "coarse",
+      "mid",
+      "fine"
+    ],
+    "model_input_levels": [
+      "coarse",
+      "mid",
+      "fine"
+    ],
+    "purpose": "online_operator_acquisition",
+    "rhs": "basis"
+  },
+  "actual_rhs_requested": 18,
+  "amortized_wall_seconds_per_geometry": 12.197879899991676,
+  "directory": "081_single_r2_three_mesh",
+  "failures": [],
+  "fem_workflow_wall_seconds": 12.197879899991676,
+  "geometry_ids": [
+    "shell_selection_0059"
+  ],
+  "index": 81,
+  "inference": {
+    "three_mesh__global_tensor": {
+      "adapter_call_seconds": 0.10232810000889003,
+      "complete_inference_wall_seconds": 1.5957426000095438,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 18,
+        "formulation_identity_preserved": true,
+        "query_cohort_ids": [
+          "shell_selection_0059"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 13.79362250000122,
+      "worker_seconds": 0.1298399000079371
+    },
+    "three_mesh__three_mesh_equivariant": {
+      "adapter_call_seconds": 0.11795909999636933,
+      "complete_inference_wall_seconds": 1.5710849999741185,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 18,
+        "formulation_identity_preserved": true,
+        "query_cohort_ids": [
+          "shell_selection_0059"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 13.768964899965795,
+      "worker_seconds": 0.14099870002246462
+    }
+  },
+  "levels": [
+    "coarse",
+    "mid",
+    "fine"
+  ],
+  "mode": "single",
+  "repetition": 2,
+  "requested_records": 3,
+  "status": "complete",
+  "successful_records": 3,
+  "workers": 1,
+  "workflow": "three_mesh"
+}

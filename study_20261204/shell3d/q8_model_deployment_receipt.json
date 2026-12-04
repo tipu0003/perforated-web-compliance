@@ -1,0 +1,145 @@
+{
+  "status": "deployed_sources_only_no_research_started",
+  "completed_utc": "2026-12-04T10:10:58.565094+00:00",
+  "manifest_sha256": "bdfce067b3777a7a59616a9fa7b7e0094597e1a4c7aa07640be10093a739ab49",
+  "bundle_canonical_sha256": "5cd29bd9f89d3c443944027a7c1faf3cc27dd77ef3e2c2abb4bc164a9452909f",
+  "bundle_transferred_byte_sha256": "5cd29bd9f89d3c443944027a7c1faf3cc27dd77ef3e2c2abb4bc164a9452909f",
+  "helper_transferred_byte_sha256": "3c381982cc1ca7df334379973a2b2cafe49fc0bed4368fb0ce7495ac2758505a",
+  "helper_normalized_sha256": "3c381982cc1ca7df334379973a2b2cafe49fc0bed4368fb0ce7495ac2758505a",
+  "protected_before_sha256": {
+    "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\quadratic_campaign_v2.py": "e31f5a28a5ac4cf5f8cbcbb12e7bb5c46a6aa967e96e05f83a5bbfc94c07fe7d",
+    "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\quadratic_campaign.py": "3a321de0f6ad604d4bf2d996b9d7f776cffb36eb685b8adf3105909020cdf4da",
+    "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\quadratic_baseline.py": "3697b6dfa03e5ff29c01e00487caa50c8f3e2d7addd9d6bff3cfb5ddde05df17",
+    "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\quadratic_baseline_report.py": "460d692d3e009f238369c87ae8ec492fb4114738607055701347f804c08896cd",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\continuum_fem.py": "58c00dddae14a006c6790ac9d43adccf01fb774c4552ce2b90aa49ebeed05343",
+    "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\run_shell.py": "efdd84d941975a75de6fc46e9b97f68eeb488d0ee2602f7a2d4dc8018a97cfba",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\beam_anchor_baseline.py": "05d07f8fdac3dc826f3a7bc71821fb8fa355d310358876b86e24db6d4f92869c",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\equivariant_models.py": "f01f8082ee24d062c99c61b2cfb30fd1414ad1d4665abe02e36cd3628d1654ae",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\freeze_and_evaluate.py": "b3d89542758af17fce14b5a8f2b458a952b3f70f078bb575e0fca86a7907b0f0",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\gram_equivariant.py": "248ca30b1eea778455705fa4a542b2a1e561f2c81b6e15cb6f9a5a498dccb382",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\graph_multifidelity.py": "62cc26dc2d1057b80f42d862fca63ff7cce8f92630bdd9414e93fad6f7e0f473",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\richardson_baselines.py": "a09f5a91013b63f788d937c25e7ba5b5c9b47c07305b2547ea1e633090045e81",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\select_2d_models.py": "bd54ee916ef3fab3db2f834515d01309bd6bf290a275b255ff807e84fb94d6c9",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_models.joblib": "e63b622130c150b67bb51ab0517fc42b12404ebdaff54355d7e99d12f0609db5",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\uq_development_oof.npz": "099f666d95712c72d48997aedf697ab755fc274d8aaae863544ffcc6c55daf99",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\development\\records.json": "7ba61ac73e271298943ff7a99fc89f50cfc79e7978bd35e0d64317682a424a70",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+    "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\target_decision.json": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766"
+  },
+  "protected_after_sha256": {
+    "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\quadratic_campaign_v2.py": "e31f5a28a5ac4cf5f8cbcbb12e7bb5c46a6aa967e96e05f83a5bbfc94c07fe7d",
+    "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\quadratic_campaign.py": "3a321de0f6ad604d4bf2d996b9d7f776cffb36eb685b8adf3105909020cdf4da",
+    "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\quadratic_baseline.py": "3697b6dfa03e5ff29c01e00487caa50c8f3e2d7addd9d6bff3cfb5ddde05df17",
+    "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\quadratic_baseline_report.py": "460d692d3e009f238369c87ae8ec492fb4114738607055701347f804c08896cd",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\continuum_fem.py": "58c00dddae14a006c6790ac9d43adccf01fb774c4552ce2b90aa49ebeed05343",
+    "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\run_shell.py": "efdd84d941975a75de6fc46e9b97f68eeb488d0ee2602f7a2d4dc8018a97cfba",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\beam_anchor_baseline.py": "05d07f8fdac3dc826f3a7bc71821fb8fa355d310358876b86e24db6d4f92869c",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\equivariant_models.py": "f01f8082ee24d062c99c61b2cfb30fd1414ad1d4665abe02e36cd3628d1654ae",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\freeze_and_evaluate.py": "b3d89542758af17fce14b5a8f2b458a952b3f70f078bb575e0fca86a7907b0f0",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\gram_equivariant.py": "248ca30b1eea778455705fa4a542b2a1e561f2c81b6e15cb6f9a5a498dccb382",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\graph_multifidelity.py": "62cc26dc2d1057b80f42d862fca63ff7cce8f92630bdd9414e93fad6f7e0f473",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\richardson_baselines.py": "a09f5a91013b63f788d937c25e7ba5b5c9b47c07305b2547ea1e633090045e81",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\select_2d_models.py": "bd54ee916ef3fab3db2f834515d01309bd6bf290a275b255ff807e84fb94d6c9",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_models.joblib": "e63b622130c150b67bb51ab0517fc42b12404ebdaff54355d7e99d12f0609db5",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\uq_development_oof.npz": "099f666d95712c72d48997aedf697ab755fc274d8aaae863544ffcc6c55daf99",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\development\\records.json": "7ba61ac73e271298943ff7a99fc89f50cfc79e7978bd35e0d64317682a424a70",
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\locked_model_selection.json": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+    "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\target_decision.json": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766"
+  },
+  "existing_before_sha256": {
+    "beam_anchor_baseline.py": "05d07f8fdac3dc826f3a7bc71821fb8fa355d310358876b86e24db6d4f92869c",
+    "equivariant_models.py": "f01f8082ee24d062c99c61b2cfb30fd1414ad1d4665abe02e36cd3628d1654ae",
+    "freeze_and_evaluate.py": "b3d89542758af17fce14b5a8f2b458a952b3f70f078bb575e0fca86a7907b0f0",
+    "gram_equivariant.py": "248ca30b1eea778455705fa4a542b2a1e561f2c81b6e15cb6f9a5a498dccb382",
+    "graph_multifidelity.py": "62cc26dc2d1057b80f42d862fca63ff7cce8f92630bdd9414e93fad6f7e0f473",
+    "merge_complexity_search.py": "8ee688a9eb4c4d5578216601dfbbcc1bca5b10becb16ad5e9f6cc419014cbbd0",
+    "partial_response_experiment.py": "ff7a6b6fb3a812ef2dac37bb558c8ea595e0386109e1829530386c5282132a0c",
+    "partial_response_models.py": "de06d782ac11c2dc80dc8a05f9cae53b250622ec46e5ddc5046bb47667c4f8be",
+    "port_transfer_experiment.py": "170a932a29d95ef530edf3140c3dff2ad973a9d9953d7dd29a376e5035a79a53",
+    "richardson_baselines.py": "a09f5a91013b63f788d937c25e7ba5b5c9b47c07305b2547ea1e633090045e81",
+    "select_2d_models.py": "bd54ee916ef3fab3db2f834515d01309bd6bf290a275b255ff807e84fb94d6c9",
+    "test_partial_response.py": "f5e533952ae1acfdf7a344ff5eeaf88cb68084adeffabe53a4c87b202558a096",
+    "test_port_transfer.py": "a0c91b442830ac371febc3105c606bedb2c36070532d23ab67328b1d06a61ecc"
+  },
+  "source_after_sha256": {
+    "Q8_MODEL_PIPELINE.md": "8c0a21ca9644bb090076ec0a2eea8c4ee3fcaef88421d21d291ebe3dcaa89230",
+    "add_pinti_baselines.py": "79f0b476db6b45f5a4ee315d0fce9cfd196af93a94080994a76ed7b84d2b2d6b",
+    "beam_anchor_baseline.py": "05d07f8fdac3dc826f3a7bc71821fb8fa355d310358876b86e24db6d4f92869c",
+    "calibrate_and_evaluate_policy.py": "53650cfdca4036a749cfb4355cc126dd5821d2986ad4369883822d935101ae49",
+    "equivariant_models.py": "f01f8082ee24d062c99c61b2cfb30fd1414ad1d4665abe02e36cd3628d1654ae",
+    "freeze_and_evaluate.py": "f1a4a00d9728ac8d0d628487e5dd91c21c4b66df6fd37425c9243fca2182572f",
+    "freeze_partial_studies.py": "1beb9d31b54dccca950eafb29b75616842503a9b296202d8f7c64221f6b5be9e",
+    "generate_confirmation_q8.py": "28f10edaf6218a4d6ac42c0712e9a62069468ced3e4f772af1ba63b80d9bf3c3",
+    "gram_equivariant.py": "248ca30b1eea778455705fa4a542b2a1e561f2c81b6e15cb6f9a5a498dccb382",
+    "graph_multifidelity.py": "62cc26dc2d1057b80f42d862fca63ff7cce8f92630bdd9414e93fad6f7e0f473",
+    "merge_complexity_search.py": "8a798b289b8de81e122f95372f2713b6f10256c6ea4e1b4e81d8e25d6e9a76c3",
+    "merge_q8_records.py": "be963dea1760c43702bf925de68a78d06ac1449f43cda6c061c79766a0c3a9de",
+    "partial_complement_diagnostics.py": "ae5f64dcd3f889d5c43cc807a32138d9e3ce72f843f599fe59815e6d7a4e9961",
+    "partial_response_experiment.py": "f699c8f30e56392d3cb97b539a1c485af4d116f06d3eaa674bd73b04eca869f7",
+    "partial_response_models.py": "69a4e2013074a1b2959de36a89c4c793ff7bf4158151a52a62514a8f4fdc00cd",
+    "pinti_transductive.py": "cac0ea368087570c3acab77ef57556ee43f3cb2b15f79c7f092f69352a644b1f",
+    "port_transfer_experiment.py": "3f4e7e7dacd17e3e0e92aa84a75a3db2a5b5ab33776488df51279fac1f3f5eeb",
+    "q8_pair_decision.json": "a21aff3f0c61a6c53d9fb361dfd40d3316ac963dcb9123a77467968bf28d2d0a",
+    "q8_pair_decision.json.sha256": "1db98e1afd39b679226d935f505dc4743c3ffc0d4ab74cb1fa2d7daf1016e520",
+    "q8_study_protocol.py": "a00d8c38ea7e5423c578f46d44d2d912abe7c70d502d1338e62720287c4eb1c4",
+    "richardson_baselines.py": "a09f5a91013b63f788d937c25e7ba5b5c9b47c07305b2547ea1e633090045e81",
+    "run_q8_development_sequence.py": "f1b1b4c7062db77e94c0a4a7c74d5ccc24e6bcb7dec0f51ceff95ab782048c97",
+    "select_2d_models.py": "89933202743b40162ece96a2c3be4b1edfde7835624d573f8bda439eccf1ec0f",
+    "selective_refinement.py": "d35d841fbcaec7269be333c27c77b2dc6dcad29921defb9aec307e55d78ed901",
+    "test_confirmation_q8.py": "5717afbb8f4b68673b7b553a82b34e5724e7df322fdc90a7f44d4af3e6f7572d",
+    "test_merge_q8_records.py": "c43ba0d4a883e5f7175391a5e407ca5f80a65962c984ab56da815b73f734ca77",
+    "test_partial_response.py": "04e5d0726680816b128224131ad8a047d53be5acea696b1377935857d4357643",
+    "test_pinti_transductive.py": "e84af2909ac345dea2844d4001d1ebe93f173a68abe27516d7275624e5a0352e",
+    "test_port_transfer.py": "af984f10ebcf4427c21814f98a40d13b53a8e1a6eff171098cf6630689600a1d"
+  },
+  "backups": [
+    {
+      "name": "freeze_and_evaluate.py",
+      "sha256": "b3d89542758af17fce14b5a8f2b458a952b3f70f078bb575e0fca86a7907b0f0",
+      "bytes": 14731
+    },
+    {
+      "name": "merge_complexity_search.py",
+      "sha256": "8ee688a9eb4c4d5578216601dfbbcc1bca5b10becb16ad5e9f6cc419014cbbd0",
+      "bytes": 4238
+    },
+    {
+      "name": "partial_response_experiment.py",
+      "sha256": "ff7a6b6fb3a812ef2dac37bb558c8ea595e0386109e1829530386c5282132a0c",
+      "bytes": 9506
+    },
+    {
+      "name": "partial_response_models.py",
+      "sha256": "de06d782ac11c2dc80dc8a05f9cae53b250622ec46e5ddc5046bb47667c4f8be",
+      "bytes": 7780
+    },
+    {
+      "name": "port_transfer_experiment.py",
+      "sha256": "170a932a29d95ef530edf3140c3dff2ad973a9d9953d7dd29a376e5035a79a53",
+      "bytes": 13058
+    },
+    {
+      "name": "select_2d_models.py",
+      "sha256": "bd54ee916ef3fab3db2f834515d01309bd6bf290a275b255ff807e84fb94d6c9",
+      "bytes": 20490
+    },
+    {
+      "name": "test_partial_response.py",
+      "sha256": "f5e533952ae1acfdf7a344ff5eeaf88cb68084adeffabe53a4c87b202558a096",
+      "bytes": 6462
+    },
+    {
+      "name": "test_port_transfer.py",
+      "sha256": "a0c91b442830ac371febc3105c606bedb2c36070532d23ab67328b1d06a61ecc",
+      "bytes": 5467
+    }
+  ],
+  "backup_manifest_sha256": "74b62799ebd7569dd34d95fd112f8127a2790ada22b30ad4d75009804588e63d",
+  "journal_sha256": "4876b5d8f8a10dbf2c4b31567f54e237ce997f1ecfaa854bdf6ca1f4f53b6a11",
+  "actions": {
+    "replaced": 8,
+    "verified_without_writing": 5,
+    "created_new": 16
+  },
+  "research_processes_started": 0
+}

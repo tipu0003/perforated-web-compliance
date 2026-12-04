@@ -1,0 +1,158 @@
+[
+  {
+    "C": [
+      [
+        19.1039208610118,
+        20.1124376637391,
+        12.4527155130863
+      ],
+      [
+        20.1124376637391,
+        32.4350184219647,
+        20.863173744485
+      ],
+      [
+        12.4527155130863,
+        20.863173744485,
+        16.9707736799079
+      ]
+    ],
+    "L": 6.251608695712991,
+    "checked_condition": 28.767415633084667,
+    "checked_space": "full",
+    "cx": 2.093213248284812,
+    "cy": -0.08335103338194774,
+    "formulation": "p1",
+    "id": "dec04_selection_017",
+    "input_sha256": "51e0f528fcc357d8a04d75748814dec5c42a579c7261871c54db00d7de0a6b87",
+    "level": "refined_reference",
+    "minimum_checked_eigenvalue": 2.101521729802413,
+    "minjac": 1.3627060316338897e-05,
+    "nelems": 14247,
+    "nnodes": 14628,
+    "nports": 3,
+    "reciprocity": 0.0,
+    "rhs": "basis",
+    "rx": 0.3990308097842465,
+    "ry": 0.31815435276714266,
+    "split": "selection",
+    "tag": "dec04_selection_017_p1_refined_reference"
+  },
+  {
+    "C": [
+      [
+        17.7521256113686,
+        20.8352137440466,
+        13.0927510720049
+      ],
+      [
+        20.8352137440466,
+        31.0307728625571,
+        20.7466019882264
+      ],
+      [
+        13.0927510720049,
+        20.7466019882264,
+        17.7828510151146
+      ]
+    ],
+    "L": 6.529413754455097,
+    "checked_condition": 39.14588956106492,
+    "checked_space": "full",
+    "cx": 3.7133298496436424,
+    "cy": 0.06933875064986293,
+    "formulation": "p1",
+    "id": "dec04_selection_028",
+    "input_sha256": "9d43b3c7ad0189e05c9c7e07b8c0eabbcf36222bbc8b9e283043433bd50f90ba",
+    "level": "refined_reference",
+    "minimum_checked_eigenvalue": 1.541628878499161,
+    "minjac": 9.763927623168289e-06,
+    "nelems": 14676,
+    "nnodes": 15068,
+    "nports": 3,
+    "reciprocity": 0.0,
+    "rhs": "basis",
+    "rx": 0.12966526095715203,
+    "ry": 0.1323854831639504,
+    "split": "selection",
+    "tag": "dec04_selection_028_p1_refined_reference"
+  },
+  {
+    "C": [
+      [
+        16.9221948513554,
+        20.1712428134756,
+        12.4917444813818
+      ],
+      [
+        20.1712428134756,
+        30.5403304744532,
+        19.9624044209684
+      ],
+      [
+        12.4917444813818,
+        19.9624044209684,
+        17.962036524724
+      ]
+    ],
+    "L": 6.357553490922636,
+    "checked_condition": 32.82422107488702,
+    "checked_space": "full",
+    "cx": 4.718921931697611,
+    "cy": 0.0717284606497767,
+    "formulation": "p1",
+    "id": "dec04_selection_049",
+    "input_sha256": "d693c727a90bcbb8349ef9ccaa1df4eee873b0bd79d6b8ec43fa7b4c6b447696",
+    "level": "refined_reference",
+    "minimum_checked_eigenvalue": 1.7858384438537325,
+    "minjac": 1.7846130476342395e-05,
+    "nelems": 14403,
+    "nnodes": 14788,
+    "nports": 3,
+    "reciprocity": 0.0,
+    "rhs": "basis",
+    "rx": 0.3541900089172375,
+    "ry": 0.26892795580949064,
+    "split": "selection",
+    "tag": "dec04_selection_049_p1_refined_reference"
+  },
+  {
+    "C": [
+      [
+        14.8730287062632,
+        16.42827527428,
+        10.3933420075122
+      ],
+      [
+        16.42827527428,
+        26.0884786130102,
+        17.0381706372886
+      ],
+      [
+        10.3933420075122,
+        17.0381706372886,
+        14.7674093510339
+      ]
+    ],
+    "L": 5.994197038349119,
+    "checked_condition": 25.47262444929294,
+    "checked_space": "full",
+    "cx": 2.8554904918987205,
+    "cy": 0.06530507099388963,
+    "formulation": "p1",
+    "id": "dec04_selection_058",
+    "input_sha256": "33c39ac9969e06d66e755e3de6dc3083b5dca2084f995d768fe65cfea7bf6fd5",
+    "level": "refined_reference",
+    "minimum_checked_eigenvalue": 1.9362373470358287,
+    "minjac": 1.815325177509216e-05,
+    "nelems": 13857,
+    "nnodes": 14228,
+    "nports": 3,
+    "reciprocity": 0.0,
+    "rhs": "basis",
+    "rx": 0.3622751249415196,
+    "ry": 0.26469056205461616,
+    "split": "selection",
+    "tag": "dec04_selection_058_p1_refined_reference"
+  }
+]

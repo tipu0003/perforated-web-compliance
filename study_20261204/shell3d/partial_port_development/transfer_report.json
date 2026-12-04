@@ -1,0 +1,997 @@
+{
+  "protocol": {
+    "acquisition_protocol": {
+      "path": "q8_pair_decision.json",
+      "sha256": "a21aff3f0c61a6c53d9fb361dfd40d3316ac963dcb9123a77467968bf28d2d0a",
+      "decision_utc": "2026-12-04T07:36:45.247153+00:00"
+    },
+    "input_pairs": {
+      "coarse_mid": [
+        "coarse",
+        "mid"
+      ],
+      "mid_fine": [
+        "mid",
+        "fine"
+      ],
+      "quadratic_coarse_mid": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ]
+    },
+    "reference_level": "quadratic_reference",
+    "projection_seed": 412061,
+    "strategies": [
+      "vertical_three",
+      "random_three"
+    ],
+    "fit_ids": [
+      "shell_train_0000",
+      "shell_train_0001",
+      "shell_train_0002",
+      "shell_train_0003",
+      "shell_train_0004",
+      "shell_train_0005",
+      "shell_train_0006",
+      "shell_train_0007",
+      "shell_train_0008",
+      "shell_train_0009",
+      "shell_train_0010",
+      "shell_train_0011",
+      "shell_train_0012",
+      "shell_train_0013",
+      "shell_train_0014",
+      "shell_train_0015",
+      "shell_train_0016",
+      "shell_train_0017",
+      "shell_train_0018",
+      "shell_train_0019",
+      "shell_train_0020",
+      "shell_train_0021",
+      "shell_train_0022",
+      "shell_train_0023",
+      "shell_train_0024",
+      "shell_train_0025",
+      "shell_train_0026",
+      "shell_train_0027",
+      "shell_train_0028",
+      "shell_train_0029",
+      "shell_train_0030",
+      "shell_train_0031",
+      "shell_train_0032",
+      "shell_train_0033",
+      "shell_train_0034",
+      "shell_train_0035",
+      "shell_train_0036",
+      "shell_train_0037",
+      "shell_train_0038",
+      "shell_train_0039",
+      "shell_train_0040",
+      "shell_train_0041",
+      "shell_train_0042",
+      "shell_train_0043",
+      "shell_train_0044",
+      "shell_train_0045",
+      "shell_train_0046",
+      "shell_train_0047",
+      "shell_train_0048",
+      "shell_train_0049",
+      "shell_train_0050",
+      "shell_train_0051",
+      "shell_train_0052",
+      "shell_train_0053",
+      "shell_train_0054",
+      "shell_train_0055",
+      "shell_train_0056",
+      "shell_train_0057",
+      "shell_train_0058",
+      "shell_train_0059",
+      "shell_train_0060",
+      "shell_train_0061",
+      "shell_train_0062",
+      "shell_train_0063",
+      "shell_train_0064",
+      "shell_train_0065",
+      "shell_train_0066",
+      "shell_train_0067",
+      "shell_train_0068",
+      "shell_train_0069",
+      "shell_train_0070",
+      "shell_train_0071",
+      "shell_train_0072",
+      "shell_train_0073",
+      "shell_train_0074",
+      "shell_train_0075",
+      "shell_train_0076",
+      "shell_train_0077",
+      "shell_train_0078",
+      "shell_train_0079",
+      "shell_train_0080",
+      "shell_train_0081",
+      "shell_train_0082",
+      "shell_train_0083",
+      "shell_train_0084",
+      "shell_train_0085",
+      "shell_train_0086",
+      "shell_train_0087",
+      "shell_train_0088",
+      "shell_train_0089",
+      "shell_train_0090",
+      "shell_train_0091",
+      "shell_train_0092",
+      "shell_train_0093",
+      "shell_train_0094",
+      "shell_train_0095",
+      "shell_train_0096",
+      "shell_train_0097",
+      "shell_train_0098",
+      "shell_train_0099",
+      "shell_train_0100",
+      "shell_train_0101",
+      "shell_train_0102",
+      "shell_train_0103",
+      "shell_train_0104",
+      "shell_train_0105",
+      "shell_train_0106",
+      "shell_train_0107",
+      "shell_train_0108",
+      "shell_train_0109",
+      "shell_train_0110",
+      "shell_train_0111",
+      "shell_train_0112",
+      "shell_train_0113",
+      "shell_train_0114",
+      "shell_train_0115",
+      "shell_train_0116",
+      "shell_train_0117",
+      "shell_train_0118",
+      "shell_train_0119",
+      "shell_train_0120",
+      "shell_train_0121",
+      "shell_train_0122",
+      "shell_train_0123",
+      "shell_train_0124",
+      "shell_train_0125",
+      "shell_train_0126",
+      "shell_train_0127",
+      "shell_train_0128",
+      "shell_train_0129",
+      "shell_train_0130",
+      "shell_train_0131",
+      "shell_train_0132",
+      "shell_train_0133",
+      "shell_train_0134",
+      "shell_train_0135",
+      "shell_train_0136",
+      "shell_train_0137",
+      "shell_train_0138",
+      "shell_train_0139",
+      "shell_train_0140",
+      "shell_train_0141",
+      "shell_train_0142",
+      "shell_train_0143",
+      "shell_train_0144",
+      "shell_train_0145",
+      "shell_train_0146",
+      "shell_train_0147",
+      "shell_train_0148",
+      "shell_train_0149",
+      "shell_train_0150",
+      "shell_train_0151",
+      "shell_train_0152",
+      "shell_train_0153",
+      "shell_train_0154",
+      "shell_train_0155",
+      "shell_train_0156",
+      "shell_train_0157",
+      "shell_train_0158",
+      "shell_train_0159",
+      "shell_train_0160",
+      "shell_train_0161",
+      "shell_train_0162",
+      "shell_train_0163",
+      "shell_train_0164",
+      "shell_train_0165",
+      "shell_train_0166",
+      "shell_train_0167",
+      "shell_train_0168",
+      "shell_train_0169",
+      "shell_train_0170",
+      "shell_train_0171",
+      "shell_train_0172",
+      "shell_train_0173",
+      "shell_train_0174",
+      "shell_train_0175",
+      "shell_train_0176",
+      "shell_train_0177",
+      "shell_train_0178",
+      "shell_train_0179",
+      "shell_train_0180",
+      "shell_train_0181",
+      "shell_train_0182",
+      "shell_train_0183",
+      "shell_train_0184",
+      "shell_train_0185",
+      "shell_train_0186",
+      "shell_train_0187",
+      "shell_train_0188",
+      "shell_train_0189",
+      "shell_train_0190",
+      "shell_train_0191",
+      "shell_train_0192",
+      "shell_train_0193",
+      "shell_train_0194",
+      "shell_train_0195",
+      "shell_train_0196",
+      "shell_train_0197",
+      "shell_train_0198",
+      "shell_train_0199",
+      "shell_train_0200",
+      "shell_train_0201",
+      "shell_train_0202",
+      "shell_train_0203",
+      "shell_train_0204",
+      "shell_train_0205",
+      "shell_train_0206",
+      "shell_train_0207",
+      "shell_train_0208",
+      "shell_train_0209",
+      "shell_train_0210",
+      "shell_train_0211",
+      "shell_train_0212",
+      "shell_train_0213",
+      "shell_train_0214",
+      "shell_train_0215",
+      "shell_train_0216",
+      "shell_train_0217",
+      "shell_train_0218",
+      "shell_train_0219",
+      "shell_train_0220",
+      "shell_train_0221",
+      "shell_train_0222",
+      "shell_train_0223",
+      "shell_train_0224",
+      "shell_train_0225",
+      "shell_train_0226",
+      "shell_train_0227",
+      "shell_train_0228",
+      "shell_train_0229",
+      "shell_train_0230",
+      "shell_train_0231",
+      "shell_train_0232",
+      "shell_train_0233",
+      "shell_train_0234",
+      "shell_train_0235",
+      "shell_train_0236",
+      "shell_train_0237",
+      "shell_train_0238",
+      "shell_train_0239",
+      "shell_train_0240",
+      "shell_train_0241",
+      "shell_train_0242",
+      "shell_train_0243",
+      "shell_train_0244",
+      "shell_train_0245",
+      "shell_train_0246",
+      "shell_train_0247",
+      "shell_train_0248",
+      "shell_train_0249",
+      "shell_train_0250",
+      "shell_train_0251",
+      "shell_train_0252",
+      "shell_train_0253",
+      "shell_train_0254",
+      "shell_train_0255"
+    ],
+    "selection_ids": [
+      "shell_selection_0000",
+      "shell_selection_0001",
+      "shell_selection_0002",
+      "shell_selection_0003",
+      "shell_selection_0004",
+      "shell_selection_0005",
+      "shell_selection_0006",
+      "shell_selection_0007",
+      "shell_selection_0008",
+      "shell_selection_0009",
+      "shell_selection_0010",
+      "shell_selection_0011",
+      "shell_selection_0012",
+      "shell_selection_0013",
+      "shell_selection_0014",
+      "shell_selection_0015",
+      "shell_selection_0016",
+      "shell_selection_0017",
+      "shell_selection_0018",
+      "shell_selection_0019",
+      "shell_selection_0020",
+      "shell_selection_0021",
+      "shell_selection_0022",
+      "shell_selection_0023",
+      "shell_selection_0024",
+      "shell_selection_0025",
+      "shell_selection_0026",
+      "shell_selection_0027",
+      "shell_selection_0028",
+      "shell_selection_0029",
+      "shell_selection_0030",
+      "shell_selection_0031",
+      "shell_selection_0032",
+      "shell_selection_0033",
+      "shell_selection_0034",
+      "shell_selection_0035",
+      "shell_selection_0036",
+      "shell_selection_0037",
+      "shell_selection_0038",
+      "shell_selection_0039",
+      "shell_selection_0040",
+      "shell_selection_0041",
+      "shell_selection_0042",
+      "shell_selection_0043",
+      "shell_selection_0044",
+      "shell_selection_0045",
+      "shell_selection_0046",
+      "shell_selection_0047",
+      "shell_selection_0048",
+      "shell_selection_0049",
+      "shell_selection_0050",
+      "shell_selection_0051",
+      "shell_selection_0052",
+      "shell_selection_0053",
+      "shell_selection_0054",
+      "shell_selection_0055",
+      "shell_selection_0056",
+      "shell_selection_0057",
+      "shell_selection_0058",
+      "shell_selection_0059",
+      "shell_selection_0060",
+      "shell_selection_0061",
+      "shell_selection_0062",
+      "shell_selection_0063"
+    ],
+    "geometry_features": [
+      "L",
+      "cx/L",
+      "ry",
+      "rx/ry",
+      "cy",
+      "B",
+      "tw",
+      "tf"
+    ],
+    "one_projection_per_geometry": true,
+    "training_ports": 3,
+    "evaluation_ports": 6,
+    "independent_target_entries_per_geometry": 6,
+    "full_target_entries_per_geometry": 21,
+    "selection_ports": 3,
+    "grid_selection_metric": "median(e_E)+0.25*P90(e_E) on projected three-port selection targets ONLY",
+    "full_six_port_errors_used_for_selection": false,
+    "source_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+    "source_basis_load_solves_per_mesh": 6,
+    "partial_label_information_basis_loads": 3,
+    "cost_claim": "Algebraic information restriction only; no measured three-RHS generation saving is established",
+    "workers": 4,
+    "blas_threads": 1,
+    "centers": 128,
+    "ridges": [
+      1e-06,
+      0.0001,
+      0.01,
+      1.0
+    ],
+    "gamma_multipliers": [
+      0.1,
+      0.4,
+      1.6,
+      6.4
+    ]
+  },
+  "grid_trials": 320,
+  "selection_lock_sha256": "0e65890ea6be3d62c6ff62699726f4c7949d57fcc9850cfd98f46702d1265646",
+  "status": "development_diagnostics_only_not_final_test",
+  "elapsed_seconds": 31.478242300014244,
+  "results": [
+    {
+      "name": "random_three__coarse_mid__gram",
+      "projected_three_port": {
+        "n": 64,
+        "median": 0.0012994119549463493,
+        "p90": 0.00244227377942925,
+        "maximum": 0.004093260259956464,
+        "score": 0.0019099803998036619
+      },
+      "training_label_size": 3,
+      "selection_label_size": 3,
+      "unprojected_six_port_target_used_for_fitting": false,
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.005816999422588915,
+        "p90": 0.0075535451743812985,
+        "maximum": 0.011598299067983023,
+        "score": 0.00770538571618424
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "random_three__coarse_mid__learned_scalar",
+      "projected_three_port": {
+        "n": 64,
+        "median": 0.0019759155427875185,
+        "p90": 0.003377974061032902,
+        "maximum": 0.005277207543724138,
+        "score": 0.002820409058045744
+      },
+      "training_label_size": 3,
+      "selection_label_size": 3,
+      "unprojected_six_port_target_used_for_fitting": false,
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.006248256505209986,
+        "p90": 0.009335428427075998,
+        "maximum": 0.011173175432402644,
+        "score": 0.008582113611978985
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "random_three__coarse_mid__spectral",
+      "projected_three_port": {
+        "n": 64,
+        "median": 0.0016536251730685813,
+        "p90": 0.0031466872519363373,
+        "maximum": 0.005458256638179266,
+        "score": 0.0024402969860526655
+      },
+      "training_label_size": 3,
+      "selection_label_size": 3,
+      "unprojected_six_port_target_used_for_fitting": false,
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.006621434277459693,
+        "p90": 0.00894058003071923,
+        "maximum": 0.012066532145635129,
+        "score": 0.0088565792851395
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "random_three__mid_fine__gram",
+      "projected_three_port": {
+        "n": 64,
+        "median": 0.00023178065962618598,
+        "p90": 0.0005271236704392695,
+        "maximum": 0.0011639405264343738,
+        "score": 0.00036356157723600334
+      },
+      "training_label_size": 3,
+      "selection_label_size": 3,
+      "unprojected_six_port_target_used_for_fitting": false,
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.0008268521969622034,
+        "p90": 0.0014319961495442518,
+        "maximum": 0.0018997217369695406,
+        "score": 0.0011848512343482663
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "random_three__mid_fine__learned_scalar",
+      "projected_three_port": {
+        "n": 64,
+        "median": 0.000539515840892896,
+        "p90": 0.0008440853978387364,
+        "maximum": 0.0017031540236216972,
+        "score": 0.0007505371903525801
+      },
+      "training_label_size": 3,
+      "selection_label_size": 3,
+      "unprojected_six_port_target_used_for_fitting": false,
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.0016768140734027943,
+        "p90": 0.0025063266086096407,
+        "maximum": 0.0029677278968589463,
+        "score": 0.002303395725555204
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "random_three__mid_fine__spectral",
+      "projected_three_port": {
+        "n": 64,
+        "median": 0.0004292536650083121,
+        "p90": 0.0007243711976110322,
+        "maximum": 0.0015313552933725943,
+        "score": 0.0006103464644110701
+      },
+      "training_label_size": 3,
+      "selection_label_size": 3,
+      "unprojected_six_port_target_used_for_fitting": false,
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.001391260385795789,
+        "p90": 0.002241089678998523,
+        "maximum": 0.0026668562432337495,
+        "score": 0.0019515328055454198
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "random_three__quadratic_coarse_mid__gram",
+      "projected_three_port": {
+        "n": 64,
+        "median": 1.8688956962086893e-05,
+        "p90": 3.4565703296812686e-05,
+        "maximum": 6.151313225954814e-05,
+        "score": 2.7330382786290062e-05
+      },
+      "training_label_size": 3,
+      "selection_label_size": 3,
+      "unprojected_six_port_target_used_for_fitting": false,
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 4.456734845601805e-05,
+        "p90": 8.506239608205606e-05,
+        "maximum": 0.00014601029911794937,
+        "score": 6.583294747653206e-05
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "random_three__quadratic_coarse_mid__learned_scalar",
+      "projected_three_port": {
+        "n": 64,
+        "median": 3.819658245805145e-05,
+        "p90": 6.280530084132312e-05,
+        "maximum": 0.00010243156354414198,
+        "score": 5.389790766838223e-05
+      },
+      "training_label_size": 3,
+      "selection_label_size": 3,
+      "unprojected_six_port_target_used_for_fitting": false,
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 5.883629414221886e-05,
+        "p90": 8.631318843818092e-05,
+        "maximum": 0.00011370449035572339,
+        "score": 8.04145912517641e-05
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "random_three__quadratic_coarse_mid__spectral",
+      "projected_three_port": {
+        "n": 64,
+        "median": 1.6539844184716602e-05,
+        "p90": 3.561449143318646e-05,
+        "maximum": 6.797630464855736e-05,
+        "score": 2.544346704301322e-05
+      },
+      "training_label_size": 3,
+      "selection_label_size": 3,
+      "unprojected_six_port_target_used_for_fitting": false,
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 4.074260488037352e-05,
+        "p90": 6.724047062120097e-05,
+        "maximum": 0.00012021940457151286,
+        "score": 5.755272253567377e-05
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "random_three__three_mesh__three_mesh",
+      "projected_three_port": {
+        "n": 64,
+        "median": 0.000209744227809037,
+        "p90": 0.00041349785716917464,
+        "maximum": 0.0009866767333164329,
+        "score": 0.00031311869210133065
+      },
+      "training_label_size": 3,
+      "selection_label_size": 3,
+      "unprojected_six_port_target_used_for_fitting": false,
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.0005407004348772375,
+        "p90": 0.0010047547940227612,
+        "maximum": 0.001540238154364559,
+        "score": 0.0007918891333829278
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "vertical_three__coarse_mid__gram",
+      "projected_three_port": {
+        "n": 64,
+        "median": 0.0004621830277273644,
+        "p90": 0.0010193904179928446,
+        "maximum": 0.0018319311987498401,
+        "score": 0.0007170306322255755
+      },
+      "training_label_size": 3,
+      "selection_label_size": 3,
+      "unprojected_six_port_target_used_for_fitting": false,
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.022026761405488315,
+        "p90": 0.03469898408329385,
+        "maximum": 0.037549975579952564,
+        "score": 0.03070150742631178
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "vertical_three__coarse_mid__learned_scalar",
+      "projected_three_port": {
+        "n": 64,
+        "median": 0.0010175206325895292,
+        "p90": 0.0018114883628630423,
+        "maximum": 0.003701485574315731,
+        "score": 0.0014703927233052898
+      },
+      "training_label_size": 3,
+      "selection_label_size": 3,
+      "unprojected_six_port_target_used_for_fitting": false,
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.007259786481491102,
+        "p90": 0.010721330824440082,
+        "maximum": 0.014995628074404582,
+        "score": 0.009940119187601123
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "vertical_three__coarse_mid__spectral",
+      "projected_three_port": {
+        "n": 64,
+        "median": 0.0008919869913655248,
+        "p90": 0.0015661218669474437,
+        "maximum": 0.0022164285456274862,
+        "score": 0.0012835174581023857
+      },
+      "training_label_size": 3,
+      "selection_label_size": 3,
+      "unprojected_six_port_target_used_for_fitting": false,
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.00726275884453339,
+        "p90": 0.010430186475588361,
+        "maximum": 0.015539303429848243,
+        "score": 0.00987030546343048
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "vertical_three__mid_fine__gram",
+      "projected_three_port": {
+        "n": 64,
+        "median": 0.00018373093980327633,
+        "p90": 0.0003696100314118527,
+        "maximum": 0.0004950975037643147,
+        "score": 0.0002761334476562395
+      },
+      "training_label_size": 3,
+      "selection_label_size": 3,
+      "unprojected_six_port_target_used_for_fitting": false,
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.005917234232488658,
+        "p90": 0.00830995264049533,
+        "maximum": 0.009619455860776354,
+        "score": 0.00799472239261249
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "vertical_three__mid_fine__learned_scalar",
+      "projected_three_port": {
+        "n": 64,
+        "median": 0.00029086878295066096,
+        "p90": 0.0005351187153339942,
+        "maximum": 0.0013929846267564574,
+        "score": 0.00042464846178415954
+      },
+      "training_label_size": 3,
+      "selection_label_size": 3,
+      "unprojected_six_port_target_used_for_fitting": false,
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.0016874231931189422,
+        "p90": 0.0024810456298972297,
+        "maximum": 0.0030698780613836025,
+        "score": 0.0023076846005932496
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "vertical_three__mid_fine__spectral",
+      "projected_three_port": {
+        "n": 64,
+        "median": 0.00024222168757071316,
+        "p90": 0.0004467741184591634,
+        "maximum": 0.001045090534136019,
+        "score": 0.000353915217185504
+      },
+      "training_label_size": 3,
+      "selection_label_size": 3,
+      "unprojected_six_port_target_used_for_fitting": false,
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.001991460632620055,
+        "p90": 0.0030125836026460716,
+        "maximum": 0.0037367053394284323,
+        "score": 0.0027446065332815727
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "vertical_three__quadratic_coarse_mid__gram",
+      "projected_three_port": {
+        "n": 64,
+        "median": 1.914140296195069e-05,
+        "p90": 4.6736672926804395e-05,
+        "maximum": 7.897589787776943e-05,
+        "score": 3.082557119365179e-05
+      },
+      "training_label_size": 3,
+      "selection_label_size": 3,
+      "unprojected_six_port_target_used_for_fitting": false,
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.00012141559078613314,
+        "p90": 0.000189770662373143,
+        "maximum": 0.0002547726609907284,
+        "score": 0.0001688582563794189
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "vertical_three__quadratic_coarse_mid__learned_scalar",
+      "projected_three_port": {
+        "n": 64,
+        "median": 1.9355808802060035e-05,
+        "p90": 4.8302329563981044e-05,
+        "maximum": 8.795439973810916e-05,
+        "score": 3.1431391193055296e-05
+      },
+      "training_label_size": 3,
+      "selection_label_size": 3,
+      "unprojected_six_port_target_used_for_fitting": false,
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 5.7346477480401134e-05,
+        "p90": 9.263358993676287e-05,
+        "maximum": 0.00011453552480247565,
+        "score": 8.050487496459185e-05
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "vertical_three__quadratic_coarse_mid__spectral",
+      "projected_three_port": {
+        "n": 64,
+        "median": 1.7699332283328688e-05,
+        "p90": 4.876523923016658e-05,
+        "maximum": 8.56499926979863e-05,
+        "score": 2.9890642090870335e-05
+      },
+      "training_label_size": 3,
+      "selection_label_size": 3,
+      "unprojected_six_port_target_used_for_fitting": false,
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 5.7100241548546944e-05,
+        "p90": 8.688809443787619e-05,
+        "maximum": 0.00011256371556538157,
+        "score": 7.8822265158016e-05
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "vertical_three__three_mesh__three_mesh",
+      "projected_three_port": {
+        "n": 64,
+        "median": 0.00024820779401489807,
+        "p90": 0.00038978347026371506,
+        "maximum": 0.000891673086368352,
+        "score": 0.0003456536615808268
+      },
+      "training_label_size": 3,
+      "selection_label_size": 3,
+      "unprojected_six_port_target_used_for_fitting": false,
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.0032670310538647483,
+        "p90": 0.004028793122742427,
+        "maximum": 0.00464243511674252,
+        "score": 0.004274229334550355
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "vertical_three__coarse_mid__global_scalar",
+      "global_alpha": 0.997185627882256,
+      "projected_three_port": {
+        "n": 64,
+        "median": 0.0020625525363726664,
+        "p90": 0.003596897613361633,
+        "maximum": 0.006040507089867913,
+        "score": 0.002961776939713075
+      },
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.007942962549504733,
+        "p90": 0.012182129538905039,
+        "maximum": 0.014697346972793651,
+        "score": 0.010988494934230993
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "vertical_three__mid_fine__global_scalar",
+      "global_alpha": 0.8580577888345462,
+      "projected_three_port": {
+        "n": 64,
+        "median": 0.0008610095857055655,
+        "p90": 0.0022914468069372253,
+        "maximum": 0.003000234259845833,
+        "score": 0.0014338712874398718
+      },
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.0018911422538511395,
+        "p90": 0.002796912391514838,
+        "maximum": 0.003176881194628877,
+        "score": 0.002590370351729849
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "vertical_three__quadratic_coarse_mid__global_scalar",
+      "global_alpha": 0.044742180460587484,
+      "projected_three_port": {
+        "n": 64,
+        "median": 3.446344891292514e-05,
+        "p90": 6.86081964691617e-05,
+        "maximum": 0.00012519283555706483,
+        "score": 5.1615498030215565e-05
+      },
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 5.9123562023426275e-05,
+        "p90": 9.290264984937377e-05,
+        "maximum": 0.00012646434594444005,
+        "score": 8.234922448576972e-05
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "random_three__coarse_mid__global_scalar",
+      "global_alpha": 0.8630232076361682,
+      "projected_three_port": {
+        "n": 64,
+        "median": 0.0024317446032368203,
+        "p90": 0.0038547512331146717,
+        "maximum": 0.005968723636335152,
+        "score": 0.0033954324115154882
+      },
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.006345962440848068,
+        "p90": 0.009636281705110168,
+        "maximum": 0.011591859376733293,
+        "score": 0.00875503286712561
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "random_three__mid_fine__global_scalar",
+      "global_alpha": 0.8035942221297985,
+      "projected_three_port": {
+        "n": 64,
+        "median": 0.0008908458195269421,
+        "p90": 0.0014113786127222378,
+        "maximum": 0.002198318338305225,
+        "score": 0.0012436904727075016
+      },
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.0017109562032048722,
+        "p90": 0.0025244477828853793,
+        "maximum": 0.0028426605448128666,
+        "score": 0.002342068148926217
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "random_three__quadratic_coarse_mid__global_scalar",
+      "global_alpha": 0.06256185143507578,
+      "projected_three_port": {
+        "n": 64,
+        "median": 4.7446189095692697e-05,
+        "p90": 8.231051624688472e-05,
+        "maximum": 0.00010488373569272035,
+        "score": 6.802381815741387e-05
+      },
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 6.938831439923284e-05,
+        "p90": 0.00010709744978981372,
+        "maximum": 0.00013831949309713244,
+        "score": 9.616267684668626e-05
+      },
+      "transfer_status": "valid"
+    },
+    {
+      "name": "uncorrected_coarse",
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.03310937505492182,
+        "p90": 0.046036912698795514,
+        "maximum": 0.05109563564529766,
+        "score": 0.0446186032296207
+      },
+      "transfer_status": "input_baseline"
+    },
+    {
+      "name": "uncorrected_mid",
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.016923880437028027,
+        "p90": 0.02186691627508915,
+        "maximum": 0.024046284222627494,
+        "score": 0.022390609505800314
+      },
+      "transfer_status": "input_baseline"
+    },
+    {
+      "name": "uncorrected_fine",
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.00820581194862223,
+        "p90": 0.009704702180327129,
+        "maximum": 0.01044375828155355,
+        "score": 0.010631987493704012
+      },
+      "transfer_status": "input_baseline"
+    },
+    {
+      "name": "uncorrected_extra",
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.0030494431400179215,
+        "p90": 0.003638133497956117,
+        "maximum": 0.0038758138713656676,
+        "score": 0.00395897651450695
+      },
+      "transfer_status": "input_baseline"
+    },
+    {
+      "name": "uncorrected_quadratic_coarse",
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.002477745916571147,
+        "p90": 0.003996596408838778,
+        "maximum": 0.004230972226332009,
+        "score": 0.0034768950187808413
+      },
+      "transfer_status": "input_baseline"
+    },
+    {
+      "name": "uncorrected_quadratic_mid",
+      "full_six_port_diagnostic": {
+        "n": 64,
+        "median": 0.00011361280008246294,
+        "p90": 0.00018081635518118688,
+        "maximum": 0.00022686031946904302,
+        "score": 0.00015881688887775966
+      },
+      "transfer_status": "input_baseline"
+    }
+  ],
+  "benchmark_note": "Different matrix dimensions induce different invariant-feature distributions; dimension-compatible code does not guarantee dimension-transfer accuracy."
+}

@@ -1,0 +1,5801 @@
+{
+  "schema_version": 2,
+  "prepared_utc": "2026-12-04T06:51:52.689496+00:00",
+  "family": "continuum2d",
+  "stage": "test",
+  "levels": [
+    "coarse",
+    "mid"
+  ],
+  "ledger_path": "continuum2d\\campaign_designs_v2.json",
+  "ledger_sha256": "459c299d9ffb3f820daff7cbee3d9f052b6795e179ec02bdb613d2ab29f20b85",
+  "source_sha256": {
+    "quadratic_baseline\\quadratic_campaign_v2.py": "e31f5a28a5ac4cf5f8cbcbb12e7bb5c46a6aa967e96e05f83a5bbfc94c07fe7d",
+    "quadratic_baseline\\quadratic_campaign.py": "3a321de0f6ad604d4bf2d996b9d7f776cffb36eb685b8adf3105909020cdf4da",
+    "quadratic_baseline\\quadratic_baseline.py": "3697b6dfa03e5ff29c01e00487caa50c8f3e2d7addd9d6bff3cfb5ddde05df17",
+    "quadratic_baseline\\quadratic_baseline_report.py": "460d692d3e009f238369c87ae8ec492fb4114738607055701347f804c08896cd",
+    "continuum2d\\continuum_fem.py": "58c00dddae14a006c6790ac9d43adccf01fb774c4552ce2b90aa49ebeed05343",
+    "shell3d\\run_shell.py": "efdd84d941975a75de6fc46e9b97f68eeb488d0ee2602f7a2d4dc8018a97cfba"
+  },
+  "reference_decision_path": null,
+  "reference_decision_sha256": null,
+  "geometry_count": 192,
+  "operators": 384,
+  "basis_solves": 1152,
+  "test_guard": {
+    "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+    "model_sha256": "e63b622130c150b67bb51ab0517fc42b12404ebdaff54355d7e99d12f0609db5",
+    "risk_freeze_sha256": "51aaec07f4356acb9c23799ba8648c8d9a5498b1a1d1252f8cc198dcbc2bedfd",
+    "calibrated_policy_sha256": "1d876a5198716cc25d9b2f75768d4b581bf44f38ac78a4e148b72406e138aed3",
+    "development_data_sha256": "7ba61ac73e271298943ff7a99fc89f50cfc79e7978bd35e0d64317682a424a70",
+    "reference_level": "refined_reference"
+  },
+  "level_names": {
+    "coarse": "quadratic_coarse",
+    "mid": "quadratic_mid",
+    "fine": "quadratic_reference"
+  },
+  "tasks": [
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.165216165337435,
+        "cx": 4.524752452204504,
+        "cy": 0.05236963843828999,
+        "id": "dec04_test_ID_000",
+        "rx": 0.24758429210076258,
+        "ry": 0.2529795621454265,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_000_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.165216165337435,
+        "cx": 4.524752452204504,
+        "cy": 0.05236963843828999,
+        "id": "dec04_test_ID_000",
+        "rx": 0.24758429210076258,
+        "ry": 0.2529795621454265,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_000_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.4002625524118155,
+        "cx": 2.5175718076452376,
+        "cy": 0.05421266770598444,
+        "id": "dec04_test_ID_001",
+        "rx": 0.3464813660107456,
+        "ry": 0.26686805062846486,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_001_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.4002625524118155,
+        "cx": 2.5175718076452376,
+        "cy": 0.05421266770598444,
+        "id": "dec04_test_ID_001",
+        "rx": 0.3464813660107456,
+        "ry": 0.26686805062846486,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_001_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.849421574461442,
+        "cx": 3.8961171571711897,
+        "cy": 0.01566292875889376,
+        "id": "dec04_test_ID_002",
+        "rx": 0.3915662275696607,
+        "ry": 0.31420128901582245,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_002_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.849421574461442,
+        "cx": 3.8961171571711897,
+        "cy": 0.01566292875889376,
+        "id": "dec04_test_ID_002",
+        "rx": 0.3915662275696607,
+        "ry": 0.31420128901582245,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_002_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.186144622124103,
+        "cx": 2.868488322122791,
+        "cy": -0.05549717518167233,
+        "id": "dec04_test_ID_003",
+        "rx": 0.24047925218472865,
+        "ry": 0.17215312446393843,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_003_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.186144622124103,
+        "cx": 2.868488322122791,
+        "cy": -0.05549717518167233,
+        "id": "dec04_test_ID_003",
+        "rx": 0.24047925218472865,
+        "ry": 0.17215312446393843,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_003_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.37255204841346,
+        "cx": 4.666664719021607,
+        "cy": -0.04507962917538891,
+        "id": "dec04_test_ID_004",
+        "rx": 0.30020388878684723,
+        "ry": 0.3029424068634916,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_004_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.37255204841346,
+        "cx": 4.666664719021607,
+        "cy": -0.04507962917538891,
+        "id": "dec04_test_ID_004",
+        "rx": 0.30020388878684723,
+        "ry": 0.3029424068634916,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_004_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.53432608643598,
+        "cx": 4.343320797151096,
+        "cy": -0.0867715304362097,
+        "id": "dec04_test_ID_005",
+        "rx": 0.22309064329931122,
+        "ry": 0.23636961481142074,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_005_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.53432608643598,
+        "cx": 4.343320797151096,
+        "cy": -0.0867715304362097,
+        "id": "dec04_test_ID_005",
+        "rx": 0.22309064329931122,
+        "ry": 0.23636961481142074,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_005_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.951849451954243,
+        "cx": 2.985395090602111,
+        "cy": -0.03392131537195611,
+        "id": "dec04_test_ID_006",
+        "rx": 0.1718492188907571,
+        "ry": 0.16109750547791357,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_006_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.951849451954243,
+        "cx": 2.985395090602111,
+        "cy": -0.03392131537195611,
+        "id": "dec04_test_ID_006",
+        "rx": 0.1718492188907571,
+        "ry": 0.16109750547791357,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_006_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.545663717604064,
+        "cx": 2.504484689687151,
+        "cy": -0.06985526453221474,
+        "id": "dec04_test_ID_007",
+        "rx": 0.18686321369116002,
+        "ry": 0.17773260230603147,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_007_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.545663717604064,
+        "cx": 2.504484689687151,
+        "cy": -0.06985526453221474,
+        "id": "dec04_test_ID_007",
+        "rx": 0.18686321369116002,
+        "ry": 0.17773260230603147,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_007_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.788426114602387,
+        "cx": 5.959170549899384,
+        "cy": -0.03553944765375317,
+        "id": "dec04_test_ID_008",
+        "rx": 0.2268853757423755,
+        "ry": 0.1727392960287228,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_008_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.788426114602387,
+        "cx": 5.959170549899384,
+        "cy": -0.03553944765375317,
+        "id": "dec04_test_ID_008",
+        "rx": 0.2268853757423755,
+        "ry": 0.1727392960287228,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_008_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.17917070829105,
+        "cx": 3.6148495762073543,
+        "cy": -0.027720735470685598,
+        "id": "dec04_test_ID_009",
+        "rx": 0.3613324281086315,
+        "ry": 0.31672772276817374,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_009_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.17917070829105,
+        "cx": 3.6148495762073543,
+        "cy": -0.027720735470685598,
+        "id": "dec04_test_ID_009",
+        "rx": 0.3613324281086315,
+        "ry": 0.31672772276817374,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_009_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.808814126498261,
+        "cx": 1.5318235078549338,
+        "cy": 0.05945174241688765,
+        "id": "dec04_test_ID_010",
+        "rx": 0.40480267486141225,
+        "ry": 0.2913168887112487,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_010_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.808814126498261,
+        "cx": 1.5318235078549338,
+        "cy": 0.05945174241688765,
+        "id": "dec04_test_ID_010",
+        "rx": 0.40480267486141225,
+        "ry": 0.2913168887112487,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_010_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.855869998462595,
+        "cx": 5.627035183451083,
+        "cy": 0.02456489056291922,
+        "id": "dec04_test_ID_011",
+        "rx": 0.2584118945952532,
+        "ry": 0.28026080194608005,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_011_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.855869998462595,
+        "cx": 5.627035183451083,
+        "cy": 0.02456489056291922,
+        "id": "dec04_test_ID_011",
+        "rx": 0.2584118945952532,
+        "ry": 0.28026080194608005,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_011_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.156857742861533,
+        "cx": 5.662073151566958,
+        "cy": -0.002408001075851136,
+        "id": "dec04_test_ID_012",
+        "rx": 0.2151719792488115,
+        "ry": 0.27365689224565926,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_012_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.156857742861533,
+        "cx": 5.662073151566958,
+        "cy": -0.002408001075851136,
+        "id": "dec04_test_ID_012",
+        "rx": 0.2151719792488115,
+        "ry": 0.27365689224565926,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_012_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.885599685914215,
+        "cx": 4.727784937708425,
+        "cy": 0.023904214089474834,
+        "id": "dec04_test_ID_013",
+        "rx": 0.25881676531007874,
+        "ry": 0.20000282562744065,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_013_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.885599685914215,
+        "cx": 4.727784937708425,
+        "cy": 0.023904214089474834,
+        "id": "dec04_test_ID_013",
+        "rx": 0.25881676531007874,
+        "ry": 0.20000282562744065,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_013_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.389953208030681,
+        "cx": 2.855930391428481,
+        "cy": -0.08470075367582976,
+        "id": "dec04_test_ID_014",
+        "rx": 0.2983831631143325,
+        "ry": 0.2512754679568616,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_014_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.389953208030681,
+        "cx": 2.855930391428481,
+        "cy": -0.08470075367582976,
+        "id": "dec04_test_ID_014",
+        "rx": 0.2983831631143325,
+        "ry": 0.2512754679568616,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_014_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.76162188450919,
+        "cx": 2.950042875946023,
+        "cy": -0.08882311663620769,
+        "id": "dec04_test_ID_015",
+        "rx": 0.16508780991310462,
+        "ry": 0.20800413871753348,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_015_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.76162188450919,
+        "cx": 2.950042875946023,
+        "cy": -0.08882311663620769,
+        "id": "dec04_test_ID_015",
+        "rx": 0.16508780991310462,
+        "ry": 0.20800413871753348,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_015_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.197494951457442,
+        "cx": 3.81257938157994,
+        "cy": 0.03789445397447668,
+        "id": "dec04_test_ID_016",
+        "rx": 0.22073085694377112,
+        "ry": 0.1979976454890035,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_016_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.197494951457442,
+        "cx": 3.81257938157994,
+        "cy": 0.03789445397447668,
+        "id": "dec04_test_ID_016",
+        "rx": 0.22073085694377112,
+        "ry": 0.1979976454890035,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_016_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.032652620121366,
+        "cx": 3.856595709421835,
+        "cy": 0.02969003510343328,
+        "id": "dec04_test_ID_017",
+        "rx": 0.16011747641085475,
+        "ry": 0.16023985776092814,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_017_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.032652620121366,
+        "cx": 3.856595709421835,
+        "cy": 0.02969003510343328,
+        "id": "dec04_test_ID_017",
+        "rx": 0.16011747641085475,
+        "ry": 0.16023985776092814,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_017_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.683363565488115,
+        "cx": 3.124609951368476,
+        "cy": 0.07526664173983134,
+        "id": "dec04_test_ID_018",
+        "rx": 0.24764572200251006,
+        "ry": 0.23884319034494952,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_018_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.683363565488115,
+        "cx": 3.124609951368476,
+        "cy": 0.07526664173983134,
+        "id": "dec04_test_ID_018",
+        "rx": 0.24764572200251006,
+        "ry": 0.23884319034494952,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_018_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.082960814838831,
+        "cx": 3.82274234412303,
+        "cy": 0.015748832053318614,
+        "id": "dec04_test_ID_019",
+        "rx": 0.20565603061500065,
+        "ry": 0.1774126210546781,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_019_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.082960814838831,
+        "cx": 3.82274234412303,
+        "cy": 0.015748832053318614,
+        "id": "dec04_test_ID_019",
+        "rx": 0.20565603061500065,
+        "ry": 0.1774126210546781,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_019_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.426678235953657,
+        "cx": 3.583959656673687,
+        "cy": 0.05407284601627773,
+        "id": "dec04_test_ID_020",
+        "rx": 0.2201748268054202,
+        "ry": 0.26725979891479207,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_020_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.426678235953657,
+        "cx": 3.583959656673687,
+        "cy": 0.05407284601627773,
+        "id": "dec04_test_ID_020",
+        "rx": 0.2201748268054202,
+        "ry": 0.26725979891479207,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_020_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.536657138427265,
+        "cx": 3.49742280932941,
+        "cy": -0.06392815294260124,
+        "id": "dec04_test_ID_021",
+        "rx": 0.1796263133478448,
+        "ry": 0.194834896694153,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_021_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.536657138427265,
+        "cx": 3.49742280932941,
+        "cy": -0.06392815294260124,
+        "id": "dec04_test_ID_021",
+        "rx": 0.1796263133478448,
+        "ry": 0.194834896694153,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_021_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.723225512295121,
+        "cx": 3.9837572081991035,
+        "cy": -0.06454053036480101,
+        "id": "dec04_test_ID_022",
+        "rx": 0.2099743393235847,
+        "ry": 0.17997365548462343,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_022_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.723225512295121,
+        "cx": 3.9837572081991035,
+        "cy": -0.06454053036480101,
+        "id": "dec04_test_ID_022",
+        "rx": 0.2099743393235847,
+        "ry": 0.17997365548462343,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_022_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.176334645795478,
+        "cx": 2.203064887074483,
+        "cy": -0.04381391895386422,
+        "id": "dec04_test_ID_023",
+        "rx": 0.22683793989566892,
+        "ry": 0.23829197557012674,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_023_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.176334645795478,
+        "cx": 2.203064887074483,
+        "cy": -0.04381391895386422,
+        "id": "dec04_test_ID_023",
+        "rx": 0.22683793989566892,
+        "ry": 0.23829197557012674,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_023_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.642241097707938,
+        "cx": 3.9462602670116627,
+        "cy": 0.050811868043784666,
+        "id": "dec04_test_ID_024",
+        "rx": 0.1857808807919689,
+        "ry": 0.1890447541669527,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_024_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.642241097707938,
+        "cx": 3.9462602670116627,
+        "cy": 0.050811868043784666,
+        "id": "dec04_test_ID_024",
+        "rx": 0.1857808807919689,
+        "ry": 0.1890447541669527,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_024_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.769131497283053,
+        "cx": 3.91233163452843,
+        "cy": -0.06400893262753635,
+        "id": "dec04_test_ID_025",
+        "rx": 0.2543578050438323,
+        "ry": 0.290458332802498,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_025_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.769131497283053,
+        "cx": 3.91233163452843,
+        "cy": -0.06400893262753635,
+        "id": "dec04_test_ID_025",
+        "rx": 0.2543578050438323,
+        "ry": 0.290458332802498,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_025_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.265952230803625,
+        "cx": 1.5884068282131645,
+        "cy": 0.030259969569667283,
+        "id": "dec04_test_ID_026",
+        "rx": 0.21648856718092335,
+        "ry": 0.1695433831229506,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_026_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.265952230803625,
+        "cx": 1.5884068282131645,
+        "cy": 0.030259969569667283,
+        "id": "dec04_test_ID_026",
+        "rx": 0.21648856718092335,
+        "ry": 0.1695433831229506,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_026_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.415164179263371,
+        "cx": 4.748924047560482,
+        "cy": -0.04920992107231403,
+        "id": "dec04_test_ID_027",
+        "rx": 0.2751581539295642,
+        "ry": 0.22894247731676845,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_027_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.415164179263371,
+        "cx": 4.748924047560482,
+        "cy": -0.04920992107231403,
+        "id": "dec04_test_ID_027",
+        "rx": 0.2751581539295642,
+        "ry": 0.22894247731676845,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_027_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.680297612289678,
+        "cx": 4.7512373969067685,
+        "cy": -0.07266838584081388,
+        "id": "dec04_test_ID_028",
+        "rx": 0.3727002910756204,
+        "ry": 0.2779256258609626,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_028_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.680297612289678,
+        "cx": 4.7512373969067685,
+        "cy": -0.07266838584081388,
+        "id": "dec04_test_ID_028",
+        "rx": 0.3727002910756204,
+        "ry": 0.2779256258609626,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_028_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.755026590959922,
+        "cx": 3.7540541763010897,
+        "cy": 0.06990369570764253,
+        "id": "dec04_test_ID_029",
+        "rx": 0.16544984143904481,
+        "ry": 0.20875234308764107,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_029_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.755026590959922,
+        "cx": 3.7540541763010897,
+        "cy": 0.06990369570764253,
+        "id": "dec04_test_ID_029",
+        "rx": 0.16544984143904481,
+        "ry": 0.20875234308764107,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_029_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.101485016200703,
+        "cx": 3.782175145255869,
+        "cy": -0.04834804335222118,
+        "id": "dec04_test_ID_030",
+        "rx": 0.1568808132901166,
+        "ry": 0.13031064116104335,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_030_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.101485016200703,
+        "cx": 3.782175145255869,
+        "cy": -0.04834804335222118,
+        "id": "dec04_test_ID_030",
+        "rx": 0.1568808132901166,
+        "ry": 0.13031064116104335,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_030_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.590811863929095,
+        "cx": 3.0621341323331874,
+        "cy": 0.012911002018878773,
+        "id": "dec04_test_ID_031",
+        "rx": 0.12084787745031343,
+        "ry": 0.125719569280589,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_031_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.590811863929095,
+        "cx": 3.0621341323331874,
+        "cy": 0.012911002018878773,
+        "id": "dec04_test_ID_031",
+        "rx": 0.12084787745031343,
+        "ry": 0.125719569280589,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_031_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.7484131203298245,
+        "cx": 3.9220250095610165,
+        "cy": -0.05042266843103887,
+        "id": "dec04_test_ID_032",
+        "rx": 0.1978304037503328,
+        "ry": 0.2186824645697808,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_032_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.7484131203298245,
+        "cx": 3.9220250095610165,
+        "cy": -0.05042266843103887,
+        "id": "dec04_test_ID_032",
+        "rx": 0.1978304037503328,
+        "ry": 0.2186824645697808,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_032_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.393322390596971,
+        "cx": 6.277345369130959,
+        "cy": -0.03490017715077229,
+        "id": "dec04_test_ID_033",
+        "rx": 0.14338768535400892,
+        "ry": 0.1301383200272716,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_033_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.393322390596971,
+        "cx": 6.277345369130959,
+        "cy": -0.03490017715077229,
+        "id": "dec04_test_ID_033",
+        "rx": 0.14338768535400892,
+        "ry": 0.1301383200272716,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_033_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.8382518588546475,
+        "cx": 5.579632363672587,
+        "cy": 0.051955749066058,
+        "id": "dec04_test_ID_034",
+        "rx": 0.26956608340409616,
+        "ry": 0.23527533434183207,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_034_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.8382518588546475,
+        "cx": 5.579632363672587,
+        "cy": 0.051955749066058,
+        "id": "dec04_test_ID_034",
+        "rx": 0.26956608340409616,
+        "ry": 0.23527533434183207,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_034_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.168706178682509,
+        "cx": 3.119430781380559,
+        "cy": 0.030664802919258605,
+        "id": "dec04_test_ID_035",
+        "rx": 0.20823491227474894,
+        "ry": 0.16837858265242325,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_035_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.168706178682509,
+        "cx": 3.119430781380559,
+        "cy": 0.030664802919258605,
+        "id": "dec04_test_ID_035",
+        "rx": 0.20823491227474894,
+        "ry": 0.16837858265242325,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_035_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.737688739585453,
+        "cx": 3.976720961171295,
+        "cy": -0.02730010994063073,
+        "id": "dec04_test_ID_036",
+        "rx": 0.2789582820472789,
+        "ry": 0.20644941296473707,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_036_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.737688739585453,
+        "cx": 3.976720961171295,
+        "cy": -0.02730010994063073,
+        "id": "dec04_test_ID_036",
+        "rx": 0.2789582820472789,
+        "ry": 0.20644941296473707,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_036_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.8507269510125,
+        "cx": 3.241873883838582,
+        "cy": -0.028675461566599326,
+        "id": "dec04_test_ID_037",
+        "rx": 0.192263257973392,
+        "ry": 0.25623131570669155,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_037_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.8507269510125,
+        "cx": 3.241873883838582,
+        "cy": -0.028675461566599326,
+        "id": "dec04_test_ID_037",
+        "rx": 0.192263257973392,
+        "ry": 0.25623131570669155,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_037_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.3791645127325225,
+        "cx": 1.342612470411169,
+        "cy": -0.06958704511334463,
+        "id": "dec04_test_ID_038",
+        "rx": 0.13558499130599558,
+        "ry": 0.1793644677648138,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_038_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.3791645127325225,
+        "cx": 1.342612470411169,
+        "cy": -0.06958704511334463,
+        "id": "dec04_test_ID_038",
+        "rx": 0.13558499130599558,
+        "ry": 0.1793644677648138,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_038_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.328764839788203,
+        "cx": 6.618778097884232,
+        "cy": -0.014857386122159215,
+        "id": "dec04_test_ID_039",
+        "rx": 0.23500688128326072,
+        "ry": 0.30967392943274985,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_039_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.328764839788203,
+        "cx": 6.618778097884232,
+        "cy": -0.014857386122159215,
+        "id": "dec04_test_ID_039",
+        "rx": 0.23500688128326072,
+        "ry": 0.30967392943274985,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_039_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.436008982555878,
+        "cx": 2.3549326994967648,
+        "cy": -0.020059432250377946,
+        "id": "dec04_test_ID_040",
+        "rx": 0.262382651779838,
+        "ry": 0.21767080992484722,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_040_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.436008982555878,
+        "cx": 2.3549326994967648,
+        "cy": -0.020059432250377946,
+        "id": "dec04_test_ID_040",
+        "rx": 0.262382651779838,
+        "ry": 0.21767080992484722,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_040_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.422573960006285,
+        "cx": 1.5488345930147263,
+        "cy": 0.07940289071421563,
+        "id": "dec04_test_ID_041",
+        "rx": 0.23419277739659958,
+        "ry": 0.19487382266033162,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_041_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.422573960006285,
+        "cx": 1.5488345930147263,
+        "cy": 0.07940289071421563,
+        "id": "dec04_test_ID_041",
+        "rx": 0.23419277739659958,
+        "ry": 0.19487382266033162,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_041_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.035524573793387,
+        "cx": 2.9646313684919603,
+        "cy": -0.052958821673885964,
+        "id": "dec04_test_ID_042",
+        "rx": 0.3049922196694551,
+        "ry": 0.24951295249582398,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_042_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.035524573793387,
+        "cx": 2.9646313684919603,
+        "cy": -0.052958821673885964,
+        "id": "dec04_test_ID_042",
+        "rx": 0.3049922196694551,
+        "ry": 0.24951295249582398,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_042_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.956348224807174,
+        "cx": 4.1701153721219,
+        "cy": -0.06909195245217446,
+        "id": "dec04_test_ID_043",
+        "rx": 0.2880251056589164,
+        "ry": 0.2344389096690867,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_043_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.956348224807174,
+        "cx": 4.1701153721219,
+        "cy": -0.06909195245217446,
+        "id": "dec04_test_ID_043",
+        "rx": 0.2880251056589164,
+        "ry": 0.2344389096690867,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_043_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.870922563352437,
+        "cx": 1.4590549435505962,
+        "cy": -0.019775418588637846,
+        "id": "dec04_test_ID_044",
+        "rx": 0.1625582029052137,
+        "ry": 0.1790748036874826,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_044_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.870922563352437,
+        "cx": 1.4590549435505962,
+        "cy": -0.019775418588637846,
+        "id": "dec04_test_ID_044",
+        "rx": 0.1625582029052137,
+        "ry": 0.1790748036874826,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_044_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.79554501840043,
+        "cx": 4.858226869536265,
+        "cy": -0.0697514400017073,
+        "id": "dec04_test_ID_045",
+        "rx": 0.29778565650325506,
+        "ry": 0.28239528991536805,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_045_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.79554501840043,
+        "cx": 4.858226869536265,
+        "cy": -0.0697514400017073,
+        "id": "dec04_test_ID_045",
+        "rx": 0.29778565650325506,
+        "ry": 0.28239528991536805,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_045_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.163232163043705,
+        "cx": 1.9391653087812615,
+        "cy": -0.055774183803044684,
+        "id": "dec04_test_ID_046",
+        "rx": 0.18076501280017446,
+        "ry": 0.16951344253614664,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_046_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.163232163043705,
+        "cx": 1.9391653087812615,
+        "cy": -0.055774183803044684,
+        "id": "dec04_test_ID_046",
+        "rx": 0.18076501280017446,
+        "ry": 0.16951344253614664,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_046_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.53980988089142,
+        "cx": 2.3219766605066625,
+        "cy": -0.06494520920516347,
+        "id": "dec04_test_ID_047",
+        "rx": 0.34390725309692044,
+        "ry": 0.2809498392967275,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_047_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.53980988089142,
+        "cx": 2.3219766605066625,
+        "cy": -0.06494520920516347,
+        "id": "dec04_test_ID_047",
+        "rx": 0.34390725309692044,
+        "ry": 0.2809498392967275,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_047_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.464357327398837,
+        "cx": 2.4224318768661313,
+        "cy": 0.029481320926761773,
+        "id": "dec04_test_ID_048",
+        "rx": 0.14762456798961368,
+        "ry": 0.17932460240673634,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_048_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.464357327398837,
+        "cx": 2.4224318768661313,
+        "cy": 0.029481320926761773,
+        "id": "dec04_test_ID_048",
+        "rx": 0.14762456798961368,
+        "ry": 0.17932460240673634,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_048_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.27322500693452,
+        "cx": 4.89032968884436,
+        "cy": -0.005078738208579758,
+        "id": "dec04_test_ID_049",
+        "rx": 0.15058128346339322,
+        "ry": 0.1377233659334108,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_049_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.27322500693452,
+        "cx": 4.89032968884436,
+        "cy": -0.005078738208579758,
+        "id": "dec04_test_ID_049",
+        "rx": 0.15058128346339322,
+        "ry": 0.1377233659334108,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_049_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.234347352341813,
+        "cx": 2.8821626428175744,
+        "cy": 0.03375744292889399,
+        "id": "dec04_test_ID_050",
+        "rx": 0.13575918671166864,
+        "ry": 0.12206009150889881,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_050_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.234347352341813,
+        "cx": 2.8821626428175744,
+        "cy": 0.03375744292889399,
+        "id": "dec04_test_ID_050",
+        "rx": 0.13575918671166864,
+        "ry": 0.12206009150889881,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_050_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.236903926768893,
+        "cx": 1.4423459558399148,
+        "cy": 0.001101238112906051,
+        "id": "dec04_test_ID_051",
+        "rx": 0.3567984186478274,
+        "ry": 0.2673736108092892,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_051_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.236903926768893,
+        "cx": 1.4423459558399148,
+        "cy": 0.001101238112906051,
+        "id": "dec04_test_ID_051",
+        "rx": 0.3567984186478274,
+        "ry": 0.2673736108092892,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_051_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.836192001103128,
+        "cx": 4.921567315924248,
+        "cy": 0.026759837982774416,
+        "id": "dec04_test_ID_052",
+        "rx": 0.3592497364356642,
+        "ry": 0.25743533605741653,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_052_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.836192001103128,
+        "cx": 4.921567315924248,
+        "cy": 0.026759837982774416,
+        "id": "dec04_test_ID_052",
+        "rx": 0.3592497364356642,
+        "ry": 0.25743533605741653,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_052_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.062443472067829,
+        "cx": 2.2118464340679944,
+        "cy": -0.08918078178344636,
+        "id": "dec04_test_ID_053",
+        "rx": 0.297452440964203,
+        "ry": 0.24599588337226067,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_053_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.062443472067829,
+        "cx": 2.2118464340679944,
+        "cy": -0.08918078178344636,
+        "id": "dec04_test_ID_053",
+        "rx": 0.297452440964203,
+        "ry": 0.24599588337226067,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_053_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.495187392233122,
+        "cx": 3.004591895363616,
+        "cy": -0.07160065409281745,
+        "id": "dec04_test_ID_054",
+        "rx": 0.23460805117253902,
+        "ry": 0.2053115422893565,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_054_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.495187392233122,
+        "cx": 3.004591895363616,
+        "cy": -0.07160065409281745,
+        "id": "dec04_test_ID_054",
+        "rx": 0.23460805117253902,
+        "ry": 0.2053115422893565,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_054_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.270147996203935,
+        "cx": 6.046044181146415,
+        "cy": -0.08610665005267258,
+        "id": "dec04_test_ID_055",
+        "rx": 0.379323012864643,
+        "ry": 0.2788558020641828,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_055_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.270147996203935,
+        "cx": 6.046044181146415,
+        "cy": -0.08610665005267258,
+        "id": "dec04_test_ID_055",
+        "rx": 0.379323012864643,
+        "ry": 0.2788558020641828,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_055_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.788706987398722,
+        "cx": 4.1379045765272835,
+        "cy": 0.06539178474284069,
+        "id": "dec04_test_ID_056",
+        "rx": 0.12667787625807084,
+        "ry": 0.12382889758410691,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_056_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.788706987398722,
+        "cx": 4.1379045765272835,
+        "cy": 0.06539178474284069,
+        "id": "dec04_test_ID_056",
+        "rx": 0.12667787625807084,
+        "ry": 0.12382889758410691,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_056_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.143148291953842,
+        "cx": 2.70833785251741,
+        "cy": 0.030700942199958177,
+        "id": "dec04_test_ID_057",
+        "rx": 0.20400076423702734,
+        "ry": 0.23162836982958712,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_057_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.143148291953842,
+        "cx": 2.70833785251741,
+        "cy": 0.030700942199958177,
+        "id": "dec04_test_ID_057",
+        "rx": 0.20400076423702734,
+        "ry": 0.23162836982958712,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_057_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.850221824206042,
+        "cx": 4.219765286287303,
+        "cy": 0.08753390175441618,
+        "id": "dec04_test_ID_058",
+        "rx": 0.13041476806131952,
+        "ry": 0.16668980088047566,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_058_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.850221824206042,
+        "cx": 4.219765286287303,
+        "cy": 0.08753390175441618,
+        "id": "dec04_test_ID_058",
+        "rx": 0.13041476806131952,
+        "ry": 0.16668980088047566,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_058_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.709066944494017,
+        "cx": 5.331931931900362,
+        "cy": -0.013886982521409495,
+        "id": "dec04_test_ID_059",
+        "rx": 0.15135890346600167,
+        "ry": 0.14742190636965613,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_059_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.709066944494017,
+        "cx": 5.331931931900362,
+        "cy": -0.013886982521409495,
+        "id": "dec04_test_ID_059",
+        "rx": 0.15135890346600167,
+        "ry": 0.14742190636965613,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_059_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.675408955008518,
+        "cx": 3.8495109468628774,
+        "cy": -0.04046086923332249,
+        "id": "dec04_test_ID_060",
+        "rx": 0.1633944812137283,
+        "ry": 0.17077012690883034,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_060_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.675408955008518,
+        "cx": 3.8495109468628774,
+        "cy": -0.04046086923332249,
+        "id": "dec04_test_ID_060",
+        "rx": 0.1633944812137283,
+        "ry": 0.17077012690883034,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_060_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.460750633594707,
+        "cx": 3.167750351595395,
+        "cy": -0.04738035057078107,
+        "id": "dec04_test_ID_061",
+        "rx": 0.3449057841555061,
+        "ry": 0.3145745683302291,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_061_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.460750633594707,
+        "cx": 3.167750351595395,
+        "cy": -0.04738035057078107,
+        "id": "dec04_test_ID_061",
+        "rx": 0.3449057841555061,
+        "ry": 0.3145745683302291,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_061_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.216714535725513,
+        "cx": 3.428230054529248,
+        "cy": 0.05048825924889839,
+        "id": "dec04_test_ID_062",
+        "rx": 0.27698250231826255,
+        "ry": 0.2815501585869823,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_062_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.216714535725513,
+        "cx": 3.428230054529248,
+        "cy": 0.05048825924889839,
+        "id": "dec04_test_ID_062",
+        "rx": 0.27698250231826255,
+        "ry": 0.2815501585869823,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_062_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.506015375213773,
+        "cx": 2.1120897703466883,
+        "cy": -0.055933268844134756,
+        "id": "dec04_test_ID_063",
+        "rx": 0.17303866150890118,
+        "ry": 0.15156591444637885,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_063_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.506015375213773,
+        "cx": 2.1120897703466883,
+        "cy": -0.055933268844134756,
+        "id": "dec04_test_ID_063",
+        "rx": 0.17303866150890118,
+        "ry": 0.15156591444637885,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_063_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.880244155360244,
+        "cx": 1.8224154741964222,
+        "cy": 0.015083170779000652,
+        "id": "dec04_test_ID_064",
+        "rx": 0.14516348840216534,
+        "ry": 0.17077097590612653,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_064_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.880244155360244,
+        "cx": 1.8224154741964222,
+        "cy": 0.015083170779000652,
+        "id": "dec04_test_ID_064",
+        "rx": 0.14516348840216534,
+        "ry": 0.17077097590612653,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_064_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.513006541025002,
+        "cx": 3.6509576907221546,
+        "cy": -0.08242792917019819,
+        "id": "dec04_test_ID_065",
+        "rx": 0.24009686794040758,
+        "ry": 0.20230938036099289,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_065_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.513006541025002,
+        "cx": 3.6509576907221546,
+        "cy": -0.08242792917019819,
+        "id": "dec04_test_ID_065",
+        "rx": 0.24009686794040758,
+        "ry": 0.20230938036099289,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_065_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.681192969616163,
+        "cx": 2.8114964125600888,
+        "cy": -0.040415340080266926,
+        "id": "dec04_test_ID_066",
+        "rx": 0.13610268900534983,
+        "ry": 0.15891743163269306,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_066_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.681192969616163,
+        "cx": 2.8114964125600888,
+        "cy": -0.040415340080266926,
+        "id": "dec04_test_ID_066",
+        "rx": 0.13610268900534983,
+        "ry": 0.15891743163269306,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_066_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.091809779092203,
+        "cx": 1.90632643690136,
+        "cy": -0.06142194877872371,
+        "id": "dec04_test_ID_067",
+        "rx": 0.2208127235498389,
+        "ry": 0.2818176190152195,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_067_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.091809779092203,
+        "cx": 1.90632643690136,
+        "cy": -0.06142194877872371,
+        "id": "dec04_test_ID_067",
+        "rx": 0.2208127235498389,
+        "ry": 0.2818176190152195,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_067_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.093703252280154,
+        "cx": 1.7045642130466387,
+        "cy": -0.05940287483011345,
+        "id": "dec04_test_ID_068",
+        "rx": 0.21555434255360378,
+        "ry": 0.25895779293918186,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_068_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.093703252280154,
+        "cx": 1.7045642130466387,
+        "cy": -0.05940287483011345,
+        "id": "dec04_test_ID_068",
+        "rx": 0.21555434255360378,
+        "ry": 0.25895779293918186,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_068_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.382836086129087,
+        "cx": 4.468790129007978,
+        "cy": 0.005593466787789251,
+        "id": "dec04_test_ID_069",
+        "rx": 0.27408423259232717,
+        "ry": 0.31230807227524626,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_069_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.382836086129087,
+        "cx": 4.468790129007978,
+        "cy": 0.005593466787789251,
+        "id": "dec04_test_ID_069",
+        "rx": 0.27408423259232717,
+        "ry": 0.31230807227524626,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_069_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.892210177461486,
+        "cx": 6.5648276625813775,
+        "cy": 0.007787925333238188,
+        "id": "dec04_test_ID_070",
+        "rx": 0.2265832324984681,
+        "ry": 0.2450924124486442,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_070_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.892210177461486,
+        "cx": 6.5648276625813775,
+        "cy": 0.007787925333238188,
+        "id": "dec04_test_ID_070",
+        "rx": 0.2265832324984681,
+        "ry": 0.2450924124486442,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_070_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.098931061991658,
+        "cx": 4.160843749662425,
+        "cy": 0.08517410613298379,
+        "id": "dec04_test_ID_071",
+        "rx": 0.31069260432539636,
+        "ry": 0.31430890701638375,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_071_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.098931061991658,
+        "cx": 4.160843749662425,
+        "cy": 0.08517410613298379,
+        "id": "dec04_test_ID_071",
+        "rx": 0.31069260432539636,
+        "ry": 0.31430890701638375,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_071_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.177151452552788,
+        "cx": 4.393182457140227,
+        "cy": 0.013624583011309055,
+        "id": "dec04_test_ID_072",
+        "rx": 0.22361628056766156,
+        "ry": 0.28587841674438963,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_072_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.177151452552788,
+        "cx": 4.393182457140227,
+        "cy": 0.013624583011309055,
+        "id": "dec04_test_ID_072",
+        "rx": 0.22361628056766156,
+        "ry": 0.28587841674438963,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_072_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.1968132279228705,
+        "cx": 4.447136824938418,
+        "cy": 0.061438690653211996,
+        "id": "dec04_test_ID_073",
+        "rx": 0.28085390983349917,
+        "ry": 0.27422763296097163,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_073_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.1968132279228705,
+        "cx": 4.447136824938418,
+        "cy": 0.061438690653211996,
+        "id": "dec04_test_ID_073",
+        "rx": 0.28085390983349917,
+        "ry": 0.27422763296097163,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_073_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.512270464279947,
+        "cx": 4.468595626079183,
+        "cy": -0.03844067922566432,
+        "id": "dec04_test_ID_074",
+        "rx": 0.17309843571554054,
+        "ry": 0.12378211923466043,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_074_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.512270464279947,
+        "cx": 4.468595626079183,
+        "cy": -0.03844067922566432,
+        "id": "dec04_test_ID_074",
+        "rx": 0.17309843571554054,
+        "ry": 0.12378211923466043,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_074_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.4753431015481935,
+        "cx": 4.815112143451762,
+        "cy": 0.02836657644716358,
+        "id": "dec04_test_ID_075",
+        "rx": 0.1577014866902843,
+        "ry": 0.14531086281416933,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_075_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.4753431015481935,
+        "cx": 4.815112143451762,
+        "cy": 0.02836657644716358,
+        "id": "dec04_test_ID_075",
+        "rx": 0.1577014866902843,
+        "ry": 0.14531086281416933,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_075_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.531217802196794,
+        "cx": 4.127406639221018,
+        "cy": 0.015212482402958196,
+        "id": "dec04_test_ID_076",
+        "rx": 0.21473945321315863,
+        "ry": 0.1882877413329913,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_076_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.531217802196794,
+        "cx": 4.127406639221018,
+        "cy": 0.015212482402958196,
+        "id": "dec04_test_ID_076",
+        "rx": 0.21473945321315863,
+        "ry": 0.1882877413329913,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_076_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.681311452831367,
+        "cx": 3.431919454570646,
+        "cy": -0.0026664265312160863,
+        "id": "dec04_test_ID_077",
+        "rx": 0.23929141586028127,
+        "ry": 0.18695632434212645,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_077_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.681311452831367,
+        "cx": 3.431919454570646,
+        "cy": -0.0026664265312160863,
+        "id": "dec04_test_ID_077",
+        "rx": 0.23929141586028127,
+        "ry": 0.18695632434212645,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_077_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.974134828860759,
+        "cx": 6.119713713893836,
+        "cy": 0.04750164196327965,
+        "id": "dec04_test_ID_078",
+        "rx": 0.37871101619127945,
+        "ry": 0.3178108756099648,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_078_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.974134828860759,
+        "cx": 6.119713713893836,
+        "cy": 0.04750164196327965,
+        "id": "dec04_test_ID_078",
+        "rx": 0.37871101619127945,
+        "ry": 0.3178108756099648,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_078_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.587776094972227,
+        "cx": 6.996756352250312,
+        "cy": 0.07582477479964389,
+        "id": "dec04_test_ID_079",
+        "rx": 0.2847254492713888,
+        "ry": 0.24034056545797725,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_079_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.587776094972227,
+        "cx": 6.996756352250312,
+        "cy": 0.07582477479964389,
+        "id": "dec04_test_ID_079",
+        "rx": 0.2847254492713888,
+        "ry": 0.24034056545797725,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_079_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.057852491843044,
+        "cx": 1.708267144878737,
+        "cy": 0.07964113879666185,
+        "id": "dec04_test_ID_080",
+        "rx": 0.2144141984989757,
+        "ry": 0.19583081146092252,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_080_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.057852491843044,
+        "cx": 1.708267144878737,
+        "cy": 0.07964113879666185,
+        "id": "dec04_test_ID_080",
+        "rx": 0.2144141984989757,
+        "ry": 0.19583081146092252,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_080_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.429536128469231,
+        "cx": 3.2605659125212743,
+        "cy": -0.017267682160311867,
+        "id": "dec04_test_ID_081",
+        "rx": 0.15660186071361573,
+        "ry": 0.1327140938522092,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_081_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.429536128469231,
+        "cx": 3.2605659125212743,
+        "cy": -0.017267682160311867,
+        "id": "dec04_test_ID_081",
+        "rx": 0.15660186071361573,
+        "ry": 0.1327140938522092,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_081_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.841255470028063,
+        "cx": 5.759613458620247,
+        "cy": 0.08971217201173393,
+        "id": "dec04_test_ID_082",
+        "rx": 0.362720858899547,
+        "ry": 0.2731574304071402,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_082_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.841255470028063,
+        "cx": 5.759613458620247,
+        "cy": 0.08971217201173393,
+        "id": "dec04_test_ID_082",
+        "rx": 0.362720858899547,
+        "ry": 0.2731574304071402,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_082_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.086572894492647,
+        "cx": 3.1921525362899685,
+        "cy": -0.06920786017913423,
+        "id": "dec04_test_ID_083",
+        "rx": 0.2346665109537436,
+        "ry": 0.2126047120378171,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_083_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.086572894492647,
+        "cx": 3.1921525362899685,
+        "cy": -0.06920786017913423,
+        "id": "dec04_test_ID_083",
+        "rx": 0.2346665109537436,
+        "ry": 0.2126047120378171,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_083_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.515723921345785,
+        "cx": 3.7644403865951173,
+        "cy": 0.0036435321568819455,
+        "id": "dec04_test_ID_084",
+        "rx": 0.3303575373088323,
+        "ry": 0.31120817396415956,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_084_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.515723921345785,
+        "cx": 3.7644403865951173,
+        "cy": 0.0036435321568819455,
+        "id": "dec04_test_ID_084",
+        "rx": 0.3303575373088323,
+        "ry": 0.31120817396415956,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_084_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.536926003855655,
+        "cx": 5.4756021135560955,
+        "cy": 0.03475278620002749,
+        "id": "dec04_test_ID_085",
+        "rx": 0.22203783784763365,
+        "ry": 0.17326453449518792,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_085_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.536926003855655,
+        "cx": 5.4756021135560955,
+        "cy": 0.03475278620002749,
+        "id": "dec04_test_ID_085",
+        "rx": 0.22203783784763365,
+        "ry": 0.17326453449518792,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_085_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.257131418046618,
+        "cx": 3.4705706159520475,
+        "cy": 0.04158657566971715,
+        "id": "dec04_test_ID_086",
+        "rx": 0.20588991579486615,
+        "ry": 0.16405855504892491,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_086_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.257131418046618,
+        "cx": 3.4705706159520475,
+        "cy": 0.04158657566971715,
+        "id": "dec04_test_ID_086",
+        "rx": 0.20588991579486615,
+        "ry": 0.16405855504892491,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_086_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.486448858998859,
+        "cx": 2.8101238344095405,
+        "cy": -0.045612662197964594,
+        "id": "dec04_test_ID_087",
+        "rx": 0.3086617870986391,
+        "ry": 0.2916379718931863,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_087_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.486448858998859,
+        "cx": 2.8101238344095405,
+        "cy": -0.045612662197964594,
+        "id": "dec04_test_ID_087",
+        "rx": 0.3086617870986391,
+        "ry": 0.2916379718931863,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_087_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.832258372062714,
+        "cx": 4.362913316407162,
+        "cy": 0.0596004959434151,
+        "id": "dec04_test_ID_088",
+        "rx": 0.20901452273950355,
+        "ry": 0.15675021803286796,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_088_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.832258372062714,
+        "cx": 4.362913316407162,
+        "cy": 0.0596004959434151,
+        "id": "dec04_test_ID_088",
+        "rx": 0.20901452273950355,
+        "ry": 0.15675021803286796,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_088_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.318071166725588,
+        "cx": 4.566729112163421,
+        "cy": -0.06791830511882242,
+        "id": "dec04_test_ID_089",
+        "rx": 0.20487789572506623,
+        "ry": 0.26259380844924574,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_089_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.318071166725588,
+        "cx": 4.566729112163421,
+        "cy": -0.06791830511882242,
+        "id": "dec04_test_ID_089",
+        "rx": 0.20487789572506623,
+        "ry": 0.26259380844924574,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_089_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.18017781257107,
+        "cx": 5.3429737415697,
+        "cy": 0.011050751612265854,
+        "id": "dec04_test_ID_090",
+        "rx": 0.24720734246673914,
+        "ry": 0.1865030691005333,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_090_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.18017781257107,
+        "cx": 5.3429737415697,
+        "cy": 0.011050751612265854,
+        "id": "dec04_test_ID_090",
+        "rx": 0.24720734246673914,
+        "ry": 0.1865030691005333,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_090_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.417330932459229,
+        "cx": 3.610731904186366,
+        "cy": 0.0066259097361802246,
+        "id": "dec04_test_ID_091",
+        "rx": 0.14889478623231306,
+        "ry": 0.17780026360856593,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_091_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.417330932459229,
+        "cx": 3.610731904186366,
+        "cy": 0.0066259097361802246,
+        "id": "dec04_test_ID_091",
+        "rx": 0.14889478623231306,
+        "ry": 0.17780026360856593,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_091_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.807459142228204,
+        "cx": 4.643508875472368,
+        "cy": -0.0864358806056248,
+        "id": "dec04_test_ID_092",
+        "rx": 0.1684847398487732,
+        "ry": 0.187434624332722,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_092_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.807459142228204,
+        "cx": 4.643508875472368,
+        "cy": -0.0864358806056248,
+        "id": "dec04_test_ID_092",
+        "rx": 0.1684847398487732,
+        "ry": 0.187434624332722,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_092_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.637182072419751,
+        "cx": 4.035101627637047,
+        "cy": -0.027109327470286926,
+        "id": "dec04_test_ID_093",
+        "rx": 0.19903810169746303,
+        "ry": 0.23529536544402446,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_093_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.637182072419751,
+        "cx": 4.035101627637047,
+        "cy": -0.027109327470286926,
+        "id": "dec04_test_ID_093",
+        "rx": 0.19903810169746303,
+        "ry": 0.23529536544402446,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_093_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.73716840279918,
+        "cx": 2.600457744825803,
+        "cy": 0.05587756593994886,
+        "id": "dec04_test_ID_094",
+        "rx": 0.23490804543091884,
+        "ry": 0.2103538582929655,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_094_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.73716840279918,
+        "cx": 2.600457744825803,
+        "cy": 0.05587756593994886,
+        "id": "dec04_test_ID_094",
+        "rx": 0.23490804543091884,
+        "ry": 0.2103538582929655,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_094_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.16101078610819,
+        "cx": 2.3426980590869557,
+        "cy": -0.029202024251215337,
+        "id": "dec04_test_ID_095",
+        "rx": 0.22661848434222243,
+        "ry": 0.19858070860259608,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_095_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.16101078610819,
+        "cx": 2.3426980590869557,
+        "cy": -0.029202024251215337,
+        "id": "dec04_test_ID_095",
+        "rx": 0.22661848434222243,
+        "ry": 0.19858070860259608,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_095_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.521751438002347,
+        "cx": 6.279534178658035,
+        "cy": -0.07083532709498286,
+        "id": "dec04_test_ID_096",
+        "rx": 0.2658556061175245,
+        "ry": 0.21423262493375916,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_096_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.521751438002347,
+        "cx": 6.279534178658035,
+        "cy": -0.07083532709498286,
+        "id": "dec04_test_ID_096",
+        "rx": 0.2658556061175245,
+        "ry": 0.21423262493375916,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_096_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.475886486087474,
+        "cx": 3.092655276341729,
+        "cy": 0.08935186597298496,
+        "id": "dec04_test_ID_097",
+        "rx": 0.19037758068732868,
+        "ry": 0.1556111477888259,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_097_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.475886486087474,
+        "cx": 3.092655276341729,
+        "cy": 0.08935186597298496,
+        "id": "dec04_test_ID_097",
+        "rx": 0.19037758068732868,
+        "ry": 0.1556111477888259,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_097_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.574898193134784,
+        "cx": 5.521489737649056,
+        "cy": -0.051304462460180424,
+        "id": "dec04_test_ID_098",
+        "rx": 0.12161795545659616,
+        "ry": 0.14826531003703738,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_098_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.574898193134784,
+        "cx": 5.521489737649056,
+        "cy": -0.051304462460180424,
+        "id": "dec04_test_ID_098",
+        "rx": 0.12161795545659616,
+        "ry": 0.14826531003703738,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_098_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.782796509281779,
+        "cx": 4.653093458540865,
+        "cy": -0.024008350146727,
+        "id": "dec04_test_ID_099",
+        "rx": 0.1297071582070827,
+        "ry": 0.13400756353330756,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_099_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.782796509281779,
+        "cx": 4.653093458540865,
+        "cy": -0.024008350146727,
+        "id": "dec04_test_ID_099",
+        "rx": 0.1297071582070827,
+        "ry": 0.13400756353330756,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_099_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.95711162500909,
+        "cx": 5.616257290406607,
+        "cy": -0.0022773067740854635,
+        "id": "dec04_test_ID_100",
+        "rx": 0.25651628238233654,
+        "ry": 0.22826575589549308,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_100_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.95711162500909,
+        "cx": 5.616257290406607,
+        "cy": -0.0022773067740854635,
+        "id": "dec04_test_ID_100",
+        "rx": 0.25651628238233654,
+        "ry": 0.22826575589549308,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_100_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.5646762219602675,
+        "cx": 5.30018334496805,
+        "cy": 0.03728909320102318,
+        "id": "dec04_test_ID_101",
+        "rx": 0.28279324026103964,
+        "ry": 0.2817239592989471,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_101_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.5646762219602675,
+        "cx": 5.30018334496805,
+        "cy": 0.03728909320102318,
+        "id": "dec04_test_ID_101",
+        "rx": 0.28279324026103964,
+        "ry": 0.2817239592989471,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_101_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.849094011157684,
+        "cx": 3.770656739157729,
+        "cy": -0.07435045438885038,
+        "id": "dec04_test_ID_102",
+        "rx": 0.3004622392704196,
+        "ry": 0.29830964437247276,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_102_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.849094011157684,
+        "cx": 3.770656739157729,
+        "cy": -0.07435045438885038,
+        "id": "dec04_test_ID_102",
+        "rx": 0.3004622392704196,
+        "ry": 0.29830964437247276,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_102_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.400841735759478,
+        "cx": 5.239244018699674,
+        "cy": -0.06365909898017728,
+        "id": "dec04_test_ID_103",
+        "rx": 0.2371036424641282,
+        "ry": 0.19634001244076194,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_103_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.400841735759478,
+        "cx": 5.239244018699674,
+        "cy": -0.06365909898017728,
+        "id": "dec04_test_ID_103",
+        "rx": 0.2371036424641282,
+        "ry": 0.19634001244076194,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_103_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.784232861148352,
+        "cx": 4.5680958309239355,
+        "cy": 0.08725921293561985,
+        "id": "dec04_test_ID_104",
+        "rx": 0.24981813884069068,
+        "ry": 0.24204639185179727,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_104_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.784232861148352,
+        "cx": 4.5680958309239355,
+        "cy": 0.08725921293561985,
+        "id": "dec04_test_ID_104",
+        "rx": 0.24981813884069068,
+        "ry": 0.24204639185179727,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_104_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.726827085964341,
+        "cx": 4.4216714429458115,
+        "cy": -0.04034828467040367,
+        "id": "dec04_test_ID_105",
+        "rx": 0.15488635855113564,
+        "ry": 0.12464674734746437,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_105_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.726827085964341,
+        "cx": 4.4216714429458115,
+        "cy": -0.04034828467040367,
+        "id": "dec04_test_ID_105",
+        "rx": 0.15488635855113564,
+        "ry": 0.12464674734746437,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_105_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.781295436262548,
+        "cx": 3.5579457265067953,
+        "cy": 0.0894129471956468,
+        "id": "dec04_test_ID_106",
+        "rx": 0.18051035565583215,
+        "ry": 0.24022908547020544,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_106_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.781295436262548,
+        "cx": 3.5579457265067953,
+        "cy": 0.0894129471956468,
+        "id": "dec04_test_ID_106",
+        "rx": 0.18051035565583215,
+        "ry": 0.24022908547020544,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_106_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.673617816355176,
+        "cx": 2.3834713582978377,
+        "cy": 0.034176863556972324,
+        "id": "dec04_test_ID_107",
+        "rx": 0.24912350877995554,
+        "ry": 0.22420050802998992,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_107_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.673617816355176,
+        "cx": 2.3834713582978377,
+        "cy": 0.034176863556972324,
+        "id": "dec04_test_ID_107",
+        "rx": 0.24912350877995554,
+        "ry": 0.22420050802998992,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_107_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.1002784908059375,
+        "cx": 3.26097172899148,
+        "cy": -0.04765095231578948,
+        "id": "dec04_test_ID_108",
+        "rx": 0.36654946429349117,
+        "ry": 0.2859857433738431,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_108_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.1002784908059375,
+        "cx": 3.26097172899148,
+        "cy": -0.04765095231578948,
+        "id": "dec04_test_ID_108",
+        "rx": 0.36654946429349117,
+        "ry": 0.2859857433738431,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_108_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.50034650943897,
+        "cx": 4.905211676796511,
+        "cy": 0.08877085436700516,
+        "id": "dec04_test_ID_109",
+        "rx": 0.3425235328103783,
+        "ry": 0.30411998909059257,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_109_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.50034650943897,
+        "cx": 4.905211676796511,
+        "cy": 0.08877085436700516,
+        "id": "dec04_test_ID_109",
+        "rx": 0.3425235328103783,
+        "ry": 0.30411998909059257,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_109_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.902317311358278,
+        "cx": 5.740186780697077,
+        "cy": -0.03628238983550625,
+        "id": "dec04_test_ID_110",
+        "rx": 0.15548749589829977,
+        "ry": 0.16712288948497184,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_110_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.902317311358278,
+        "cx": 5.740186780697077,
+        "cy": -0.03628238983550625,
+        "id": "dec04_test_ID_110",
+        "rx": 0.15548749589829977,
+        "ry": 0.16712288948497184,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_110_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.947835248523845,
+        "cx": 6.519178344933955,
+        "cy": -0.025765968720448083,
+        "id": "dec04_test_ID_111",
+        "rx": 0.28736981193887545,
+        "ry": 0.30866197815763485,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_111_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.947835248523845,
+        "cx": 6.519178344933955,
+        "cy": -0.025765968720448083,
+        "id": "dec04_test_ID_111",
+        "rx": 0.28736981193887545,
+        "ry": 0.30866197815763485,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_111_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.139411150508311,
+        "cx": 4.082653290690538,
+        "cy": -0.087059619959356,
+        "id": "dec04_test_ID_112",
+        "rx": 0.12826574063730042,
+        "ry": 0.16899190714564732,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_112_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.139411150508311,
+        "cx": 4.082653290690538,
+        "cy": -0.087059619959356,
+        "id": "dec04_test_ID_112",
+        "rx": 0.12826574063730042,
+        "ry": 0.16899190714564732,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_112_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.408699963812467,
+        "cx": 2.529815606145375,
+        "cy": -0.07315294987492048,
+        "id": "dec04_test_ID_113",
+        "rx": 0.2064831851110788,
+        "ry": 0.24444494717287948,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_113_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.408699963812467,
+        "cx": 2.529815606145375,
+        "cy": -0.07315294987492048,
+        "id": "dec04_test_ID_113",
+        "rx": 0.2064831851110788,
+        "ry": 0.24444494717287948,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_113_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.648763173674944,
+        "cx": 6.607075731320081,
+        "cy": 0.010186171338522993,
+        "id": "dec04_test_ID_114",
+        "rx": 0.16118450379836569,
+        "ry": 0.17180384190725267,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_114_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.648763173674944,
+        "cx": 6.607075731320081,
+        "cy": 0.010186171338522993,
+        "id": "dec04_test_ID_114",
+        "rx": 0.16118450379836569,
+        "ry": 0.17180384190725267,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_114_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.074425391972809,
+        "cx": 1.9967339942872646,
+        "cy": 0.05142179731582294,
+        "id": "dec04_test_ID_115",
+        "rx": 0.19482110700805733,
+        "ry": 0.16296738139010308,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_115_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.074425391972809,
+        "cx": 1.9967339942872646,
+        "cy": 0.05142179731582294,
+        "id": "dec04_test_ID_115",
+        "rx": 0.19482110700805733,
+        "ry": 0.16296738139010308,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_115_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.888319120687218,
+        "cx": 4.649601751643182,
+        "cy": -0.026692006530965973,
+        "id": "dec04_test_ID_116",
+        "rx": 0.21906964677138027,
+        "ry": 0.1716013137669835,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_116_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.888319120687218,
+        "cx": 4.649601751643182,
+        "cy": -0.026692006530965973,
+        "id": "dec04_test_ID_116",
+        "rx": 0.21906964677138027,
+        "ry": 0.1716013137669835,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_116_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.520769994906768,
+        "cx": 5.986042504852967,
+        "cy": -0.016251147556289175,
+        "id": "dec04_test_ID_117",
+        "rx": 0.2575414700063149,
+        "ry": 0.30951911126638787,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_117_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.520769994906768,
+        "cx": 5.986042504852967,
+        "cy": -0.016251147556289175,
+        "id": "dec04_test_ID_117",
+        "rx": 0.2575414700063149,
+        "ry": 0.30951911126638787,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_117_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.21403323743712,
+        "cx": 5.293688854720794,
+        "cy": 0.03984662358125532,
+        "id": "dec04_test_ID_118",
+        "rx": 0.18045408340379432,
+        "ry": 0.23320326031895977,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_118_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.21403323743712,
+        "cx": 5.293688854720794,
+        "cy": 0.03984662358125532,
+        "id": "dec04_test_ID_118",
+        "rx": 0.18045408340379432,
+        "ry": 0.23320326031895977,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_118_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.545257330245178,
+        "cx": 2.6159246515913726,
+        "cy": 0.01699464555056065,
+        "id": "dec04_test_ID_119",
+        "rx": 0.34982224632183445,
+        "ry": 0.29674205093488415,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_119_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.545257330245178,
+        "cx": 2.6159246515913726,
+        "cy": 0.01699464555056065,
+        "id": "dec04_test_ID_119",
+        "rx": 0.34982224632183445,
+        "ry": 0.29674205093488415,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_119_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.371469619568108,
+        "cx": 5.051517515263694,
+        "cy": -0.051491706674457266,
+        "id": "dec04_test_ID_120",
+        "rx": 0.2662763208471573,
+        "ry": 0.22569423459265597,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_120_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.371469619568108,
+        "cx": 5.051517515263694,
+        "cy": -0.051491706674457266,
+        "id": "dec04_test_ID_120",
+        "rx": 0.2662763208471573,
+        "ry": 0.22569423459265597,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_120_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.79010671185784,
+        "cx": 3.7765424184004126,
+        "cy": -0.007727177109179923,
+        "id": "dec04_test_ID_121",
+        "rx": 0.2681701838953838,
+        "ry": 0.3180750574176995,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_121_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.79010671185784,
+        "cx": 3.7765424184004126,
+        "cy": -0.007727177109179923,
+        "id": "dec04_test_ID_121",
+        "rx": 0.2681701838953838,
+        "ry": 0.3180750574176995,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_121_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.529018259074203,
+        "cx": 5.1268692895205366,
+        "cy": -0.053883418656817096,
+        "id": "dec04_test_ID_122",
+        "rx": 0.3196126972599704,
+        "ry": 0.2772984714256189,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_122_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.529018259074203,
+        "cx": 5.1268692895205366,
+        "cy": -0.053883418656817096,
+        "id": "dec04_test_ID_122",
+        "rx": 0.3196126972599704,
+        "ry": 0.2772984714256189,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_122_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.646050480957483,
+        "cx": 4.123737774734615,
+        "cy": 0.02234075006163995,
+        "id": "dec04_test_ID_123",
+        "rx": 0.2649670231048727,
+        "ry": 0.2792499552413138,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_123_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.646050480957483,
+        "cx": 4.123737774734615,
+        "cy": 0.02234075006163995,
+        "id": "dec04_test_ID_123",
+        "rx": 0.2649670231048727,
+        "ry": 0.2792499552413138,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_123_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.105806417970209,
+        "cx": 2.8400286777646726,
+        "cy": 0.010476872541706851,
+        "id": "dec04_test_ID_124",
+        "rx": 0.21643592257291203,
+        "ry": 0.23811993829617062,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_124_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.105806417970209,
+        "cx": 2.8400286777646726,
+        "cy": 0.010476872541706851,
+        "id": "dec04_test_ID_124",
+        "rx": 0.21643592257291203,
+        "ry": 0.23811993829617062,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_124_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.550213319326408,
+        "cx": 2.587496078408973,
+        "cy": 0.03347230663415984,
+        "id": "dec04_test_ID_125",
+        "rx": 0.1512238435923209,
+        "ry": 0.13420764083624545,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_125_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.550213319326408,
+        "cx": 2.587496078408973,
+        "cy": 0.03347230663415984,
+        "id": "dec04_test_ID_125",
+        "rx": 0.1512238435923209,
+        "ry": 0.13420764083624545,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_125_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.504214556037667,
+        "cx": 5.057303667933176,
+        "cy": 0.07432360034041516,
+        "id": "dec04_test_ID_126",
+        "rx": 0.21885194130634655,
+        "ry": 0.2799166096077812,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_126_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.504214556037667,
+        "cx": 5.057303667933176,
+        "cy": 0.07432360034041516,
+        "id": "dec04_test_ID_126",
+        "rx": 0.21885194130634655,
+        "ry": 0.2799166096077812,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_126_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.762007763001972,
+        "cx": 2.3395704924112555,
+        "cy": -0.030679131274376333,
+        "id": "dec04_test_ID_127",
+        "rx": 0.2454452445505856,
+        "ry": 0.23843269327128816,
+        "split": "test_ID"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_ID_127_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.762007763001972,
+        "cx": 2.3395704924112555,
+        "cy": -0.030679131274376333,
+        "id": "dec04_test_ID_127",
+        "rx": 0.2454452445505856,
+        "ry": 0.23843269327128816,
+        "split": "test_ID"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_ID_127_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.451358079339399,
+        "cx": 2.509186007139918,
+        "cy": -0.08931649778667153,
+        "id": "dec04_test_shift_000",
+        "rx": 0.4377638619052604,
+        "ry": 0.381847571130833,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_000_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.451358079339399,
+        "cx": 2.509186007139918,
+        "cy": -0.08931649778667153,
+        "id": "dec04_test_shift_000",
+        "rx": 0.4377638619052604,
+        "ry": 0.381847571130833,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_000_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.714133440827603,
+        "cx": 4.527212424327546,
+        "cy": -0.05695021810386036,
+        "id": "dec04_test_shift_001",
+        "rx": 0.3670682278435589,
+        "ry": 0.36408177678730946,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_001_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.714133440827603,
+        "cx": 4.527212424327546,
+        "cy": -0.05695021810386036,
+        "id": "dec04_test_shift_001",
+        "rx": 0.3670682278435589,
+        "ry": 0.36408177678730946,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_001_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.27927183560999,
+        "cx": 5.202822655231912,
+        "cy": 0.006541874998421284,
+        "id": "dec04_test_shift_002",
+        "rx": 0.3290681888013137,
+        "ry": 0.34744727641657747,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_002_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.27927183560999,
+        "cx": 5.202822655231912,
+        "cy": 0.006541874998421284,
+        "id": "dec04_test_shift_002",
+        "rx": 0.3290681888013137,
+        "ry": 0.34744727641657747,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_002_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.546802015783099,
+        "cx": 6.46769902635652,
+        "cy": 0.014425516882097006,
+        "id": "dec04_test_shift_003",
+        "rx": 0.5208873423446436,
+        "ry": 0.39853712616404885,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_003_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.546802015783099,
+        "cx": 6.46769902635652,
+        "cy": 0.014425516882097006,
+        "id": "dec04_test_shift_003",
+        "rx": 0.5208873423446436,
+        "ry": 0.39853712616404885,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_003_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.879943632982888,
+        "cx": 3.1971342647681484,
+        "cy": 0.01944034732058395,
+        "id": "dec04_test_shift_004",
+        "rx": 0.4862348992391111,
+        "ry": 0.3727961137353592,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_004_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.879943632982888,
+        "cx": 3.1971342647681484,
+        "cy": 0.01944034732058395,
+        "id": "dec04_test_shift_004",
+        "rx": 0.4862348992391111,
+        "ry": 0.3727961137353592,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_004_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.817936576375899,
+        "cx": 1.4222603696102023,
+        "cy": -0.03851934826866511,
+        "id": "dec04_test_shift_005",
+        "rx": 0.47501586280219493,
+        "ry": 0.37745783292814256,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_005_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.817936576375899,
+        "cx": 1.4222603696102023,
+        "cy": -0.03851934826866511,
+        "id": "dec04_test_shift_005",
+        "rx": 0.47501586280219493,
+        "ry": 0.37745783292814256,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_005_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.612702808322138,
+        "cx": 4.014669817711006,
+        "cy": -0.01893703694451966,
+        "id": "dec04_test_shift_006",
+        "rx": 0.343545092965504,
+        "ry": 0.35249102870155247,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_006_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.612702808322138,
+        "cx": 4.014669817711006,
+        "cy": -0.01893703694451966,
+        "id": "dec04_test_shift_006",
+        "rx": 0.343545092965504,
+        "ry": 0.35249102870155247,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_006_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.90476642118157,
+        "cx": 5.47637301189093,
+        "cy": 0.024740802059209633,
+        "id": "dec04_test_shift_007",
+        "rx": 0.4488945522317667,
+        "ry": 0.3615277931082513,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_007_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.90476642118157,
+        "cx": 5.47637301189093,
+        "cy": 0.024740802059209633,
+        "id": "dec04_test_shift_007",
+        "rx": 0.4488945522317667,
+        "ry": 0.3615277931082513,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_007_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.282780987753949,
+        "cx": 3.177268265252779,
+        "cy": -0.055880970033537265,
+        "id": "dec04_test_shift_008",
+        "rx": 0.35391744251699714,
+        "ry": 0.34020705672451745,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_008_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.282780987753949,
+        "cx": 3.177268265252779,
+        "cy": -0.055880970033537265,
+        "id": "dec04_test_shift_008",
+        "rx": 0.35391744251699714,
+        "ry": 0.34020705672451745,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_008_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.84922572050549,
+        "cx": 4.672258697377525,
+        "cy": -0.06563150163226417,
+        "id": "dec04_test_shift_009",
+        "rx": 0.3183510276535304,
+        "ry": 0.38173571435998116,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_009_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.84922572050549,
+        "cx": 4.672258697377525,
+        "cy": -0.06563150163226417,
+        "id": "dec04_test_shift_009",
+        "rx": 0.3183510276535304,
+        "ry": 0.38173571435998116,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_009_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.044043298401356,
+        "cx": 2.327934659452034,
+        "cy": -0.021075553495588737,
+        "id": "dec04_test_shift_010",
+        "rx": 0.31971748095732183,
+        "ry": 0.36781331186073174,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_010_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.044043298401356,
+        "cx": 2.327934659452034,
+        "cy": -0.021075553495588737,
+        "id": "dec04_test_shift_010",
+        "rx": 0.31971748095732183,
+        "ry": 0.36781331186073174,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_010_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.6628428084138145,
+        "cx": 4.005933306706062,
+        "cy": -0.07740332597410587,
+        "id": "dec04_test_shift_011",
+        "rx": 0.3857629688022672,
+        "ry": 0.35889757407055056,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_011_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.6628428084138145,
+        "cx": 4.005933306706062,
+        "cy": -0.07740332597410587,
+        "id": "dec04_test_shift_011",
+        "rx": 0.3857629688022672,
+        "ry": 0.35889757407055056,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_011_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.304860633333291,
+        "cx": 2.049946387533489,
+        "cy": -0.0289893069141726,
+        "id": "dec04_test_shift_012",
+        "rx": 0.3640725472396169,
+        "ry": 0.3453819970193978,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_012_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.304860633333291,
+        "cx": 2.049946387533489,
+        "cy": -0.0289893069141726,
+        "id": "dec04_test_shift_012",
+        "rx": 0.3640725472396169,
+        "ry": 0.3453819970193978,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_012_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.908202433713846,
+        "cx": 2.7990180203444224,
+        "cy": 0.06572463793728907,
+        "id": "dec04_test_shift_013",
+        "rx": 0.48779407793375357,
+        "ry": 0.3763123373261609,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_013_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.908202433713846,
+        "cx": 2.7990180203444224,
+        "cy": 0.06572463793728907,
+        "id": "dec04_test_shift_013",
+        "rx": 0.48779407793375357,
+        "ry": 0.3763123373261609,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_013_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.721421203709364,
+        "cx": 3.9501980578627824,
+        "cy": 0.0296780244442802,
+        "id": "dec04_test_shift_014",
+        "rx": 0.2653196824903505,
+        "ry": 0.3419899920571971,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_014_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.721421203709364,
+        "cx": 3.9501980578627824,
+        "cy": 0.0296780244442802,
+        "id": "dec04_test_shift_014",
+        "rx": 0.2653196824903505,
+        "ry": 0.3419899920571971,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_014_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.614904797838463,
+        "cx": 5.169099988569112,
+        "cy": -0.07821903264474604,
+        "id": "dec04_test_shift_015",
+        "rx": 0.304139116944688,
+        "ry": 0.3711315664002959,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_015_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.614904797838463,
+        "cx": 5.169099988569112,
+        "cy": -0.07821903264474604,
+        "id": "dec04_test_shift_015",
+        "rx": 0.304139116944688,
+        "ry": 0.3711315664002959,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_015_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.465901977863866,
+        "cx": 2.108402328326716,
+        "cy": -0.06139394665047081,
+        "id": "dec04_test_shift_016",
+        "rx": 0.3599722131330472,
+        "ry": 0.3809386033308984,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_016_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.465901977863866,
+        "cx": 2.108402328326716,
+        "cy": -0.06139394665047081,
+        "id": "dec04_test_shift_016",
+        "rx": 0.3599722131330472,
+        "ry": 0.3809386033308984,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_016_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.938165215615786,
+        "cx": 5.7337243032881915,
+        "cy": -0.005224015143074186,
+        "id": "dec04_test_shift_017",
+        "rx": 0.4083858909179778,
+        "ry": 0.36411475292194795,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_017_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.938165215615786,
+        "cx": 5.7337243032881915,
+        "cy": -0.005224015143074186,
+        "id": "dec04_test_shift_017",
+        "rx": 0.4083858909179778,
+        "ry": 0.36411475292194795,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_017_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.196999633607018,
+        "cx": 2.14052828733161,
+        "cy": 0.00649710260457915,
+        "id": "dec04_test_shift_018",
+        "rx": 0.4205123611988031,
+        "ry": 0.363898098001676,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_018_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.196999633607018,
+        "cx": 2.14052828733161,
+        "cy": 0.00649710260457915,
+        "id": "dec04_test_shift_018",
+        "rx": 0.4205123611988031,
+        "ry": 0.363898098001676,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_018_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.897099401431269,
+        "cx": 4.381199720878631,
+        "cy": 0.008220426596472262,
+        "id": "dec04_test_shift_019",
+        "rx": 0.2784388127702612,
+        "ry": 0.3464333977763975,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_019_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.897099401431269,
+        "cx": 4.381199720878631,
+        "cy": 0.008220426596472262,
+        "id": "dec04_test_shift_019",
+        "rx": 0.2784388127702612,
+        "ry": 0.3464333977763975,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_019_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.845244928657161,
+        "cx": 1.7983759257014167,
+        "cy": 0.002875857155322087,
+        "id": "dec04_test_shift_020",
+        "rx": 0.46211243554284137,
+        "ry": 0.39655158375423066,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_020_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.845244928657161,
+        "cx": 1.7983759257014167,
+        "cy": 0.002875857155322087,
+        "id": "dec04_test_shift_020",
+        "rx": 0.46211243554284137,
+        "ry": 0.39655158375423066,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_020_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.295234515618798,
+        "cx": 3.7837977838536827,
+        "cy": 0.08079312952392542,
+        "id": "dec04_test_shift_021",
+        "rx": 0.5435399980496025,
+        "ry": 0.393851192188216,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_021_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.295234515618798,
+        "cx": 3.7837977838536827,
+        "cy": 0.08079312952392542,
+        "id": "dec04_test_shift_021",
+        "rx": 0.5435399980496025,
+        "ry": 0.393851192188216,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_021_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.174218508759681,
+        "cx": 4.871398849916817,
+        "cy": -0.0169529130974437,
+        "id": "dec04_test_shift_022",
+        "rx": 0.4437883191761583,
+        "ry": 0.36699616149125325,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_022_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.174218508759681,
+        "cx": 4.871398849916817,
+        "cy": -0.0169529130974437,
+        "id": "dec04_test_shift_022",
+        "rx": 0.4437883191761583,
+        "ry": 0.36699616149125325,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_022_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.602779181275177,
+        "cx": 3.828165657564745,
+        "cy": 0.05702448624550051,
+        "id": "dec04_test_shift_023",
+        "rx": 0.5292813100003237,
+        "ry": 0.39817436509199716,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_023_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.602779181275177,
+        "cx": 3.828165657564745,
+        "cy": 0.05702448624550051,
+        "id": "dec04_test_shift_023",
+        "rx": 0.5292813100003237,
+        "ry": 0.39817436509199716,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_023_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.396902700616455,
+        "cx": 5.207512328282946,
+        "cy": 0.03030667776167504,
+        "id": "dec04_test_shift_024",
+        "rx": 0.5274149676010454,
+        "ry": 0.3972391805337879,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_024_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.396902700616455,
+        "cx": 5.207512328282946,
+        "cy": 0.03030667776167504,
+        "id": "dec04_test_shift_024",
+        "rx": 0.5274149676010454,
+        "ry": 0.3972391805337879,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_024_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.972828967583567,
+        "cx": 2.5158874342563724,
+        "cy": -0.037755455483655546,
+        "id": "dec04_test_shift_025",
+        "rx": 0.3112633542710722,
+        "ry": 0.35176426342209577,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_025_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.972828967583567,
+        "cx": 2.5158874342563724,
+        "cy": -0.037755455483655546,
+        "id": "dec04_test_shift_025",
+        "rx": 0.3112633542710722,
+        "ry": 0.35176426342209577,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_025_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.632663671510276,
+        "cx": 3.8665482535147864,
+        "cy": -0.051494170839407515,
+        "id": "dec04_test_shift_026",
+        "rx": 0.33951315312377933,
+        "ry": 0.3495240246703881,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_026_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.632663671510276,
+        "cx": 3.8665482535147864,
+        "cy": -0.051494170839407515,
+        "id": "dec04_test_shift_026",
+        "rx": 0.33951315312377933,
+        "ry": 0.3495240246703881,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_026_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.728771458725163,
+        "cx": 5.401173236230362,
+        "cy": -0.012084922856685498,
+        "id": "dec04_test_shift_027",
+        "rx": 0.42751211994248084,
+        "ry": 0.35479639639038474,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_027_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.728771458725163,
+        "cx": 5.401173236230362,
+        "cy": -0.012084922856685498,
+        "id": "dec04_test_shift_027",
+        "rx": 0.42751211994248084,
+        "ry": 0.35479639639038474,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_027_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.902766216982862,
+        "cx": 3.0057400306111615,
+        "cy": -0.0239621955996012,
+        "id": "dec04_test_shift_028",
+        "rx": 0.4337995985518563,
+        "ry": 0.35209721145945566,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_028_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.902766216982862,
+        "cx": 3.0057400306111615,
+        "cy": -0.0239621955996012,
+        "id": "dec04_test_shift_028",
+        "rx": 0.4337995985518563,
+        "ry": 0.35209721145945566,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_028_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.878409168964585,
+        "cx": 2.1554448822536703,
+        "cy": 0.0669060943543607,
+        "id": "dec04_test_shift_029",
+        "rx": 0.2826613653676485,
+        "ry": 0.3479781954156626,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_029_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.878409168964585,
+        "cx": 2.1554448822536703,
+        "cy": 0.0669060943543607,
+        "id": "dec04_test_shift_029",
+        "rx": 0.2826613653676485,
+        "ry": 0.3479781954156626,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_029_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.905381962776051,
+        "cx": 3.930442048678399,
+        "cy": -0.06979483380120403,
+        "id": "dec04_test_shift_030",
+        "rx": 0.496904787448824,
+        "ry": 0.37253637261827327,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_030_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.905381962776051,
+        "cx": 3.930442048678399,
+        "cy": -0.06979483380120403,
+        "id": "dec04_test_shift_030",
+        "rx": 0.496904787448824,
+        "ry": 0.37253637261827327,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_030_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.363575318247818,
+        "cx": 2.338619832873325,
+        "cy": -0.030836887966821606,
+        "id": "dec04_test_shift_031",
+        "rx": 0.3826501747482232,
+        "ry": 0.3569341226627846,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_031_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.363575318247818,
+        "cx": 2.338619832873325,
+        "cy": -0.030836887966821606,
+        "id": "dec04_test_shift_031",
+        "rx": 0.3826501747482232,
+        "ry": 0.3569341226627846,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_031_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.962635007461007,
+        "cx": 4.4136905176212,
+        "cy": 0.006430276069198611,
+        "id": "dec04_test_shift_032",
+        "rx": 0.32948585102321515,
+        "ry": 0.3953744646598071,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_032_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.962635007461007,
+        "cx": 4.4136905176212,
+        "cy": 0.006430276069198611,
+        "id": "dec04_test_shift_032",
+        "rx": 0.32948585102321515,
+        "ry": 0.3953744646598071,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_032_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.290065681529477,
+        "cx": 3.330499425739972,
+        "cy": -0.035135093902388025,
+        "id": "dec04_test_shift_033",
+        "rx": 0.31075412197635016,
+        "ry": 0.34048265865229527,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_033_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.290065681529477,
+        "cx": 3.330499425739972,
+        "cy": -0.035135093902388025,
+        "id": "dec04_test_shift_033",
+        "rx": 0.31075412197635016,
+        "ry": 0.34048265865229527,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_033_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.11925053561483,
+        "cx": 6.174034718339014,
+        "cy": 0.07527332650215997,
+        "id": "dec04_test_shift_034",
+        "rx": 0.4755694963766591,
+        "ry": 0.37579394363939916,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_034_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.11925053561483,
+        "cx": 6.174034718339014,
+        "cy": 0.07527332650215997,
+        "id": "dec04_test_shift_034",
+        "rx": 0.4755694963766591,
+        "ry": 0.37579394363939916,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_034_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.998334420345341,
+        "cx": 3.1387839779568294,
+        "cy": -0.003789772276387142,
+        "id": "dec04_test_shift_035",
+        "rx": 0.440662391241781,
+        "ry": 0.3756156062846068,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_035_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.998334420345341,
+        "cx": 3.1387839779568294,
+        "cy": -0.003789772276387142,
+        "id": "dec04_test_shift_035",
+        "rx": 0.440662391241781,
+        "ry": 0.3756156062846068,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_035_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.474005744047058,
+        "cx": 3.9006229288903653,
+        "cy": -0.026288699081159037,
+        "id": "dec04_test_shift_036",
+        "rx": 0.37890870419196787,
+        "ry": 0.3401662336296932,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_036_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.474005744047058,
+        "cx": 3.9006229288903653,
+        "cy": -0.026288699081159037,
+        "id": "dec04_test_shift_036",
+        "rx": 0.37890870419196787,
+        "ry": 0.3401662336296932,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_036_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.1813061401012,
+        "cx": 3.669237827438103,
+        "cy": -0.052878950790855556,
+        "id": "dec04_test_shift_037",
+        "rx": 0.2960602641443461,
+        "ry": 0.3873458892427616,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_037_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.1813061401012,
+        "cx": 3.669237827438103,
+        "cy": -0.052878950790855556,
+        "id": "dec04_test_shift_037",
+        "rx": 0.2960602641443461,
+        "ry": 0.3873458892427616,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_037_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.850932447907319,
+        "cx": 4.132865634412965,
+        "cy": 0.042955251603681216,
+        "id": "dec04_test_shift_038",
+        "rx": 0.43747439870793453,
+        "ry": 0.3855340357772447,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_038_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.850932447907319,
+        "cx": 4.132865634412965,
+        "cy": 0.042955251603681216,
+        "id": "dec04_test_shift_038",
+        "rx": 0.43747439870793453,
+        "ry": 0.3855340357772447,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_038_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.018327405911595,
+        "cx": 3.9843543186881343,
+        "cy": 0.022689594811625254,
+        "id": "dec04_test_shift_039",
+        "rx": 0.3659392163384798,
+        "ry": 0.3509516812893077,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_039_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.018327405911595,
+        "cx": 3.9843543186881343,
+        "cy": 0.022689594811625254,
+        "id": "dec04_test_shift_039",
+        "rx": 0.3659392163384798,
+        "ry": 0.3509516812893077,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_039_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.793073694482736,
+        "cx": 3.31606994443206,
+        "cy": -0.0610370593498947,
+        "id": "dec04_test_shift_040",
+        "rx": 0.45009542938923414,
+        "ry": 0.38130093755575156,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_040_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.793073694482736,
+        "cx": 3.31606994443206,
+        "cy": -0.0610370593498947,
+        "id": "dec04_test_shift_040",
+        "rx": 0.45009542938923414,
+        "ry": 0.38130093755575156,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_040_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.97724550344807,
+        "cx": 2.2127231681133726,
+        "cy": -0.04102569718616922,
+        "id": "dec04_test_shift_041",
+        "rx": 0.5487803368197208,
+        "ry": 0.39877928812983204,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_041_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.97724550344807,
+        "cx": 2.2127231681133726,
+        "cy": -0.04102569718616922,
+        "id": "dec04_test_shift_041",
+        "rx": 0.5487803368197208,
+        "ry": 0.39877928812983204,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_041_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.552314295611806,
+        "cx": 5.412324416765283,
+        "cy": 0.0032217093781297555,
+        "id": "dec04_test_shift_042",
+        "rx": 0.35566448522462907,
+        "ry": 0.3640398507584454,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_042_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.552314295611806,
+        "cx": 5.412324416765283,
+        "cy": 0.0032217093781297555,
+        "id": "dec04_test_shift_042",
+        "rx": 0.35566448522462907,
+        "ry": 0.3640398507584454,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_042_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.494226739793028,
+        "cx": 5.600418657051908,
+        "cy": -0.03363379363978742,
+        "id": "dec04_test_shift_043",
+        "rx": 0.3547973373216693,
+        "ry": 0.3585801888344665,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_043_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.494226739793028,
+        "cx": 5.600418657051908,
+        "cy": -0.03363379363978742,
+        "id": "dec04_test_shift_043",
+        "rx": 0.3547973373216693,
+        "ry": 0.3585801888344665,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_043_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.7703201944208695,
+        "cx": 3.2318708299943526,
+        "cy": 0.03282693866460362,
+        "id": "dec04_test_shift_044",
+        "rx": 0.3700611810200085,
+        "ry": 0.35689415888673465,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_044_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.7703201944208695,
+        "cx": 3.2318708299943526,
+        "cy": 0.03282693866460362,
+        "id": "dec04_test_shift_044",
+        "rx": 0.3700611810200085,
+        "ry": 0.35689415888673465,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_044_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.2184953132676775,
+        "cx": 3.14515401229812,
+        "cy": 0.024367875364564716,
+        "id": "dec04_test_shift_045",
+        "rx": 0.3703787717604254,
+        "ry": 0.34557866748886346,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_045_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.2184953132676775,
+        "cx": 3.14515401229812,
+        "cy": 0.024367875364564716,
+        "id": "dec04_test_shift_045",
+        "rx": 0.3703787717604254,
+        "ry": 0.34557866748886346,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_045_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.628946342516732,
+        "cx": 3.507593375418668,
+        "cy": -0.08137178394582942,
+        "id": "dec04_test_shift_046",
+        "rx": 0.38229150930245354,
+        "ry": 0.34551661097721637,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_046_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.628946342516732,
+        "cx": 3.507593375418668,
+        "cy": -0.08137178394582942,
+        "id": "dec04_test_shift_046",
+        "rx": 0.38229150930245354,
+        "ry": 0.34551661097721637,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_046_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.52224298314583,
+        "cx": 3.7646872893721985,
+        "cy": -0.017532473456183844,
+        "id": "dec04_test_shift_047",
+        "rx": 0.3588110753993048,
+        "ry": 0.3574607709724154,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_047_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.52224298314583,
+        "cx": 3.7646872893721985,
+        "cy": -0.017532473456183844,
+        "id": "dec04_test_shift_047",
+        "rx": 0.3588110753993048,
+        "ry": 0.3574607709724154,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_047_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.318036957146741,
+        "cx": 3.9372361758658907,
+        "cy": 0.008604857084295987,
+        "id": "dec04_test_shift_048",
+        "rx": 0.3255534335853878,
+        "ry": 0.3571657089689808,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_048_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.318036957146741,
+        "cx": 3.9372361758658907,
+        "cy": 0.008604857084295987,
+        "id": "dec04_test_shift_048",
+        "rx": 0.3255534335853878,
+        "ry": 0.3571657089689808,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_048_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.842735890534131,
+        "cx": 2.1990119999431044,
+        "cy": -0.01950311555872504,
+        "id": "dec04_test_shift_049",
+        "rx": 0.43395667737470567,
+        "ry": 0.3631654126417738,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_049_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.842735890534131,
+        "cx": 2.1990119999431044,
+        "cy": -0.01950311555872504,
+        "id": "dec04_test_shift_049",
+        "rx": 0.43395667737470567,
+        "ry": 0.3631654126417738,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_049_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.826801742437273,
+        "cx": 2.4035657925624143,
+        "cy": -0.013710732203155366,
+        "id": "dec04_test_shift_050",
+        "rx": 0.4957815780982325,
+        "ry": 0.39677712289590605,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_050_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.826801742437273,
+        "cx": 2.4035657925624143,
+        "cy": -0.013710732203155366,
+        "id": "dec04_test_shift_050",
+        "rx": 0.4957815780982325,
+        "ry": 0.39677712289590605,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_050_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.252138726132925,
+        "cx": 4.189623409148702,
+        "cy": -0.007075819256789607,
+        "id": "dec04_test_shift_051",
+        "rx": 0.38007948545195247,
+        "ry": 0.39973105509820017,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_051_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.252138726132925,
+        "cx": 4.189623409148702,
+        "cy": -0.007075819256789607,
+        "id": "dec04_test_shift_051",
+        "rx": 0.38007948545195247,
+        "ry": 0.39973105509820017,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_051_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.71840997387854,
+        "cx": 2.080388847862313,
+        "cy": -0.044500900319698895,
+        "id": "dec04_test_shift_052",
+        "rx": 0.2992294110281004,
+        "ry": 0.3478943861548483,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_052_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.71840997387854,
+        "cx": 2.080388847862313,
+        "cy": -0.044500900319698895,
+        "id": "dec04_test_shift_052",
+        "rx": 0.2992294110281004,
+        "ry": 0.3478943861548483,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_052_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.415093589509244,
+        "cx": 4.3256405797106305,
+        "cy": 0.08422321814527499,
+        "id": "dec04_test_shift_053",
+        "rx": 0.2933558163557242,
+        "ry": 0.361180491687455,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_053_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.415093589509244,
+        "cx": 4.3256405797106305,
+        "cy": 0.08422321814527499,
+        "id": "dec04_test_shift_053",
+        "rx": 0.2933558163557242,
+        "ry": 0.361180491687455,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_053_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.989503062999052,
+        "cx": 2.921892640072997,
+        "cy": 0.044529722871064874,
+        "id": "dec04_test_shift_054",
+        "rx": 0.40888336727277247,
+        "ry": 0.3420750725727827,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_054_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.989503062999052,
+        "cx": 2.921892640072997,
+        "cy": 0.044529722871064874,
+        "id": "dec04_test_shift_054",
+        "rx": 0.40888336727277247,
+        "ry": 0.3420750725727827,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_054_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.49841333269426,
+        "cx": 2.806463880208272,
+        "cy": 0.033274113124673904,
+        "id": "dec04_test_shift_055",
+        "rx": 0.4295422506116244,
+        "ry": 0.3615378191597185,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_055_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 7.49841333269426,
+        "cx": 2.806463880208272,
+        "cy": 0.033274113124673904,
+        "id": "dec04_test_shift_055",
+        "rx": 0.4295422506116244,
+        "ry": 0.3615378191597185,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_055_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.898479169825446,
+        "cx": 3.291526032880579,
+        "cy": 0.0631369815825153,
+        "id": "dec04_test_shift_056",
+        "rx": 0.3658288328837999,
+        "ry": 0.3514083870236843,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_056_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.898479169825446,
+        "cx": 3.291526032880579,
+        "cy": 0.0631369815825153,
+        "id": "dec04_test_shift_056",
+        "rx": 0.3658288328837999,
+        "ry": 0.3514083870236843,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_056_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.247520899245551,
+        "cx": 3.2118704943388385,
+        "cy": 0.012562562278293887,
+        "id": "dec04_test_shift_057",
+        "rx": 0.35740918111355685,
+        "ry": 0.3520304990299185,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_057_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.247520899245551,
+        "cx": 3.2118704943388385,
+        "cy": 0.012562562278293887,
+        "id": "dec04_test_shift_057",
+        "rx": 0.35740918111355685,
+        "ry": 0.3520304990299185,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_057_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.791404172446451,
+        "cx": 1.8004369774151907,
+        "cy": 0.01700179497068388,
+        "id": "dec04_test_shift_058",
+        "rx": 0.44328817729483283,
+        "ry": 0.3952445360583428,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_058_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.791404172446451,
+        "cx": 1.8004369774151907,
+        "cy": 0.01700179497068388,
+        "id": "dec04_test_shift_058",
+        "rx": 0.44328817729483283,
+        "ry": 0.3952445360583428,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_058_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.00670315755258,
+        "cx": 3.8870223271143547,
+        "cy": -0.014376162975900629,
+        "id": "dec04_test_shift_059",
+        "rx": 0.40581428345207293,
+        "ry": 0.34994212443267475,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_059_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.00670315755258,
+        "cx": 3.8870223271143547,
+        "cy": -0.014376162975900629,
+        "id": "dec04_test_shift_059",
+        "rx": 0.40581428345207293,
+        "ry": 0.34994212443267475,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_059_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.220234668254758,
+        "cx": 4.745276672410425,
+        "cy": 0.049334559179318026,
+        "id": "dec04_test_shift_060",
+        "rx": 0.457240575289956,
+        "ry": 0.3551493993983113,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_060_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 8.220234668254758,
+        "cx": 4.745276672410425,
+        "cy": 0.049334559179318026,
+        "id": "dec04_test_shift_060",
+        "rx": 0.457240575289956,
+        "ry": 0.3551493993983113,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_060_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.853944152618798,
+        "cx": 4.996570734257687,
+        "cy": -0.023117694446790557,
+        "id": "dec04_test_shift_061",
+        "rx": 0.34183970453149437,
+        "ry": 0.34422687514065775,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_061_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 6.853944152618798,
+        "cx": 4.996570734257687,
+        "cy": -0.023117694446790557,
+        "id": "dec04_test_shift_061",
+        "rx": 0.34183970453149437,
+        "ry": 0.34422687514065775,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_061_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.551874861492585,
+        "cx": 6.701830043716574,
+        "cy": -0.005244740242342565,
+        "id": "dec04_test_shift_062",
+        "rx": 0.391581527173948,
+        "ry": 0.34729952719831836,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_062_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 9.551874861492585,
+        "cx": 6.701830043716574,
+        "cy": -0.005244740242342565,
+        "id": "dec04_test_shift_062",
+        "rx": 0.391581527173948,
+        "ry": 0.34729952719831836,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_062_mid"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.5091238335594666,
+        "cx": 4.052983576597961,
+        "cy": 0.08146724243833656,
+        "id": "dec04_test_shift_063",
+        "rx": 0.4175417225222574,
+        "ry": 0.3425112600463965,
+        "split": "test_shift"
+      },
+      "mesh_level": "coarse",
+      "output_level": "quadratic_coarse",
+      "tag": "2d_dec04_test_shift_063_coarse"
+    },
+    {
+      "kind": "2d",
+      "geometry": {
+        "L": 5.5091238335594666,
+        "cx": 4.052983576597961,
+        "cy": 0.08146724243833656,
+        "id": "dec04_test_shift_063",
+        "rx": 0.4175417225222574,
+        "ry": 0.3425112600463965,
+        "split": "test_shift"
+      },
+      "mesh_level": "mid",
+      "output_level": "quadratic_mid",
+      "tag": "2d_dec04_test_shift_063_mid"
+    }
+  ],
+  "note": "Classical Q8 labels do not modify frozen 2D models or its refined_reference target."
+}

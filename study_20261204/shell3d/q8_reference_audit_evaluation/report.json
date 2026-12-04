@@ -1,0 +1,37 @@
+{
+  "evaluated_utc": "2026-12-04T11:57:56.012118+00:00",
+  "audit_records_sha256": "406e2e31cf65ca0f8c635eee0112d5e84e7c5c5e6b14bd8e25f0ec756c6add0b",
+  "prediction_sha256": {
+    "test_evaluation\\predictions.npz": "1aa161dd407d86abea66a790e2685843d02823ffd660b22283cf001d07f6e01a",
+    "partial_test_evaluation\\predictions.npz": "b2495fd842acfad39399928e59de9ec57a70fa30c4ccf0efe85ee49e459a9da0"
+  },
+  "selected_ids": [
+    "shell_test_ID_0000",
+    "shell_test_ID_0008",
+    "shell_test_ID_0016",
+    "shell_test_ID_0024",
+    "shell_test_ID_0032",
+    "shell_test_ID_0040",
+    "shell_test_ID_0048",
+    "shell_test_ID_0056",
+    "shell_test_ID_0064",
+    "shell_test_ID_0072",
+    "shell_test_ID_0080",
+    "shell_test_ID_0088",
+    "shell_test_ID_0096",
+    "shell_test_ID_0104",
+    "shell_test_ID_0112",
+    "shell_test_ID_0120",
+    "shell_test_OOD_0000",
+    "shell_test_OOD_0008",
+    "shell_test_OOD_0016",
+    "shell_test_OOD_0024",
+    "shell_test_OOD_0032",
+    "shell_test_OOD_0040",
+    "shell_test_OOD_0048",
+    "shell_test_OOD_0056"
+  ],
+  "index_rule": "Index modulo eight equals zero separately within each frozen test split; same 16 IID and eight shifted IDs as the original shell protocol.",
+  "rows": 2544,
+  "interpretation": "Prescribed finite-reference audit of unchanged predictions; no continuum or population-wide bound is claimed."
+}

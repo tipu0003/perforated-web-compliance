@@ -1,0 +1,58 @@
+[
+  {
+    "comparison": "B2_vs_A1",
+    "id": "shell_selection_0000",
+    "relative_frobenius": 3.4949778008387405e-11,
+    "worst_relative_energy": 4.6400604483850926e-11,
+    "passed": true
+  },
+  {
+    "comparison": "B2_vs_A1",
+    "id": "shell_selection_0008",
+    "relative_frobenius": 9.39624706990548e-11,
+    "worst_relative_energy": 2.2185244458087345e-10,
+    "passed": true
+  },
+  {
+    "comparison": "B2_vs_A1",
+    "id": "shell_selection_0016",
+    "relative_frobenius": 4.542589676337602e-10,
+    "worst_relative_energy": 5.332346683616392e-10,
+    "passed": true
+  },
+  {
+    "comparison": "B2_vs_A1",
+    "id": "shell_selection_0024",
+    "relative_frobenius": 1.2223378966191058e-10,
+    "worst_relative_energy": 1.4052827986425368e-10,
+    "passed": true
+  },
+  {
+    "comparison": "B2_vs_A1",
+    "id": "shell_selection_0032",
+    "relative_frobenius": 2.520517768930116e-11,
+    "worst_relative_energy": 4.635954000497118e-11,
+    "passed": true
+  },
+  {
+    "comparison": "B2_vs_A1",
+    "id": "shell_selection_0040",
+    "relative_frobenius": 2.698860593576772e-11,
+    "worst_relative_energy": 6.90315886389494e-11,
+    "passed": true
+  },
+  {
+    "comparison": "B2_vs_A1",
+    "id": "shell_selection_0048",
+    "relative_frobenius": 6.929683308124321e-10,
+    "worst_relative_energy": 7.12681959236061e-10,
+    "passed": true
+  },
+  {
+    "comparison": "B2_vs_A1",
+    "id": "shell_selection_0056",
+    "relative_frobenius": 2.7144064276309236e-10,
+    "worst_relative_energy": 2.7577862535641153e-10,
+    "passed": true
+  }
+]

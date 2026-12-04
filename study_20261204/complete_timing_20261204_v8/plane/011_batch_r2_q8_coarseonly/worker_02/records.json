@@ -1,0 +1,194 @@
+[
+  {
+    "C": [
+      [
+        19.1026184761742,
+        20.1152781140664,
+        12.4541288135898
+      ],
+      [
+        20.1152781140664,
+        32.4409583278783,
+        20.8666735303213
+      ],
+      [
+        12.4541288135898,
+        20.8666735303213,
+        16.9670792900166
+      ]
+    ],
+    "L": 6.251608695712991,
+    "checked_condition": 28.81258256164633,
+    "checked_space": "full",
+    "curved_boundary_mids": 26,
+    "cx": 2.093213248284812,
+    "cy": -0.08335103338194774,
+    "formulation": "q8",
+    "id": "dec04_selection_017",
+    "input_sha256": "01dbce263f87ad9e72604b6f02ddb2acc0a37d4482a77d7e8660afd5b37245fb",
+    "level": "coarse",
+    "minimum_checked_eigenvalue": 2.0984713968148894,
+    "minimum_weight": -0.02277107492150986,
+    "minjac": 0.000832370999272289,
+    "ndof_total": 1476,
+    "negative_weights": 4,
+    "nelems": 214,
+    "nnodes": 738,
+    "nports": 3,
+    "pin": 133,
+    "project_ellipse": true,
+    "reciprocity": 0.0,
+    "rhs": "basis",
+    "rx": 0.3990308097842465,
+    "ry": 0.31815435276714266,
+    "split": "selection",
+    "support_nodes": 22,
+    "tag": "dec04_selection_017_q8_coarse",
+    "weight_resultant_error": 6.661338147750939e-16,
+    "weight_xcentroid_error": 2.6645352591003757e-15
+  },
+  {
+    "C": [
+      [
+        17.7532763997928,
+        20.83715586316925,
+        13.0936598198968
+      ],
+      [
+        20.83715586316925,
+        31.0307410188508,
+        20.7482067674733
+      ],
+      [
+        13.0936598198968,
+        20.7482067674733,
+        17.783640534771
+      ]
+    ],
+    "L": 6.529413754455097,
+    "checked_condition": 39.18834574320765,
+    "checked_space": "full",
+    "curved_boundary_mids": 26,
+    "cx": 3.7133298496436424,
+    "cy": 0.06933875064986293,
+    "formulation": "q8",
+    "id": "dec04_selection_028",
+    "input_sha256": "777f66c46342898d22b172b82c120bb29d0d274633e281c01e5c1f9303dbda77",
+    "level": "coarse",
+    "minimum_checked_eigenvalue": 1.5400462008089317,
+    "minimum_weight": -0.005081348380592768,
+    "minjac": 0.0006435373594256348,
+    "ndof_total": 1544,
+    "negative_weights": 3,
+    "nelems": 224,
+    "nnodes": 772,
+    "nports": 3,
+    "pin": 133,
+    "project_ellipse": true,
+    "reciprocity": 2.323285340074561e-15,
+    "rhs": "basis",
+    "rx": 0.12966526095715203,
+    "ry": 0.1323854831639504,
+    "split": "selection",
+    "support_nodes": 22,
+    "tag": "dec04_selection_028_q8_coarse",
+    "weight_resultant_error": 1.1102230246251565e-15,
+    "weight_xcentroid_error": 5.329070518200751e-15
+  },
+  {
+    "C": [
+      [
+        16.9194408342307,
+        20.1736877427103,
+        12.4933417462271
+      ],
+      [
+        20.1736877427103,
+        30.5407327546407,
+        19.9656387057395
+      ],
+      [
+        12.4933417462271,
+        19.9656387057395,
+        17.9595944109212
+      ]
+    ],
+    "L": 6.357553490922636,
+    "checked_condition": 32.904396547800275,
+    "checked_space": "full",
+    "curved_boundary_mids": 26,
+    "cx": 4.718921931697611,
+    "cy": 0.0717284606497767,
+    "formulation": "q8",
+    "id": "dec04_selection_049",
+    "input_sha256": "86815e131500c3c3171e5b7c2894c7b98b9fd2eb6eba160bc9cf7252b2ea992f",
+    "level": "coarse",
+    "minimum_checked_eigenvalue": 1.781600349630726,
+    "minimum_weight": -0.02310907728762685,
+    "minjac": 0.0011294328008307612,
+    "ndof_total": 1476,
+    "negative_weights": 6,
+    "nelems": 214,
+    "nnodes": 738,
+    "nports": 3,
+    "pin": 133,
+    "project_ellipse": true,
+    "reciprocity": 0.0,
+    "rhs": "basis",
+    "rx": 0.3541900089172375,
+    "ry": 0.26892795580949064,
+    "split": "selection",
+    "support_nodes": 22,
+    "tag": "dec04_selection_049_q8_coarse",
+    "weight_resultant_error": 6.661338147750939e-16,
+    "weight_xcentroid_error": 2.6645352591003757e-15
+  },
+  {
+    "C": [
+      [
+        14.870355900369,
+        16.4297688552442,
+        10.3938659910042
+      ],
+      [
+        16.4297688552442,
+        26.0849848774974,
+        17.0398171220081
+      ],
+      [
+        10.3938659910042,
+        17.0398171220081,
+        14.7676734464024
+      ]
+    ],
+    "L": 5.994197038349119,
+    "checked_condition": 25.525113226115323,
+    "checked_space": "full",
+    "curved_boundary_mids": 26,
+    "cx": 2.8554904918987205,
+    "cy": 0.06530507099388963,
+    "formulation": "q8",
+    "id": "dec04_selection_058",
+    "input_sha256": "aa20565f878a0bfbb2232600abc703dded70be733622f304e6b5a96148fffffa",
+    "level": "coarse",
+    "minimum_checked_eigenvalue": 1.9322604564227268,
+    "minimum_weight": -0.023449082806136202,
+    "minjac": 0.0011541469944153044,
+    "ndof_total": 1442,
+    "negative_weights": 5,
+    "nelems": 209,
+    "nnodes": 721,
+    "nports": 3,
+    "pin": 133,
+    "project_ellipse": true,
+    "reciprocity": 0.0,
+    "rhs": "basis",
+    "rx": 0.3622751249415196,
+    "ry": 0.26469056205461616,
+    "split": "selection",
+    "support_nodes": 22,
+    "tag": "dec04_selection_058_q8_coarse",
+    "weight_resultant_error": 8.881784197001252e-16,
+    "weight_xcentroid_error": 4.440892098500626e-15
+  }
+]

@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "decided_utc": "2026-12-04T07:36:45.247153+00:00",
+  "case_family": "shell3d",
+  "reference_level": "quadratic_reference",
+  "authority": "Explicit root research-design instruction before any 3D model selection or pipeline deployment",
+  "reason": "The adopted Q8 reference supplies a same-formulation coarse/mid hierarchy. Add it to evaluate corrections on the mechanically stronger hierarchy while retaining all P1 inputs and controls.",
+  "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+  "model_selection_started": false,
+  "final_test_labels_used": false,
+  "primary_partial_automatically_selected": false,
+  "input_pairs": {
+    "coarse_mid": [
+      "coarse",
+      "mid",
+      0.16,
+      0.08
+    ],
+    "mid_fine": [
+      "mid",
+      "fine",
+      0.08,
+      0.04
+    ],
+    "quadratic_coarse_mid": [
+      "quadratic_coarse",
+      "quadratic_mid",
+      0.16,
+      0.08
+    ]
+  },
+  "forbidden_prediction_inputs": [
+    "quadratic_reference"
+  ],
+  "three_mesh_input": [
+    "coarse",
+    "mid",
+    "fine"
+  ],
+  "kernel_centers": [
+    128,
+    256
+  ],
+  "per_family_kernel_grid": 16,
+  "partial_kernel_centers": 128,
+  "full_pair_families": [
+    "learned_scalar",
+    "equivariant_quadratic",
+    "packed_log_krr",
+    "additive_krr",
+    "packed_full_log_krr",
+    "additive_full_krr",
+    "gram_equivariant",
+    "graph_mf"
+  ],
+  "additional_full_families": [
+    "geometry_only_spd",
+    "three_mesh_equivariant"
+  ],
+  "pinti_anchors": [
+    "mid",
+    "fine",
+    "quadratic_mid"
+  ],
+  "pinti_tuned_per_anchor": 16,
+  "pinti_published_presets": 3,
+  "partial_response_pair_families": [
+    "gram",
+    "spectral",
+    "learned_scalar",
+    "coordinate"
+  ],
+  "projected_pair_families": [
+    "gram",
+    "spectral",
+    "learned_scalar"
+  ],
+  "partial_strategies": [
+    "vertical_three",
+    "random_three"
+  ],
+  "partial_three_mesh_candidate": true,
+  "q8_fixed_richardson_orders": [
+    2,
+    4
+  ],
+  "p1_fixed_richardson_orders": [
+    2
+  ],
+  "richardson_forms": [
+    "additive",
+    "logarithmic"
+  ],
+  "richardson_scope": "Fixed continuum-form controls. Nominal p=2 and p=4 assumptions are not guaranteed convergence rates for curved boundaries and geometry-dependent load supports. Q8 fine is never an extrapolation input.",
+  "trial_slots": {
+    "full_per_center": 416,
+    "full_both_centers": 832,
+    "pinti_tuned": 48,
+    "full_total": 880,
+    "full_distinct": 832,
+    "partial_response": 416,
+    "projected": 320,
+    "total_tuned": 1616
+  },
+  "partial_postfreeze_diagnostics": {
+    "scope": "Independent confirmation after all family winners and refits are frozen; no score, family, projection or hyperparameter can be selected from these metrics.",
+    "data": "Saved six-port frozen partial test predictions and numerical reference; no new model prediction or fit.",
+    "observed_block": "Worst relative energy error of P^T C P, with three orthonormal supervised loads P.",
+    "complement_block": "Worst relative energy error of Q^T C Q for an orthonormal complement Q.",
+    "cross_block": "Spectral norm of Aref^(-1/2) P^T(Chat-Cref) Q Bref^(-1/2), implemented with Cholesky factors.",
+    "information_roles": {
+      "response": "P-P and Q-P blocks are observed; Q-Q block is unobserved.",
+      "projected": "Only P-P is observed; cross and Q-Q blocks are unobserved."
+    },
+    "interpretation": "Per-case diagnostics are invariant to orthonormal rotations within each subspace. They do not prove identifiability, successful dimension transfer or a risk certificate."
+  },
+  "untouched": "All frozen 2D sources, models, test metrics and risk policies remain unchanged."
+}

@@ -1,0 +1,8 @@
+{
+  "stage": "reference_audit",
+  "geometries": 24,
+  "operators": 24,
+  "basis_solves": 72,
+  "elapsed_seconds": 221.35632809999515,
+  "design_sha256": "f8df47136c6ee40c3bf335ed72ef4ae4a30fa1bb139227f1d6bd3b18bb350d34"
+}

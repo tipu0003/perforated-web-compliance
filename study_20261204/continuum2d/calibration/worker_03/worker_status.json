@@ -1,0 +1,13 @@
+{
+  "worker": 3,
+  "requested": 125,
+  "successful": 125,
+  "exit": 1,
+  "errors": [
+    "0"
+  ],
+  "warnings": [
+    "0"
+  ],
+  "elapsed": 380.861751599994
+}

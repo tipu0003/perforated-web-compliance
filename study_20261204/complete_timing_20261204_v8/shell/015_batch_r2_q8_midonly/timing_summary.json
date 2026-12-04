@@ -1,0 +1,132 @@
+{
+  "acquisition": {
+    "actual_rhs_per_geometry": 6,
+    "formulation": "q8",
+    "levels": [
+      "mid"
+    ],
+    "model_input_levels": [
+      "quadratic_mid"
+    ],
+    "purpose": "classical_control_and_one_anchor_graph_input",
+    "rhs": "basis"
+  },
+  "actual_rhs_requested": 96,
+  "amortized_wall_seconds_per_geometry": 3.269642231251055,
+  "directory": "015_batch_r2_q8_midonly",
+  "failures": [],
+  "fem_workflow_wall_seconds": 52.31427570001688,
+  "geometry_ids": [
+    "shell_selection_0001",
+    "shell_selection_0013",
+    "shell_selection_0017",
+    "shell_selection_0020",
+    "shell_selection_0025",
+    "shell_selection_0026",
+    "shell_selection_0028",
+    "shell_selection_0039",
+    "shell_selection_0040",
+    "shell_selection_0048",
+    "shell_selection_0049",
+    "shell_selection_0053",
+    "shell_selection_0054",
+    "shell_selection_0057",
+    "shell_selection_0058",
+    "shell_selection_0059"
+  ],
+  "index": 15,
+  "inference": {
+    "quadratic_coarse_mid__pinti_published": {
+      "adapter_call_seconds": 0.14327890001004562,
+      "complete_inference_wall_seconds": 1.496124500001315,
+      "model_metadata": {
+        "accuracy_cohort_equivalence_assumed": false,
+        "actual_input_rhs_per_geometry": 6,
+        "anchor_level": "quadratic_mid",
+        "batch_dependent": true,
+        "formulation_identity_preserved": true,
+        "graph_rebuilt_for_this_cohort": true,
+        "labeled_training_nodes": 320,
+        "query_cohort_ids": [
+          "shell_selection_0001",
+          "shell_selection_0013",
+          "shell_selection_0017",
+          "shell_selection_0020",
+          "shell_selection_0025",
+          "shell_selection_0026",
+          "shell_selection_0028",
+          "shell_selection_0039",
+          "shell_selection_0040",
+          "shell_selection_0048",
+          "shell_selection_0049",
+          "shell_selection_0053",
+          "shell_selection_0054",
+          "shell_selection_0057",
+          "shell_selection_0058",
+          "shell_selection_0059"
+        ],
+        "query_nodes": 16,
+        "raw_label_archives_opened": false,
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_mid"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 53.810400200018194,
+      "worker_seconds": 0.16820780001580715
+    },
+    "quadratic_coarse_mid__pinti_tuned": {
+      "adapter_call_seconds": 0.11401370001840405,
+      "complete_inference_wall_seconds": 1.3576645000139251,
+      "model_metadata": {
+        "accuracy_cohort_equivalence_assumed": false,
+        "actual_input_rhs_per_geometry": 6,
+        "anchor_level": "quadratic_mid",
+        "batch_dependent": true,
+        "formulation_identity_preserved": true,
+        "graph_rebuilt_for_this_cohort": true,
+        "labeled_training_nodes": 320,
+        "query_cohort_ids": [
+          "shell_selection_0001",
+          "shell_selection_0013",
+          "shell_selection_0017",
+          "shell_selection_0020",
+          "shell_selection_0025",
+          "shell_selection_0026",
+          "shell_selection_0028",
+          "shell_selection_0039",
+          "shell_selection_0040",
+          "shell_selection_0048",
+          "shell_selection_0049",
+          "shell_selection_0053",
+          "shell_selection_0054",
+          "shell_selection_0057",
+          "shell_selection_0058",
+          "shell_selection_0059"
+        ],
+        "query_nodes": 16,
+        "raw_label_archives_opened": false,
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "quadratic_mid"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 53.671940200030804,
+      "worker_seconds": 0.1349812000116799
+    }
+  },
+  "levels": [
+    "mid"
+  ],
+  "mode": "batch",
+  "repetition": 2,
+  "requested_records": 16,
+  "status": "complete",
+  "successful_records": 16,
+  "workers": 4,
+  "workflow": "q8_midonly"
+}

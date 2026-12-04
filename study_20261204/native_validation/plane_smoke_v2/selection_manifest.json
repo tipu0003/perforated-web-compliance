@@ -1,0 +1,31 @@
+{
+  "ids": [
+    "dec04_test_ID_000"
+  ],
+  "levels": [
+    "fine"
+  ],
+  "loads": [
+    [
+      0.7071067811865475,
+      -0.42426406871192845,
+      0.565685424949238
+    ],
+    [
+      -0.5793241220216575,
+      0.7448452997421311,
+      -0.3310423554409472
+    ],
+    [
+      0.42399915200254396,
+      0.3179993640019079,
+      -0.8479983040050879
+    ]
+  ],
+  "records_sha256": "3c59c60b5b530cf3e7371c298466d25f6b11061c8fc761ae1f2a76f637b40d0f",
+  "generator_sha256": "58c00dddae14a006c6790ac9d43adccf01fb774c4552ce2b90aa49ebeed05343",
+  "script_sha256": "cada868755e46cf82476b038db8ab10112b1e9659a45810beb8afe98ff9eb6bf",
+  "workers": 1,
+  "processors_per_worker": 2,
+  "selection_rule": "Prespecified exact test indices; no response- or error-based selection"
+}

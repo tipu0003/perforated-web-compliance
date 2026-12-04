@@ -1,0 +1,162 @@
+{
+  "status": "PASS_WITH_LAYOUT_NOTES",
+  "case": "shell_selection_0044_fine",
+  "scope": "development diagnostic, not held-out accuracy evidence",
+  "native_exports": 9,
+  "reviewed_all_native_images": true,
+  "native_sources_byte_identical_to_windows_export_manifest": true,
+  "notes": [
+    "Automatic scales differ by field and surface; do not imply common-scale comparison.",
+    "Titles/units are in figure metadata and must appear in manuscript captions.",
+    "Large blank margins can be trimmed in LaTeX with padding; no field pixels or legend may be clipped.",
+    "Opening view shows selected web neighborhood and flange projection; label it as a local view.",
+    "Deformation is magnified 300 times and includes undeformed outline.",
+    "Element SENE is integrated per element, not energy density."
+  ],
+  "images": [
+    {
+      "file": "native000.png",
+      "sha256": "33562cde30b3c5bf6bdc2288e9f329906abc18c21883c84929d2cf7a5e9c9217",
+      "dimensions": [
+        3210,
+        2410
+      ],
+      "content_bounds": [
+        305,
+        691,
+        2701,
+        1721
+      ],
+      "visual_review": "PASS: nonblank intended field/mesh, complete model or declared opening view, readable unclipped legend where applicable",
+      "source_pixels_changed": false
+    },
+    {
+      "file": "native001.png",
+      "sha256": "9bd4bb78e015f2dc8d0607ea8df722c47884e5698d32b56739f9feb56f95ed2f",
+      "dimensions": [
+        3210,
+        2410
+      ],
+      "content_bounds": [
+        277,
+        334,
+        2609,
+        2078
+      ],
+      "visual_review": "PASS: nonblank intended field/mesh, complete model or declared opening view, readable unclipped legend where applicable",
+      "source_pixels_changed": false
+    },
+    {
+      "file": "native002.png",
+      "sha256": "6c49ed11c5bd7a43aa6ede1928e7a5a04b35dc8618be6b1f29593f4d11075412",
+      "dimensions": [
+        3210,
+        2410
+      ],
+      "content_bounds": [
+        424,
+        863,
+        2695,
+        1860
+      ],
+      "visual_review": "PASS: nonblank intended field/mesh, complete model or declared opening view, readable unclipped legend where applicable",
+      "source_pixels_changed": false
+    },
+    {
+      "file": "native003.png",
+      "sha256": "58ee5fca6fa5d8b210f58c82f5f4cec319246552a95d227f29a2c0b878e6b115",
+      "dimensions": [
+        3210,
+        2410
+      ],
+      "content_bounds": [
+        424,
+        863,
+        2695,
+        1860
+      ],
+      "visual_review": "PASS: nonblank intended field/mesh, complete model or declared opening view, readable unclipped legend where applicable",
+      "source_pixels_changed": false
+    },
+    {
+      "file": "native004.png",
+      "sha256": "bed8ca1c7c6ffb10e4979eeecb5263e1298883de37ace928bb16aabc19e2ae7d",
+      "dimensions": [
+        3210,
+        2410
+      ],
+      "content_bounds": [
+        424,
+        863,
+        2694,
+        1860
+      ],
+      "visual_review": "PASS: nonblank intended field/mesh, complete model or declared opening view, readable unclipped legend where applicable",
+      "source_pixels_changed": false
+    },
+    {
+      "file": "native005.png",
+      "sha256": "2cfdd319d8551a171351d78c5186dfaca432635638b26d2b57dfd27615209fbc",
+      "dimensions": [
+        3210,
+        2410
+      ],
+      "content_bounds": [
+        424,
+        863,
+        2694,
+        1860
+      ],
+      "visual_review": "PASS: nonblank intended field/mesh, complete model or declared opening view, readable unclipped legend where applicable",
+      "source_pixels_changed": false
+    },
+    {
+      "file": "native006.png",
+      "sha256": "f386f4c3faf84342d8bfc46213ac989b6dcdcafd99ad6ce624df335b77498514",
+      "dimensions": [
+        3210,
+        2410
+      ],
+      "content_bounds": [
+        424,
+        863,
+        2695,
+        1860
+      ],
+      "visual_review": "PASS: nonblank intended field/mesh, complete model or declared opening view, readable unclipped legend where applicable",
+      "source_pixels_changed": false
+    },
+    {
+      "file": "native007.png",
+      "sha256": "be436a6dab091db6bfe59d7954e03f340e96379022fefeeef2b1d4a45e681ba8",
+      "dimensions": [
+        3210,
+        2410
+      ],
+      "content_bounds": [
+        364,
+        625,
+        2634,
+        2160
+      ],
+      "visual_review": "PASS: nonblank intended field/mesh, complete model or declared opening view, readable unclipped legend where applicable",
+      "source_pixels_changed": false
+    },
+    {
+      "file": "native008.png",
+      "sha256": "2f6c43c77ec3b38d4692901c091e5b11256032e8b147a4445aa24f461d2b57e1",
+      "dimensions": [
+        3210,
+        2410
+      ],
+      "content_bounds": [
+        319,
+        773,
+        2665,
+        1781
+      ],
+      "visual_review": "PASS: nonblank intended field/mesh, complete model or declared opening view, readable unclipped legend where applicable",
+      "source_pixels_changed": false
+    }
+  ]
+}

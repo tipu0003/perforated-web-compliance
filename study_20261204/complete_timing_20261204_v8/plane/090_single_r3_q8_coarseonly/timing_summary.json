@@ -1,0 +1,32 @@
+{
+  "acquisition": {
+    "actual_rhs_per_geometry": 3,
+    "formulation": "q8",
+    "levels": [
+      "coarse"
+    ],
+    "nominal_corner_h_m": 0.22,
+    "purpose": "fixed_PLANE183_classical_comparator",
+    "rhs": "basis"
+  },
+  "actual_rhs_requested": 3,
+  "amortized_wall_seconds_per_geometry": 3.3419351000047754,
+  "directory": "090_single_r3_q8_coarseonly",
+  "failures": [],
+  "fem_workflow_wall_seconds": 3.3419351000047754,
+  "geometry_ids": [
+    "dec04_selection_001"
+  ],
+  "index": 90,
+  "inference": {},
+  "levels": [
+    "coarse"
+  ],
+  "mode": "single",
+  "repetition": 3,
+  "requested_records": 1,
+  "status": "complete",
+  "successful_records": 1,
+  "workers": 1,
+  "workflow": "q8_coarseonly"
+}

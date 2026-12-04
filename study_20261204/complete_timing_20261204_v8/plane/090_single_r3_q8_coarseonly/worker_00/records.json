@@ -1,0 +1,50 @@
+[
+  {
+    "C": [
+      [
+        24.963535821586,
+        29.622281068507,
+        18.6373548081497
+      ],
+      [
+        29.622281068507,
+        43.8268746644089,
+        29.484130467571
+      ],
+      [
+        18.6373548081497,
+        29.484130467571,
+        24.9811474680651
+      ]
+    ],
+    "L": 7.365518990034182,
+    "checked_condition": 44.484330105146896,
+    "checked_space": "full",
+    "curved_boundary_mids": 26,
+    "cx": 4.002655046346262,
+    "cy": -0.029824112062014706,
+    "formulation": "q8",
+    "id": "dec04_selection_001",
+    "input_sha256": "431c99ace2b7bce1d923208db85c74d41c4388ce49ba9ddf71c4df35e7d58130",
+    "level": "coarse",
+    "minimum_checked_eigenvalue": 1.9223178335746502,
+    "minimum_weight": -0.01925607560455115,
+    "minjac": 0.0008244361690808022,
+    "ndof_total": 1646,
+    "negative_weights": 6,
+    "nelems": 239,
+    "nnodes": 823,
+    "nports": 3,
+    "pin": 133,
+    "project_ellipse": true,
+    "reciprocity": 0.0,
+    "rhs": "basis",
+    "rx": 0.1686854069325188,
+    "ry": 0.14578231586528223,
+    "split": "selection",
+    "support_nodes": 22,
+    "tag": "dec04_selection_001_q8_coarse",
+    "weight_resultant_error": 4.440892098500626e-16,
+    "weight_xcentroid_error": 1.7763568394002505e-15
+  }
+]

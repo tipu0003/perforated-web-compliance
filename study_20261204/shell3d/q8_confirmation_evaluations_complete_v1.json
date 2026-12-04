@@ -1,0 +1,206 @@
+{
+  "status": "all_frozen_evaluations_complete",
+  "completed_utc": "2026-12-04T11:57:56.194362+00:00",
+  "refitting_performed": false,
+  "solver_launches": 0,
+  "steps": [
+    {
+      "index": 0,
+      "command": [
+        "merge_q8_records.py",
+        "--root",
+        "E:\\FEM_ML_Q1_Extension_20261204\\shell3d",
+        "--stage",
+        "test",
+        "--q8-dir",
+        "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\q8_test"
+      ],
+      "started_utc": "2026-12-04T11:40:14.454289+00:00",
+      "admission": {
+        "ready": true,
+        "gate_exists": true,
+        "other_solver_cores": 0,
+        "other_reserved_cores": 2,
+        "campaign_reserved_cores": 2,
+        "total_core_limit": 20,
+        "observed": {
+          "groups": [],
+          "group_count": 0,
+          "total_cores": 0,
+          "issues": []
+        }
+      },
+      "finished_utc": "2026-12-04T11:40:21.031943+00:00",
+      "returncode": 0,
+      "log": "q8_confirmation_finalization_v1_logs\\00_merge_q8_records.log",
+      "log_sha256": "341fc8a90965aa034c6866c3ed8f414ef36638b76e1b646be3ab5a753c69c40e"
+    },
+    {
+      "index": 1,
+      "command": [
+        "freeze_and_evaluate.py",
+        "evaluate",
+        "--root",
+        "E:\\FEM_ML_Q1_Extension_20261204\\shell3d",
+        "--stage",
+        "test"
+      ],
+      "started_utc": "2026-12-04T11:40:23.396300+00:00",
+      "admission": {
+        "ready": true,
+        "gate_exists": true,
+        "other_solver_cores": 0,
+        "other_reserved_cores": 2,
+        "campaign_reserved_cores": 2,
+        "total_core_limit": 20,
+        "observed": {
+          "groups": [],
+          "group_count": 0,
+          "total_cores": 0,
+          "issues": []
+        }
+      },
+      "finished_utc": "2026-12-04T11:40:26.931026+00:00",
+      "returncode": 0,
+      "log": "q8_confirmation_finalization_v1_logs\\01_freeze_and_evaluate.log",
+      "log_sha256": "08a8a4f5087e88090a017afcc24e3db737c691efd0a8454fc3b836e43c64be54"
+    },
+    {
+      "index": 2,
+      "command": [
+        "freeze_partial_studies.py",
+        "evaluate",
+        "--root",
+        "E:\\FEM_ML_Q1_Extension_20261204\\shell3d"
+      ],
+      "started_utc": "2026-12-04T11:40:27.349115+00:00",
+      "admission": {
+        "ready": true,
+        "gate_exists": true,
+        "other_solver_cores": 0,
+        "other_reserved_cores": 2,
+        "campaign_reserved_cores": 2,
+        "total_core_limit": 20,
+        "observed": {
+          "groups": [],
+          "group_count": 0,
+          "total_cores": 0,
+          "issues": []
+        }
+      },
+      "finished_utc": "2026-12-04T11:40:31.598809+00:00",
+      "returncode": 0,
+      "log": "q8_confirmation_finalization_v1_logs\\02_freeze_partial_studies.log",
+      "log_sha256": "1f0c5adcb82775299962cd9e750f71762624807103f0f56bf6e030d09ced7226"
+    },
+    {
+      "index": 3,
+      "command": [
+        "calibrate_and_evaluate_policy.py",
+        "evaluate",
+        "--root",
+        "E:\\FEM_ML_Q1_Extension_20261204\\shell3d"
+      ],
+      "started_utc": "2026-12-04T11:40:31.948355+00:00",
+      "admission": {
+        "ready": true,
+        "gate_exists": true,
+        "other_solver_cores": 0,
+        "other_reserved_cores": 2,
+        "campaign_reserved_cores": 2,
+        "total_core_limit": 20,
+        "observed": {
+          "groups": [],
+          "group_count": 0,
+          "total_cores": 0,
+          "issues": []
+        }
+      },
+      "finished_utc": "2026-12-04T11:40:33.500165+00:00",
+      "returncode": 0,
+      "log": "q8_confirmation_finalization_v1_logs\\03_calibrate_and_evaluate_policy.log",
+      "log_sha256": "eb5c58d2395c012a41be725252280f23268d101f28282897a36299d969509661"
+    },
+    {
+      "index": 4,
+      "command": [
+        "partial_complement_diagnostics.py",
+        "--root",
+        "E:\\FEM_ML_Q1_Extension_20261204\\shell3d"
+      ],
+      "started_utc": "2026-12-04T11:40:33.849189+00:00",
+      "admission": {
+        "ready": true,
+        "gate_exists": true,
+        "other_solver_cores": 0,
+        "other_reserved_cores": 2,
+        "campaign_reserved_cores": 2,
+        "total_core_limit": 20,
+        "observed": {
+          "groups": [],
+          "group_count": 0,
+          "total_cores": 0,
+          "issues": []
+        }
+      },
+      "finished_utc": "2026-12-04T11:40:36.368008+00:00",
+      "returncode": 0,
+      "log": "q8_confirmation_finalization_v1_logs\\04_partial_complement_diagnostics.log",
+      "log_sha256": "9353d3bd210f158d6f3e575632725df2fb2f00e341a45589d2cc683526b766d6"
+    },
+    {
+      "index": 5,
+      "command": [
+        "generate_confirmation_q8_v2.py",
+        "evaluate-audit",
+        "--root",
+        "E:\\FEM_ML_Q1_Extension_20261204\\shell3d"
+      ],
+      "started_utc": "2026-12-04T11:57:54.236834+00:00",
+      "admission": {
+        "ready": true,
+        "gate_exists": true,
+        "other_solver_cores": 0,
+        "other_reserved_cores": 2,
+        "campaign_reserved_cores": 2,
+        "total_core_limit": 20,
+        "observed": {
+          "groups": [],
+          "group_count": 0,
+          "total_cores": 0,
+          "issues": []
+        }
+      },
+      "finished_utc": "2026-12-04T11:57:56.104612+00:00",
+      "returncode": 0,
+      "log": "q8_confirmation_finalization_v1_logs\\05_generate_confirmation_q8_v2.log",
+      "log_sha256": "8cac8006467797c495ed2e5582bb5b5de65045434056bd114ed4dd2c042c636a"
+    }
+  ],
+  "output_sha256": {
+    "test/merge_manifest.json": "341fc8a90965aa034c6866c3ed8f414ef36638b76e1b646be3ab5a753c69c40e",
+    "test_evaluation/evaluation_report.json": "925ce7fa49f829621fbfd020ff1edbed726120e5073be38f3719c7939182aa0e",
+    "test_evaluation/predictions.npz": "1aa161dd407d86abea66a790e2685843d02823ffd660b22283cf001d07f6e01a",
+    "partial_test_evaluation/evaluation_report.json": "1f0c5adcb82775299962cd9e750f71762624807103f0f56bf6e030d09ced7226",
+    "partial_test_evaluation/predictions.npz": "b2495fd842acfad39399928e59de9ec57a70fa30c4ccf0efe85ee49e459a9da0",
+    "risk_policy/test_evaluation/policy_test_report.json": "eb5c58d2395c012a41be725252280f23268d101f28282897a36299d969509661",
+    "partial_complement_evaluation/report.json": "9353d3bd210f158d6f3e575632725df2fb2f00e341a45589d2cc683526b766d6",
+    "q8_reference_audit_evaluation/report.json": "8cac8006467797c495ed2e5582bb5b5de65045434056bd114ed4dd2c042c636a"
+  },
+  "pinned_sha256": {
+    "locked_model_selection.json": "b0835fe1d5dca29afed95cb979572d8ee520c265fc01151edcea79be52d27597",
+    "locked_partial_studies.json": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+    "risk_policy/risk_freeze.json": "dc35f6e622963a03b2652358f210194561cd27f59235ff7188768f55885226d0",
+    "risk_policy/calibration/calibrated_policies.json": "56a3b74aba22d143f38c203096a5144527bd63d76ce2ecf4427440d089e0fd1c",
+    "confirmation_p1_test_plan_v2.json": "0c513ce8cdbb7baa7605711d406eeda907ae8fac23281652fac2d24f10e92855",
+    "confirmation_q8_reference_audit_plan_v2.json": "0dc5922931e474653b4f66ae1c6b34e6a6384e0a24cd86a9a20141f3cb410833",
+    "run_shell_confirmation_finalization_v1.py": "15e7e1f54ae83e6823dc7c92835b2cfb6dfee70a8c985c7c6bc2b5be9121a4f4",
+    "calibrate_and_evaluate_policy.py": "53650cfdca4036a749cfb4355cc126dd5821d2986ad4369883822d935101ae49",
+    "merge_q8_records.py": "be963dea1760c43702bf925de68a78d06ac1449f43cda6c061c79766a0c3a9de",
+    "partial_complement_diagnostics.py": "ae5f64dcd3f889d5c43cc807a32138d9e3ce72f843f599fe59815e6d7a4e9961",
+    "freeze_partial_studies.py": "800066bd26efa22bb906ece0cc0a17d61226655eb92981189f2c6491a61aac1a",
+    "generate_confirmation_q8_v2.py": "8f2507b257fef38aa2d80940a70a2a586e6130bb3e2948fb838877e732aac28c",
+    "export_shell_confirmation_results_v1.py": "28dcfd0832d9193b789dafc6dfea936bc82c418de9f0fa81e15f836b0c191f67",
+    "freeze_and_evaluate.py": "f1a4a00d9728ac8d0d628487e5dd91c21c4b66df6fd37425c9243fca2182572f"
+  }
+}

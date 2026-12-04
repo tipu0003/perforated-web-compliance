@@ -1,0 +1,15 @@
+{
+  "worker": 1,
+  "requested": 480,
+  "successful": 480,
+  "exit": 0,
+  "errors": [
+    "0"
+  ],
+  "warnings": [
+    "655"
+  ],
+  "literal_error": false,
+  "complete": true,
+  "elapsed": 2123.0179640999995
+}

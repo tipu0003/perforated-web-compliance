@@ -1,0 +1,7 @@
+{
+  "mode": "automatic",
+  "automatic_limits": {
+    "UY": 0.00027,
+    "VM": 4800000.0
+  }
+}

@@ -1,0 +1,461 @@
+[
+  {
+    "slug": "mesh",
+    "title": "Perforated I-beam mesh",
+    "native_command": "EPLOT",
+    "field_origin": "ANSYS SHELL281 finite-element result",
+    "deformation_scale": 0,
+    "gfile": 2400,
+    "native_bitmap_text_mode": 1,
+    "native_text_percent": 120,
+    "native_number_format": "E9.2",
+    "caption_scale_rule": "Native automatic limits per displayed field; no common scale across cases",
+    "load_coefficients": [
+      0.604122093330177,
+      -0.36247325599810615,
+      0.4832976746641416,
+      0.2416488373320708,
+      -0.4228854653311238,
+      0.18123662799905307
+    ],
+    "force_scale_N": 10000.0,
+    "port_order": [
+      "Y1",
+      "Y2",
+      "Y3",
+      "Z1",
+      "Z2",
+      "Z3"
+    ],
+    "file": "native000.png",
+    "sha256": "de085aa3777e307578ab1052a7c6bbe956ac1ac126cf6da9aa420188f6fb7578",
+    "width": 3210,
+    "height": 2410,
+    "exact_nonwhite_bounds_pixels": [
+      305,
+      738,
+      2701,
+      1674
+    ],
+    "content_bounds_with_padding_pixels": [
+      281,
+      714,
+      2725,
+      1698
+    ],
+    "native_png_unchanged": true,
+    "source_database_sha256": "44011ae1ba017128a8fea2fb71e958d9a6442a1f707ddb0cf997aa019a1e8bd9",
+    "source_results_sha256": "80977660024b16967af88715fd36b34e29bc214441764a6c3f548c5b0eee4caf"
+  },
+  {
+    "slug": "opening_mesh",
+    "title": "Web mesh near the opening",
+    "native_command": "EPLOT",
+    "field_origin": "ANSYS SHELL281 finite-element result",
+    "deformation_scale": 0,
+    "gfile": 2400,
+    "native_bitmap_text_mode": 1,
+    "native_text_percent": 120,
+    "native_number_format": "E9.2",
+    "caption_scale_rule": "Native automatic limits per displayed field; no common scale across cases",
+    "load_coefficients": [
+      0.604122093330177,
+      -0.36247325599810615,
+      0.4832976746641416,
+      0.2416488373320708,
+      -0.4228854653311238,
+      0.18123662799905307
+    ],
+    "force_scale_N": 10000.0,
+    "port_order": [
+      "Y1",
+      "Y2",
+      "Y3",
+      "Z1",
+      "Z2",
+      "Z3"
+    ],
+    "file": "native001.png",
+    "sha256": "8cb69a9d880de31f791da0928f2e77efba1ce898fb04c3ff09727278d11125d9",
+    "width": 3210,
+    "height": 2410,
+    "exact_nonwhite_bounds_pixels": [
+      374,
+      334,
+      2512,
+      2078
+    ],
+    "content_bounds_with_padding_pixels": [
+      350,
+      310,
+      2536,
+      2102
+    ],
+    "native_png_unchanged": true,
+    "source_database_sha256": "44011ae1ba017128a8fea2fb71e958d9a6442a1f707ddb0cf997aa019a1e8bd9",
+    "source_results_sha256": "80977660024b16967af88715fd36b34e29bc214441764a6c3f548c5b0eee4caf"
+  },
+  {
+    "slug": "load1_UY",
+    "title": "Vertical displacement (m): load 1",
+    "native_command": "PLNSOL,U,Y",
+    "field_origin": "ANSYS SHELL281 finite-element result",
+    "load": 1,
+    "units": "m",
+    "contour_limits": "native automatic scale",
+    "deformation_scale": 0,
+    "gfile": 1000,
+    "native_bitmap_text_mode": 1,
+    "native_text_percent": 120,
+    "native_number_format": "E9.2",
+    "caption_scale_rule": "Native automatic limits per displayed field; no common scale across cases",
+    "load_coefficients": [
+      0.604122093330177,
+      -0.36247325599810615,
+      0.4832976746641416,
+      0.2416488373320708,
+      -0.4228854653311238,
+      0.18123662799905307
+    ],
+    "force_scale_N": 10000.0,
+    "port_order": [
+      "Y1",
+      "Y2",
+      "Y3",
+      "Z1",
+      "Z2",
+      "Z3"
+    ],
+    "file": "native002.png",
+    "sha256": "b39f6722bf94541143f70c2b94cf7a87ae003bf29f63e2e9e1faf61377414b03",
+    "width": 1343,
+    "height": 1010,
+    "exact_nonwhite_bounds_pixels": [
+      179,
+      377,
+      1162,
+      776
+    ],
+    "content_bounds_with_padding_pixels": [
+      155,
+      353,
+      1186,
+      800
+    ],
+    "native_png_unchanged": true,
+    "source_database_sha256": "44011ae1ba017128a8fea2fb71e958d9a6442a1f707ddb0cf997aa019a1e8bd9",
+    "source_results_sha256": "80977660024b16967af88715fd36b34e29bc214441764a6c3f548c5b0eee4caf"
+  },
+  {
+    "slug": "load1_UZ",
+    "title": "Lateral displacement (m): load 1",
+    "native_command": "PLNSOL,U,Z",
+    "field_origin": "ANSYS SHELL281 finite-element result",
+    "load": 1,
+    "units": "m",
+    "contour_limits": "native automatic scale",
+    "deformation_scale": 0,
+    "gfile": 1000,
+    "native_bitmap_text_mode": 1,
+    "native_text_percent": 120,
+    "native_number_format": "E9.2",
+    "caption_scale_rule": "Native automatic limits per displayed field; no common scale across cases",
+    "load_coefficients": [
+      0.604122093330177,
+      -0.36247325599810615,
+      0.4832976746641416,
+      0.2416488373320708,
+      -0.4228854653311238,
+      0.18123662799905307
+    ],
+    "force_scale_N": 10000.0,
+    "port_order": [
+      "Y1",
+      "Y2",
+      "Y3",
+      "Z1",
+      "Z2",
+      "Z3"
+    ],
+    "file": "native003.png",
+    "sha256": "2451ca10d94f1fb241d70aa887cca60d546d4ababb0e1c5ebd805704ac3d633e",
+    "width": 1343,
+    "height": 1010,
+    "exact_nonwhite_bounds_pixels": [
+      179,
+      377,
+      1162,
+      776
+    ],
+    "content_bounds_with_padding_pixels": [
+      155,
+      353,
+      1186,
+      800
+    ],
+    "native_png_unchanged": true,
+    "source_database_sha256": "44011ae1ba017128a8fea2fb71e958d9a6442a1f707ddb0cf997aa019a1e8bd9",
+    "source_results_sha256": "80977660024b16967af88715fd36b34e29bc214441764a6c3f548c5b0eee4caf"
+  },
+  {
+    "slug": "load1_VM_top",
+    "title": "von Mises stress (Pa), shell top: load 1",
+    "native_command": "PLNSOL,S,EQV",
+    "field_origin": "ANSYS SHELL281 finite-element result",
+    "load": 1,
+    "units": "Pa",
+    "shell_surface": "TOP",
+    "contour_limits": "native automatic scale",
+    "stress_definition": "Native nodal-averaged shell-surface equivalent stress display; tabulated extrema use corner nodes only",
+    "deformation_scale": 0,
+    "gfile": 1000,
+    "native_bitmap_text_mode": 1,
+    "native_text_percent": 120,
+    "native_number_format": "E9.2",
+    "caption_scale_rule": "Native automatic limits per displayed field; no common scale across cases",
+    "load_coefficients": [
+      0.604122093330177,
+      -0.36247325599810615,
+      0.4832976746641416,
+      0.2416488373320708,
+      -0.4228854653311238,
+      0.18123662799905307
+    ],
+    "force_scale_N": 10000.0,
+    "port_order": [
+      "Y1",
+      "Y2",
+      "Y3",
+      "Z1",
+      "Z2",
+      "Z3"
+    ],
+    "file": "native004.png",
+    "sha256": "5a9c0cb425909dfaee1f9a9065a6022ea7c9f7f31404122326dda5b28c0cde87",
+    "width": 1343,
+    "height": 1010,
+    "exact_nonwhite_bounds_pixels": [
+      179,
+      376,
+      1177,
+      775
+    ],
+    "content_bounds_with_padding_pixels": [
+      155,
+      352,
+      1201,
+      799
+    ],
+    "native_png_unchanged": true,
+    "source_database_sha256": "44011ae1ba017128a8fea2fb71e958d9a6442a1f707ddb0cf997aa019a1e8bd9",
+    "source_results_sha256": "80977660024b16967af88715fd36b34e29bc214441764a6c3f548c5b0eee4caf"
+  },
+  {
+    "slug": "load1_VM_bottom",
+    "title": "von Mises stress (Pa), shell bottom: load 1",
+    "native_command": "PLNSOL,S,EQV",
+    "field_origin": "ANSYS SHELL281 finite-element result",
+    "load": 1,
+    "units": "Pa",
+    "shell_surface": "BOT",
+    "contour_limits": "native automatic scale",
+    "stress_definition": "Native nodal-averaged shell-surface equivalent stress display; tabulated extrema use corner nodes only",
+    "deformation_scale": 0,
+    "gfile": 1000,
+    "native_bitmap_text_mode": 1,
+    "native_text_percent": 120,
+    "native_number_format": "E9.2",
+    "caption_scale_rule": "Native automatic limits per displayed field; no common scale across cases",
+    "load_coefficients": [
+      0.604122093330177,
+      -0.36247325599810615,
+      0.4832976746641416,
+      0.2416488373320708,
+      -0.4228854653311238,
+      0.18123662799905307
+    ],
+    "force_scale_N": 10000.0,
+    "port_order": [
+      "Y1",
+      "Y2",
+      "Y3",
+      "Z1",
+      "Z2",
+      "Z3"
+    ],
+    "file": "native005.png",
+    "sha256": "898b2b960b6b7a1705b79519778bc1a319a0ab07050a66cb222d1f5e6c7ad4a6",
+    "width": 1343,
+    "height": 1010,
+    "exact_nonwhite_bounds_pixels": [
+      179,
+      376,
+      1177,
+      775
+    ],
+    "content_bounds_with_padding_pixels": [
+      155,
+      352,
+      1201,
+      799
+    ],
+    "native_png_unchanged": true,
+    "source_database_sha256": "44011ae1ba017128a8fea2fb71e958d9a6442a1f707ddb0cf997aa019a1e8bd9",
+    "source_results_sha256": "80977660024b16967af88715fd36b34e29bc214441764a6c3f548c5b0eee4caf"
+  },
+  {
+    "slug": "load1_element_energy",
+    "title": "Element strain energy (J): load 1",
+    "native_command": "PLETAB,ese,NOAV",
+    "field_origin": "ANSYS SHELL281 finite-element result",
+    "load": 1,
+    "units": "J",
+    "contour_limits": "native automatic scale",
+    "field_definition": "element-integrated elastic strain energy; no nodal averaging",
+    "comparison_limit": "Element energy depends on cell size; not a mesh-independent energy density",
+    "gfile": 1000,
+    "native_bitmap_text_mode": 1,
+    "native_text_percent": 120,
+    "native_number_format": "E9.2",
+    "caption_scale_rule": "Native automatic limits per displayed field; no common scale across cases",
+    "load_coefficients": [
+      0.604122093330177,
+      -0.36247325599810615,
+      0.4832976746641416,
+      0.2416488373320708,
+      -0.4228854653311238,
+      0.18123662799905307
+    ],
+    "force_scale_N": 10000.0,
+    "port_order": [
+      "Y1",
+      "Y2",
+      "Y3",
+      "Z1",
+      "Z2",
+      "Z3"
+    ],
+    "file": "native006.png",
+    "sha256": "0ab4a0ade66362e28a71f156766c9d503418abba5fab3dc585695c025f06b4b2",
+    "width": 1343,
+    "height": 1010,
+    "exact_nonwhite_bounds_pixels": [
+      179,
+      377,
+      1178,
+      775
+    ],
+    "content_bounds_with_padding_pixels": [
+      155,
+      353,
+      1202,
+      799
+    ],
+    "native_png_unchanged": true,
+    "source_database_sha256": "44011ae1ba017128a8fea2fb71e958d9a6442a1f707ddb0cf997aa019a1e8bd9",
+    "source_results_sha256": "80977660024b16967af88715fd36b34e29bc214441764a6c3f548c5b0eee4caf"
+  },
+  {
+    "slug": "load1_opening_VM_top",
+    "title": "Opening stress (Pa), shell top: load 1",
+    "native_command": "PLNSOL,S,EQV",
+    "field_origin": "ANSYS SHELL281 finite-element result",
+    "load": 1,
+    "units": "Pa",
+    "shell_surface": "TOP",
+    "contour_limits": "native automatic scale",
+    "stress_definition": "Native nodal-averaged shell-surface stress display; tabulated extrema use corner nodes only",
+    "deformation_scale": 0,
+    "gfile": 1000,
+    "native_bitmap_text_mode": 1,
+    "native_text_percent": 120,
+    "native_number_format": "E9.2",
+    "caption_scale_rule": "Native automatic limits per displayed field; no common scale across cases",
+    "load_coefficients": [
+      0.604122093330177,
+      -0.36247325599810615,
+      0.4832976746641416,
+      0.2416488373320708,
+      -0.4228854653311238,
+      0.18123662799905307
+    ],
+    "force_scale_N": 10000.0,
+    "port_order": [
+      "Y1",
+      "Y2",
+      "Y3",
+      "Z1",
+      "Z2",
+      "Z3"
+    ],
+    "file": "native007.png",
+    "sha256": "cddfe007997a21e2f62f169ec89e4b42dc1ef03ab3c6aca400cc0560e8ebd28d",
+    "width": 1343,
+    "height": 1010,
+    "exact_nonwhite_bounds_pixels": [
+      154,
+      264,
+      1152,
+      900
+    ],
+    "content_bounds_with_padding_pixels": [
+      130,
+      240,
+      1176,
+      924
+    ],
+    "native_png_unchanged": true,
+    "source_database_sha256": "44011ae1ba017128a8fea2fb71e958d9a6442a1f707ddb0cf997aa019a1e8bd9",
+    "source_results_sha256": "80977660024b16967af88715fd36b34e29bc214441764a6c3f548c5b0eee4caf"
+  },
+  {
+    "slug": "load1_deformation",
+    "title": "Deformed shape, 300x magnification",
+    "native_command": "PLDISP,2",
+    "field_origin": "ANSYS SHELL281 finite-element result",
+    "load": 1,
+    "deformation_scale": 300.0,
+    "includes_undeformed_outline": true,
+    "gfile": 2400,
+    "native_bitmap_text_mode": 1,
+    "native_text_percent": 120,
+    "native_number_format": "E9.2",
+    "caption_scale_rule": "Native automatic limits per displayed field; no common scale across cases",
+    "load_coefficients": [
+      0.604122093330177,
+      -0.36247325599810615,
+      0.4832976746641416,
+      0.2416488373320708,
+      -0.4228854653311238,
+      0.18123662799905307
+    ],
+    "force_scale_N": 10000.0,
+    "port_order": [
+      "Y1",
+      "Y2",
+      "Y3",
+      "Z1",
+      "Z2",
+      "Z3"
+    ],
+    "file": "native008.png",
+    "sha256": "6973096bdac9e8ec8b78dc8b765e0fed87dd9316e00a7fefadb85d98048fef66",
+    "width": 3210,
+    "height": 2410,
+    "exact_nonwhite_bounds_pixels": [
+      326,
+      831,
+      2570,
+      1705
+    ],
+    "content_bounds_with_padding_pixels": [
+      302,
+      807,
+      2594,
+      1729
+    ],
+    "native_png_unchanged": true,
+    "source_database_sha256": "44011ae1ba017128a8fea2fb71e958d9a6442a1f707ddb0cf997aa019a1e8bd9",
+    "source_results_sha256": "80977660024b16967af88715fd36b34e29bc214441764a6c3f548c5b0eee4caf"
+  }
+]

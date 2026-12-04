@@ -1,0 +1,49 @@
+{
+  "stage": "audit",
+  "total": 18,
+  "new": 14,
+  "reused": 4,
+  "workers": 2,
+  "cores_per_worker": 2,
+  "wall_seconds": 672.1193793999846,
+  "worker_status": [
+    {
+      "requested": 7,
+      "successful": 7,
+      "returncode": 0,
+      "errors": [
+        "0"
+      ],
+      "warnings": [
+        "0"
+      ],
+      "run_completed": true,
+      "literal_error_markers": 0,
+      "solver_ok": true,
+      "failed": [],
+      "wall_seconds": 633.9898174000264,
+      "cores": 2,
+      "processes": 1,
+      "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+    },
+    {
+      "requested": 7,
+      "successful": 7,
+      "returncode": 0,
+      "errors": [
+        "0"
+      ],
+      "warnings": [
+        "0"
+      ],
+      "run_completed": true,
+      "literal_error_markers": 0,
+      "solver_ok": true,
+      "failed": [],
+      "wall_seconds": 628.3124673999846,
+      "cores": 2,
+      "processes": 1,
+      "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+    }
+  ]
+}

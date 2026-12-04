@@ -1,0 +1,33 @@
+{
+  "accepted": [
+    true
+  ],
+  "accepted_count": 1,
+  "actual_reference_FE_wall_seconds": 0.0,
+  "complete_composed_policy_wall_seconds": 9.86532189999707,
+  "decision_sha256": "a9f8827c3b325845e947456e13eb95582c18ca78b54a910b72870bef8c26f4d9",
+  "direct_reference_to_policy_time_ratio": 2.837632191204066,
+  "direct_reference_wall_seconds": 27.994155000022147,
+  "fallback_count": 0,
+  "fallback_workers": 0,
+  "geometry_ids": [
+    "shell_selection_0059"
+  ],
+  "index": 22,
+  "input_workflow_wall_seconds": 8.002307799994014,
+  "interpretation": "Measured timing-cohort component cost; any accuracy/superiority claim requires the separate frozen error study.",
+  "mode": "single",
+  "operator_accuracy_comparison_performed": false,
+  "policy_completion_wall_seconds": 0.05637550001847558,
+  "policy_inference_wall_seconds": 1.8066385999845807,
+  "prediction_file": "E:\\FEM_ML_Q1_Extension_20261204\\complete_timing_20261204_v8\\shell\\087_single_r2_quadratic_coarse_mid\\frozen_primary_policy_predictions.json",
+  "prediction_sha256": "ce913b868d8ab4d2887a8be664de7e75c6246ac3c4dce2b9e6e7ec9086fe6961",
+  "query_reference_labels_read_before_decisions": false,
+  "rejected_ids": [],
+  "repetition": 2,
+  "selective_ranking_savings_inferred": false,
+  "status": "complete",
+  "timing_unit": "seconds",
+  "tolerance": 0.005,
+  "tolerance_index": 1
+}

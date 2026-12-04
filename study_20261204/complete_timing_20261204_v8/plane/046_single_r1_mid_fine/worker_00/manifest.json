@@ -1,0 +1,38 @@
+[
+  {
+    "L": 9.701609113558401,
+    "cx": 5.990793206122793,
+    "cy": -0.06390183173815588,
+    "formulation": "p1",
+    "id": "dec04_selection_026",
+    "input_sha256": "cb1d7a1800f261dc413a898eb316e81eabaefb1a993746792243da1883aeb693",
+    "level": "mid",
+    "minjac": 0.0006136772363655364,
+    "nelems": 601,
+    "nnodes": 692,
+    "nports": 3,
+    "rhs": "basis",
+    "rx": 0.3175541242781121,
+    "ry": 0.23149842449536578,
+    "split": "selection",
+    "tag": "dec04_selection_026_p1_mid"
+  },
+  {
+    "L": 9.701609113558401,
+    "cx": 5.990793206122793,
+    "cy": -0.06390183173815588,
+    "formulation": "p1",
+    "id": "dec04_selection_026",
+    "input_sha256": "4b4914d993f73e1359591d20a3a3d0a1c907a8cfa08c337435db0e5409bc196a",
+    "level": "fine",
+    "minjac": 0.0002767404809833557,
+    "nelems": 1248,
+    "nnodes": 1378,
+    "nports": 3,
+    "rhs": "basis",
+    "rx": 0.3175541242781121,
+    "ry": 0.23149842449536578,
+    "split": "selection",
+    "tag": "dec04_selection_026_p1_fine"
+  }
+]

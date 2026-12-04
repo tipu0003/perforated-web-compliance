@@ -1,0 +1,176 @@
+{
+  "started_utc": "2026-12-04T10:13:42.154107+00:00",
+  "pid": 3972,
+  "status": "complete_pending_primary_review",
+  "steps": [
+    {
+      "index": 0,
+      "command": [
+        "merge_q8_records.py",
+        "--stage",
+        "development",
+        "--q8-dir",
+        "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\q8_development"
+      ],
+      "started_utc": "2026-12-04T10:13:43.995238+00:00",
+      "admission": {
+        "ready": true,
+        "active_solver_cores": 0,
+        "other_reserved_cores": 2,
+        "ml_reserved_cores": 4,
+        "total_limit": 20,
+        "issues": []
+      },
+      "finished_utc": "2026-12-04T10:13:57.432927+00:00",
+      "returncode": 0,
+      "log": "q8_development_logs\\00_merge_q8_records.log"
+    },
+    {
+      "index": 1,
+      "command": [
+        "select_2d_models.py",
+        "--case",
+        "shell3d",
+        "--workers",
+        "4",
+        "--centers",
+        "128",
+        "--out-name",
+        "development_models_128"
+      ],
+      "started_utc": "2026-12-04T10:13:57.530704+00:00",
+      "admission": {
+        "ready": true,
+        "active_solver_cores": 0,
+        "other_reserved_cores": 2,
+        "ml_reserved_cores": 4,
+        "total_limit": 20,
+        "issues": []
+      },
+      "finished_utc": "2026-12-04T10:14:30.291304+00:00",
+      "returncode": 0,
+      "log": "q8_development_logs\\01_select_2d_models.log"
+    },
+    {
+      "index": 2,
+      "command": [
+        "select_2d_models.py",
+        "--case",
+        "shell3d",
+        "--workers",
+        "4",
+        "--centers",
+        "256",
+        "--out-name",
+        "development_models_256"
+      ],
+      "started_utc": "2026-12-04T10:14:30.353625+00:00",
+      "admission": {
+        "ready": true,
+        "active_solver_cores": 0,
+        "other_reserved_cores": 2,
+        "ml_reserved_cores": 4,
+        "total_limit": 20,
+        "issues": []
+      },
+      "finished_utc": "2026-12-04T10:14:52.138586+00:00",
+      "returncode": 0,
+      "log": "q8_development_logs\\02_select_2d_models.log"
+    },
+    {
+      "index": 3,
+      "command": [
+        "merge_complexity_search.py"
+      ],
+      "started_utc": "2026-12-04T10:14:52.184023+00:00",
+      "admission": {
+        "ready": true,
+        "active_solver_cores": 0,
+        "other_reserved_cores": 2,
+        "ml_reserved_cores": 4,
+        "total_limit": 20,
+        "issues": []
+      },
+      "finished_utc": "2026-12-04T10:14:54.174560+00:00",
+      "returncode": 0,
+      "log": "q8_development_logs\\03_merge_complexity_search.log"
+    },
+    {
+      "index": 4,
+      "command": [
+        "add_pinti_baselines.py",
+        "--workers",
+        "4"
+      ],
+      "started_utc": "2026-12-04T10:14:54.229576+00:00",
+      "admission": {
+        "ready": true,
+        "active_solver_cores": 0,
+        "other_reserved_cores": 2,
+        "ml_reserved_cores": 4,
+        "total_limit": 20,
+        "issues": []
+      },
+      "finished_utc": "2026-12-04T10:14:56.575610+00:00",
+      "returncode": 0,
+      "log": "q8_development_logs\\04_add_pinti_baselines.log"
+    },
+    {
+      "index": 5,
+      "command": [
+        "partial_response_experiment.py",
+        "--root",
+        "E:\\FEM_ML_Q1_Extension_20261204\\shell3d",
+        "--workers",
+        "4",
+        "--centers",
+        "128",
+        "--include-three-mesh",
+        "--include-coordinate"
+      ],
+      "started_utc": "2026-12-04T10:14:56.620887+00:00",
+      "admission": {
+        "ready": true,
+        "active_solver_cores": 0,
+        "other_reserved_cores": 2,
+        "ml_reserved_cores": 4,
+        "total_limit": 20,
+        "issues": []
+      },
+      "finished_utc": "2026-12-04T10:15:52.818585+00:00",
+      "returncode": 0,
+      "log": "q8_development_logs\\05_partial_response_experiment.log"
+    },
+    {
+      "index": 6,
+      "command": [
+        "port_transfer_experiment.py",
+        "--root",
+        "E:\\FEM_ML_Q1_Extension_20261204\\shell3d",
+        "--workers",
+        "4",
+        "--centers",
+        "128",
+        "--include-three-mesh"
+      ],
+      "started_utc": "2026-12-04T10:15:52.889049+00:00",
+      "admission": {
+        "ready": true,
+        "active_solver_cores": 0,
+        "other_reserved_cores": 2,
+        "ml_reserved_cores": 4,
+        "total_limit": 20,
+        "issues": []
+      },
+      "finished_utc": "2026-12-04T10:16:25.837875+00:00",
+      "returncode": 0,
+      "log": "q8_development_logs\\06_port_transfer_experiment.log"
+    }
+  ],
+  "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+  "workers": 4,
+  "blas_threads": 1,
+  "primary_selection": "none; root reviews results separately",
+  "calibration_or_test_labels_used": false,
+  "finished_utc": "2026-12-04T10:16:25.843888+00:00"
+}

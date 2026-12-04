@@ -1,0 +1,15 @@
+{
+  "returncode": 0,
+  "command": [
+    "C:\\Program Files\\Python312\\python.exe",
+    "-u",
+    "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\q8_core_pilot.py",
+    "--run",
+    "--watch",
+    "--no-ml-jobs-confirmed",
+    "--plan",
+    "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\q8_core_pilot_plan.json",
+    "--dest",
+    "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\q8_core_pilot_results"
+  ]
+}

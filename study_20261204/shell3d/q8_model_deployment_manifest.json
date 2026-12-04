@@ -1,0 +1,420 @@
+{
+  "schema_version": 1,
+  "prepared_utc": "2026-12-04T07:43:36.908730+00:00",
+  "status": "review_only_not_deployed",
+  "case_family": "shell3d",
+  "reference_level": "quadratic_reference",
+  "study_root": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d",
+  "project_root": "E:\\FEM_ML_Q1_Extension_20261204",
+  "reference_decision_path": "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\target_decision.json",
+  "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+  "decision_evidence": "Expected hash is the Windows sidecar value. Local JSON is a newline-normalized value copy and is never a deployment source.",
+  "reference_adopted_utc": "2026-12-04T07:01:21.033132+00:00",
+  "reference_gate_maximum_percent": 0.0056394868,
+  "reference_gate_threshold_percent": 0.025,
+  "remote_inventory_observation": "Read-only direct directory listing on 4 December 2026; no shell process or mutation performed; the three newly prepared confirmation/partial-adapter files require exclusive nonexistence checks during deployment.",
+  "backup_directory": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\learning_sources_before_q8_20261204",
+  "files": [
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/README.md",
+      "target_relative_path": "Q8_MODEL_PIPELINE.md",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\Q8_MODEL_PIPELINE.md",
+      "sha256": "8c0a21ca9644bb090076ec0a2eea8c4ee3fcaef88421d21d291ebe3dcaa89230",
+      "bytes": 10798,
+      "action": "create_new_exclusive",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/add_pinti_baselines.py",
+      "target_relative_path": "add_pinti_baselines.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\add_pinti_baselines.py",
+      "sha256": "79f0b476db6b45f5a4ee315d0fce9cfd196af93a94080994a76ed7b84d2b2d6b",
+      "bytes": 6348,
+      "action": "create_new_exclusive",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/beam_anchor_baseline.py",
+      "target_relative_path": "beam_anchor_baseline.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\beam_anchor_baseline.py",
+      "sha256": "05d07f8fdac3dc826f3a7bc71821fb8fa355d310358876b86e24db6d4f92869c",
+      "bytes": 3065,
+      "action": "verify_existing_only_no_write",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/calibrate_and_evaluate_policy.py",
+      "target_relative_path": "calibrate_and_evaluate_policy.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\calibrate_and_evaluate_policy.py",
+      "sha256": "53650cfdca4036a749cfb4355cc126dd5821d2986ad4369883822d935101ae49",
+      "bytes": 24515,
+      "action": "create_new_exclusive",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/equivariant_models.py",
+      "target_relative_path": "equivariant_models.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\equivariant_models.py",
+      "sha256": "f01f8082ee24d062c99c61b2cfb30fd1414ad1d4665abe02e36cd3628d1654ae",
+      "bytes": 15777,
+      "action": "verify_existing_only_no_write",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/freeze_and_evaluate.py",
+      "target_relative_path": "freeze_and_evaluate.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\freeze_and_evaluate.py",
+      "sha256": "f1a4a00d9728ac8d0d628487e5dd91c21c4b66df6fd37425c9243fca2182572f",
+      "bytes": 17461,
+      "action": "replace_unfrozen_existing_after_backup",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/freeze_partial_studies.py",
+      "target_relative_path": "freeze_partial_studies.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\freeze_partial_studies.py",
+      "sha256": "1beb9d31b54dccca950eafb29b75616842503a9b296202d8f7c64221f6b5be9e",
+      "bytes": 13261,
+      "action": "create_new_exclusive",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/generate_confirmation_q8.py",
+      "target_relative_path": "generate_confirmation_q8.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\generate_confirmation_q8.py",
+      "sha256": "28f10edaf6218a4d6ac42c0712e9a62069468ced3e4f772af1ba63b80d9bf3c3",
+      "bytes": 14605,
+      "action": "create_new_exclusive",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/gram_equivariant.py",
+      "target_relative_path": "gram_equivariant.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\gram_equivariant.py",
+      "sha256": "248ca30b1eea778455705fa4a542b2a1e561f2c81b6e15cb6f9a5a498dccb382",
+      "bytes": 5497,
+      "action": "verify_existing_only_no_write",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/graph_multifidelity.py",
+      "target_relative_path": "graph_multifidelity.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\graph_multifidelity.py",
+      "sha256": "62cc26dc2d1057b80f42d862fca63ff7cce8f92630bdd9414e93fad6f7e0f473",
+      "bytes": 13967,
+      "action": "verify_existing_only_no_write",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/merge_complexity_search.py",
+      "target_relative_path": "merge_complexity_search.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\merge_complexity_search.py",
+      "sha256": "8a798b289b8de81e122f95372f2713b6f10256c6ea4e1b4e81d8e25d6e9a76c3",
+      "bytes": 4377,
+      "action": "replace_unfrozen_existing_after_backup",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/merge_q8_records.py",
+      "target_relative_path": "merge_q8_records.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\merge_q8_records.py",
+      "sha256": "be963dea1760c43702bf925de68a78d06ac1449f43cda6c061c79766a0c3a9de",
+      "bytes": 11125,
+      "action": "create_new_exclusive",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/partial_complement_diagnostics.py",
+      "target_relative_path": "partial_complement_diagnostics.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\partial_complement_diagnostics.py",
+      "sha256": "ae5f64dcd3f889d5c43cc807a32138d9e3ce72f843f599fe59815e6d7a4e9961",
+      "bytes": 4704,
+      "action": "create_new_exclusive",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/partial_response_experiment.py",
+      "target_relative_path": "partial_response_experiment.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\partial_response_experiment.py",
+      "sha256": "f699c8f30e56392d3cb97b539a1c485af4d116f06d3eaa674bd73b04eca869f7",
+      "bytes": 9723,
+      "action": "replace_unfrozen_existing_after_backup",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/partial_response_models.py",
+      "target_relative_path": "partial_response_models.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\partial_response_models.py",
+      "sha256": "69a4e2013074a1b2959de36a89c4c793ff7bf4158151a52a62514a8f4fdc00cd",
+      "bytes": 8665,
+      "action": "replace_unfrozen_existing_after_backup",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/pinti_transductive.py",
+      "target_relative_path": "pinti_transductive.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\pinti_transductive.py",
+      "sha256": "cac0ea368087570c3acab77ef57556ee43f3cb2b15f79c7f092f69352a644b1f",
+      "bytes": 12558,
+      "action": "create_new_exclusive",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/port_transfer_experiment.py",
+      "target_relative_path": "port_transfer_experiment.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\port_transfer_experiment.py",
+      "sha256": "3f4e7e7dacd17e3e0e92aa84a75a3db2a5b5ab33776488df51279fac1f3f5eeb",
+      "bytes": 12421,
+      "action": "replace_unfrozen_existing_after_backup",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/q8_pair_decision.json",
+      "target_relative_path": "q8_pair_decision.json",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\q8_pair_decision.json",
+      "sha256": "a21aff3f0c61a6c53d9fb361dfd40d3316ac963dcb9123a77467968bf28d2d0a",
+      "bytes": 3718,
+      "action": "create_new_exclusive",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/q8_pair_decision.json.sha256",
+      "target_relative_path": "q8_pair_decision.json.sha256",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\q8_pair_decision.json.sha256",
+      "sha256": "1db98e1afd39b679226d935f505dc4743c3ffc0d4ab74cb1fa2d7daf1016e520",
+      "bytes": 65,
+      "action": "create_new_exclusive",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/q8_study_protocol.py",
+      "target_relative_path": "q8_study_protocol.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\q8_study_protocol.py",
+      "sha256": "a00d8c38ea7e5423c578f46d44d2d912abe7c70d502d1338e62720287c4eb1c4",
+      "bytes": 3031,
+      "action": "create_new_exclusive",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/richardson_baselines.py",
+      "target_relative_path": "richardson_baselines.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\richardson_baselines.py",
+      "sha256": "a09f5a91013b63f788d937c25e7ba5b5c9b47c07305b2547ea1e633090045e81",
+      "bytes": 2049,
+      "action": "verify_existing_only_no_write",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/run_q8_development_sequence.py",
+      "target_relative_path": "run_q8_development_sequence.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\run_q8_development_sequence.py",
+      "sha256": "f1b1b4c7062db77e94c0a4a7c74d5ccc24e6bcb7dec0f51ceff95ab782048c97",
+      "bytes": 6691,
+      "action": "create_new_exclusive",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/select_2d_models.py",
+      "target_relative_path": "select_2d_models.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\select_2d_models.py",
+      "sha256": "89933202743b40162ece96a2c3be4b1edfde7835624d573f8bda439eccf1ec0f",
+      "bytes": 19873,
+      "action": "replace_unfrozen_existing_after_backup",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/selective_refinement.py",
+      "target_relative_path": "selective_refinement.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\selective_refinement.py",
+      "sha256": "d35d841fbcaec7269be333c27c77b2dc6dcad29921defb9aec307e55d78ed901",
+      "bytes": 14475,
+      "action": "create_new_exclusive",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/test_confirmation_q8.py",
+      "target_relative_path": "test_confirmation_q8.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\test_confirmation_q8.py",
+      "sha256": "5717afbb8f4b68673b7b553a82b34e5724e7df322fdc90a7f44d4af3e6f7572d",
+      "bytes": 12076,
+      "action": "create_new_exclusive",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/test_merge_q8_records.py",
+      "target_relative_path": "test_merge_q8_records.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\test_merge_q8_records.py",
+      "sha256": "c43ba0d4a883e5f7175391a5e407ca5f80a65962c984ab56da815b73f734ca77",
+      "bytes": 5092,
+      "action": "create_new_exclusive",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/test_partial_response.py",
+      "target_relative_path": "test_partial_response.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\test_partial_response.py",
+      "sha256": "04e5d0726680816b128224131ad8a047d53be5acea696b1377935857d4357643",
+      "bytes": 7735,
+      "action": "replace_unfrozen_existing_after_backup",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/test_pinti_transductive.py",
+      "target_relative_path": "test_pinti_transductive.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\test_pinti_transductive.py",
+      "sha256": "e84af2909ac345dea2844d4001d1ebe93f173a68abe27516d7275624e5a0352e",
+      "bytes": 4815,
+      "action": "create_new_exclusive",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    },
+    {
+      "source_path": "/workspace/scratch/f5a26e916221/work_dec04/shell3d_q8_pipeline/test_port_transfer.py",
+      "target_relative_path": "test_port_transfer.py",
+      "target_path": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\test_port_transfer.py",
+      "sha256": "af984f10ebcf4427c21814f98a40d13b53a8e1a6eff171098cf6630689600a1d",
+      "bytes": 5699,
+      "action": "replace_unfrozen_existing_after_backup",
+      "content_encoding": "UTF-8 with LF newlines; verify exact bytes on deployment"
+    }
+  ],
+  "protected_2d_sources": [
+    {
+      "filename": "beam_anchor_baseline.py",
+      "sha256": "05d07f8fdac3dc826f3a7bc71821fb8fa355d310358876b86e24db6d4f92869c",
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\beam_anchor_baseline.py"
+    },
+    {
+      "filename": "equivariant_models.py",
+      "sha256": "f01f8082ee24d062c99c61b2cfb30fd1414ad1d4665abe02e36cd3628d1654ae",
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\equivariant_models.py"
+    },
+    {
+      "filename": "freeze_and_evaluate.py",
+      "sha256": "b3d89542758af17fce14b5a8f2b458a952b3f70f078bb575e0fca86a7907b0f0",
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\freeze_and_evaluate.py"
+    },
+    {
+      "filename": "gram_equivariant.py",
+      "sha256": "248ca30b1eea778455705fa4a542b2a1e561f2c81b6e15cb6f9a5a498dccb382",
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\gram_equivariant.py"
+    },
+    {
+      "filename": "graph_multifidelity.py",
+      "sha256": "62cc26dc2d1057b80f42d862fca63ff7cce8f92630bdd9414e93fad6f7e0f473",
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\graph_multifidelity.py"
+    },
+    {
+      "filename": "richardson_baselines.py",
+      "sha256": "a09f5a91013b63f788d937c25e7ba5b5c9b47c07305b2547ea1e633090045e81",
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\richardson_baselines.py"
+    },
+    {
+      "filename": "select_2d_models.py",
+      "sha256": "bd54ee916ef3fab3db2f834515d01309bd6bf290a275b255ff807e84fb94d6c9",
+      "path": "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d\\select_2d_models.py"
+    }
+  ],
+  "protected_FE_source_sha256": {
+    "quadratic_baseline\\quadratic_campaign_v2.py": "e31f5a28a5ac4cf5f8cbcbb12e7bb5c46a6aa967e96e05f83a5bbfc94c07fe7d",
+    "quadratic_baseline\\quadratic_campaign.py": "3a321de0f6ad604d4bf2d996b9d7f776cffb36eb685b8adf3105909020cdf4da",
+    "quadratic_baseline\\quadratic_baseline.py": "3697b6dfa03e5ff29c01e00487caa50c8f3e2d7addd9d6bff3cfb5ddde05df17",
+    "quadratic_baseline\\quadratic_baseline_report.py": "460d692d3e009f238369c87ae8ec492fb4114738607055701347f804c08896cd",
+    "continuum2d\\continuum_fem.py": "58c00dddae14a006c6790ac9d43adccf01fb774c4552ce2b90aa49ebeed05343",
+    "shell3d\\run_shell.py": "efdd84d941975a75de6fc46e9b97f68eeb488d0ee2602f7a2d4dc8018a97cfba"
+  },
+  "never_modify": [
+    "E:\\FEM_ML_Q1_Extension_20261204\\continuum2d",
+    "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\target_decision.json",
+    "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\run_shell.py",
+    "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\development.py",
+    "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\shell_campaign.py",
+    "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\designs_locked.json",
+    "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\designs_locked_v2.json"
+  ],
+  "deployment_steps": [
+    "Verify authoritative target-decision seal and every frozen FE source hash.",
+    "Refuse if a shell primary lock exists, a prior deployment backup exists, or any unexpected target-state mismatch occurs.",
+    "Create the exclusive backup directory; preserve exact old bytes and SHA-256 values for all eight replacement files before any replacement.",
+    "Verify the five unchanged support files against this manifest without writing them. A mismatch requires review, not automatic replacement.",
+    "Copy the eight replacements and sixteen new files exactly; verify every target byte hash against the manifest.",
+    "Write this manifest and its SHA-256 sidecar at shell3d/q8_model_deployment_manifest.json; preserve the original review copy.",
+    "Verify all seven frozen 2D source hashes and all six adopted FE source hashes again.",
+    "Stop. Deployment does not start a watcher, fit a model, merge data, calibrate risk or generate tests."
+  ],
+  "counts": {
+    "deployed_files": 29,
+    "replace_unfrozen": 8,
+    "verify_only": 5,
+    "new": 16,
+    "full_center_search_trials": 832,
+    "pinti_tuned_trials": 48,
+    "full_trial_total": 880,
+    "full_distinct_configs": 832,
+    "pinti_published_fixed": 3,
+    "partial_response_trials": 416,
+    "projected_transfer_trials": 320,
+    "total_tuned_trial_slots": 1616,
+    "total_distinct_configurations": 1568
+  },
+  "model_decisions": {
+    "automatic_primary_selection": false,
+    "automatic_partial_primary": false,
+    "full_primary_requires_root_review": true,
+    "partial_study_scope": "Correction training-information restriction; full reference labels remain necessary for benchmark evaluation and current full-supervision risk ranking.",
+    "partial_refit_confirmation_adapter": "freeze_partial_studies.py: separately freezes 26 response +20 projected winners +6 fixed projected global corrections, using restricted labels on all320 development cases; no OOF risk route.",
+    "same_formulation_pair": "Q8 coarse/mid supplements both P1 pairs in every full and partial pair family. Q8 fine remains exclusively the target. Pinti adds one Q8-mid anchor.",
+    "fixed_q8_richardson": "Nominal p=2 and p=4 additive/log continuum forms; no target input and no extra tunable grid.",
+    "postfreeze_block_diagnostics": "Observed, complementary and cross-block errors from saved frozen partial test predictions only; no tuning or primary selection."
+  },
+  "paths": {
+    "p1_development": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\development\\records.json",
+    "p1_calibration": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\calibration\\records.json",
+    "q8_development": "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\q8_development",
+    "q8_calibration": "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\q8_calibration",
+    "q8_test": "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\q8_test",
+    "merged_development": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\development\\records.json",
+    "original_p1_archive_pattern": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\<stage>\\records_p1.json",
+    "merge_manifest_pattern": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\<stage>\\merge_manifest.json",
+    "model_lock": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\locked_model_selection.json",
+    "learning_logs": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\q8_development_logs",
+    "sequence_state": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\q8_development_sequence.json",
+    "partial_lock": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\locked_partial_studies.json",
+    "partial_models": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\locked_partial_models.joblib",
+    "q8_reference_audit": "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\q8_reference_audit",
+    "reference_audit_evaluation": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\q8_reference_audit_evaluation",
+    "acquisition_protocol": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\q8_pair_decision.json",
+    "partial_complement_evaluation": "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\partial_complement_evaluation"
+  },
+  "readiness": {
+    "no_watcher_started": true,
+    "no_models_fit": true,
+    "no_calibration_or_test_inspected": true,
+    "cpu_policy": "At most four ML workers, one BLAS thread each, sequential studies; other FE schedulers must reserve four cores while watcher active. Admission caps the total at 20 physical cores."
+  },
+  "planning_estimate": "Reserve roughly 15\u201360 minutes for the enlarged model searches and diagnostics after data assembly, excluding FE generation, log verification and final refits. This is a planning allowance, not measured research timing.",
+  "dependency_boundaries": {
+    "before_development_merge": "Original P1 calibration_generation_validation.json must confirm the original P1 development hash; this lets the old calibration watcher finish before records.json is promoted.",
+    "future_P1_test_generation": "generate_confirmation_q8.py requires full model, scorer, calibrated policy and partial-study locks; validates archived P1 data. Legacy shell_campaign.py remains unchanged.",
+    "partial_confirmation": "freeze_partial_studies.py must freeze restricted-label refits before either P1 or Q8 confirmation labels are generated. The external controller verifies this lock before invoking the immutable Q8 test runner.",
+    "no_calibration_fit": "The prepared development watcher reads only development labels; calibration generation may run separately, but correction selection never uses those labels.",
+    "fixed_reference_audit": "Separate guarded SHELL281-extra h0.02 audit of the original 16IID+8shift modulo-eight subset, with saved frozen predictions compared directly; no adaptive case choice."
+  },
+  "revision": 3,
+  "local_validation": {
+    "unittest_checks": 23,
+    "checks_note": "13 synthetic partial-protocol checks +10 synthetic confirmation/lock/routing/complement/Richardson checks; no research labels.",
+    "pinti_algebra_status": "PASS",
+    "merged_dataset_integrity_status": "PASS",
+    "frozen_2d_sources_unchanged": 7,
+    "windows_jobs_started": 0
+  },
+  "supersedes_manifest_sha256": "81576638130ad739dfd23dac8d5d73515faf7a01b4ebdba3d3d1d8e7a392eba4",
+  "acquisition_decision": {
+    "path": "q8_pair_decision.json",
+    "sha256": "a21aff3f0c61a6c53d9fb361dfd40d3316ac963dcb9123a77467968bf28d2d0a",
+    "decided_utc": "2026-12-04T07:36:45.247153+00:00",
+    "new_pair": "quadratic_coarse_mid",
+    "reference_used_as_input": false,
+    "full_model_selection_started": false
+  }
+}

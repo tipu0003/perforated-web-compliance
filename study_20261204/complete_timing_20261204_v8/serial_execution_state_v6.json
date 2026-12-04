@@ -1,0 +1,39 @@
+﻿{
+    "status":  "failed_preserved",
+    "started_utc":  "2026-12-04T16:04:48.1023214Z",
+    "controller_pid":  31052,
+    "steps":  [
+                  {
+                      "stage":  "plane",
+                      "started_utc":  "2026-12-04T16:05:34.9405119Z",
+                      "status":  "complete",
+                      "finished_utc":  "2026-12-04T16:18:13.7022827Z"
+                  },
+                  {
+                      "stage":  "audit-plane",
+                      "started_utc":  "2026-12-04T16:18:13.7303900Z",
+                      "status":  "complete",
+                      "finished_utc":  "2026-12-04T16:18:17.1531599Z"
+                  },
+                  {
+                      "stage":  "shell",
+                      "started_utc":  "2026-12-04T16:18:17.1703643Z",
+                      "status":  "complete",
+                      "finished_utc":  "2026-12-04T17:40:19.6028208Z"
+                  },
+                  {
+                      "stage":  "audit-shell",
+                      "started_utc":  "2026-12-04T17:40:19.6276737Z",
+                      "status":  "running"
+                  }
+              ],
+    "monitor_closed":  false,
+    "monitor_restored":  false,
+    "apip_global_original_sha256":  "49692836425ba99cd4c5372600e3196a6abfafbbc7e3185b5ac399d8973100d2",
+    "apip_global_off_sha256":  "153ed3a79f9de78d03ee6cedbb26ad82918a6c61425703a7e7e4496409176432",
+    "shutdown_smoke_passed":  true,
+    "current_stage":  "audit-shell",
+    "error":  "Timing evidence requires review: audit-shell",
+    "apip_global_restored":  true,
+    "finished_utc":  "2026-12-04T17:40:35.9808975Z"
+}

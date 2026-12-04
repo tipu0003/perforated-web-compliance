@@ -1,0 +1,54 @@
+{
+  "ids": [
+    "shell_test_ID_0000",
+    "shell_test_ID_0064",
+    "shell_test_OOD_0000",
+    "shell_test_OOD_0032"
+  ],
+  "levels": [
+    "quadratic_reference",
+    "quadratic_audit_reference"
+  ],
+  "loads": [
+    [
+      0.604122093330177,
+      -0.36247325599810615,
+      0.4832976746641416,
+      0.2416488373320708,
+      -0.4228854653311238,
+      0.18123662799905307
+    ],
+    [
+      -0.44271887242357305,
+      0.5692099788303082,
+      -0.25298221281347033,
+      0.5059644256269407,
+      0.12649110640673517,
+      -0.3794733192202055
+    ],
+    [
+      0.24665056639128297,
+      0.1849879247934622,
+      -0.49330113278256593,
+      -0.3083132079891037,
+      0.6166264159782074,
+      0.4316384911847452
+    ]
+  ],
+  "records_sha256": "d6dbc769890b5b042f8b07f97372d95dbafd6a9b70e8fd35943566c1dd5f2338",
+  "generator_sha256": "efdd84d941975a75de6fc46e9b97f68eeb488d0ee2602f7a2d4dc8018a97cfba",
+  "script_sha256": "f45321e91b3ec5a2b08c34ca494f45e4bb9bdd3da6fa5713303f817cf8943cdc",
+  "formulation": "SHELL281",
+  "mesh_level_map": {
+    "quadratic_reference": "fine",
+    "quadratic_audit_reference": "extra"
+  },
+  "sources_sha256": {
+    "E:\\FEM_ML_Q1_Extension_20261204\\shell3d\\run_shell.py": "efdd84d941975a75de6fc46e9b97f68eeb488d0ee2602f7a2d4dc8018a97cfba",
+    "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\quadratic_baseline.py": "3697b6dfa03e5ff29c01e00487caa50c8f3e2d7addd9d6bff3cfb5ddde05df17",
+    "E:\\FEM_ML_Q1_Extension_20261204\\native_validation\\shell_final_tools_20261204_v3\\quadratic_shell_native_adapter.py": "ad3140ce1ec6f41a219839cdf2567d48d88c1bab337c6021fd4c24c43e997adc"
+  },
+  "workers": 1,
+  "processors_per_worker": 2,
+  "selection_rule": "Exact IDs supplied by caller; the script does not rank response results"
+}

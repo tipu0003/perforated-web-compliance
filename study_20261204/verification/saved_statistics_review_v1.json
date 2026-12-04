@@ -1,0 +1,96 @@
+{
+  "status": "passed",
+  "issues": [],
+  "all_saved_metrics_match": true,
+  "method": "Independent scipy.linalg generalized symmetric eigenvalues; no frozen metric-function import, fitting or FE solves.",
+  "checks": [
+    {
+      "case": "continuum2d",
+      "stage": "calibration",
+      "models": 39,
+      "geometries": 100,
+      "metric_rows": 39
+    },
+    {
+      "case": "continuum2d",
+      "stage": "test",
+      "models": 39,
+      "geometries": 192,
+      "metric_rows": 78
+    },
+    {
+      "case": "continuum2d",
+      "check": "finer_reference",
+      "models": 39,
+      "geometries": 24,
+      "comparisons": 936,
+      "bound_violations": 0
+    },
+    {
+      "case": "continuum2d",
+      "check": "quadratic_controls",
+      "geometries": 192,
+      "operators": 384,
+      "metrics": {
+        "quadratic_coarse": {
+          "test_shift": {
+            "median_percent": 0.12860464911144376,
+            "p90_percent": 0.3049862304538178,
+            "maximum_percent": 2.616918060211252
+          },
+          "test_ID": {
+            "median_percent": 0.11337916104798874,
+            "p90_percent": 0.3273996537759832,
+            "maximum_percent": 0.5476544417410799
+          }
+        },
+        "quadratic_mid": {
+          "test_shift": {
+            "median_percent": 0.07383343021230175,
+            "p90_percent": 0.11685150369153335,
+            "maximum_percent": 0.2398955268543008
+          },
+          "test_ID": {
+            "median_percent": 0.0364005024492504,
+            "p90_percent": 0.12200706839592478,
+            "maximum_percent": 0.2698584397027891
+          }
+        }
+      }
+    },
+    {
+      "case": "shell3d",
+      "stage": "calibration",
+      "models": 54,
+      "geometries": 100,
+      "metric_rows": 54
+    },
+    {
+      "case": "shell3d",
+      "stage": "test",
+      "models": 54,
+      "geometries": 192,
+      "metric_rows": 108
+    }
+  ],
+  "evidence_sha256": {
+    "continuum2d/calibration_evaluation/predictions.npz": "dea8cb5b03bb7daa2938b0bbada6347d8484c9986c94f1112e3c8f45b0efcfac",
+    "continuum2d/calibration_evaluation/metrics.csv": "8a04495bd58bd3c1a3df12f14506b083ccb229bb9358134a6860e18639e7bca0",
+    "continuum2d/test_evaluation/predictions.npz": "c50c85cc29bbb23757c658a8f8c11c032a2c33e41b5190375cc015dcb1c3a2ed",
+    "continuum2d/test_evaluation/metrics.csv": "670a4a4e5e320985e73134f4ffb73b683427773b98f2d2f8fff05f8519d52a89",
+    "continuum2d/locked_model_selection.json": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+    "continuum2d/risk_policy/calibration/calibrated_policies.json": "1d876a5198716cc25d9b2f75768d4b581bf44f38ac78a4e148b72406e138aed3",
+    "continuum2d/risk_policy/test_evaluation/policy_test_report.json": "c208f65f95d647a5ff9fb5ef5917939fe23c989f1b75c13a2177ea7d4167dfda",
+    "continuum2d/risk_policy/test_evaluation/decisions_before_labels_and_timings.npz": "c41250bf289af65afcb136afe42214d0cfdf7faf6951dd6da4f3adfb0bb17a95",
+    "continuum2d/reference_audit/records.json": "2847b6b30da84ce48d4ecebf7a07c5e91f1b6ac8230f808d624306026ba00b3b",
+    "quadratic_baseline/q8_2d_classical_test_reviewed/records.json": "a9860ada1e0d4b278ec4cedd720275d5fd7042668132dcca6f0013c288617220",
+    "shell3d/calibration_evaluation/predictions.npz": "896c8744bb0176f194c39af5a056fa50acc0dd079f39b9f09c28c628ccbc9ffd",
+    "shell3d/calibration_evaluation/metrics.csv": "23516919d2d52cb7512df06771ab268006d04ecbbe71f75e1a6ea04ef52585cd",
+    "shell3d/test_evaluation/predictions.npz": "1aa161dd407d86abea66a790e2685843d02823ffd660b22283cf001d07f6e01a",
+    "shell3d/test_evaluation/metrics.csv": "00f7756f7b8c025ec8e63e1f5f33d0dc256ace08603ad21b24979780cec17098",
+    "shell3d/locked_model_selection.json": "b0835fe1d5dca29afed95cb979572d8ee520c265fc01151edcea79be52d27597",
+    "shell3d/risk_policy/calibration/calibrated_policies.json": "56a3b74aba22d143f38c203096a5144527bd63d76ce2ecf4427440d089e0fd1c",
+    "shell3d/risk_policy/test_evaluation/policy_test_report.json": "eb5c58d2395c012a41be725252280f23268d101f28282897a36299d969509661",
+    "shell3d/risk_policy/test_evaluation/decisions_before_labels_and_timings.npz": "62e9f5d46fd7e87c2e1af48cc30e701d3c74cd94b140c713c5787b8a429763fa"
+  }
+}

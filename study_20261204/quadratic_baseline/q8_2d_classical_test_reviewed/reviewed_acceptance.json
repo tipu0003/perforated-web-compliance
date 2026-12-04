@@ -1,0 +1,308 @@
+{
+  "status": "ACCEPTED_AFTER_SPECIFIC_DIAGNOSTIC_REVIEW",
+  "family": "continuum2d",
+  "stage": "test",
+  "operators": 384,
+  "basis_solves": 1152,
+  "plan_sha256": "744d638161e76b14cbbb9789046d0a41a5b18b10d8fc7654f98e8d64a6c831af",
+  "shape_report_sha256": "c03c885ada6beeed3f71256a43cf1a55838e751b9d2ec3e7fd5f1f51e79c91c3",
+  "warning_headers": 29,
+  "element_aspect_warnings": 24,
+  "shape_summary_warnings": 3,
+  "performance_warnings": 2,
+  "affected_operators": 3,
+  "affected_geometries": 2,
+  "max_aspect_ratio_printed": 31.12,
+  "workers": [
+    {
+      "worker": "worker_00",
+      "status": {
+        "requested": 192,
+        "successful": 192,
+        "returncode": 0,
+        "errors": [
+          "0"
+        ],
+        "warnings": [
+          "20"
+        ],
+        "run_completed": true,
+        "literal_error_markers": 0,
+        "solver_ok": true,
+        "failed": [],
+        "wall_seconds": 376.3152490000066,
+        "cores": 2,
+        "processes": 1,
+        "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+      },
+      "full_log_sha256": "415bc63189533b5d4a476b095528cb5fc777a8a8dc973f884616896819ed9aa1",
+      "warnings": [
+        {
+          "line": 15687,
+          "case": "2d_dec04_test_shift_021_coarse",
+          "message": "Quadrilateral element 43 has an aspect ratio of 20.4, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 43,
+          "aspect_ratio": 20.4
+        },
+        {
+          "line": 15691,
+          "case": "2d_dec04_test_shift_021_coarse",
+          "message": "Quadrilateral element 44 has an aspect ratio of 20.4, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 44,
+          "aspect_ratio": 20.4
+        },
+        {
+          "line": 15695,
+          "case": "2d_dec04_test_shift_021_coarse",
+          "message": "Quadrilateral element 69 has an aspect ratio of 21.15, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 69,
+          "aspect_ratio": 21.15
+        },
+        {
+          "line": 15699,
+          "case": "2d_dec04_test_shift_021_coarse",
+          "message": "Quadrilateral element 70 has an aspect ratio of 21.15, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 70,
+          "aspect_ratio": 21.15
+        },
+        {
+          "line": 15703,
+          "case": "2d_dec04_test_shift_021_coarse",
+          "message": "Quadrilateral element 95 has an aspect ratio of 21.95, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 95,
+          "aspect_ratio": 21.95
+        },
+        {
+          "line": 15707,
+          "case": "2d_dec04_test_shift_021_coarse",
+          "message": "Quadrilateral element 96 has an aspect ratio of 21.95, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 96,
+          "aspect_ratio": 21.95
+        },
+        {
+          "line": 15720,
+          "case": "2d_dec04_test_shift_021_coarse",
+          "message": "Previous testing revealed that 6 of the 239 selected elements violate shape warning limits.  To review warning messages, please see the output or error file, or issue the CHECK command.",
+          "kind": "shape_warning_summary"
+        },
+        {
+          "line": 15860,
+          "case": "2d_dec04_test_shift_021_mid",
+          "message": "Quadrilateral element 24 has an aspect ratio of 29.34, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 24,
+          "aspect_ratio": 29.34
+        },
+        {
+          "line": 15864,
+          "case": "2d_dec04_test_shift_021_mid",
+          "message": "Quadrilateral element 60 has an aspect ratio of 29.69, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 60,
+          "aspect_ratio": 29.69
+        },
+        {
+          "line": 15868,
+          "case": "2d_dec04_test_shift_021_mid",
+          "message": "Quadrilateral element 96 has an aspect ratio of 30.05, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 96,
+          "aspect_ratio": 30.05
+        },
+        {
+          "line": 15872,
+          "case": "2d_dec04_test_shift_021_mid",
+          "message": "Quadrilateral element 131 has an aspect ratio of 20.37, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 131,
+          "aspect_ratio": 20.37
+        },
+        {
+          "line": 15876,
+          "case": "2d_dec04_test_shift_021_mid",
+          "message": "Quadrilateral element 132 has an aspect ratio of 30.41, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 132,
+          "aspect_ratio": 30.41
+        },
+        {
+          "line": 15880,
+          "case": "2d_dec04_test_shift_021_mid",
+          "message": "Quadrilateral element 133 has an aspect ratio of 20.37, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 133,
+          "aspect_ratio": 20.37
+        },
+        {
+          "line": 15884,
+          "case": "2d_dec04_test_shift_021_mid",
+          "message": "Quadrilateral element 167 has an aspect ratio of 21.09, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 167,
+          "aspect_ratio": 21.09
+        },
+        {
+          "line": 15888,
+          "case": "2d_dec04_test_shift_021_mid",
+          "message": "Quadrilateral element 168 has an aspect ratio of 30.76, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 168,
+          "aspect_ratio": 30.76
+        },
+        {
+          "line": 15892,
+          "case": "2d_dec04_test_shift_021_mid",
+          "message": "Quadrilateral element 169 has an aspect ratio of 21.09, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 169,
+          "aspect_ratio": 21.09
+        },
+        {
+          "line": 15896,
+          "case": "2d_dec04_test_shift_021_mid",
+          "message": "Quadrilateral element 203 has an aspect ratio of 21.85, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 203,
+          "aspect_ratio": 21.85
+        },
+        {
+          "line": 15900,
+          "case": "2d_dec04_test_shift_021_mid",
+          "message": "Quadrilateral element 204 has an aspect ratio of 31.12, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 204,
+          "aspect_ratio": 31.12
+        },
+        {
+          "line": 15904,
+          "case": "2d_dec04_test_shift_021_mid",
+          "message": "Quadrilateral element 205 has an aspect ratio of 21.85, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 205,
+          "aspect_ratio": 21.85
+        },
+        {
+          "line": 15917,
+          "case": "2d_dec04_test_shift_021_mid",
+          "message": "Previous testing revealed that 12 of the 482 selected elements violate shape warning limits.  To review warning messages, please see the output or error file, or issue the CHECK command.",
+          "kind": "shape_warning_summary"
+        },
+        {
+          "line": 28428,
+          "case": null,
+          "message": "During this session the elapsed time exceeds the CPU time by 787%. This often indicates either a lack of physical memory (RAM) required to efficiently handle this simulation or a particularly slow hard drive configuration.  This simulation can be expected to run faster on identical hardware if additional RAM or a faster hard drive configuration is made available.  For more details, please see the Mechanical APDL Performance Guide which is part of the Ansys Help system.",
+          "kind": "elapsed_to_cpu_performance"
+        }
+      ],
+      "records_sha256": "fc446b6d905441a1caef813e7f4f19291ab022b29d316e877c8ccf2913afbadb",
+      "manifest_sha256": "78435f19bcd5ac6a6da4af154f1badac502d20f1db2669c87c097ebbdd90d9b7"
+    },
+    {
+      "worker": "worker_01",
+      "status": {
+        "requested": 192,
+        "successful": 192,
+        "returncode": 0,
+        "errors": [
+          "0"
+        ],
+        "warnings": [
+          "7"
+        ],
+        "run_completed": true,
+        "literal_error_markers": 0,
+        "solver_ok": true,
+        "failed": [],
+        "wall_seconds": 376.2880292000191,
+        "cores": 2,
+        "processes": 1,
+        "timing_caveat": "Pilot wall times measured with other jobs active, not a speedup benchmark."
+      },
+      "full_log_sha256": "225d4ca57f7c081ef36ef2c970f996b756b6fd247fc68da707e53dd0e36f1731",
+      "warnings": [
+        {
+          "line": 26766,
+          "case": "2d_dec04_test_shift_000_mid",
+          "message": "Quadrilateral element 6 has an aspect ratio of 24.68, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 6,
+          "aspect_ratio": 24.68
+        },
+        {
+          "line": 26770,
+          "case": "2d_dec04_test_shift_000_mid",
+          "message": "Quadrilateral element 42 has an aspect ratio of 25.04, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 42,
+          "aspect_ratio": 25.04
+        },
+        {
+          "line": 26774,
+          "case": "2d_dec04_test_shift_000_mid",
+          "message": "Quadrilateral element 78 has an aspect ratio of 25.41, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 78,
+          "aspect_ratio": 25.41
+        },
+        {
+          "line": 26778,
+          "case": "2d_dec04_test_shift_000_mid",
+          "message": "Quadrilateral element 114 has an aspect ratio of 25.77, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 114,
+          "aspect_ratio": 25.77
+        },
+        {
+          "line": 26782,
+          "case": "2d_dec04_test_shift_000_mid",
+          "message": "Quadrilateral element 150 has an aspect ratio of 26.13, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 150,
+          "aspect_ratio": 26.13
+        },
+        {
+          "line": 26786,
+          "case": "2d_dec04_test_shift_000_mid",
+          "message": "Quadrilateral element 186 has an aspect ratio of 26.49, which exceeds the warning limit of 20.",
+          "kind": "element_aspect_ratio",
+          "element_id": 186,
+          "aspect_ratio": 26.49
+        },
+        {
+          "line": 26799,
+          "case": "2d_dec04_test_shift_000_mid",
+          "message": "Previous testing revealed that 6 of the 405 selected elements violate shape warning limits.  To review warning messages, please see the output or error file, or issue the CHECK command.",
+          "kind": "shape_warning_summary"
+        },
+        {
+          "line": 28369,
+          "case": null,
+          "message": "During this session the elapsed time exceeds the CPU time by 794%. This often indicates either a lack of physical memory (RAM) required to efficiently handle this simulation or a particularly slow hard drive configuration.  This simulation can be expected to run faster on identical hardware if additional RAM or a faster hard drive configuration is made available.  For more details, please see the Mechanical APDL Performance Guide which is part of the Ansys Help system.",
+          "kind": "elapsed_to_cpu_performance"
+        }
+      ],
+      "records_sha256": "53e418c63593c2401e7b41126a5c295ab78620636190f8c96031095f980ff247",
+      "manifest_sha256": "ea85bbe90809bf3464e9b0b294c036217762fd3545207561abe55328c6d8a8ad"
+    }
+  ],
+  "unchanged_source_stage": "E:\\FEM_ML_Q1_Extension_20261204\\quadratic_baseline\\q8_2d_classical_test",
+  "original_strict_rejection_preserved": true,
+  "model_errors_inspected": false,
+  "cases_excluded": 0,
+  "inputs_modified": 0,
+  "solver_runs_started": 0,
+  "limitations": [
+    "Mapping and algebra checks do not establish discretization accuracy or stress convergence.",
+    "All classical comparator errors must still include every held-out case.",
+    "Concurrent campaign elapsed times are not idle speedup measurements."
+  ],
+  "review_note": "Root reviewed the exact 29 warning headers, unchanged planned inputs and complete raw operators. All element mappings are positive and all operators pass algebra checks. Accept all 384 unchanged coarse comparator operators with their retained aspect-ratio and performance warnings; this does not certify discretization or stress accuracy. Preserve the original strict rejection and include every case in subsequent comparisons.",
+  "source_plan_sha256": "744d638161e76b14cbbb9789046d0a41a5b18b10d8fc7654f98e8d64a6c831af",
+  "records_sha256": "a9860ada1e0d4b278ec4cedd720275d5fd7042668132dcca6f0013c288617220"
+}

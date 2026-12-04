@@ -1,0 +1,130 @@
+{
+  "acquisition": {
+    "actual_rhs_per_geometry": 18,
+    "formulation": "p1",
+    "levels": [
+      "coarse",
+      "mid",
+      "fine"
+    ],
+    "model_input_levels": [
+      "coarse",
+      "mid",
+      "fine"
+    ],
+    "purpose": "online_operator_acquisition",
+    "rhs": "basis"
+  },
+  "actual_rhs_requested": 288,
+  "amortized_wall_seconds_per_geometry": 5.34528479374967,
+  "directory": "032_batch_r3_three_mesh",
+  "failures": [],
+  "fem_workflow_wall_seconds": 85.52455669999472,
+  "geometry_ids": [
+    "shell_selection_0001",
+    "shell_selection_0013",
+    "shell_selection_0017",
+    "shell_selection_0020",
+    "shell_selection_0025",
+    "shell_selection_0026",
+    "shell_selection_0028",
+    "shell_selection_0039",
+    "shell_selection_0040",
+    "shell_selection_0048",
+    "shell_selection_0049",
+    "shell_selection_0053",
+    "shell_selection_0054",
+    "shell_selection_0057",
+    "shell_selection_0058",
+    "shell_selection_0059"
+  ],
+  "index": 32,
+  "inference": {
+    "three_mesh__global_tensor": {
+      "adapter_call_seconds": 0.10924029999296181,
+      "complete_inference_wall_seconds": 1.672925499995472,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 18,
+        "formulation_identity_preserved": true,
+        "query_cohort_ids": [
+          "shell_selection_0001",
+          "shell_selection_0013",
+          "shell_selection_0017",
+          "shell_selection_0020",
+          "shell_selection_0025",
+          "shell_selection_0026",
+          "shell_selection_0028",
+          "shell_selection_0039",
+          "shell_selection_0040",
+          "shell_selection_0048",
+          "shell_selection_0049",
+          "shell_selection_0053",
+          "shell_selection_0054",
+          "shell_selection_0057",
+          "shell_selection_0058",
+          "shell_selection_0059"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 87.19748219999019,
+      "worker_seconds": 0.13638929999433458
+    },
+    "three_mesh__three_mesh_equivariant": {
+      "adapter_call_seconds": 0.12587280001025647,
+      "complete_inference_wall_seconds": 1.7301669000007678,
+      "model_metadata": {
+        "actual_input_rhs_per_geometry": 18,
+        "formulation_identity_preserved": true,
+        "query_cohort_ids": [
+          "shell_selection_0001",
+          "shell_selection_0013",
+          "shell_selection_0017",
+          "shell_selection_0020",
+          "shell_selection_0025",
+          "shell_selection_0026",
+          "shell_selection_0028",
+          "shell_selection_0039",
+          "shell_selection_0040",
+          "shell_selection_0048",
+          "shell_selection_0049",
+          "shell_selection_0053",
+          "shell_selection_0054",
+          "shell_selection_0057",
+          "shell_selection_0058",
+          "shell_selection_0059"
+        ],
+        "raw_label_archives_opened": false,
+        "reference_operator_read": false,
+        "required_FE_levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ]
+      },
+      "nonpositive_operator_count": 0,
+      "nonsymmetric_operator_count": 0,
+      "sequential_complete_method_seconds": 87.25472359999549,
+      "worker_seconds": 0.1492951000109315
+    }
+  },
+  "levels": [
+    "coarse",
+    "mid",
+    "fine"
+  ],
+  "mode": "batch",
+  "repetition": 3,
+  "requested_records": 48,
+  "status": "complete",
+  "successful_records": 48,
+  "workers": 4,
+  "workflow": "three_mesh"
+}

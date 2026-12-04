@@ -1,0 +1,103 @@
+{
+  "C": [
+    [
+      [
+        45.00191606140714,
+        18.638374990040333,
+        7.454894725145644,
+        -13.084225749705265,
+        -16.465803570603075,
+        -10.633108793603963
+      ],
+      [
+        18.638374990040333,
+        52.294746411726976,
+        18.03931789329696,
+        -16.464114353395104,
+        -23.73199923507198,
+        -16.500316012287527
+      ],
+      [
+        7.454894725145644,
+        18.03931789329696,
+        43.84190570028526,
+        -10.66971817149173,
+        -16.560739346494874,
+        -13.183307881084914
+      ],
+      [
+        -13.084225749705265,
+        -16.464114353395104,
+        -10.66971817149173,
+        181.03500108540038,
+        219.4194800852756,
+        138.94948323927395
+      ],
+      [
+        -16.465803570603075,
+        -23.73199923507198,
+        -16.560739346494874,
+        219.4194800852756,
+        319.9922536882075,
+        219.41569308932554
+      ],
+      [
+        -10.633108793603963,
+        -16.500316012287527,
+        -13.183307881084914,
+        138.94948323927395,
+        219.41569308932554,
+        181.0256095247316
+      ]
+    ]
+  ],
+  "adapter_call_seconds": 0.11253889999352396,
+  "ids": [
+    "shell_selection_0026"
+  ],
+  "minimum_eigenvalues": [
+    9.67161436653532
+  ],
+  "model_metadata": {
+    "actual_input_rhs_per_geometry": 12,
+    "archived_benchmark_reference_loads": 6,
+    "campaign_three_rhs_budget_claim": false,
+    "development_data_sha256": "8baa7af7d0c58ce5b99880c88e2f6b2b5496cc1365d3b063da8e89ce201f8507",
+    "formulation_identity_preserved": true,
+    "partial_lock_sha256": "f9eaa59c140b3fed128b66a4b86ceabfc24868bb8bea4ada7350d737606b9a5e",
+    "partial_route": {
+      "centers": 128,
+      "family": "coordinate",
+      "gamma_multiplier": 0.4,
+      "maximum": 6.297916814040182e-05,
+      "median": 1.9998590505245383e-05,
+      "n": 64,
+      "p90": 3.7483678542664046e-05,
+      "pair": "quadratic_coarse_mid",
+      "required_FE_levels": [
+        "quadratic_coarse",
+        "quadratic_mid"
+      ],
+      "ridge": 1e-06,
+      "score": 2.9369510140911396e-05,
+      "selection_key": "vertical_three__quadratic_coarse_mid__coordinate",
+      "status": "valid",
+      "strategy": "vertical_three",
+      "study": "response"
+    },
+    "production_training_reference_loads": 3,
+    "query_cohort_ids": [
+      "shell_selection_0026"
+    ],
+    "raw_label_archives_opened": false,
+    "reference_decision_sha256": "4f5d2533f9622f0dfa910ce8a10094e0dc81ca7d5ffa2e890a64faafbfa47766",
+    "reference_operator_read": false,
+    "required_FE_levels": [
+      "quadratic_coarse",
+      "quadratic_mid"
+    ],
+    "risk_policy": "none"
+  },
+  "nonpositive_operator_count": 0,
+  "nonsymmetric_operator_count": 0
+}

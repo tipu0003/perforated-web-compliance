@@ -1,0 +1,54 @@
+{
+  "verification_type": "algebraic manufactured-operator checks; no finite-element evidence",
+  "checks": {
+    "ports_3": {
+      "max_congruence_energy_error": 3.537642606071915e-14,
+      "min_eigenvalue": 1.0085642018706231,
+      "energy_metric_invariance": 1.123011189249623e-14
+    },
+    "packed_counterexample": {
+      "max_congruence_energy_error": 0.024912446701698433
+    },
+    "ports_6": {
+      "max_congruence_energy_error": 2.107842929629872e-14,
+      "min_eigenvalue": 1.0166492688407438,
+      "energy_metric_invariance": 2.201689351666314e-15
+    },
+    "ports_9": {
+      "max_congruence_energy_error": 1.9075660930560113e-14,
+      "min_eigenvalue": 1.0153056218899925,
+      "energy_metric_invariance": 1.691355389077387e-15
+    },
+    "repeated_eigenvalues": {
+      "max_congruence_energy_error": 1.8039315632186407e-14,
+      "max_noncommuting_target": 1.6962825090742358e-15
+    },
+    "ill_conditioned": {
+      "anchor_condition": 1000000.0,
+      "basis_condition": 100,
+      "max_congruence_energy_error": 8.760255519332922e-08,
+      "tolerance": 5e-05
+    },
+    "non_spd_input_rejected": true,
+    "exact_scalar_law": {
+      "alpha": 0.6299999999999961,
+      "max_relative_energy_error": 2.41463697672378e-15
+    },
+    "three_mesh_ports_3": {
+      "max_congruence_energy_error": 2.293603813303854e-14,
+      "min_eigenvalue": 1.003271316477536
+    },
+    "three_mesh_ports_6": {
+      "max_congruence_energy_error": 2.519823964263511e-14,
+      "min_eigenvalue": 1.01079410987779
+    },
+    "three_mesh_ports_9": {
+      "max_congruence_energy_error": 1.2793309213390725e-14,
+      "min_eigenvalue": 1.0271989996031008
+    },
+    "fit_coordinate_invariance": {
+      "max_energy_difference": 1.5080029817910375e-14
+    }
+  },
+  "status": "PASS"
+}

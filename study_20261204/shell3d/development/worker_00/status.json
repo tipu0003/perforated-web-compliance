@@ -1,0 +1,16 @@
+{
+  "worker": 0,
+  "requested": 320,
+  "successful": 320,
+  "returncode": 0,
+  "errors": [
+    "0"
+  ],
+  "warnings": [
+    "0"
+  ],
+  "completion_marker": true,
+  "solver_ok": true,
+  "elapsed": 6146.0944101000205,
+  "failed": []
+}

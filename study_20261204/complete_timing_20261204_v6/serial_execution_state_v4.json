@@ -1,0 +1,21 @@
+﻿{
+    "status":  "failed_preserved",
+    "started_utc":  "2026-12-04T15:40:44.4723199Z",
+    "controller_pid":  32500,
+    "steps":  [
+                  {
+                      "stage":  "plane",
+                      "started_utc":  "2026-12-04T15:40:44.8813419Z",
+                      "status":  "running"
+                  }
+              ],
+    "monitor_closed":  true,
+    "monitor_restored":  true,
+    "shutdown_review_sha256":  "aa601cb6cba98d4f6e175e8630ea2df2a3bfa92c453f9c4fe3b924830786bffd",
+    "monitor_original_pid":  42384,
+    "monitor_original_created":  "12/04/2026 21:08:29",
+    "current_stage":  "plane",
+    "error":  "Traceback (most recent call last):",
+    "monitor_new_pid":  31220,
+    "finished_utc":  "2026-12-04T15:41:25.6082399Z"
+}

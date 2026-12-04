@@ -1,0 +1,331 @@
+{
+  "actual_mixed_basis_checks": [],
+  "ended_utc": "2026-12-04T15:20:50.605960+00:00",
+  "executor_schema": "complete-fem-workflow-timing-v2",
+  "failure": "RuntimeError('Failed timing job preserved: 004_batch_r1_q8_coarseonly')",
+  "grouped_fem": {
+    "batch:coarse_mid": {
+      "maximum_seconds": 8.445193699997617,
+      "median_seconds": 8.445193699997617,
+      "minimum_seconds": 8.445193699997617,
+      "n": 1,
+      "sample_standard_deviation_seconds": null,
+      "wall_seconds": [
+        8.445193699997617
+      ]
+    },
+    "batch:extraonly": {
+      "maximum_seconds": 7.633861100010108,
+      "median_seconds": 7.633861100010108,
+      "minimum_seconds": 7.633861100010108,
+      "n": 1,
+      "sample_standard_deviation_seconds": null,
+      "wall_seconds": [
+        7.633861100010108
+      ]
+    },
+    "batch:fineonly": {
+      "maximum_seconds": 5.988765699992655,
+      "median_seconds": 5.988765699992655,
+      "minimum_seconds": 5.988765699992655,
+      "n": 1,
+      "sample_standard_deviation_seconds": null,
+      "wall_seconds": [
+        5.988765699992655
+      ]
+    },
+    "batch:three_mesh": {
+      "maximum_seconds": 11.332983600004809,
+      "median_seconds": 11.332983600004809,
+      "minimum_seconds": 11.332983600004809,
+      "n": 1,
+      "sample_standard_deviation_seconds": null,
+      "wall_seconds": [
+        11.332983600004809
+      ]
+    }
+  },
+  "hardware": {
+    "blas_threads": 1,
+    "cpu_sampling_seconds": 0.1,
+    "logical_cores": 28,
+    "memory_available_bytes": 49572884480,
+    "memory_total_bytes": 68390989824,
+    "os": "Windows",
+    "os_release": "11",
+    "physical_cores": 20,
+    "psutil_version": "7.2.2",
+    "python_version": "3.12.10"
+  },
+  "jobs": [
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 6,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 96,
+      "amortized_wall_seconds_per_geometry": 0.5278246062498511,
+      "directory": "000_batch_r1_coarse_mid",
+      "failures": [],
+      "fem_workflow_wall_seconds": 8.445193699997617,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 0,
+      "inference": {},
+      "levels": [
+        "coarse",
+        "mid"
+      ],
+      "mode": "batch",
+      "repetition": 1,
+      "requested_records": 32,
+      "status": "complete",
+      "successful_records": 32,
+      "workers": 4,
+      "workflow": "coarse_mid"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 48,
+      "amortized_wall_seconds_per_geometry": 0.37429785624954093,
+      "directory": "001_batch_r1_fineonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 5.988765699992655,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 1,
+      "inference": {},
+      "levels": [
+        "fine"
+      ],
+      "mode": "batch",
+      "repetition": 1,
+      "requested_records": 16,
+      "status": "complete",
+      "successful_records": 16,
+      "workers": 4,
+      "workflow": "fineonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "p1",
+        "levels": [
+          "extra"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 48,
+      "amortized_wall_seconds_per_geometry": 0.47711631875063176,
+      "directory": "002_batch_r1_extraonly",
+      "failures": [],
+      "fem_workflow_wall_seconds": 7.633861100010108,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 2,
+      "inference": {},
+      "levels": [
+        "extra"
+      ],
+      "mode": "batch",
+      "repetition": 1,
+      "requested_records": 16,
+      "status": "complete",
+      "successful_records": 16,
+      "workers": 4,
+      "workflow": "extraonly"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 9,
+        "formulation": "p1",
+        "levels": [
+          "coarse",
+          "mid",
+          "fine"
+        ],
+        "purpose": "online_operator_acquisition",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 144,
+      "amortized_wall_seconds_per_geometry": 0.7083114750003006,
+      "directory": "003_batch_r1_three_mesh",
+      "failures": [],
+      "fem_workflow_wall_seconds": 11.332983600004809,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 3,
+      "inference": {
+        "three_mesh": {
+          "adapter_call_seconds": 0.5607103999936953,
+          "complete_inference_wall_seconds": 1.9365728000120725,
+          "model_metadata": {
+            "actual_input_rhs_per_geometry": 9,
+            "field_reconstruction_claim": false,
+            "model_key": "three_mesh__three_mesh_equivariant",
+            "model_lock_sha256": "458a37a35ee676419709c509cb8fefca90622b62209767e8fcc343cc3eb3597d",
+            "model_refit": false,
+            "raw_label_archives_opened": false,
+            "required_FE_levels": [
+              "coarse",
+              "mid",
+              "fine"
+            ]
+          },
+          "nonpositive_operator_count": 0,
+          "nonsymmetric_operator_count": 0,
+          "sequential_complete_method_seconds": 13.269556400016882,
+          "worker_seconds": 0.5815466000058223
+        }
+      },
+      "levels": [
+        "coarse",
+        "mid",
+        "fine"
+      ],
+      "mode": "batch",
+      "repetition": 1,
+      "requested_records": 48,
+      "status": "complete",
+      "successful_records": 48,
+      "workers": 4,
+      "workflow": "three_mesh"
+    },
+    {
+      "acquisition": {
+        "actual_rhs_per_geometry": 3,
+        "formulation": "q8",
+        "levels": [
+          "coarse"
+        ],
+        "nominal_corner_h_m": 0.22,
+        "purpose": "fixed_PLANE183_classical_comparator",
+        "rhs": "basis"
+      },
+      "actual_rhs_requested": 48,
+      "amortized_wall_seconds_per_geometry": 0.34518855624992284,
+      "directory": "004_batch_r1_q8_coarseonly",
+      "failures": [
+        "RuntimeError('Idle-workstation guard: [{\"pid\": 43296, \"name\": \"ansys241.exe\", \"reason\": \"other solver or Python process\"}]')"
+      ],
+      "fem_workflow_wall_seconds": 5.523016899998765,
+      "geometry_ids": [
+        "dec04_selection_001",
+        "dec04_selection_013",
+        "dec04_selection_017",
+        "dec04_selection_020",
+        "dec04_selection_025",
+        "dec04_selection_026",
+        "dec04_selection_028",
+        "dec04_selection_039",
+        "dec04_selection_040",
+        "dec04_selection_048",
+        "dec04_selection_049",
+        "dec04_selection_053",
+        "dec04_selection_054",
+        "dec04_selection_057",
+        "dec04_selection_058",
+        "dec04_selection_059"
+      ],
+      "index": 4,
+      "inference": {},
+      "levels": [
+        "coarse"
+      ],
+      "mode": "batch",
+      "post_acquisition_failure": "RuntimeError('Failed timing job preserved: 004_batch_r1_q8_coarseonly')",
+      "repetition": 1,
+      "requested_records": 16,
+      "status": "failed",
+      "successful_records": 12,
+      "workers": 4,
+      "workflow": "q8_coarseonly"
+    }
+  ],
+  "joint_workflow_order_seed": 2026120807,
+  "method_amortization": {},
+  "plan_sha256": "506801845fe03c2248c6712b3fa8361e15b4bc54b58ed639460865f8a7af7a12",
+  "schema": "complete-plane-q8-workflow-timing-v1",
+  "started_utc": "2026-12-04T15:20:08.879227+00:00",
+  "status": "failed",
+  "traceback": "Traceback (most recent call last):\n  File \"E:\\FEM_ML_Q1_Extension_20261204\\timing_tools_20261204_v4\\benchmark_complete_workflows_v2.py\", line 579, in execute_plan\n    raise RuntimeError('Failed timing job preserved: ' + name)\nRuntimeError: Failed timing job preserved: 004_batch_r1_q8_coarseonly\n"
+}

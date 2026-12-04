@@ -1,0 +1,158 @@
+{
+  "status": "passed",
+  "operators": 24,
+  "elements": 734298,
+  "all_positive_mapping": true,
+  "minimum_corner_detJ": 2.496364379411318e-06,
+  "cases": [
+    {
+      "id": "dec04_test_ID_000",
+      "elements": 33046,
+      "minimum_corner_detJ": 8.096754704257998e-06,
+      "affine_identity_maximum_absolute_error": 6.613633252161577e-18
+    },
+    {
+      "id": "dec04_test_ID_016",
+      "elements": 33154,
+      "minimum_corner_detJ": 7.540744985141858e-06,
+      "affine_identity_maximum_absolute_error": 5.800481622797449e-18
+    },
+    {
+      "id": "dec04_test_ID_032",
+      "elements": 28996,
+      "minimum_corner_detJ": 7.061107200663612e-06,
+      "affine_identity_maximum_absolute_error": 6.3019251275719945e-18
+    },
+    {
+      "id": "dec04_test_ID_048",
+      "elements": 28132,
+      "minimum_corner_detJ": 5.953276173598552e-06,
+      "affine_identity_maximum_absolute_error": 4.621411760219463e-18
+    },
+    {
+      "id": "dec04_test_ID_064",
+      "elements": 26458,
+      "minimum_corner_detJ": 5.995670796259412e-06,
+      "affine_identity_maximum_absolute_error": 4.472333961502706e-18
+    },
+    {
+      "id": "dec04_test_ID_080",
+      "elements": 24082,
+      "minimum_corner_detJ": 6.859203301845128e-06,
+      "affine_identity_maximum_absolute_error": 4.323256162785949e-18
+    },
+    {
+      "id": "dec04_test_ID_096",
+      "elements": 34072,
+      "minimum_corner_detJ": 7.869028536038272e-06,
+      "affine_identity_maximum_absolute_error": 6.2341624917916505e-18
+    },
+    {
+      "id": "dec04_test_ID_112",
+      "elements": 27214,
+      "minimum_corner_detJ": 4.784119151631358e-06,
+      "affine_identity_maximum_absolute_error": 7.03376159399971e-18
+    },
+    {
+      "id": "dec04_test_shift_000",
+      "elements": 25270,
+      "minimum_corner_detJ": 2.496364379411318e-06,
+      "affine_identity_maximum_absolute_error": 4.445228907190568e-18
+    },
+    {
+      "id": "dec04_test_shift_016",
+      "elements": 30994,
+      "minimum_corner_detJ": 4.66233741330211e-06,
+      "affine_identity_maximum_absolute_error": 4.472333961502706e-18
+    },
+    {
+      "id": "dec04_test_shift_032",
+      "elements": 38230,
+      "minimum_corner_detJ": 7.322113848933754e-06,
+      "affine_identity_maximum_absolute_error": 8.605854744103691e-18
+    },
+    {
+      "id": "dec04_test_shift_048",
+      "elements": 27754,
+      "minimum_corner_detJ": 9.08065438539725e-06,
+      "affine_identity_maximum_absolute_error": 5.9156781036240336e-18
+    },
+    {
+      "id": "dec04_test_ID_008",
+      "elements": 37744,
+      "minimum_corner_detJ": 7.443330088101192e-06,
+      "affine_identity_maximum_absolute_error": 8.605854744103691e-18
+    },
+    {
+      "id": "dec04_test_ID_024",
+      "elements": 25756,
+      "minimum_corner_detJ": 6.654420388643099e-06,
+      "affine_identity_maximum_absolute_error": 6.0308745844506184e-18
+    },
+    {
+      "id": "dec04_test_ID_040",
+      "elements": 28024,
+      "minimum_corner_detJ": 8.588726411512564e-06,
+      "affine_identity_maximum_absolute_error": 4.472333961502706e-18
+    },
+    {
+      "id": "dec04_test_ID_056",
+      "elements": 34828,
+      "minimum_corner_detJ": 4.739619758244164e-06,
+      "affine_identity_maximum_absolute_error": 6.288372600415926e-18
+    },
+    {
+      "id": "dec04_test_ID_072",
+      "elements": 33100,
+      "minimum_corner_detJ": 8.385204061999739e-06,
+      "affine_identity_maximum_absolute_error": 6.816921159502609e-18
+    },
+    {
+      "id": "dec04_test_ID_088",
+      "elements": 29158,
+      "minimum_corner_detJ": 6.715172059549504e-06,
+      "affine_identity_maximum_absolute_error": 5.238051745820593e-18
+    },
+    {
+      "id": "dec04_test_ID_104",
+      "elements": 31912,
+      "minimum_corner_detJ": 7.535561116476144e-06,
+      "affine_identity_maximum_absolute_error": 5.4277871260055566e-18
+    },
+    {
+      "id": "dec04_test_ID_120",
+      "elements": 30724,
+      "minimum_corner_detJ": 8.241227913051592e-06,
+      "affine_identity_maximum_absolute_error": 4.967001202699217e-18
+    },
+    {
+      "id": "dec04_test_shift_008",
+      "elements": 36232,
+      "minimum_corner_detJ": 7.411185422904258e-06,
+      "affine_identity_maximum_absolute_error": 8.632959798415829e-18
+    },
+    {
+      "id": "dec04_test_shift_024",
+      "elements": 30886,
+      "minimum_corner_detJ": 5.707399078006802e-06,
+      "affine_identity_maximum_absolute_error": 5.817422281742535e-18
+    },
+    {
+      "id": "dec04_test_shift_040",
+      "elements": 32020,
+      "minimum_corner_detJ": 4.664232658785572e-06,
+      "affine_identity_maximum_absolute_error": 4.607859233063394e-18
+    },
+    {
+      "id": "dec04_test_shift_056",
+      "elements": 26512,
+      "minimum_corner_detJ": 6.399842673917143e-06,
+      "affine_identity_maximum_absolute_error": 4.431676380034499e-18
+    }
+  ],
+  "evidence_sha256": {
+    "continuum2d/continuum_fem.py": "58c00dddae14a006c6790ac9d43adccf01fb774c4552ce2b90aa49ebeed05343",
+    "continuum2d/reference_audit/records.json": "2847b6b30da84ce48d4ecebf7a07c5e91f1b6ac8230f808d624306026ba00b3b"
+  },
+  "scope": "Positive corner Jacobian determinants cover the bilinear cell because det J is affine in parent coordinates. Floating-point geometric verification; no FE solve and no claim that aspect-ratio warnings are absent."
+}

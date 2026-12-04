@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-04",
+  "purpose": "Reference-quality audit selected from geometry only, without model predictions or outputs.",
+  "ledger_sha256": "1007d9a44d90e2e08dff7287a0c3323e2425d11e0a1683fee024ca2496c15aba",
+  "selection_rule": "Apply criteria in listed order; rank all selection geometries by criterion, ties by ascending ID; if already selected take next unused geometry.",
+  "pilot_ids": [
+    "pilot_000",
+    "pilot_003"
+  ],
+  "levels": [
+    "mid",
+    "fine",
+    "extra"
+  ],
+  "fine_to_extra_max_energy_target_pct": 0.025,
+  "selected_extremes": [
+    {
+      "criterion": "minimum_vertical_ligament",
+      "value": 0.1282895750560275,
+      "rank": 1,
+      "geometry": {
+        "id": "shell_selection_0044",
+        "split": "selection",
+        "L": 6.622563830766699,
+        "cx": 2.550567765469529,
+        "ry": 0.31123124193488705,
+        "rx": 0.398829397382373,
+        "cy": 0.06047918300908544,
+        "B": 0.4458149367138081,
+        "tw": 0.009662958527044853,
+        "tf": 0.016226367353230416,
+        "hole": true,
+        "eccentric": true
+      }
+    },
+    {
+      "criterion": "minimum_ellipse_curvature_radius",
+      "value": 0.09272932276808128,
+      "rank": 1,
+      "geometry": {
+        "id": "shell_selection_0060",
+        "split": "selection",
+        "L": 8.655962476371727,
+        "cx": 3.760507599398403,
+        "ry": 0.13010614457047368,
+        "rx": 0.10983922192908187,
+        "cy": 0.0327036420156159,
+        "B": 0.36285827074733196,
+        "tw": 0.01388267490873861,
+        "tf": 0.022754982737496588,
+        "hole": true,
+        "eccentric": true
+      }
+    },
+    {
+      "criterion": "maximum_flange_outstand_slenderness",
+      "value": 14.53707523597793,
+      "rank": 1,
+      "geometry": {
+        "id": "shell_selection_0018",
+        "split": "selection",
+        "L": 7.033634866896424,
+        "cx": 4.076347066569322,
+        "ry": 0.2561799479162645,
+        "rx": 0.31115552968605453,
+        "cy": 0.028852645003249897,
+        "B": 0.41431458979020264,
+        "tw": 0.008418380536160616,
+        "tf": 0.01425027328622514,
+        "hole": true,
+        "eccentric": true
+      }
+    },
+    {
+      "criterion": "maximum_length_to_web_thickness",
+      "value": 997.3524107912589,
+      "rank": 1,
+      "geometry": {
+        "id": "shell_selection_0048",
+        "split": "selection",
+        "L": 8.573799851576421,
+        "cx": 3.551122846549865,
+        "ry": 0.14388991492486222,
+        "rx": 0.15732694787045393,
+        "cy": 0.04826408582304508,
+        "B": 0.36565143819488843,
+        "tw": 0.008596560011094089,
+        "tf": 0.017704303182667174,
+        "hole": true,
+        "eccentric": true
+      }
+    }
+  ]
+}

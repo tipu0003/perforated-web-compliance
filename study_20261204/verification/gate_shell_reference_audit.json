@@ -1,0 +1,13 @@
+{
+  "gate_id": "shell_reference_audit",
+  "status": "passed",
+  "completed": true,
+  "geometries": 24,
+  "comparisons": 2544,
+  "bound_violations": 0,
+  "evidence_sha256": {
+    "quadratic_baseline/q8_reference_audit/records.json": "406e2e31cf65ca0f8c635eee0112d5e84e7c5c5e6b14bd8e25f0ec756c6add0b",
+    "shell3d/independent_confirmation_review.json": "cb1a444d042ce6b59863f3ef7b6022bdf06e947793d17992ae03e6ae3fe87ad6",
+    "shell3d/q8_reference_audit_evaluation/report.json": "8cac8006467797c495ed2e5582bb5b5de65045434056bd114ed4dd2c042c636a"
+  }
+}

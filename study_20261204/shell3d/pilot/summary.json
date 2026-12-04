@@ -1,0 +1,65 @@
+{
+  "requested": 18,
+  "successful": 18,
+  "wall_seconds": 28.949661699996796,
+  "workers": 4,
+  "cores_per_worker": 2,
+  "worker_status": [
+    {
+      "worker": 0,
+      "requested": 5,
+      "successful": 5,
+      "returncode": 0,
+      "errors": [
+        "0"
+      ],
+      "warnings": [
+        "0"
+      ],
+      "elapsed": 21.776395399996545,
+      "failed": []
+    },
+    {
+      "worker": 1,
+      "requested": 5,
+      "successful": 5,
+      "returncode": 0,
+      "errors": [
+        "0"
+      ],
+      "warnings": [
+        "0"
+      ],
+      "elapsed": 28.049553299992112,
+      "failed": []
+    },
+    {
+      "worker": 2,
+      "requested": 4,
+      "successful": 4,
+      "returncode": 0,
+      "errors": [
+        "0"
+      ],
+      "warnings": [
+        "0"
+      ],
+      "elapsed": 25.7449996000214,
+      "failed": []
+    },
+    {
+      "worker": 3,
+      "requested": 4,
+      "successful": 4,
+      "returncode": 0,
+      "errors": [
+        "0"
+      ],
+      "warnings": [
+        "0"
+      ],
+      "elapsed": 20.35325919999741,
+      "failed": []
+    }
+  ]
+}
